@@ -576,8 +576,8 @@
    "box": "rewards",
    "max": 3,
    "jp": "エア：",
-   "en": "",
-   "status": "todo"
+   "en": "Air:",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0012",
@@ -594,8 +594,8 @@
    "box": "rewards",
    "max": 5,
    "jp": "アイテム：",
-   "en": "",
-   "status": "todo"
+   "en": "Item:",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0042",
@@ -603,8 +603,8 @@
    "box": "inventory_full",
    "max": 8,
    "jp": "これ   アイテ",
-   "en": "",
-   "status": "todo"
+   "en": "No   ite",
+   "status": "done"
   },
   {
    "id": "E0B3B58_004C",
@@ -612,8 +612,8 @@
    "box": "inventory_full",
    "max": 8,
    "jp": "ムをもてないので",
-   "en": "",
-   "status": "todo"
+   "en": "ms fit:",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0056",
@@ -621,8 +621,8 @@
    "box": "inventory_full",
    "max": 6,
    "jp": "をあきらめた",
-   "en": "",
-   "status": "todo"
+   "en": " none.",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0062",
@@ -630,8 +630,8 @@
    "box": "level_up",
    "max": 5,
    "jp": "ＬＥＶＥＬ",
-   "en": "",
-   "status": "todo"
+   "en": "LEVEL",
+   "status": "done"
   },
   {
    "id": "E0B3B58_006C",
@@ -639,8 +639,8 @@
    "box": "level_up",
    "max": 5,
    "jp": "ＵＰ ！！",
-   "en": "",
-   "status": "todo"
+   "en": "UP !!",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0076",
@@ -648,8 +648,8 @@
    "box": "level_up",
    "max": 6,
    "jp": "アップＧＰ：",
-   "en": "",
-   "status": "todo"
+   "en": "GP up:",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0080",
@@ -657,8 +657,8 @@
    "box": "level_up",
    "max": 7,
    "jp": "ゴッドスキル：",
-   "en": "",
-   "status": "todo"
+   "en": "God Skill:",
+   "status": "done"
   },
   {
    "id": "E0B3B58_008E",
@@ -666,8 +666,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "りだつ１",
-   "en": "",
-   "status": "todo"
+   "en": "Escape 1",
+   "status": "done"
   },
   {
    "id": "E0B3B58_009E",
@@ -675,8 +675,8 @@
    "box": "battle_skills",
    "max": 7,
    "jp": "せっきんふくう",
-   "en": "",
-   "status": "todo"
+   "en": "Close-In Flight",
+   "status": "done"
   },
   {
    "id": "E0B3B58_00AE",
@@ -684,8 +684,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "こうげきかいひ１",
-   "en": "",
-   "status": "todo"
+   "en": "Evasion 1",
+   "status": "done"
   },
   {
    "id": "E0B3B58_00BE",
@@ -693,8 +693,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "りだつ２",
-   "en": "",
-   "status": "todo"
+   "en": "Escape 2",
+   "status": "done"
   },
   {
    "id": "E0B3B58_00CE",
@@ -702,8 +702,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "こうげきかいひ２",
-   "en": "",
-   "status": "todo"
+   "en": "Evasion 2",
+   "status": "done"
   },
   {
    "id": "E0B3B58_00DE",
@@ -711,8 +711,8 @@
    "box": "battle_skills",
    "max": 9,
    "jp": "しゅうちゅうほうか",
-   "en": "",
-   "status": "todo"
+   "en": "Focused Fire",
+   "status": "done"
   },
   {
    "id": "E0B3B58_00EE",
@@ -720,8 +720,8 @@
    "box": "battle_skills",
    "max": 9,
    "jp": "かいてんそうしゃ１",
-   "en": "",
-   "status": "todo"
+   "en": "Spinning Strafe 1",
+   "status": "done"
   },
   {
    "id": "E0B3B58_00FE",
@@ -729,8 +729,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "りだつ３",
-   "en": "",
-   "status": "todo"
+   "en": "Escape 3",
+   "status": "done"
   },
   {
    "id": "E0B3B58_010E",
@@ -738,8 +738,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "せっきんふくう２",
-   "en": "",
-   "status": "todo"
+   "en": "Close-In Flight 2",
+   "status": "done"
   },
   {
    "id": "E0B3B58_011E",
@@ -747,8 +747,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "こうげきかいひ３",
-   "en": "",
-   "status": "todo"
+   "en": "Evasion 3",
+   "status": "done"
   },
   {
    "id": "E0B3B58_012E",
@@ -756,8 +756,8 @@
    "box": "battle_skills",
    "max": 10,
    "jp": "しゅうちゅうほうか２",
-   "en": "",
-   "status": "todo"
+   "en": "Focused Fire 2",
+   "status": "done"
   },
   {
    "id": "E0B3B58_013E",
@@ -765,8 +765,8 @@
    "box": "battle_skills",
    "max": 9,
    "jp": "かいてんそうしゃ２",
-   "en": "",
-   "status": "todo"
+   "en": "Spinning Strafe 2",
+   "status": "done"
   },
   {
    "id": "E0B3B58_017E",
@@ -774,8 +774,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "  ナシ",
-   "en": "",
-   "status": "todo"
+   "en": "  None",
+   "status": "done"
   },
   {
    "id": "E0B3B58_018E",
@@ -783,8 +783,8 @@
    "box": "battle_skills",
    "max": 6,
    "jp": "しんこきゅう",
-   "en": "",
-   "status": "todo"
+   "en": "Deep Breath",
+   "status": "done"
   },
   {
    "id": "E0B3B58_019E",
@@ -792,8 +792,8 @@
    "box": "battle_skills",
    "max": 3,
    "jp": "ひめい",
-   "en": "",
-   "status": "todo"
+   "en": "Scream",
+   "status": "done"
   },
   {
    "id": "E0B3B58_01AE",
@@ -801,8 +801,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "らんしゃ",
-   "en": "",
-   "status": "todo"
+   "en": "Wild Shots",
+   "status": "done"
   },
   {
    "id": "E0B3B58_01BE",
@@ -810,8 +810,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "わるぐち",
-   "en": "",
-   "status": "todo"
+   "en": "Insult",
+   "status": "done"
   },
   {
    "id": "E0B3B58_01CE",
@@ -819,8 +819,8 @@
    "box": "battle_skills",
    "max": 10,
    "jp": "おおきくしんこきゅう",
-   "en": "",
-   "status": "todo"
+   "en": "Big Deep Breath",
+   "status": "done"
   },
   {
    "id": "E0B3B58_01DE",
@@ -828,8 +828,8 @@
    "box": "battle_skills",
    "max": 7,
    "jp": "こいのつぶやき",
-   "en": "",
-   "status": "todo"
+   "en": "Lovesick Murmur",
+   "status": "done"
   },
   {
    "id": "E0B3B58_01EE",
@@ -837,8 +837,8 @@
    "box": "battle_skills",
    "max": 3,
    "jp": "ばせい",
-   "en": "",
-   "status": "todo"
+   "en": "Tirade",
+   "status": "done"
   },
   {
    "id": "E0B3B58_01FE",
@@ -846,8 +846,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "きょうらんしゃ！",
-   "en": "",
-   "status": "todo"
+   "en": "Wilder Shots!",
+   "status": "done"
   },
   {
    "id": "E0B3B58_020E",
@@ -855,8 +855,8 @@
    "box": "battle_skills",
    "max": 6,
    "jp": "あいのビンタ",
-   "en": "",
-   "status": "todo"
+   "en": "Slap of Love",
+   "status": "done"
   },
   {
    "id": "E0B3B58_021E",
@@ -864,8 +864,8 @@
    "box": "battle_skills",
    "max": 5,
    "jp": "なげキッス",
-   "en": "",
-   "status": "todo"
+   "en": "Blown Kiss",
+   "status": "done"
   },
   {
    "id": "E0B3B58_022E",
@@ -873,8 +873,8 @@
    "box": "battle_skills",
    "max": 7,
    "jp": "あいのささやき",
-   "en": "",
-   "status": "todo"
+   "en": "Whisper of Love",
+   "status": "done"
   },
   {
    "id": "E0B3B58_023E",
@@ -882,8 +882,8 @@
    "box": "battle_skills",
    "max": 9,
    "jp": "いかりの２れんぱつ",
-   "en": "",
-   "status": "todo"
+   "en": "Angry Double Shot",
+   "status": "done"
   },
   {
    "id": "E0B3B58_024E",
@@ -891,8 +891,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "ごくらんしゃ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Wildest Shots!!",
+   "status": "done"
   },
   {
    "id": "E0B3B58_025E",
@@ -900,8 +900,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "オールファイア！",
-   "en": "",
-   "status": "todo"
+   "en": "Fire Everything!",
+   "status": "done"
   },
   {
    "id": "E0B3B58_027E",
@@ -918,8 +918,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "しゅうり",
-   "en": "",
-   "status": "todo"
+   "en": "Repair",
+   "status": "done"
   },
   {
    "id": "E0B3B58_029E",
@@ -927,8 +927,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "そうてんてつだい",
-   "en": "",
-   "status": "todo"
+   "en": "Reload Assist",
+   "status": "done"
   },
   {
    "id": "E0B3B58_02AE",
@@ -936,8 +936,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "こうそくそうてん",
-   "en": "",
-   "status": "todo"
+   "en": "Fast Reload",
+   "status": "done"
   },
   {
    "id": "E0B3B58_02BE",
@@ -945,8 +945,8 @@
    "box": "battle_skills",
    "max": 4,
    "jp": "ひっかき",
-   "en": "",
-   "status": "todo"
+   "en": "Scratch",
+   "status": "done"
   },
   {
    "id": "E0B3B58_02CE",
@@ -954,8 +954,8 @@
    "box": "battle_skills",
    "max": 7,
    "jp": "ぜんぶしゅうり",
-   "en": "",
-   "status": "todo"
+   "en": "Repair All",
+   "status": "done"
   },
   {
    "id": "E0B3B58_02DE",
@@ -963,8 +963,8 @@
    "box": "battle_skills",
    "max": 6,
    "jp": "だいしゅうり",
-   "en": "",
-   "status": "todo"
+   "en": "Major Repair",
+   "status": "done"
   },
   {
    "id": "E0B3B58_02EE",
@@ -972,8 +972,8 @@
    "box": "battle_skills",
    "max": 7,
    "jp": "きじゅうせいび",
-   "en": "",
-   "status": "todo"
+   "en": "Gun Maintenance",
+   "status": "done"
   },
   {
    "id": "E0B3B58_02FE",
@@ -981,8 +981,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "ハイパーそうてん",
-   "en": "",
-   "status": "todo"
+   "en": "Hyper Reload",
+   "status": "done"
   },
   {
    "id": "E0B3B58_030E",
@@ -990,8 +990,8 @@
    "box": "battle_skills",
    "max": 8,
    "jp": "かんぜんしゅうり",
-   "en": "",
-   "status": "todo"
+   "en": "Full Repair",
+   "status": "done"
   },
   {
    "id": "E0B3B58_031E",
@@ -999,8 +999,8 @@
    "box": "battle_skills",
    "max": 7,
    "jp": "ぜんぶそうてん",
-   "en": "",
-   "status": "todo"
+   "en": "Reload All",
+   "status": "done"
   },
   {
    "id": "E0B3B58_032E",
@@ -1008,8 +1008,8 @@
    "box": "battle_skills",
    "max": 10,
    "jp": "そうてんかんりょう！",
-   "en": "",
-   "status": "todo"
+   "en": "Reload Complete!",
+   "status": "done"
   },
   {
    "id": "E0B3B58_033E",
@@ -1017,8 +1017,8 @@
    "box": "battle_skills",
    "max": 9,
    "jp": "ぜんぶだいしゅうり",
-   "en": "",
-   "status": "todo"
+   "en": "Major Repair All",
+   "status": "done"
   },
   {
    "id": "E0B3B58_034E",
@@ -1026,8 +1026,8 @@
    "box": "battle_skills",
    "max": 7,
    "jp": "ツインそうてん",
-   "en": "",
-   "status": "todo"
+   "en": "Twin Reload",
+   "status": "done"
   },
   {
    "id": "E0B3B58_037E",
@@ -1044,8 +1044,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "スパークエナジー",
-   "en": "",
-   "status": "todo"
+   "en": "Spark Energy",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03A0",
@@ -1053,8 +1053,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "サンダーエナジー",
-   "en": "",
-   "status": "todo"
+   "en": "Bolt Energy",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03AA",
@@ -1062,8 +1062,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "プラズマエナジー",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Energy",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03B4",
@@ -1071,8 +1071,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "プラズマワイド ",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Wide",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03BE",
@@ -1080,8 +1080,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "プラズマリターン",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Return",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03C8",
@@ -1089,8 +1089,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "コールドショット",
-   "en": "",
-   "status": "todo"
+   "en": "Cold Shot",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03D2",
@@ -1098,8 +1098,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "アイスショット ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Shot",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03DC",
@@ -1107,8 +1107,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "フリーズショット",
-   "en": "",
-   "status": "todo"
+   "en": "Freeze Shot",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03E6",
@@ -1116,8 +1116,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "アイスドリル  ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Drill",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03F0",
@@ -1125,8 +1125,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "アイスストーム ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Storm",
+   "status": "done"
   },
   {
    "id": "E0B3B58_03FA",
@@ -1134,8 +1134,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ソニックウェーヴ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Wave",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0404",
@@ -1143,8 +1143,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ソニックプレス ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Press",
+   "status": "done"
   },
   {
    "id": "E0B3B58_040E",
@@ -1152,8 +1152,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ソニックヴーム ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Boom",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0418",
@@ -1161,8 +1161,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ノヴァ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Nova",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0422",
@@ -1170,8 +1170,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "パワーノヴァ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Power Nova",
+   "status": "done"
   },
   {
    "id": "E0B3B58_042C",
@@ -1179,8 +1179,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "スリープボム  ",
-   "en": "",
-   "status": "todo"
+   "en": "Sleep Bomb",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0436",
@@ -1188,8 +1188,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ネオスリープボム",
-   "en": "",
-   "status": "todo"
+   "en": "Neo Sleep Bomb",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0440",
@@ -1197,8 +1197,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ブラインドボム ",
-   "en": "",
-   "status": "todo"
+   "en": "Blind Bomb",
+   "status": "done"
   },
   {
    "id": "E0B3B58_044A",
@@ -1206,8 +1206,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "パラリシスボム ",
-   "en": "",
-   "status": "todo"
+   "en": "Paralysis Bomb",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0454",
@@ -1215,8 +1215,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "バイオボム   ",
-   "en": "",
-   "status": "todo"
+   "en": "Bio Bomb",
+   "status": "done"
   },
   {
    "id": "E0B3B58_045E",
@@ -1224,8 +1224,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ファイアキャノン",
-   "en": "",
-   "status": "todo"
+   "en": "Fire Cannon",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0468",
@@ -1233,8 +1233,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "フレイムキャノン",
-   "en": "",
-   "status": "todo"
+   "en": "Flame Cannon",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0472",
@@ -1242,8 +1242,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "フレアキャノン ",
-   "en": "",
-   "status": "todo"
+   "en": "Flare Cannon",
+   "status": "done"
   },
   {
    "id": "E0B3B58_047C",
@@ -1251,8 +1251,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ブレイクキャノン",
-   "en": "",
-   "status": "todo"
+   "en": "Break Cannon",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0486",
@@ -1260,8 +1260,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "マキシキャノン ",
-   "en": "",
-   "status": "todo"
+   "en": "Maxi Cannon",
+   "status": "done"
   },
   {
    "id": "E0B3B58_0490",
@@ -1269,8 +1269,8 @@
    "box": "attacks",
    "max": 8,
    "jp": "ラストキャノン ",
-   "en": "",
-   "status": "todo"
+   "en": "Last Cannon",
+   "status": "done"
   }
  ]
 }

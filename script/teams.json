@@ -16,8 +16,8 @@
    "box": "teams",
    "max": 8,
    "jp": "ドロゾフ チーム",
-   "en": "",
-   "status": "todo"
+   "en": "Team Dorozov",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0010",
@@ -25,8 +25,8 @@
    "box": "teams",
    "max": 8,
    "jp": "クエーサー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0018",
@@ -34,8 +34,8 @@
    "box": "teams",
    "max": 8,
    "jp": "パロパロ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Paroparo",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0020",
@@ -43,8 +43,8 @@
    "box": "teams",
    "max": 8,
    "jp": "カララ／ロンパ ",
-   "en": "",
-   "status": "todo"
+   "en": "Karara/Rompa",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0028",
@@ -52,8 +52,8 @@
    "box": "teams",
    "max": 8,
    "jp": "ワイルドボウイ ",
-   "en": "",
-   "status": "todo"
+   "en": "Wild Boy",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0030",
@@ -61,8 +61,8 @@
    "box": "teams",
    "max": 8,
    "jp": "ゴウ チーム  ",
-   "en": "",
-   "status": "todo"
+   "en": "Team Gou",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0038",
@@ -70,8 +70,8 @@
    "box": "teams",
    "max": 8,
    "jp": "マチュ／プペ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Machu/Pupe",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0040",
@@ -79,8 +79,8 @@
    "box": "teams",
    "max": 8,
    "jp": "カンタール   ",
-   "en": "",
-   "status": "todo"
+   "en": "Cantar",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0048",
@@ -88,8 +88,8 @@
    "box": "teams",
    "max": 8,
    "jp": "フェイ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Fei",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0050",
@@ -97,8 +97,8 @@
    "box": "teams",
    "max": 8,
    "jp": "Ｄｒ．ＫＣ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Dr. KC",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0058",
@@ -106,8 +106,8 @@
    "box": "teams",
    "max": 8,
    "jp": "ゲン チーム  ",
-   "en": "",
-   "status": "todo"
+   "en": "Team Gen",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0060",
@@ -115,8 +115,8 @@
    "box": "teams",
    "max": 8,
    "jp": "ムハーダ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Muhada",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0068",
@@ -124,8 +124,8 @@
    "box": "teams",
    "max": 8,
    "jp": "ボルツ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Boltz",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0070",
@@ -133,8 +133,8 @@
    "box": "teams",
    "max": 8,
    "jp": "シデン     ",
-   "en": "",
-   "status": "todo"
+   "en": "Shiden",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0078",
@@ -142,8 +142,8 @@
    "box": "teams",
    "max": 8,
    "jp": "マッコイ    ",
-   "en": "",
-   "status": "todo"
+   "en": "McCoy",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0080",
@@ -151,8 +151,8 @@
    "box": "teams",
    "max": 8,
    "jp": "カレン／セイロン",
-   "en": "",
-   "status": "todo"
+   "en": "Karen/Ceylon",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0088",
@@ -160,8 +160,8 @@
    "box": "teams",
    "max": 8,
    "jp": "イゾラ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Isola",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0090",
@@ -169,8 +169,8 @@
    "box": "teams",
    "max": 8,
    "jp": "ピーダーズ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Beedazoo",
+   "status": "done"
   },
   {
    "id": "E0A1E94_0098",
@@ -178,8 +178,8 @@
    "box": "teams",
    "max": 8,
    "jp": "アミット    ",
-   "en": "",
-   "status": "todo"
+   "en": "Amit",
+   "status": "done"
   }
  ]
 }

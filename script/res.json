@@ -1094,8 +1094,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "どれどれ、賞金情報は[color:3][speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Let me see now. Bounty info:",
+   "status": "done"
   },
   {
    "id": "res_001_005E",
@@ -1103,8 +1103,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[speed:02][color:7]つだね。",
-   "en": "",
-   "status": "todo"
+   "en": " in all.",
+   "status": "done"
   },
   {
    "id": "res_001_00D2",
@@ -1112,8 +1112,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:7][speed:02]ですか。[n]これはすごい、[n]いい仕事をしましたね。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
-   "en": "",
-   "status": "todo"
+   "en": ", is it? My, this is really something. Fine work! I'll send the [color:4]info[color:7] on to the client.",
+   "status": "done"
   },
   {
    "id": "res_001_016C",
@@ -1121,8 +1121,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:7][speed:02]ですか。[n]さすが[name:0][name:1][name:2][name:3][name:4][name:5]さん。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
-   "en": "",
-   "status": "todo"
+   "en": ", is it? Just what I'd expect from [name:0][name:1][name:2][name:3][name:4][name:5]-san. I'll send the [color:4]info[color:7] on to the client.",
+   "status": "done"
   },
   {
    "id": "res_001_0204",
@@ -1130,8 +1130,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:7][speed:02]ですか。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
-   "en": "",
-   "status": "todo"
+   "en": ", is it? I'll send the [color:4]info[color:7] on to the client.",
+   "status": "done"
   },
   {
    "id": "res_001_0252",
@@ -1139,8 +1139,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "本日は[n]御利用ありがとうございました。",
-   "en": "",
-   "status": "todo"
+   "en": "Thank you for your business today.",
+   "status": "done"
   },
   {
    "id": "res_001_0290",
@@ -1148,8 +1148,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "何も持ってないですね。[n][wait]がんばってください。",
-   "en": "",
-   "status": "todo"
+   "en": "You don't have anything, I see. [wait]Best of luck out there.",
+   "status": "done"
   },
   {
    "id": "res_001_02D6",
@@ -1157,8 +1157,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "今は、何もないんですよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "There's nothing at the moment, I'm afraid.",
+   "status": "done"
   },
   {
    "id": "res_001_02F6",
@@ -1166,8 +1166,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "また、よろしくお願いします。",
-   "en": "",
-   "status": "todo"
+   "en": "We look forward to your next visit.",
+   "status": "done"
   },
   {
    "id": "res_002_0000",
@@ -1175,8 +1175,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "エンフラいろいろチェック[n]上下で選択してボタンで決定[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Various en-flag checks. Choose with up/down, confirm with the button.",
+   "status": "done"
   },
   {
    "id": "res_002_0038",
@@ -1184,8 +1184,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "　トークキャラテスト[n]　背景キャラテスト[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Talk character test[n]Background character test",
+   "status": "done"
   },
   {
    "id": "res_002_007E",
@@ -1193,8 +1193,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "工事中です[n]すみません",
-   "en": "",
-   "status": "todo"
+   "en": "Under construction. Sorry.",
+   "status": "done"
   },
   {
    "id": "res_044_004E",
@@ -1202,8 +1202,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ごめんね・・・。[n]セーブは、製品版『エアーズ』を[n]買ってからしてね！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry... You'll have to buy the full version of 'The Airs' before you can save!",
+   "status": "done"
   },
   {
    "id": "res_044_00D0",
@@ -1211,8 +1211,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]すまんなあ・・・。[n]セーブは、製品版『エアーズ』を[n]買わないとできんのだ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "So sorry, brats... No saving unless you BUY the full version of 'The Airs'!",
+   "status": "done"
   },
   {
    "id": "res_044_0148",
@@ -1229,8 +1229,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]あ～もう！　なんで逃げちゃうの？[speed:01]時間のムダじゃない！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Argh, come ON! Why run away? [speed:01]What a waste of time!",
+   "status": "done"
   },
   {
    "id": "res_045_013C",
@@ -1238,8 +1238,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0][speed:01]ピキリャッキ、ピキィ！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiryakki, pikiii!",
+   "status": "done"
   },
   {
    "id": "res_045_01CE",
@@ -1247,8 +1247,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]ちょっと、待ちなさいよ！[n][speed:01]なんか、とっても頭にきちゃう！！[voice:5][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hold it right there! [speed:01]Ooh, that makes me so MAD!!",
+   "status": "done"
   },
   {
    "id": "res_045_024E",
@@ -1256,8 +1256,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:01]むぅぅぅ・・・ちくしょっ！！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Grrrrr... Darn it!!",
+   "status": "done"
   },
   {
    "id": "res_045_02C8",
@@ -1265,8 +1265,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]弱虫ぃ！　逃げ回ってるうちにも[n][speed:01]時間はどんどん過ぎちゃうのよ！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Scaredy-cat! [speed:01]The clock keeps ticking the whole time you're running away, you know!",
+   "status": "done"
   },
   {
    "id": "res_045_03A0",
@@ -1274,8 +1274,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]さあ、[name:A][name:B][name:C][name:D][name:E][name:F][n][speed:01]先を急ぎましょう！[voice:2][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, {hero}, [speed:01]let's keep moving!",
+   "status": "done"
   },
   {
    "id": "res_045_044A",
@@ -1283,8 +1283,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]グズグズしてられないわ！[n][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]、全速力よ！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "No time to dawdle! [speed:01]{hero}, full speed ahead!",
+   "status": "done"
   },
   {
    "id": "res_099_000C",
@@ -1292,8 +1292,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "　浮空[n]　ショートカット[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Fly[n]Shortcut",
+   "status": "done"
   },
   {
    "id": "res_099_003E",
@@ -1301,8 +1301,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "　ウエルカンド[n]　ハイソヒルズ[n]　シャンチェン[n]　次[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Welcand[n]Haiso Hills[n]Shanchen[n]Next",
+   "status": "done"
   },
   {
    "id": "res_099_00A6",
@@ -1310,8 +1310,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:05]ウエルカンド[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Welcand",
+   "status": "done"
   },
   {
    "id": "res_099_00F4",
@@ -1319,8 +1319,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L]：[n][voice:0][speed:08]・[speed:07]・[speed:06]・[speed:05]・[speed:03]よし[speed:02]っ[speed:03]と[speed:01]・・・　　　",
-   "en": "",
-   "status": "todo"
+   "en": "[color:6]{girl}: [color:7][voice:0][speed:08].[speed:07].[speed:06].[speed:05].[speed:03]All[speed:02] [speed:03]set[speed:01]...",
+   "status": "done"
   },
   {
    "id": "res_099_0174",
@@ -1328,8 +1328,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:05]それじゃぁ！[n][voice:2][speed:06]いって[speed:04]きま～す",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, then! [voice:2][speed:06]Off we [speed:04]gooo!",
+   "status": "done"
   },
   {
    "id": "res_099_01D4",
@@ -1337,8 +1337,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]ハイソヒルズ[n][n]",
-   "en": "",
-   "status": "todo"
+   "en": "Haiso Hills",
+   "status": "done"
   },
   {
    "id": "res_099_0214",
@@ -1346,8 +1346,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]シャンチェン[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Shanchen",
+   "status": "done"
   },
   {
    "id": "res_099_0248",
@@ -1355,8 +1355,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "　ラフラン[n]　アシェップカ[n]　サウスアイランド[n]　次[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Lafran[n]Ashepka[n]South Island[n]Next",
+   "status": "done"
   },
   {
    "id": "res_099_02A2",
@@ -1364,8 +1364,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "　ビアラ[n]　ヤプンヤ[n]　アンナセンド[n]　次[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Biara[n]Yapunya[n]Annasend[n]Next",
+   "status": "done"
   },
   {
    "id": "res_099_02FC",
@@ -1373,8 +1373,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]ラフラン[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Lafran",
+   "status": "done"
   },
   {
    "id": "res_099_0336",
@@ -1382,8 +1382,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]アシェップカ[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ashepka",
+   "status": "done"
   },
   {
    "id": "res_099_0374",
@@ -1391,8 +1391,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]サウスアイランド[n]",
-   "en": "",
-   "status": "todo"
+   "en": "South Island",
+   "status": "done"
   },
   {
    "id": "res_099_03B6",
@@ -1400,8 +1400,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]ビアラ[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Biara",
+   "status": "done"
   },
   {
    "id": "res_099_03EE",
@@ -1409,8 +1409,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]ヤプンヤ[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yapunya",
+   "status": "done"
   },
   {
    "id": "res_099_0428",
@@ -1418,8 +1418,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]アンナセンド[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Annasend",
+   "status": "done"
   },
   {
    "id": "res_099_045C",
@@ -1427,8 +1427,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "　クラウシア[n]　ロッパンド[n]　ハリアンナ[n]　次[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Clausia[n]Roppand[n]Harianna[n]Next",
+   "status": "done"
   },
   {
    "id": "res_099_04BA",
@@ -1436,8 +1436,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:03]クラウシア[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Clausia",
+   "status": "done"
   },
   {
    "id": "res_099_04F6",
@@ -1445,8 +1445,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:04]ロッパンド[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Roppand",
+   "status": "done"
   },
   {
    "id": "res_099_0532",
@@ -1454,8 +1454,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]ハリアンナ[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Harianna",
+   "status": "done"
   },
   {
    "id": "res_099_0564",
@@ -1463,8 +1463,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "　スターシア[n]　要塞島[n]　浮空[n]　戻る[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Starsia[n]Fortress Island[n]Fly[n]Back",
+   "status": "done"
   },
   {
    "id": "res_099_05BA",
@@ -1472,8 +1472,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:05]スターシア[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Starsia",
+   "status": "done"
   },
   {
    "id": "res_099_05F6",
@@ -1481,8 +1481,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:04]要塞島[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Fortress Island",
+   "status": "done"
   }
  ]
 }

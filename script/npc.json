@@ -20,8 +20,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ゴウたち    ",
-   "en": "",
-   "status": "todo"
+   "en": "Gou's Crew",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0010",
@@ -29,8 +29,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ワイルドボウイ ",
-   "en": "",
-   "status": "todo"
+   "en": "Wild Boy",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0018",
@@ -38,8 +38,8 @@
    "box": "npc",
    "max": 8,
    "jp": "パロパロ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Paroparo",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0020",
@@ -47,8 +47,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ムハーダ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Muhada",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0028",
@@ -56,8 +56,8 @@
    "box": "npc",
    "max": 8,
    "jp": "フェイ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Fei",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0030",
@@ -65,8 +65,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ボルツ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Boltz",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0038",
@@ -74,8 +74,8 @@
    "box": "npc",
    "max": 8,
    "jp": "サワラン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Sawaran",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0040",
@@ -83,8 +83,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ドリポリー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Dripolly",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0048",
@@ -92,8 +92,8 @@
    "box": "npc",
    "max": 8,
    "jp": "カンロ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Kanro",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0050",
@@ -101,8 +101,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ラウル     ",
-   "en": "",
-   "status": "todo"
+   "en": "Raoul",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0058",
@@ -110,8 +110,8 @@
    "box": "npc",
    "max": 8,
    "jp": "エッジ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Edge",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0060",
@@ -119,8 +119,8 @@
    "box": "npc",
    "max": 8,
    "jp": "アムルえんちょう",
-   "en": "",
-   "status": "todo"
+   "en": "Director Amur",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0068",
@@ -128,8 +128,8 @@
    "box": "npc",
    "max": 8,
    "jp": "つちや     ",
-   "en": "",
-   "status": "todo"
+   "en": "Earth Shop",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0070",
@@ -137,8 +137,8 @@
    "box": "npc",
    "max": 8,
    "jp": "からだや    ",
-   "en": "",
-   "status": "todo"
+   "en": "Body Shop",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0078",
@@ -146,8 +146,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あんこくや   ",
-   "en": "",
-   "status": "todo"
+   "en": "Dark Shop",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0080",
@@ -155,8 +155,8 @@
    "box": "npc",
    "max": 8,
    "jp": "バカラッチ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Bakarazzi",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0088",
@@ -164,8 +164,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ショップてんいん",
-   "en": "",
-   "status": "todo"
+   "en": "Shop Clerk",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0090",
@@ -173,8 +173,8 @@
    "box": "npc",
    "max": 8,
    "jp": "クラスメイト  ",
-   "en": "",
-   "status": "todo"
+   "en": "Classmate",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0098",
@@ -182,8 +182,8 @@
    "box": "npc",
    "max": 8,
    "jp": "シキとセン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Shiki & Sen",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00A0",
@@ -191,8 +191,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ジュウとスイ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Juu & Sui",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00A8",
@@ -200,8 +200,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ゴウ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Gou",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00B0",
@@ -209,8 +209,8 @@
    "box": "npc",
    "max": 8,
    "jp": "クラスメイトＤ ",
-   "en": "",
-   "status": "todo"
+   "en": "Classmate D",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00B8",
@@ -218,8 +218,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おとこのこ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Boy",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00C0",
@@ -227,8 +227,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おんなのこ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Girl",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00C8",
@@ -236,8 +236,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こどもＣ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Child C",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00D0",
@@ -245,8 +245,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こどもＤ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Child D",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00D8",
@@ -254,8 +254,8 @@
    "box": "npc",
    "max": 8,
    "jp": "やくしょのオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Town Official",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00E0",
@@ -263,8 +263,8 @@
    "box": "npc",
    "max": 8,
    "jp": "マヌケなオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Goofy Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00E8",
@@ -272,8 +272,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おだやかなオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Calm Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00F0",
@@ -281,8 +281,8 @@
    "box": "npc",
    "max": 8,
    "jp": "まじめなオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Serious Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_00F8",
@@ -290,8 +290,8 @@
    "box": "npc",
    "max": 8,
    "jp": "うかれたオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Giddy Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0100",
@@ -299,8 +299,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ノッポのオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Tall Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0108",
@@ -308,8 +308,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ノリのいいオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Lively Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0110",
@@ -317,8 +317,8 @@
    "box": "npc",
    "max": 8,
    "jp": "げんきなジイさん",
-   "en": "",
-   "status": "todo"
+   "en": "Spry Old Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0118",
@@ -326,8 +326,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あかるいバアさん",
-   "en": "",
-   "status": "todo"
+   "en": "Cheery Granny",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0120",
@@ -335,8 +335,8 @@
    "box": "npc",
    "max": 8,
    "jp": "マニアなオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Geeky Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0128",
@@ -344,8 +344,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ふらちなオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Shameless Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0130",
@@ -353,8 +353,8 @@
    "box": "npc",
    "max": 8,
    "jp": "かいものオバさん",
-   "en": "",
-   "status": "todo"
+   "en": "Shopping Lady",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0138",
@@ -362,8 +362,8 @@
    "box": "npc",
    "max": 8,
    "jp": "イキのいいオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Lively Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0140",
@@ -371,8 +371,8 @@
    "box": "npc",
    "max": 8,
    "jp": "マスター    ",
-   "en": "",
-   "status": "todo"
+   "en": "Barkeep",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0148",
@@ -380,8 +380,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おしゃれなオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Stylish Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0150",
@@ -389,8 +389,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ものしりジイさん",
-   "en": "",
-   "status": "todo"
+   "en": "Old Know-It-All",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0158",
@@ -398,8 +398,8 @@
    "box": "npc",
    "max": 8,
    "jp": "のんきなオジさん",
-   "en": "",
-   "status": "todo"
+   "en": "Easygoing Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0160",
@@ -407,8 +407,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ミーハーなオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Trendy Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0168",
@@ -416,8 +416,8 @@
    "box": "npc",
    "max": 8,
    "jp": "うるさいオバさん",
-   "en": "",
-   "status": "todo"
+   "en": "Noisy Lady",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0170",
@@ -425,8 +425,8 @@
    "box": "npc",
    "max": 8,
    "jp": "きれいなオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Pretty Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0178",
@@ -434,8 +434,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ガラわるいオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Rough Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0180",
@@ -443,8 +443,8 @@
    "box": "npc",
    "max": 8,
    "jp": "わるよいのオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Sloppy Drunk",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0188",
@@ -452,8 +452,8 @@
    "box": "npc",
    "max": 8,
    "jp": "クルーサポート ",
-   "en": "",
-   "status": "todo"
+   "en": "Crew Support",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0190",
@@ -461,8 +461,8 @@
    "box": "npc",
    "max": 8,
    "jp": "オフィシャル  ",
-   "en": "",
-   "status": "todo"
+   "en": "Race Official",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0198",
@@ -470,8 +470,8 @@
    "box": "npc",
    "max": 8,
    "jp": "めしつかい   ",
-   "en": "",
-   "status": "todo"
+   "en": "Servant",
+   "status": "done"
   },
   {
    "id": "E0A16A4_01A0",
@@ -524,8 +524,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ドロゾフ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov",
+   "status": "done"
   },
   {
    "id": "E0A16A4_01D0",
@@ -533,8 +533,8 @@
    "box": "npc",
    "max": 8,
    "jp": "レオポルド   ",
-   "en": "",
-   "status": "todo"
+   "en": "Leopold",
+   "status": "done"
   },
   {
    "id": "E0A16A4_01D8",
@@ -542,8 +542,8 @@
    "box": "npc",
    "max": 8,
    "jp": "アポード    ",
-   "en": "",
-   "status": "todo"
+   "en": "Apode",
+   "status": "done"
   },
   {
    "id": "E0A16A4_01E0",
@@ -578,8 +578,8 @@
    "box": "npc",
    "max": 8,
    "jp": "マルベール   ",
-   "en": "",
-   "status": "todo"
+   "en": "Malbert",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0200",
@@ -596,8 +596,8 @@
    "box": "npc",
    "max": 8,
    "jp": "めしつかいＡ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Servant A",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0210",
@@ -605,8 +605,8 @@
    "box": "npc",
    "max": 8,
    "jp": "めしつかいＢ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Servant B",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0218",
@@ -614,8 +614,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ギャンブラー  ",
-   "en": "",
-   "status": "todo"
+   "en": "Gambler",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0220",
@@ -623,8 +623,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ギャンブラーＡ ",
-   "en": "",
-   "status": "todo"
+   "en": "Gambler A",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0228",
@@ -632,8 +632,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ギャンブラーＢ ",
-   "en": "",
-   "status": "todo"
+   "en": "Gambler B",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0230",
@@ -641,8 +641,8 @@
    "box": "npc",
    "max": 8,
    "jp": "みおろすオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Lofty Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0238",
@@ -650,8 +650,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おねえさん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Young Lady",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0240",
@@ -659,8 +659,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おおがらなオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Big Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0248",
@@ -668,8 +668,8 @@
    "box": "npc",
    "max": 8,
    "jp": "めでたいオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Carefree Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0250",
@@ -677,8 +677,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あたたかいオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Warm Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0258",
@@ -686,8 +686,8 @@
    "box": "npc",
    "max": 8,
    "jp": "かかりいん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Attendant",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0260",
@@ -695,8 +695,8 @@
    "box": "npc",
    "max": 8,
    "jp": "イベントスタッフ",
-   "en": "",
-   "status": "todo"
+   "en": "Event Staff",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0268",
@@ -704,8 +704,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おちつかぬオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Restless Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0270",
@@ -713,8 +713,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あがりめのオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Keen-Eyed Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0278",
@@ -722,8 +722,8 @@
    "box": "npc",
    "max": 8,
    "jp": "チンピラ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Thug",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0280",
@@ -731,8 +731,8 @@
    "box": "npc",
    "max": 8,
    "jp": "クールなオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Cool Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0288",
@@ -740,8 +740,8 @@
    "box": "npc",
    "max": 8,
    "jp": "つかれたオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Tired Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0290",
@@ -749,8 +749,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ゆめみるオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Dreamy Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0298",
@@ -758,8 +758,8 @@
    "box": "npc",
    "max": 8,
    "jp": "グチるオトコ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Grumbling Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02A0",
@@ -776,8 +776,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こどもＡ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Child A",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02B0",
@@ -785,8 +785,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こどもＢ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Child B",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02B8",
@@ -803,8 +803,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あやしげなオヤジ",
-   "en": "",
-   "status": "todo"
+   "en": "Shady Old Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02C8",
@@ -812,8 +812,8 @@
    "box": "npc",
    "max": 8,
    "jp": "はなせるオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Talkative Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02D0",
@@ -821,8 +821,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ほそみのオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Slim Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02D8",
@@ -830,8 +830,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ゆかいなジイさん",
-   "en": "",
-   "status": "todo"
+   "en": "Jolly Old Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02E0",
@@ -839,8 +839,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ごくらくバアさん",
-   "en": "",
-   "status": "todo"
+   "en": "Blissful Granny",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02E8",
@@ -848,8 +848,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おにいさん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Young Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_02F0",
@@ -866,8 +866,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ピッキー    ",
-   "en": "",
-   "status": "todo"
+   "en": "Picky",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0300",
@@ -884,8 +884,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ちょうろう   ",
-   "en": "",
-   "status": "todo"
+   "en": "Elder",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0310",
@@ -893,8 +893,8 @@
    "box": "npc",
    "max": 8,
    "jp": "さぎょういん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Worker",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0318",
@@ -902,8 +902,8 @@
    "box": "npc",
    "max": 8,
    "jp": "えらそうなコドモ",
-   "en": "",
-   "status": "todo"
+   "en": "Bossy Kid",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0320",
@@ -920,8 +920,8 @@
    "box": "npc",
    "max": 8,
    "jp": "やつれたオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Haggard Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0330",
@@ -929,8 +929,8 @@
    "box": "npc",
    "max": 8,
    "jp": "セイロン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Ceylon",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0338",
@@ -956,8 +956,8 @@
    "box": "npc",
    "max": 8,
    "jp": "カレン／セイロン",
-   "en": "",
-   "status": "todo"
+   "en": "Karen/Ceylon",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0350",
@@ -983,8 +983,8 @@
    "box": "npc",
    "max": 8,
    "jp": "カンタール   ",
-   "en": "",
-   "status": "todo"
+   "en": "Cantar",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0368",
@@ -1019,8 +1019,8 @@
    "box": "npc",
    "max": 8,
    "jp": "デパートガール ",
-   "en": "",
-   "status": "todo"
+   "en": "Store Girl",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0388",
@@ -1037,8 +1037,8 @@
    "box": "npc",
    "max": 8,
    "jp": "わらうおにいさん",
-   "en": "",
-   "status": "todo"
+   "en": "Laughing Guy",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0398",
@@ -1046,8 +1046,8 @@
    "box": "npc",
    "max": 8,
    "jp": "かんがえるオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Pondering Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03A0",
@@ -1055,8 +1055,8 @@
    "box": "npc",
    "max": 8,
    "jp": "イラつくオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Irritated Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03A8",
@@ -1064,8 +1064,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おねえさんたち ",
-   "en": "",
-   "status": "todo"
+   "en": "Young Ladies",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03B0",
@@ -1073,8 +1073,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おやこづれ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Parent & Child",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03B8",
@@ -1082,8 +1082,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ボーイさん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Waiter",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03C0",
@@ -1091,8 +1091,8 @@
    "box": "npc",
    "max": 8,
    "jp": "イケイケなオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Flashy Guy",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03C8",
@@ -1100,8 +1100,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ヨコシマなオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Shady Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03D0",
@@ -1118,8 +1118,8 @@
    "box": "npc",
    "max": 8,
    "jp": "アルバイト   ",
-   "en": "",
-   "status": "todo"
+   "en": "Part-Timer",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03E0",
@@ -1127,8 +1127,8 @@
    "box": "npc",
    "max": 8,
    "jp": "アルバイトＡ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Part-Timer A",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03E8",
@@ -1136,8 +1136,8 @@
    "box": "npc",
    "max": 8,
    "jp": "アルバイトＢ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Part-Timer B",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03F0",
@@ -1145,8 +1145,8 @@
    "box": "npc",
    "max": 8,
    "jp": "うるさいオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Noisy Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_03F8",
@@ -1154,8 +1154,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ふあんげなオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Anxious Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0400",
@@ -1163,8 +1163,8 @@
    "box": "npc",
    "max": 8,
    "jp": "さわぐオンナ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Rowdy Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0408",
@@ -1172,8 +1172,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ビューロー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Bureau Clerk",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0410",
@@ -1181,8 +1181,8 @@
    "box": "npc",
    "max": 8,
    "jp": "えいぎょうマン ",
-   "en": "",
-   "status": "todo"
+   "en": "Travel Agent",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0418",
@@ -1199,8 +1199,8 @@
    "box": "npc",
    "max": 8,
    "jp": "もてあそぶオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Flirty Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0428",
@@ -1226,8 +1226,8 @@
    "box": "npc",
    "max": 8,
    "jp": "しらべてるオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Investigator",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0440",
@@ -1253,8 +1253,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ジェニファー  ",
-   "en": "",
-   "status": "todo"
+   "en": "Jennifer",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0458",
@@ -1298,8 +1298,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ベールボップ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Palehop",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0480",
@@ -1307,8 +1307,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ロジャー    ",
-   "en": "",
-   "status": "todo"
+   "en": "Roger",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0488",
@@ -1316,8 +1316,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おもながのオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Long-Face Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0490",
@@ -1325,8 +1325,8 @@
    "box": "npc",
    "max": 8,
    "jp": "のぼせるオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Smitten Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0498",
@@ -1334,8 +1334,8 @@
    "box": "npc",
    "max": 8,
    "jp": "チェッカー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Checker",
+   "status": "done"
   },
   {
    "id": "E0A16A4_04A0",
@@ -1397,8 +1397,8 @@
    "box": "npc",
    "max": 8,
    "jp": "しはいにん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Manager",
+   "status": "done"
   },
   {
    "id": "E0A16A4_04D8",
@@ -1406,8 +1406,8 @@
    "box": "npc",
    "max": 8,
    "jp": "よったオトコ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Drunk Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_04E0",
@@ -1424,8 +1424,8 @@
    "box": "npc",
    "max": 8,
    "jp": "オバさん    ",
-   "en": "",
-   "status": "todo"
+   "en": "Auntie",
+   "status": "done"
   },
   {
    "id": "E0A16A4_04F0",
@@ -1433,8 +1433,8 @@
    "box": "npc",
    "max": 8,
    "jp": "かぜひきオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Man with a Cold",
+   "status": "done"
   },
   {
    "id": "E0A16A4_04F8",
@@ -1442,8 +1442,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ツウなオトコ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Know-It-All",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0500",
@@ -1460,8 +1460,8 @@
    "box": "npc",
    "max": 8,
    "jp": "わかいオトコ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Young Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0510",
@@ -1469,8 +1469,8 @@
    "box": "npc",
    "max": 8,
    "jp": "へんなオジサン ",
-   "en": "",
-   "status": "todo"
+   "en": "Strange Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0518",
@@ -1487,8 +1487,8 @@
    "box": "npc",
    "max": 8,
    "jp": "カレン     ",
-   "en": "",
-   "status": "todo"
+   "en": "Karen",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0528",
@@ -1541,8 +1541,8 @@
    "box": "npc",
    "max": 8,
    "jp": "うらないし   ",
-   "en": "",
-   "status": "todo"
+   "en": "Fortune-Teller",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0558",
@@ -1568,8 +1568,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ローウェイ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Lowei",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0570",
@@ -1577,8 +1577,8 @@
    "box": "npc",
    "max": 8,
    "jp": "しゃちょう   ",
-   "en": "",
-   "status": "todo"
+   "en": "President",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0578",
@@ -1586,8 +1586,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ひしょ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Secretary",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0580",
@@ -1595,8 +1595,8 @@
    "box": "npc",
    "max": 8,
    "jp": "しゃいん    ",
-   "en": "",
-   "status": "todo"
+   "en": "Employee",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0588",
@@ -1604,8 +1604,8 @@
    "box": "npc",
    "max": 8,
    "jp": "てんいん    ",
-   "en": "",
-   "status": "todo"
+   "en": "Shop Clerk",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0590",
@@ -1613,8 +1613,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こぶん１    ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman 1",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0598",
@@ -1622,8 +1622,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こぶん２    ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman 2",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05A0",
@@ -1631,8 +1631,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こぶん３    ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman 3",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05A8",
@@ -1640,8 +1640,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こぶん４    ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman 4",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05B0",
@@ -1649,8 +1649,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こぶん５    ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman 5",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05B8",
@@ -1658,8 +1658,8 @@
    "box": "npc",
    "max": 8,
    "jp": "わらうオトコ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Laughing Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05C0",
@@ -1667,8 +1667,8 @@
    "box": "npc",
    "max": 8,
    "jp": "いつものオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Regular Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05C8",
@@ -1676,8 +1676,8 @@
    "box": "npc",
    "max": 8,
    "jp": "おきゃくさん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Customer",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05D0",
@@ -1685,8 +1685,8 @@
    "box": "npc",
    "max": 8,
    "jp": "なまいきなコドモ",
-   "en": "",
-   "status": "todo"
+   "en": "Cheeky Kid",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05D8",
@@ -1694,8 +1694,8 @@
    "box": "npc",
    "max": 8,
    "jp": "じもとのコドモ ",
-   "en": "",
-   "status": "todo"
+   "en": "Local Kid",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05E0",
@@ -1703,8 +1703,8 @@
    "box": "npc",
    "max": 8,
    "jp": "げんきないオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Gloomy Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05E8",
@@ -1712,8 +1712,8 @@
    "box": "npc",
    "max": 8,
    "jp": "りっぱなオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Respected Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05F0",
@@ -1721,8 +1721,8 @@
    "box": "npc",
    "max": 8,
    "jp": "じょうれんオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Female Regular",
+   "status": "done"
   },
   {
    "id": "E0A16A4_05F8",
@@ -1739,8 +1739,8 @@
    "box": "npc",
    "max": 8,
    "jp": "カララ／ロンパ ",
-   "en": "",
-   "status": "todo"
+   "en": "Karara/Rompa",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0608",
@@ -1748,8 +1748,8 @@
    "box": "npc",
    "max": 8,
    "jp": "アッサム    ",
-   "en": "",
-   "status": "todo"
+   "en": "Assam",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0610",
@@ -1757,8 +1757,8 @@
    "box": "npc",
    "max": 8,
    "jp": "チャナ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Chana",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0618",
@@ -1766,8 +1766,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こうちょう   ",
-   "en": "",
-   "status": "todo"
+   "en": "Headmaster",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0620",
@@ -1820,8 +1820,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ぶらつくオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Strolling Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0650",
@@ -1829,8 +1829,8 @@
    "box": "npc",
    "max": 8,
    "jp": "しずかなオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Quiet Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0658",
@@ -1838,8 +1838,8 @@
    "box": "npc",
    "max": 8,
    "jp": "じもとのオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Local Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0660",
@@ -1847,8 +1847,8 @@
    "box": "npc",
    "max": 8,
    "jp": "さすらうオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Wandering Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0668",
@@ -1865,8 +1865,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ザジ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Zaji",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0678",
@@ -1937,8 +1937,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ムーチャス   ",
-   "en": "",
-   "status": "todo"
+   "en": "Muchas",
+   "status": "done"
   },
   {
    "id": "E0A16A4_06B8",
@@ -1973,8 +1973,8 @@
    "box": "npc",
    "max": 8,
    "jp": "はたらくオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Working Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_06D8",
@@ -1982,8 +1982,8 @@
    "box": "npc",
    "max": 8,
    "jp": "かわぐつのオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Leather Shoes",
+   "status": "done"
   },
   {
    "id": "E0A16A4_06E0",
@@ -1991,8 +1991,8 @@
    "box": "npc",
    "max": 8,
    "jp": "こぶとりのオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Chubby Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_06E8",
@@ -2000,8 +2000,8 @@
    "box": "npc",
    "max": 8,
    "jp": "まだらのオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Dappled Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_06F0",
@@ -2009,8 +2009,8 @@
    "box": "npc",
    "max": 8,
    "jp": "なぞのオンナ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Mystery Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_06F8",
@@ -2018,8 +2018,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ジイさん    ",
-   "en": "",
-   "status": "todo"
+   "en": "Old Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0700",
@@ -2027,8 +2027,8 @@
    "box": "npc",
    "max": 8,
    "jp": "バアさん    ",
-   "en": "",
-   "status": "todo"
+   "en": "Old Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0708",
@@ -2036,8 +2036,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ひねくれたオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Cynical Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0710",
@@ -2045,8 +2045,8 @@
    "box": "npc",
    "max": 8,
    "jp": "ブル      ",
-   "en": "",
-   "status": "todo"
+   "en": "Bull",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0718",
@@ -2054,8 +2054,8 @@
    "box": "npc",
    "max": 8,
    "jp": "はたらくアニキ ",
-   "en": "",
-   "status": "todo"
+   "en": "Working Bro",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0720",
@@ -2063,8 +2063,8 @@
    "box": "npc",
    "max": 8,
    "jp": "くるしむオンナ ",
-   "en": "",
-   "status": "todo"
+   "en": "Ailing Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0728",
@@ -2099,8 +2099,8 @@
    "box": "npc",
    "max": 8,
    "jp": "クェーサー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0748",
@@ -2171,8 +2171,8 @@
    "box": "npc",
    "max": 8,
    "jp": "さむがりのオンナ",
-   "en": "",
-   "status": "todo"
+   "en": "Chilly Woman",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0788",
@@ -2180,8 +2180,8 @@
    "box": "npc",
    "max": 8,
    "jp": "なげきのジイさん",
-   "en": "",
-   "status": "todo"
+   "en": "Woeful Old Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0790",
@@ -2189,8 +2189,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あやしげなオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Shady Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_0798",
@@ -2198,8 +2198,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あぶれたオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Jobless Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_07A0",
@@ -2207,8 +2207,8 @@
    "box": "npc",
    "max": 8,
    "jp": "じもとのオトコ ",
-   "en": "",
-   "status": "todo"
+   "en": "Local Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_07A8",
@@ -2216,8 +2216,8 @@
    "box": "npc",
    "max": 8,
    "jp": "まいごのコドモ ",
-   "en": "",
-   "status": "todo"
+   "en": "Lost Child",
+   "status": "done"
   },
   {
    "id": "E0A16A4_07B0",
@@ -2225,8 +2225,8 @@
    "box": "npc",
    "max": 8,
    "jp": "しばられたオトコ",
-   "en": "",
-   "status": "todo"
+   "en": "Rulebound Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_07B8",
@@ -2234,8 +2234,8 @@
    "box": "npc",
    "max": 8,
    "jp": "あそんでるコドモ",
-   "en": "",
-   "status": "todo"
+   "en": "Playing Child",
+   "status": "done"
   },
   {
    "id": "E0A16A4_07C0",
@@ -2252,8 +2252,8 @@
    "box": "npc",
    "max": 8,
    "jp": "シマのオトコ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Island Man",
+   "status": "done"
   },
   {
    "id": "E0A16A4_07D0",
@@ -2288,8 +2288,8 @@
    "box": "npc",
    "max": 8,
    "jp": "コーザンばば  ",
-   "en": "",
-   "status": "todo"
+   "en": "Granny Kozan",
+   "status": "done"
   }
  ],
  "town_offsets": [

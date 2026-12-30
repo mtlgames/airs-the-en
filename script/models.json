@@ -16,8 +16,8 @@
    "box": "models",
    "max": 6,
    "jp": "エッジＳＰ ",
-   "en": "",
-   "status": "todo"
+   "en": "Edge SP",
+   "status": "done"
   },
   {
    "id": "E09E29C_0006",
@@ -25,8 +25,8 @@
    "box": "models",
    "max": 6,
    "jp": "リトルエッジ",
-   "en": "",
-   "status": "todo"
+   "en": "Little Edge",
+   "status": "done"
   },
   {
    "id": "E09E29C_000C",
@@ -34,8 +34,8 @@
    "box": "models",
    "max": 6,
    "jp": "ラヴクトＳＰ",
-   "en": "",
-   "status": "todo"
+   "en": "Lovect SP",
+   "status": "done"
   }
  ]
 }

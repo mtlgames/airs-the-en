@@ -59,6 +59,7 @@ HONORIFICS = {"先生": "-sensei", "さん": "-san", "ちゃん": "-chan", "く�
 NEWLINE = "[n]"
 PADS = set()
 LISTS = {"choice"}
+NAME_BOXES = {"random_names", "defaults"}  # copied into the six-letter name slots, so they can't follow the glossary
 ROWS = {"item_descs": (14, 5), "title_load": (36, 2), "save_msgs": (36, 3), "news_articles": (36, 5),
         "news_titles": (20, 1), "town_descs": (32, 1), "save_slots": (24, 1)}  # columns, rows (docs/boxes.tsv)
 
@@ -125,6 +126,8 @@ def name_problems(jp, en):
 def width_problems(entry, en):
     """Over the box's real limit. Dialogue wraps and pages by itself (fit.py), so only its choices are limited."""
     out, box = name_problems(entry.get("jp", ""), en), entry.get("box")
+    if box in NAME_BOXES and len(en) > 6:
+        out.append(f"{len(en)} letters, a name slot holds 6")
     if box in narrow.CELLS:
         if (got := width(lines(en)[0], entry)) > narrow.limit(box) or len(lines(en)) > 1:
             out.append(f"{got} px, over the {narrow.limit(box)} px limit")
@@ -192,6 +195,8 @@ def has_term(jp, term):
     jp = jp.replace(" / ", "")
     if term not in jp:  # past 512 terms re's cache overflows and every call compiles: lint took minutes
         return False
+    if term[0] == "「":  # an info title, delimited by its own quotes
+        return True
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
@@ -206,10 +211,11 @@ def glossary():
     rows = []
     if not GLOSSARY.exists():
         return rows
-    phrasing = False
+    phrasing = titles = False
     for line in GLOSSARY.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             phrasing = line.strip() == "## Phrasing (from play)"
+            titles = line.startswith("## Info titles")  # binding only as 「title」: in running text they are plain words
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if phrasing:
             if line.startswith("|") and cells[0] not in ("Avoid", "") and not set(cells[0]) <= set("-: "):
@@ -219,7 +225,8 @@ def glossary():
         if line.startswith("|") and len(cells) >= 2 and cells[0] not in ("JP", "") and not set(cells[0]) <= set("-: "):
             # commas too: "Bran, Plann" read as one form never matched, so the Avoid check passed silently
             avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip()] if len(cells) > 4 else []
-            rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid))
+            jps = [f"「{cells[0]}」"] if titles else [x.strip() for x in cells[0].split("/")]
+            rows.append((jps, [x.strip() for x in cells[1].split("/")], avoid))
     return rows
 
 
@@ -255,7 +262,7 @@ def problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
-    for jps, ens, avoid in terms:
+    for jps, ens, avoid in terms if entry.get("box") not in NAME_BOXES else []:
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
@@ -509,7 +516,7 @@ def pairs(names, out, lang2=None, ids=()):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {e['jp']}")
+            text.append(f"{'>>' if k in want else '  '} {k} | {e.get('speaker', '')} | {e['jp']}")
             text.append(f"   {english[k]}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")

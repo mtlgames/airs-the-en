@@ -12,8 +12,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "他の島へ浮空することができる許可証、１３才になると許可がおりる。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Permit to fly to other islands. Issued when you turn 13.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0046",
@@ -21,8 +21,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アザトスから息子へあてたてがみ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A letter from Azathos to his son.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_008C",
@@ -30,8 +30,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アザトスからライネスあてのてがみ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A letter from Azathos to Raines.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_00D2",
@@ -39,8 +39,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アザトスからクエーサーあてのてがみ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A letter from Azathos to Quasar.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0118",
@@ -48,8 +48,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アザトスの手記の断片１。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Scrap 1 of Azathos's memoir.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_015E",
@@ -57,8 +57,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アザトスの手記の断片２。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Scrap 2 of Azathos's memoir.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_01A4",
@@ -66,8 +66,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アザトスの手記の断片３。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Scrap 3 of Azathos's memoir.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_01EA",
@@ -75,8 +75,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アザトスの手記の断片４。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Scrap 4 of Azathos's memoir.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0230",
@@ -84,8 +84,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "サウスアイランドのつち。乾いているので、まるで砂のよう。　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Soil from South Island. So dry, it's just like sand.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0276",
@@ -93,8 +93,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ラヴクト家の秘密について書かれた書物。　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A book on the secrets of the Lovect family.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_02BC",
@@ -102,8 +102,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "石が欠けているペンダント。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A pendant with a chipped stone.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0302",
@@ -111,8 +111,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "メスの天空魚、詳しいことは、分かってはいない。　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A female sky fish. Little is known about it.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0348",
@@ -120,8 +120,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "空賊からもらったリングゲートのカギ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Ring Gate key. A gift from a sky pirate.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_038E",
@@ -129,8 +129,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "挫傷機（ざしょうき）で見つけたカギ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A key found in a wrecked skycraft.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_03D4",
@@ -138,8 +138,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ほうどう用の、フィルム。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Film for news reporting.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_041A",
@@ -147,8 +147,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "古びたカメラ。　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "An old camera.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0460",
@@ -156,8 +156,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "テツの使っていた７つ道具。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The seven tools Tetsu used.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_04A6",
@@ -165,8 +165,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "身の代金のはいったかばん。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A bag with the ransom inside.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_04EC",
@@ -174,8 +174,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "パロパロの使う笛、どこか不思議な音色を奏でる。　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Paroparo's flute. Its sound is somehow mysterious.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0532",
@@ -183,8 +183,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "あやしげなこづつみ、機械の音がする。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A suspicious parcel. It sounds like a machine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0578",
@@ -192,8 +192,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "モモンガの人形ピッキーに似ている。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A flying squirrel doll. It looks like Picky.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_05BE",
@@ -201,8 +201,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "空に投げ捨てられているゴミ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Trash thrown away into the sky.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0604",
@@ -210,8 +210,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "流星の写真。ほしい人には、高く売れるかもしれない。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Photo of a meteor. May fetch a high price from a fan.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_064A",
@@ -219,8 +219,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "古びたオルゴール。音は、聞くことができるけど。　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "An old music box. It still plays, but...",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0690",
@@ -228,8 +228,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "天空魚。チェックインに必要なアイテムである売る事は出来ない。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A sky fish. Needed at check-in. Can't be sold.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_06D6",
@@ -237,8 +237,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "１つのパーツのＨＰを少しだけ回復できるアイテム。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Restores a little HP to one part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_071C",
@@ -246,8 +246,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "１つのパーツのＨＰを全回復することができるアイテム。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Fully restores the HP of one part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0762",
@@ -255,8 +255,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "全てのパーツのＨＰを回復することができるアイテム。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Restores the HP of all parts.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_07A8",
@@ -264,8 +264,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "愛のビンタとおなじ効果があるリーフ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leaf. Same effect as Slap of Love.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_07EE",
@@ -273,8 +273,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "気絶、脳異常によるステータス異常をを回復するリーフ。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leaf that cures fainting and brain trouble.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0834",
@@ -282,8 +282,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "頭痛、はきけ、マヒによるステータス異常を回復するリーフ。　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leaf that cures headache, nausea and paralysis.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_087A",
@@ -291,8 +291,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "近視を回復する効果があるリーフ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leaf that cures being nearsighted.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_08C0",
@@ -300,8 +300,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "寒気、悪寒、しもやけに凍傷、冷凍を回復するリーフ。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Cures chills, shivers, chilblains, frostbite and freezing.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0906",
@@ -309,8 +309,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "睡魔、熟睡を回復するリーフ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leaf that cures drowsiness and deep sleep.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_094C",
@@ -318,8 +318,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ゴッドスキルポイントを少しだけ回復する効果があるリーフ。　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leaf that restores a few God Skill Points.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0992",
@@ -327,8 +327,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ゴッドスキルポイントを全回復する効果があるリーフ。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leaf that fully restores God Skill Points.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_09D8",
@@ -336,8 +336,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "悲鳴と同じ効果をもつホーン。１００％の確率で成功する。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Horn. Same effect as Scream. Works 100% of the time.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0A1E",
@@ -345,8 +345,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "悪口と同じ効果をもつホーン。１００％の確率で成功する。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Horn. Same effect as Insult. Works 100% of the time.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0A64",
@@ -354,8 +354,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "罵声と同じ効果をもつホーン。１００％の確率で成功する。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Horn. Same effect as Tirade. Works 100% of the time.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0AAA",
@@ -363,8 +363,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "投げキッスと同じ効果をもつホーン。１００％の確率で成功する。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Horn. Same as Blown Kiss. Works 100% of the time.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0AF0",
@@ -372,8 +372,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "恋のつぶやきと同じ効果をもつコロン。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Cologne. Same effect as Lovesick Murmur.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0B36",
@@ -381,8 +381,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "愛のささやきと同じ効果をもつコロン。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Cologne. Same effect as Whisper of Love.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0B7C",
@@ -390,8 +390,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "機銃暴走が５０％の確率でおきる効果のあるコロン。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Cologne. 50% chance machine guns go berserk.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0BC2",
@@ -399,8 +399,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "装填手伝いと同じ効果をもつオイル。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Oil. Same effect as Reload Assist.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0C08",
@@ -408,8 +408,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "高速装填と同じ効果をもつオイル。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Oil. Same effect as Fast Reload.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0C4E",
@@ -417,8 +417,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ハイパー装填と同じ効果をもつオイル。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Oil. Same effect as Hyper Reload.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0C94",
@@ -426,8 +426,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "装填完了と同じ効果をもつオイル。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Oil. Same effect as Reload Complete.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0CDA",
@@ -435,8 +435,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "敵機の出現率を５０％ＵＰする効果をもつオイル。　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Oil that makes enemy craft appear 50% more often.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0D20",
@@ -444,8 +444,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "プラズマエナジーの攻撃効果を持つ玉。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A ball that attacks like Plasma Energy.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0D66",
@@ -453,8 +453,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "フリーズショットの攻撃効果がある結晶。　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A crystal that attacks like Freeze Shot.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0DAC",
@@ -462,8 +462,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "フレアキャノンの攻撃効果を持つミサイル。　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A missile that attacks like Flare Cannon.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0DF2",
@@ -471,8 +471,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ソニックヴームの攻撃効果がある玉。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A ball that attacks like Sonic Boom.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0E38",
@@ -480,8 +480,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ブラインドボムの攻撃効果があるカプセル。　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A capsule that attacks like Blind Bomb.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0E7E",
@@ -489,8 +489,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "空魚、売ることができる。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "An air fish. It can be sold.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0EC4",
@@ -498,8 +498,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "空魚、売ることができる。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "An air fish. It can be sold.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0F0A",
@@ -507,8 +507,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "空魚、売ることができる。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "An air fish. It can be sold.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0F50",
@@ -516,8 +516,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "空魚、売ることが出来る。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "An air fish. It can be sold.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0F96",
@@ -525,8 +525,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "俊敏度をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Aroma that raises agility.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_0FDC",
@@ -534,8 +534,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "熟練度をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Aroma that raises skill.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1022",
@@ -543,8 +543,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "精神力をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Aroma that raises willpower.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1068",
@@ -552,8 +552,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "直感力をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Aroma that raises intuition.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_10AE",
@@ -561,8 +561,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "運をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Aroma that raises luck.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_10F4",
@@ -570,8 +570,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "覚醒度をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Aroma that raises awakening.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_113A",
@@ -588,8 +588,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "自家用タプラーなどに使われている標準的なキャノピー。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Standard canopy used on private Taplers and the like.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_11C6",
@@ -597,8 +597,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンアップしたタイニーシェル。ＨＰと硬度が特に高められている。　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Tiny Shell. HP and hardness are much higher.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_120C",
@@ -606,8 +606,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "高性能キャノピー。一般向けではなくレース用に使われる。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "High-spec canopy. For racing, not for the public.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1252",
@@ -615,8 +615,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ブレードシェルのチューンアップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Blade Shell.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1298",
@@ -624,8 +624,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "最強のキャノピー。天空魚のウロコを使っているといううわさもある。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The strongest canopy. Rumor says it uses sky fish scales.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_12DE",
@@ -633,8 +633,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンアップしたエアーズシェル。もはや最強のキャノピーである。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Airs Shell. Truly the strongest canopy now.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1324",
@@ -642,8 +642,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "お子様用タプラーのシェル。Ｋテトラカイトの中古パーツを流用している。　",
-   "en": "",
-   "status": "todo"
+   "en": "Shell for a child's Tapler. Uses old K Tetra Kite parts.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_136A",
@@ -651,8 +651,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "テトラカイトのシェルをエッジがチューンしたもの。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A Tetra Kite shell tuned up by Edge.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_13B0",
@@ -660,8 +660,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "汎用・クラス１フロントパーツ（Ｆパーツ）１万超の生産数でまさに標準。　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 all-purpose front part, the standard: 10,000+ made.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_13F6",
@@ -669,8 +669,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "テトラカイトＦのチューンアップ版。コストパフォーマンスに優れている。　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Tetra Kite F. Great value for money.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_143C",
@@ -678,8 +678,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "美しい翼が特徴の汎用・クラス２Ｆパーツ。　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 all-purpose front part with beautiful wings.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1482",
@@ -687,8 +687,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンアップしたスパロービークＦ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Sparrow Beak F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_14C8",
@@ -696,8 +696,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "その名の通り大気を切り裂く雷のような、汎用クラス３Ｆパーツ。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 all-purpose front part. Tears air like thunder.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_150E",
@@ -705,8 +705,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたライガＦ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Raiga F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1554",
@@ -714,8 +714,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "スタンダード最高クラスのＦパーツ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Front part of the top standard class.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_159A",
@@ -723,8 +723,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたイーグルアローＦ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Eagle Arrow F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_15E0",
@@ -741,8 +741,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "遺跡汎用パーツ（クラスＸ）のＦパーツ。詳しい事は分かっていない。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X relic, an all-purpose front part. Little is known.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_166C",
@@ -750,8 +750,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲系最下クラスの定番Ｆパーツ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The staple front part of the lowest heavy-armor class.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_16B2",
@@ -759,8 +759,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたアインファントＦ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Einfant F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_16F8",
@@ -768,8 +768,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ダブルフロートが特徴の重装甲クラス２のＦパーツ。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 heavy-armor front part with twin floats.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_173E",
@@ -777,8 +777,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガルフアンカーＦ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Gulf Anchor F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1784",
@@ -786,8 +786,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "勇猛なツインペラをもつ重装甲クラス３のＦパーツ。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 heavy-armor front part with fierce twin props.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_17CA",
@@ -795,8 +795,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガンリュウＦ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Ganryu F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1810",
@@ -804,8 +804,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "もはやその装甲を打ち抜く術はない。重装甲・クラス４Ｆパーツ。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Nothing can pierce it. Class 4 heavy-armor front part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1856",
@@ -813,8 +813,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたジオガイドＦ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Geo Guide F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_189C",
@@ -831,8 +831,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲・クラスＸのＦパーツ。詳しい事は分かっていない。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X heavy-armor front part. Little is known.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1928",
@@ -840,8 +840,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "高機動・クラス１のＦパーツ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 high-mobility front part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_196E",
@@ -849,8 +849,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたレイディバードＦ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Lady Bird F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_19B4",
@@ -858,8 +858,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "２枚のフロントウイングが特徴の高機動・クラス２Ｆパーツ。　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 high-mobility front part with two front wings.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_19FA",
@@ -867,8 +867,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガーベルハンガーＦ。　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Gabel Hanger F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1A40",
@@ -876,8 +876,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "トップクラスの美しさを持つ。高機動・クラス３Ｆパーツ。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 high-mobility front part of top-class beauty.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1A86",
@@ -885,8 +885,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたデンコウ・カイＦ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Denko Kai F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1ACC",
@@ -894,8 +894,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "高機動・クラス４のＦパーツ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 high-mobility front part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1B12",
@@ -903,8 +903,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガルグライドＦ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Gull Glide F.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1B58",
@@ -921,8 +921,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "高機動・クラスＸのＦパーツ。詳しい事は分かっていない。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X high-mobility front part. Little is known.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1BE4",
@@ -930,8 +930,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "テトラカイトの中古を使ったしたフロントパーツ。　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A front part made from a used Tetra Kite.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1C2A",
@@ -939,8 +939,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "エッジが自分の手でチューンしたＦパーツ。軽量化が図られているのだ。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Front part Edge tuned himself. He made it lighter, too.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1C70",
@@ -948,8 +948,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "愛らしいテイルで親しまれている汎用・クラス１Ｒパーツ。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 all-purpose rear part, loved for its cute tail.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1CB6",
@@ -957,8 +957,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたテトラカイトＲ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Tetra Kite R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1CFC",
@@ -966,8 +966,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "汎用・クラス２のＲパーツ。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 all-purpose rear part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1D42",
@@ -975,8 +975,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたスパロービークＲ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Sparrow Beak R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1D88",
@@ -984,8 +984,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "長く伸びたアンダーテイルが特徴の高機動・クラス３のＲパーツ。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 high-mobility rear part with a long undertail.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1DCE",
@@ -993,8 +993,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたライガＲ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Raiga R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1E14",
@@ -1002,8 +1002,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "最高のバランスを持っている、汎用・クラス４のＲパーツ。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 all-purpose rear part with the best balance.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1E5A",
@@ -1011,8 +1011,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたイーグルアローＲ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Eagle Arrow R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1EA0",
@@ -1029,8 +1029,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "クラスＸのＲパーツ。その形状から、汎用に分類されている。　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X rear part. Deemed all-purpose from its shape.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1F2C",
@@ -1038,8 +1038,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲・クラス１Ｒパーツ。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 heavy-armor rear part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1F72",
@@ -1047,8 +1047,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたアインファントＲ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Einfant R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1FB8",
@@ -1056,8 +1056,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "力強く開いた大尾翼を持つ、重装甲・クラス２のＲパーツ。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 heavy-armor rear part with a big, bold spread tail.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_1FFE",
@@ -1065,8 +1065,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガルフアンカーＲ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Gulf Anchor R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2044",
@@ -1074,8 +1074,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲・クラス３のＲパーツ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 heavy-armor rear part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_208A",
@@ -1083,8 +1083,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガンリュウＲ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Ganryu R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_20D0",
@@ -1092,8 +1092,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "空の要塞との異名を持つ、重装甲・クラス４のＲパーツ。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 heavy-armor rear part, alias Flying Fortress.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2116",
@@ -1101,8 +1101,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたジオガイドＲ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Geo Guide R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_215C",
@@ -1119,8 +1119,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "クラスＸのＲパーツ。その形状から重装甲に分類されている。　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X rear part. Deemed heavy-armor from its shape.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_21E8",
@@ -1128,8 +1128,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "スリムなシェルを持つ高機動・クラス１のＲパーツ。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 high-mobility rear part with a slim shell.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_222E",
@@ -1137,8 +1137,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたレイディバードＲ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Lady Bird R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2274",
@@ -1146,8 +1146,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "高機動・クラス２のＲパーツ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 high-mobility rear part.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_22BA",
@@ -1155,8 +1155,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガーベルハンガーＲ。　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Gabel Hanger R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2300",
@@ -1164,8 +1164,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "Ｘタイプの尾翼を持つっている高機動クラス３のＲパーツ。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 high-mobility rear part with an X-shaped tail.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2346",
@@ -1173,8 +1173,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたデンコウカイＲ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Denko Kai R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_238C",
@@ -1182,8 +1182,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ペンシルテイルの傑作と唄われる、高機動・クラス４のＲパーツ。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 high-mobility rear part, a pencil-tail masterpiece.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_23D2",
@@ -1191,8 +1191,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたガルグライドＲ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Gull Glide R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2418",
@@ -1209,8 +1209,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "クラスＸのＲパーツ。高機動に分類される。詳細不明。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X rear part. High-mobility type. Details unknown.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_24A4",
@@ -1218,8 +1218,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "スクラップを修理したパーツ。硬度は極端に低い。　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A part repaired from scrap. Very low hardness.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_24EA",
@@ -1227,8 +1227,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "エッジがチューンしたパーツ。信頼性はとても低い。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A part tuned by Edge. Very unreliable.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2530",
@@ -1236,8 +1236,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "汎用・クラス１のエンジン。まさにスタンダードといえる。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 all-purpose engine. The very standard.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2576",
@@ -1245,8 +1245,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＲＭＥ１ｓｔ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up RME 1st.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_25BC",
@@ -1254,8 +1254,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "汎用・クラス２エンジン。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 all-purpose engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2602",
@@ -1263,8 +1263,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＲＭＥ２ｎｄ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up RME 2nd.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2648",
@@ -1272,8 +1272,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "汎用・クラス３のエンジン。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 all-purpose engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_268E",
@@ -1281,8 +1281,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＲＭＥ３ｒｄ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up RME 3rd.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_26D4",
@@ -1290,8 +1290,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "最もバランスが良いと言われる汎用・クラス４エンジン。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 all-purpose engine, said to be the best balanced.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_271A",
@@ -1299,8 +1299,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＲＭＥ４ｔｈ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up RME 4th.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2760",
@@ -1317,8 +1317,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "クラスＸのエンジン。出力のバランスがとても良く汎用に分類されている。　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X engine. Fine balance of power; ranked all-purpose.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_27EC",
@@ -1326,8 +1326,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲タイプ、クラス１エンジン。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 heavy-armor engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2832",
@@ -1335,8 +1335,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＨＴＣＥ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up HTCE.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2878",
@@ -1344,8 +1344,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲タイプ、クラス２のエンジン。安価ながら高出力。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 heavy-armor engine. Cheap, yet powerful.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_28BE",
@@ -1353,8 +1353,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＨ－ＨＴＣエンジン。　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up H-HTC engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2904",
@@ -1362,8 +1362,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲タイプ、クラス３のエンジン。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 heavy-armor engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_294A",
@@ -1371,8 +1371,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＳ－ＨＴＣエンジン。　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up S-HTC engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2990",
@@ -1380,8 +1380,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "重装甲タイプ、クラス４のエンジン。出力は他を圧倒する。　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 heavy-armor engine. Unrivaled output.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_29D6",
@@ -1389,8 +1389,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＥＳ－ＨＴＣ。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up ES-HTC.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2A1C",
@@ -1407,8 +1407,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "クラスＸのエンジン。重装甲タイプに分類されている。詳細不明。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X engine. Heavy-armor type. Details unknown.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2AA8",
@@ -1416,8 +1416,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "軽量な可変リンクを持つ高機動クラス１エンジン。　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 high-mobility engine with light variable links.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2AEE",
@@ -1425,8 +1425,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＶＤＬＥＣ－Ｅ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up VDLEC-E.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2B34",
@@ -1434,8 +1434,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "高機動・クラス２エンジン。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 high-mobility engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2B7A",
@@ -1443,8 +1443,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＶＤＬＥＣ－Ｓ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up VDLEC-S.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2BC0",
@@ -1452,8 +1452,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "クラス最軽量の高機動・クラス３エンジン。　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 high-mobility engine, the lightest in its class.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2C06",
@@ -1461,8 +1461,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＶＤＬＥＣ－ＳＩ。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up VDLEC-SI.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2C4C",
@@ -1470,8 +1470,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "軽量化より出力を重視した、高機動・クラス４エンジン。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 high-mobility engine. Power over lightness.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2C92",
@@ -1479,8 +1479,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたＶＤＬＥＣ－Ｒ。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up VDLEC-R.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2CD8",
@@ -1497,8 +1497,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "クラスＸのエンジン。高機動に分類される。詳細不明。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class X engine. High-mobility type. Details unknown.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2D64",
@@ -1506,8 +1506,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "浮空機用とは、とても言えないくらい非力なエンジン。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "An engine far too weak to call a skycraft engine.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2DAA",
@@ -1515,8 +1515,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "エッジ御自慢のエンジン。本人が言うほど速くない。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Edge's pride and joy, an engine not as fast as he claims.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2DF0",
@@ -1524,8 +1524,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "電気属性の武器スパーク放電で敵にダメージを与える。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Electric weapon. A spark discharge damages foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2E36",
@@ -1533,8 +1533,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "スパークエナジーのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Spark Energy.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2E7C",
@@ -1542,8 +1542,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "電気属性クラス２の武器。大放電で敵にダメージをあたえる。　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 electric weapon. A big discharge damages foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2EC2",
@@ -1551,8 +1551,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "サンダーエナジーのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Bolt Energy.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2F08",
@@ -1560,8 +1560,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "電気属性、クラス３の武器。エクストラ放電で大ダメージは必至。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 electric weapon. Extra discharge hits hard.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2F4E",
@@ -1569,8 +1569,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "プラズマエナジーのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Plasma Energy.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2F94",
@@ -1578,8 +1578,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "電気属性クラス４の武器。プラズマが分裂しててきにダメージを与える。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 electric weapon. Split plasma damages foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_2FDA",
@@ -1587,8 +1587,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "プラズマワイドのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Plasma Wide.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3020",
@@ -1596,8 +1596,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "電気属性クラス最高の武器。分裂したプラズマが再び敵にダメージを与える。",
-   "en": "",
-   "status": "todo"
+   "en": "Top electric weapon. Split plasma hits foes a second time.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3066",
@@ -1605,8 +1605,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "チューンナップしたプラズマリターン。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up Plasma Return.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_30AC",
@@ -1614,8 +1614,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "衝撃波属性クラス１の武器。音速の衝撃が敵にダメージを与える。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 shock wave weapon. A sonic impact damages foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_30F2",
@@ -1623,8 +1623,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ソニックウェーヴのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Sonic Wave.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3138",
@@ -1632,8 +1632,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "衝撃波属性クラス２の武器。音速の２倍の衝撃が敵にダメージを与える。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 shock wave weapon. A Mach 2 impact damages foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_317E",
@@ -1641,8 +1641,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ソニックプレスのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Sonic Press.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_31C4",
@@ -1650,8 +1650,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "衝撃波属性クラス３の武器。巨大な衝撃波が敵を包みダメージを与える。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 shock wave weapon. A huge wave engulfs and damages foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_320A",
@@ -1659,8 +1659,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ソニックヴームのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Sonic Boom.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3250",
@@ -1668,8 +1668,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "衝撃波属性クラス４の武器。断続的な閃光と３本のリングが特徴。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 shock wave weapon. Pulsing flashes and three rings.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3296",
@@ -1677,8 +1677,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ノヴァのチューンナップ版。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Nova.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_32DC",
@@ -1686,8 +1686,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "衝撃波属性クラス５の武器。巨大化する大小のリングが大ダメージを与える。",
-   "en": "",
-   "status": "todo"
+   "en": "Class 5 shock wave weapon. Big and small rings grow for heavy damage.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3322",
@@ -1695,8 +1695,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "パワーノヴァのチューンナップ版。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Power Nova.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3368",
@@ -1704,8 +1704,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "冷気属性クラス１の武器。ダイヤモンドダストが敵を包みダメージを与える。",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 cold weapon. Diamond dust engulfs and damages foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_33AE",
@@ -1713,8 +1713,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "コールドショットのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Cold Shot.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_33F4",
@@ -1722,8 +1722,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "冷気属性クラス２の武器。大気の水分を結晶化させ敵に当てるダメージは大。",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 cold weapon. Air moisture turns to ice and hits hard.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_343A",
@@ -1731,8 +1731,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アイスショットのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Ice Shot.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3480",
@@ -1740,8 +1740,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "冷気属性クラス３の武器。巨大な氷塊が砕け敵に大ダメージを与える。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 cold weapon. A huge block of ice shatters for heavy damage.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_34C6",
@@ -1749,8 +1749,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "フリーズショットのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Freeze Shot.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_350C",
@@ -1758,8 +1758,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "冷気属性クラス４の武器。巨大な氷のドリルでダメージを与える。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 cold weapon. Deals damage with a huge drill of ice.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3552",
@@ -1767,8 +1767,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アイスドリルのチューンナップ版。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Ice Drill.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3598",
@@ -1776,8 +1776,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "冷気属性クラス最高の武器。冷気、氷粒、氷塊で全ての敵を圧倒する武器。　",
-   "en": "",
-   "status": "todo"
+   "en": "Top cold weapon. Chill, hail and ice crush all foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_35DE",
@@ -1785,8 +1785,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "アイスストームのチュンナップ版。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Ice Storm.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3624",
@@ -1794,8 +1794,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ガス属性クラス１の武器。紫のガスが敵機体を包みダメージを与える。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 gas weapon. Damages the enemy craft in purple gas.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_366A",
@@ -1803,8 +1803,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "スリープボムのチューンナップ版。　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Sleep Bomb.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_36B0",
@@ -1812,8 +1812,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ガス属性クラス２の武器。高濃度ガスが敵機を包む。大ダメージは必至。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 gas weapon. Thick gas is sure to do heavy damage.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_36F6",
@@ -1821,8 +1821,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ネオスリープボムのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Neo Sleep Bomb.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_373C",
@@ -1830,8 +1830,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ガス属性クラス３の武器。黒色ガスが敵機に大ダメージを与える。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 gas weapon. Black gas does heavy damage to enemy craft.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3782",
@@ -1839,8 +1839,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ブラインドボムのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Blind Bomb.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_37C8",
@@ -1848,8 +1848,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ガス属性クラス４の武器。爆風とガスが敵を混乱させる。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 gas weapon. Its blast and gas confuse the enemy.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_380E",
@@ -1857,8 +1857,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "パラリシスボムのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Paralysis Bomb.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3854",
@@ -1866,8 +1866,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ガス属性クラス最高の武器。強力な爆風とガスで大ダメージを与える。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Top gas weapon. A mighty blast and gas do heavy damage.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_389A",
@@ -1875,8 +1875,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "バイオボムをチューンナップした武器。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A weapon made by tuning up the Bio Bomb.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_38E0",
@@ -1884,8 +1884,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "無属性のクラス１の武器。爆発によりダメージを与える。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 1 weapon, no element. Its explosion does damage.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3926",
@@ -1893,8 +1893,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ファイアキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Fire Cannon.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_396C",
@@ -1902,8 +1902,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "無属性のクラス２の武器。弾道が弧を描くのが特徴。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 2 weapon, no element. Its shots fly in an arc.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_39B2",
@@ -1911,8 +1911,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "フレイムキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Flame Cannon.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_39F8",
@@ -1920,8 +1920,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "無属性のクラス３の武器。強力な爆風が敵機を襲う。　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 3 weapon, no element. Its mighty blast hits foes.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3A3E",
@@ -1929,8 +1929,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "フレアキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Flare Cannon.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3A84",
@@ -1938,8 +1938,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "無属性のクラス４の武器。分裂したキャノンで敵機にダメージを与える。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Class 4 weapon, no element. Split shots damage the enemy.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3ACA",
@@ -1947,8 +1947,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ブレイクキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Break Cannon.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3B10",
@@ -1956,8 +1956,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "無属性クラス最高の武器。その強力な爆発を上回る武器はもはや存在しない。",
-   "en": "",
-   "status": "todo"
+   "en": "Top weapon, no element. No other can beat its mighty blast.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3B56",
@@ -1965,8 +1965,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "マキシキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Maxi Cannon.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3B9C",
@@ -1974,8 +1974,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "常識を無視した理論で実現不可能といわれた武器。威力は未確認である。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Its theory defies sense. Called impossible. Power unknown.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3BE2",
@@ -1983,8 +1983,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ラストキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A tuned-up version of the Last Cannon.",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3C28",
@@ -1992,8 +1992,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3C6E",
@@ -2001,8 +2001,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3CB4",
@@ -2010,8 +2010,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3CFA",
@@ -2019,8 +2019,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3D40",
@@ -2028,8 +2028,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3D86",
@@ -2037,8 +2037,8 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy",
+   "status": "done"
   },
   {
    "id": "E09BB2C_3DCC",

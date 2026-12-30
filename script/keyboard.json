@@ -123,8 +123,8 @@
    "box": "tabs_right",
    "max": 10,
    "jp": "   ひらがなＲ１[F8]",
-   "en": "",
-   "status": "todo"
+   "en": " Hiragana R1[F8]",
+   "status": "done"
   },
   {
    "id": "E0B21BC_0078",
@@ -222,8 +222,8 @@
    "box": "tabs_left",
    "max": 7,
    "jp": "←Ｌ１カタカナ",
-   "en": "",
-   "status": "todo"
+   "en": " L1 Katakana",
+   "status": "done"
   },
   {
    "id": "E0B21BC_00E3",
@@ -231,8 +231,8 @@
    "box": "tabs_right",
    "max": 10,
    "jp": "アルファベットＲ１[F8]",
-   "en": "",
-   "status": "todo"
+   "en": "ABC R1[F8]",
+   "status": "done"
   },
   {
    "id": "E0B21BC_00F0",
@@ -330,8 +330,8 @@
    "box": "tabs_left",
    "max": 7,
    "jp": "←Ｌ１ひらがな",
-   "en": "",
-   "status": "todo"
+   "en": " L1 Hiragana",
+   "status": "done"
   },
   {
    "id": "E0B21BC_015B",

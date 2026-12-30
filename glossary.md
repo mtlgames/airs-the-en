@@ -28,7 +28,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ティガロ | Tigaro |  | default hero name |  |
 | アイラン | Airan |  | default girl name; close to Airin on purpose |  |
 | アイリン | Airin |  | Quasar's late wife, f |  |
-| ピッキィ / ピッキー | Picky |  | default pet name |  |
+| ピッキィ | Picky |  | default pet name; ピッキー is usually its cry |  |
 | アザトス | Azathos |  | hero's father, m |  |
 | ラヴクト | Lovect |  | family name |  |
 | サワラン | Sawaran |  | f |  |
@@ -191,34 +191,161 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | フローティアンレシピ | Floatian Recipes |  |  |  |
 | スペシャルボーナスタイム | Special Bonus Time |  |  |  |
 | カカトルチョ | Cacatorcio |  | race lottery (totocalcio pun) | Tocotalcio |
-| マチュマチュの肖像 | Portrait of Machumachu |  |  |  |
+| マチュマチュの肖像 | Machumachu Portrait |  |  |  |
 | バトルしっぷ | Battle Plaster |  | battleship / poultice pun; the buyer has a bad back |  |
 | Ｂｅｆ１ | Bef-1 |  | bullfight, K-1 parody | Beef-1 |
 | グラビア | cover photo / photo spread |  | never pin-up: the girl is 13 |  |
 | タプラー | Tapler |  | craft make |  |
 | 御受者 | Receiver |  | みじゅしゃ |  |
+| からだ屋さん | Body Shop |  | shop name, no honorific |  |
+| 裏情報 | hot tips / hot tip |  |  |  |
+| 公正取引委員会 | Fair Trade Commission |  |  |  |
+| 北西産業 | Northwest Industries / Northwest |  |  |  |
+| 南東企画 | Southeast Planning / Southeast |  |  |  |
+| 東西商事 | East-West Trading / East-West |  |  |  |
+| 南北興業 | North-South Enterprises / North-South |  |  |  |
+| ナイトトラベル | Night Travel |  |  |  |
+| ナイアテップ号 | Nyatep |  |  |  |
+| ジェニファーズ・カフェ | Jennifer's Cafe |  |  |  |
+| ドクトル・ホセ | Dr. Jose |  |  |  |
+| レイモンド・ウー | Raymond Wu |  |  |  |
+| ロー・ウェイ・タイガー | Lowei Tiger |  |  |  |
+| チャップ君 | Chap-kun |  |  |  |
+| ミャンチョリャショフ | Myanchoryashov |  |  |  |
+| アクアリーフ | Aqua Leaf |  |  |  |
+| ショックリーフ | Shock Leaf |  |  |  |
+| ラフラン・コレクション | Lafran Collection |  |  |  |
+| パンサー製薬 | Panther Pharmaceuticals |  |  |  |
+| 反重イオン | gravite ions |  |  |  |
+| ペールポップ | Palehop |  |  |  |
 
 ## Info titles (item names in the info list: same wording everywhere)
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| さかさまに浮かぶ島 | The Upside-Down Island |  |  |  |
+| さかさまに浮かぶ島 | Upside-Down Island |  |  |  |
 | お見合い情報 | Matchmaking Info |  |  |  |
-| よく当たる占い師 | The Fortune-Teller Who's Always Right |  | title only; reword inside a sentence |  |
-| アザトス、謎の事故死 | The Mysterious Death of Azathos |  |  |  |
-| アシェップカの天空樹 | The Sky Tree of Ashepka |  |  |  |
+| よく当たる占い師 | Ace Fortune-Teller |  | title only; reword inside a sentence |  |
+| アザトス、謎の事故死 | How Did Azathos Die? |  |  |  |
+| アシェップカの天空樹 | Sky Tree of Ashepka |  |  |  |
 | エアロナビ情報 | Aero-Navi Info |  |  |  |
-| 壁面文字の解読法 | Reading the Wall Writing |  |  |  |
-| 不老長寿の秘薬 | Elixir of Eternal Youth |  |  |  |
+| 壁面文字の解読法 | Reading Wall Writing |  |  |  |
+| 不老長寿の秘薬 | Eternal Youth Elixir |  |  |  |
 | 失意の男 | The Dejected Man |  |  |  |
 | 執念の男 | The Obsessed Man |  |  |  |
 | 美味なる氷 | Delicious Ice |  |  |  |
 | 上手な風邪の治し方 | How to Cure a Cold |  |  |  |
-| ボンベカエルの生息地 | Home of the Bombe Frog |  |  |  |
-| 求む！やる気のある方 | Wanted! Motivated People |  |  |  |
-| 急募！体力のある方 | Wanted: Strong Workers! |  |  |  |
+| ボンベカエルの生息地 | Bombe Frog's Home |  |  |  |
+| 求む！やる気のある方 | Wanted! Go-Getters |  |  |  |
+| 急募！体力のある方 | Strong Hands Wanted! |  |  |  |
 | ショップの秘密 | Shop Secrets |  |  |  |
-| 反重鉄の重さって！？ | How Heavy Is Gravite!? |  |  |  |
-| 追跡！空賊２４時 | Sky Pirate Patrol 24/7 |  |  |  |
+| 反重鉄の重さって！？ | Is Gravite Heavy!? |  |  |  |
+| 追跡！空賊２４時 | Sky Pirate Patrol 24 |  |  |  |
 | 伝説のトゥルーラ | The Legendary Trula |  |  |  |
+| 情報屋マニュアル | Info Shop Manual |  |  |  |
+| エッジの操縦ガイド１ | Edge's Pilot Guide 1 |  |  |  |
+| パンサーを排除せよ | Eliminate Panther |  |  |  |
+| アイドル生写真 | Idol Snapshots |  |  |  |
+| カギの秘密 | Secret of the Keys |  |  |  |
+| 某大企業の策略 | A Big Firm's Scheme |  |  |  |
+| 個人情報 | Personal Data |  |  |  |
+| 見つけたらスグに！ | Seen Them? Act Fast! |  |  |  |
+| 不作の予感 | Bad Harvest Ahead |  |  |  |
+| 情報屋の「裏情報」 | Info Shop Hot Tips |  |  |  |
+| 大陸ナビシステム | Continent Nav System |  |  |  |
+| 何でも揃うバザー開催 | All-You-Need Bazaar |  |  |  |
+| アシェップカ民族 | Tribes of Ashepka |  |  |  |
+| 世界の危機 | World in Crisis |  |  |  |
+| いにしえの言葉 | Ancient Words |  |  |  |
+| マッキンタイアの秘密 | The McIntyre Secret |  |  |  |
+| 遊び人の最期 | The End of a Playboy |  |  |  |
+| アルフレッドの眼鏡は | Alfred's Glasses... |  |  |  |
+| 暮らしに役立つ反重鉄 | Everyday Gravite |  |  |  |
+| ラフラン・ガイド | Guide to Lafran |  |  |  |
+| イカサマ必勝法 | How to Cheat and Win |  |  |  |
+| ブロマイドあります | Star Photos for Sale |  |  |  |
+| 北西産業ルート表 | Northwest Routes |  |  |  |
+| エッジの操縦ガイド２ | Edge's Pilot Guide 2 |  |  |  |
+| 今年の流行色はこれだ | Color of the Year! |  |  |  |
+| 南東企画ルート表 | Southeast Routes |  |  |  |
+| 浮空機のカスタマイズ | Customize Your Craft |  |  |  |
+| 睡眠の効果について | The Effects of Sleep |  |  |  |
+| 黄金伝説の真相 | Gold Legend Exposed |  |  |  |
+| ナイトトラベル裏情報 | Night Travel Hot Tip |  |  |  |
+| からだ屋の改造必勝法 | Body Shop Mod Tips |  |  |  |
+| 暗黒屋の属性必勝法 | Dark Shop Elements |  |  |  |
+| 情報マーケットとは？ | What Is Info Market? |  |  |  |
+| リングゲートとは！？ | What's a Ring Gate!? |  |  |  |
+| 大きな穴！？ | A Giant Hole!? |  |  |  |
+| ロッパンドの謎の女 | Roppand Mystery Lady |  |  |  |
+| 謎の高層建築物 | Mystery Skyscraper |  |  |  |
+| 第４ＣＰ・ガイド | Checkpoint 4 Guide |  |  |  |
+| 浮空病院の院長は・・ | Flying Hospital Boss |  |  |  |
+| 謎の民族、目撃談 | Mystery Tribe Seen! |  |  |  |
+| 東西商事ルート表 | East-West Routes |  |  |  |
+| 南北興業ルート表 | North-South Routes |  |  |  |
+| 天空魚の化石！ | Sky Fish Fossils! |  |  |  |
+| 年中無休！浮空病院 | Flying Hospital 24/7 |  |  |  |
+| エンジェルサスラ情報 | Angel Sasra Info |  |  |  |
+| エンジェルサスラが！ | Angel Sasra Spotted! |  |  |  |
+| タコスのうまい店 | Great Taco Joint |  |  |  |
+| センの母親の情報 | News of Sen's Mother |  |  |  |
+| 乱気流で財宝が散乱？ | Turbulence Treasure? |  |  |  |
+| アシェップカの乱気流 | Ashepka Turbulence |  |  |  |
+| 英雄の知られざる過去 | A Hero's Hidden Past |  |  |  |
+| 幻の大陸クラウシア | Phantom Land Clausia |  |  |  |
+| デンジャラスライン | The Danger Line |  |  |  |
+| 真実の城・リーラ城 | Leela Castle's Truth |  |  |  |
+| ナイアテップ号の謎 | Riddle of the Nyatep |  |  |  |
+| コーザンばばの大予言 | Granny Kozan's Omen |  |  |  |
+| もう挫折しない！！ | No More Giving Up!! |  |  |  |
+| 第１ＣＰガイド | Checkpoint 1 Guide |  |  |  |
+| 街いちばんの情報家 | The Town Know-It-All |  |  |  |
+| 遮断風しゃだんふう | The Barrier Wind |  |  |  |
+| 大陸情報（低空層） | Low Sky Continents |  |  |  |
+| 求む！やる気ある方 | Wanted! Go-Getters |  |  |  |
+| パロパロの天空魚情報 | Paroparo's Fish Tip |  |  |  |
+| ムハーダの天空魚情報 | Muhada's Fish Tip |  |  |  |
+| 安売り情報 | Bargain Info |  |  |  |
+| 芸人さんいらっしゃい | Entertainers Welcome |  |  |  |
+| 第２ＣＰ・ガイド | Checkpoint 2 Guide |  |  |  |
+| アシェップカ・ガイド | Guide to Ashepka |  |  |  |
+| アンナセンド・ガイド | Guide to Annasend |  |  |  |
+| シャンチェン・ガイド | Guide to Shanchen |  |  |  |
+| スターシア・ガイド | Guide to Starsia |  |  |  |
+| ホワイクロットエリア | The Whyclot Area |  |  |  |
+| Ｐカンパニー会社概要 | Panther Company Info |  |  |  |
+| （秘）天空魚情報１ | Secret Fish Tip 1 |  |  |  |
+| （秘）天空魚情報２ | Secret Fish Tip 2 |  |  |  |
+| 第３ＣＰ・ガイド | Checkpoint 3 Guide |  |  |  |
+| 空で迷わない為には | How Not to Get Lost |  |  |  |
+| フローティアの昔話 | Tales of Old Floatia |  |  |  |
+| 行方不明の子供情報 | Missing Children |  |  |  |
+| ネズミ３兄弟の情報 | Three Mouse Brothers |  |  |  |
+| パンサー情報求む | Panther Info Wanted |  |  |  |
+| 集まれ冒険野郎たち | Adventurers, Unite! |  |  |  |
+| 人工島のつくり方 | Make Your Own Island |  |  |  |
+| 笹マンの上手な調理法 | Perfect Bamboo Buns |  |  |  |
+| 格安浮空機情報 | Cheap Skycraft Info |  |  |  |
+| 天空魚のウロコ保存法 | Sky Fish Scale Care |  |  |  |
+| フライングサーカス | Flying Circus |  |  |  |
+| 大陸の見つけ方 | Finding Continents |  |  |  |
+| 実践！天気予測術 | Hands-On Forecasting |  |  |  |
+| 今年の遮断風情報 | Barrier Wind Update |  |  |  |
+| 占い師になるには | Be a Fortune-Teller! |  |  |  |
+| 新しい反重鉄鉱脈 | New Gravite Vein |  |  |  |
+| Ｂｅｆ１観戦チケット | Bef-1 Tickets |  |  |  |
+| ひから麦の栽培法 | Growing Hikara Wheat |  |  |  |
+| ラヴァーズリング | Lovers' Ring |  |  |  |
+| おじいちゃんの知恵袋 | Grandpa's Wisdom |  |  |  |
+| 天体好きとの交流求む | Seeking Stargazers |  |  |  |
+| 限界にチャレンジ！ | Push Your Limits! |  |  |  |
+| エンジェルサスラ生態 | Life of Angel Sasra |  |  |  |
+| 浮遊大陸のしくみ | How Continents Float |  |  |  |
+| 反重鉄のしくみ | How Gravite Works |  |  |  |
+| キャノンボールの歴史 | Cannonball History |  |  |  |
+| 時間の流れについて | The Flow of Time |  |  |  |
+| 世界の層について | Layers of the World |  |  |  |
+| 熱い温泉の場所 | Hot Spring Hot Spot |  |  |  |
+| 賞金情報一覧 | Bounty Info List |  |  |  |
 
 ## Decisions from earlier batches

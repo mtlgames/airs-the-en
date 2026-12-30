@@ -16410,8 +16410,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0][color:6]ショップの店員[n]あっ！　おつかれさま！[n]大変だったでしょ？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh! Nice work! It must've been tough, huh?",
+   "status": "done"
   },
   {
    "id": "town15_256_01CE",
@@ -16419,8 +16419,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0][color:6]ショップの店員[n]あっ！　おつかれさ～ん！[n]どう、配達は終わった？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh! Nice wooork! So, are the deliveries all done?",
+   "status": "done"
   },
   {
    "id": "town15_256_0226",
@@ -16428,8 +16428,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]すいません、まだです～[n]すぐ行きま～す。[voice:4][sound:1034]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, not yeeet. We'll get right on it!",
+   "status": "done"
   },
   {
    "id": "town15_256_028E",
@@ -16437,8 +16437,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[color:6]ショップの店員[n]じゃあ、頼むわね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "All right, I'm counting on you.",
+   "status": "done"
   },
   {
    "id": "town15_257_001E",
@@ -16599,8 +16599,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『時間の流れについて』[n]　『世界の層のはなし』[n]　『宿題のこと』[n]　『やめておく』",
-   "en": "",
-   "status": "todo"
+   "en": "'The flow of time'[n]'The layers of the world'[n]'About homework'[n]'Never mind'",
+   "status": "done"
   },
   {
    "id": "town15_259_008C",
@@ -16608,8 +16608,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:3]時間[color:7]の流れといっても、[n]そこには個人差があるのよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The flow of [color:3]time[color:7], you say? Well, that does differ from person to person.",
+   "status": "done"
   },
   {
    "id": "town15_259_00D0",
@@ -16617,8 +16617,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]楽しいときは、あっという間に[n]時が経っているように感じるし[n]退屈なときは、その逆ね[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "When you are having fun, time seems to pass in a flash, and when you are bored, it's quite the reverse.",
+   "status": "done"
   },
   {
    "id": "town15_259_012C",
@@ -16626,8 +16626,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]まあ、ゲームとかやってたりすると[color:3]１時間[color:7]が実際には[color:3]１分[color:7]ぐらいに[n]感じたりするんじゃないかしら？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Why, when one is playing a video game, say, I expect [color:3]1 hour[color:7] can feel like only [color:3]1 minute[color:7] or so.",
+   "status": "done"
   },
   {
    "id": "town15_259_01C6",
@@ -16635,8 +16635,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:4]「時間の流れについて」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Flow of Time\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town15_259_0232",
@@ -16644,8 +16644,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]私たちの住む、[n]この[color:1]ウエルカンド[color:7]のような大陸は[n]他にも沢山あるのよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "There are many other continents just like [color:1]Welcand[color:7], where we live.",
+   "status": "done"
   },
   {
    "id": "town15_259_0288",
@@ -16653,8 +16653,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]みんなそれぞれが４つの層の中に[n]浮かんでいるの。[n]上から順に、[color:2]高空層[color:7]、[color:6]中空層[color:7]、[n][color:3]低空層[color:7]、[color:1]危低層[color:7]と呼ばれてるわ[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Each of them floats in one of four layers. From the top down, these are called the [color:2]High Sky[color:7], the [color:6]Mid Sky[color:7], the [color:3]Low Sky[color:7] and the [color:1]Danger Sky[color:7].",
+   "status": "done"
   },
   {
    "id": "town15_259_031E",
@@ -16662,8 +16662,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]噂では、もうひとつ上に[n]層があるって聞いたけど・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Rumor has it that there is one more layer above those, but...",
+   "status": "done"
   },
   {
    "id": "town15_259_035C",
@@ -16671,8 +16671,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]誰も確かめた者はいないんだから、私は教育者として認めてないわ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "No one has ever confirmed it, so as an educator, I simply cannot accept it.",
+   "status": "done"
   },
   {
    "id": "town15_259_03C8",
@@ -16680,8 +16680,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:4]「世界の層について」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Layers of the World\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town15_259_0432",
@@ -16689,8 +16689,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][speed:04]そうねぇ・・・[n][speed:02]元気な笑顔で、新学期に[n]また教室で会いましょう。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Let me see... [speed:02]Let us meet again in the classroom next term, with bright, cheerful smiles.",
+   "status": "done"
   },
   {
    "id": "town15_259_0488",
@@ -16698,8 +16698,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]それまでに素敵な思い出を[n]いっぱい作ってくること[speed:07]、[speed:02]かな。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "And until then, you are to go and make lots and lots of lovely memories[speed:07]. [speed:02]That will do, I think.",
+   "status": "done"
   },
   {
    "id": "town15_260_0064",
@@ -16788,8 +16788,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そういえば、エッジのチューンは[n]どうなったのかしら？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Come to think of it, I wonder how Edge's tune-up turned out?",
+   "status": "done"
   },
   {
    "id": "town15_262_006C",
@@ -16797,8 +16797,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、行ってみましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}, let's go and see.",
+   "status": "done"
   }
  ]
 }

@@ -1943,8 +1943,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ１[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Blue Lizard Ver. 1",
+   "status": "done"
   },
   {
    "id": "museum_101_0010",
@@ -1952,8 +1952,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "これが前回の[color:3]天空キャノンボール[color:7]で優勝したときの機体だ。軽いボディにシンプルな１枚翼、そして４発のレシプロ。今でも十分に現役だ。",
-   "en": "",
-   "status": "todo"
+   "en": "This craft won me the last [color:3]Sky Cannonball[color:7]. Light body, simple single wing, four-cylinder engine. Still fit to fly.",
+   "status": "done"
   },
   {
    "id": "museum_102_0012",
@@ -1961,8 +1961,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ１．２[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Blue Lizard Ver. 1.2",
+   "status": "done"
   },
   {
    "id": "museum_103_0010",
@@ -1970,8 +1970,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "基本設計が素晴らしい機体だから、他の浮空機のように大きくデザインを変えたりしない。機動性を高めるためにボディ下に小翼を加えた。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The basic design is superb. No need to overhaul it like other skycraft. I added small fins under the body for agility.",
+   "status": "done"
   },
   {
    "id": "museum_104_0012",
@@ -1979,8 +1979,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ１．３[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Blue Lizard Ver. 1.3",
+   "status": "done"
   },
   {
    "id": "museum_105_0010",
@@ -1988,8 +1988,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "さすがに、みな速くなってきて、[n]馬力不足が深刻になってきた。[n]そこでエンジンを６気筒に増やし、３枚ペラに改良したのがこれだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "They're all getting faster. I ran badly short of power. So I went to six cylinders and a three-blade prop.",
+   "status": "done"
   },
   {
    "id": "museum_106_0012",
@@ -1997,8 +1997,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ２[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Blue Lizard Ver. 2",
+   "status": "done"
   },
   {
    "id": "museum_107_0010",
@@ -2006,8 +2006,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "大馬力のエンジンを１基乗せるより２基で同等のパワーを得たほうが　はるかにバランスがいいことがわかった。[color:6]ラウル[color:7]の受け売りだがな。",
-   "en": "",
-   "status": "todo"
+   "en": "Two engines sharing the load balance far better than one big one. ...Not my idea. I got it from [color:6]Raoul[color:7].",
+   "status": "done"
   },
   {
    "id": "museum_108_0012",
@@ -2015,8 +2015,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ３[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Blue Lizard Ver. 3",
+   "status": "done"
   },
   {
    "id": "museum_109_0010",
@@ -2024,8 +2024,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "やりたくはなかったが、複葉だ。[n]別に[color:6]アザトス[color:7]に憧れていたわけではないからな。ただ単に高速安定性を得るためにこうしただけだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "A biplane. Not that I wanted one. And no, I never looked up to [color:6]Azathos[color:7]. It's for stability at speed. Nothing more.",
+   "status": "done"
   },
   {
    "id": "museum_110_0012",
@@ -2033,8 +2033,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n]ドロゾフ４０００[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov 4000",
+   "status": "done"
   },
   {
    "id": "museum_111_0010",
@@ -2042,8 +2042,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "ガッハッハ！　見よ！　世界に１台しかないこのスーパーマシンを！[n]新型エンジンの開発が遅れたので、とりあえず８気筒のレシプロだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Gwah hah hah! Behold! The only super-machine of its kind! The new engine's running late, so it's eight cylinders for now!",
+   "status": "done"
   },
   {
    "id": "museum_112_0012",
@@ -2051,8 +2051,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n]ドロゾフ４０００改",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov 4000 Custom",
+   "status": "done"
   },
   {
    "id": "museum_113_0010",
@@ -2060,8 +2060,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "新型エンジンの試作ができあがったので、両翼と垂直尾翼のプロペラに装着してみた。こりゃ、速い！！[n]さすがパンサーカンパニーだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The new prototype engine's ready, so I put props on both wings and the tail. Ooh, fast!! That's Panther Company for ya!",
+   "status": "done"
   },
   {
    "id": "museum_114_0012",
@@ -2069,8 +2069,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n]ドロゾフ５０００[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov 5000",
+   "status": "done"
   },
   {
    "id": "museum_115_0010",
@@ -2078,8 +2078,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "見よ！　この最新空力理論から生まれた美しい翼を！　しかもコイツは横からの攻撃からキャノピーを守る役割もしているのだ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Behold these beautiful wings, born of the latest aerodynamics! And they guard the canopy from side attacks, to boot!",
+   "status": "done"
   },
   {
    "id": "museum_116_0012",
@@ -2087,8 +2087,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n]ドロゾフ７０００タービンモデル[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov 7000 Turbine Model",
+   "status": "done"
   },
   {
    "id": "museum_117_0010",
@@ -2096,8 +2096,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "いつまでも庶民と同じレシプロエンジンなど使ってられん！　…これがついに完成した「[color:1]反重鉄タービン[color:7]」エンジンだぁ！！　驚いたかっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Me, use the same old engines as you peasants!? ...At last, it's done: the \"[color:1]gravite turbine[color:7]\" engine!! Shocked, are ya!?",
+   "status": "done"
   },
   {
    "id": "museum_118_0012",
@@ -2105,8 +2105,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n]ドロゾフ９０００ツインタービン[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov 9000 Twin Turbine",
+   "status": "done"
   },
   {
    "id": "museum_119_0010",
@@ -2114,8 +2114,8 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "ガハハハハ！　つねに進化し続けるパンサーカンパニーの技術の粋を集めて開発されたのが、この「[color:1]反重力[color:7][color:1]タービン[color:7]」ロケットだぁっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Gwah hah hah hah! The cream of my Panther Company's ever-evolving tech: the \"[color:1]antigravity turbine[color:7]\" rocket!!",
+   "status": "done"
   },
   {
    "id": "museum_120_0012",
@@ -2123,8 +2123,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n]イエローキャブ　１号車[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yellow Cab No. 1",
+   "status": "done"
   },
   {
    "id": "museum_121_0010",
@@ -2132,8 +2132,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "タクシーで大切なことは航続距離。だから私は、天然ガスで動くエンジンを積んだ、このタクシーで参加しました。父のかたみなんです・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "In a taxi, what matters is range... So I entered with this one. It runs on natural gas. It was my father's...",
+   "status": "done"
   },
   {
    "id": "museum_122_0012",
@@ -2141,8 +2141,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n]イエローキャブ　２号車[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yellow Cab No. 2",
+   "status": "done"
   },
   {
    "id": "museum_123_0010",
@@ -2150,8 +2150,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "エンジンをちょっと改良しました。あと、冷却用のエアインテークを上に向けたので、長時間、全開浮空ができるようになりました。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I improved the engine a little. And the cooling intake points up now, so I can fly flat out for a looong time...",
+   "status": "done"
   },
   {
    "id": "museum_124_0012",
@@ -2159,8 +2159,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n]イエローキャブ　３号車[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yellow Cab No. 3",
+   "status": "done"
   },
   {
    "id": "museum_125_0010",
@@ -2168,8 +2168,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "ご承知の通り、わたし、重いので、機動性を上げるために、翼を大きくしてみました。[color:6]パロパロ[color:7]さんも「カッコええ」って言ってくれました。",
-   "en": "",
-   "status": "todo"
+   "en": "As you know, I'm heavy... So I made the wings bigger, to turn better. [color:6]Paroparo[color:7]-san even said, \"Lookin' sharp!\"",
+   "status": "done"
   },
   {
    "id": "museum_126_0012",
@@ -2177,8 +2177,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n]イエローキャブ　４号車[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yellow Cab No. 4",
+   "status": "done"
   },
   {
    "id": "museum_127_0010",
@@ -2186,8 +2186,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "父の口癖だった「いつかは４気筒エンジンに・・」の夢が叶いました。[color:1]ビアラ[color:7]のからだ屋さんでこれを見つけたときは、鼻が震えましたよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Someday, a four-cylinder engine...\" Father's dream came true. My trunk shook when I saw it at [color:1]Biara[color:7]'s Body Shop...",
+   "status": "done"
   },
   {
    "id": "museum_128_0012",
@@ -2195,8 +2195,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n]イエローキャブ　回送車[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Yellow Cab, Out of Service",
+   "status": "done"
   },
   {
    "id": "museum_129_0010",
@@ -2204,8 +2204,8 @@
    "box": "museum",
    "speaker": "0020",
    "jp": "父さん、父さんのタクシー、こんなにしちゃってごめんなさい・・・[n]でも、[color:6]パロパロ[color:7]さんが「このほうがかっこええでぇ」って言うんだ・・",
-   "en": "",
-   "status": "todo"
+   "en": "Father... I'm so sorry I did this to your taxi... But [color:6]Paroparo[color:7]-san keeps saying, \"It's way cooler like this, pal!\"...",
+   "status": "done"
   },
   {
    "id": "museum_130_0012",
@@ -2213,8 +2213,8 @@
    "box": "museum",
    "speaker": "0027",
    "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム１号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Je t'aime No. 1",
+   "status": "done"
   },
   {
    "id": "museum_131_0010",
@@ -2222,8 +2222,8 @@
    "box": "museum",
    "speaker": "0027",
    "jp": "これがボクとプぺプぺの乗る[color:4]ラブラ[color:7][color:4]ブ[color:7]浮空機「[color:5]ジュテーム号[color:7]」さ！[n]結婚祝いにってボクの勤める旅行代理店のみんなが贈ってくれたんだ！",
-   "en": "",
-   "status": "todo"
+   "en": "Our [color:4]lovey-dovey[color:7] skycraft, the [color:5]Je t'aime[color:7]! Everyone at my travel agency gave it to Pupepupe and me as a wedding gift!",
+   "status": "done"
   },
   {
    "id": "museum_132_0012",
@@ -2231,8 +2231,8 @@
    "box": "museum",
    "speaker": "0028",
    "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム２号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Je t'aime No. 2",
+   "status": "done"
   },
   {
    "id": "museum_133_0010",
@@ -2240,8 +2240,8 @@
    "box": "museum",
    "speaker": "0028",
    "jp": "私とマチュマチュのラブラブさをもっとみんなに知って欲しくて、[color:4]ハー[color:7][color:4]ト[color:7]を増やしたの！　ポイントは上から見ると見える大きな[color:4]ハート[color:7]よ！！",
-   "en": "",
-   "status": "todo"
+   "en": "I want everyone to see how in love Machumachu and I are, so I added [color:4]hearts[color:7]! From above, you'll see a great big [color:4]heart[color:7]!!",
+   "status": "done"
   },
   {
    "id": "museum_134_0012",
@@ -2249,8 +2249,8 @@
    "box": "museum",
    "speaker": "0027",
    "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム３号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Je t'aime No. 3",
+   "status": "done"
   },
   {
    "id": "museum_135_0010",
@@ -2258,8 +2258,8 @@
    "box": "museum",
    "speaker": "0027",
    "jp": "[color:4]ハート[color:7]のパーツが有名になっちゃって、行く先々でいろんな人がパーツをくれるんだ！　全部つけたんだけど、[color:4]ラブラブ[color:7]さは伝わるかい？",
-   "en": "",
-   "status": "todo"
+   "en": "Our [color:4]heart[color:7] parts got famous, so people give us more wherever we go! We put them all on. Feel the [color:4]lovey-dovey[color:7]?",
+   "status": "done"
   },
   {
    "id": "museum_136_0012",
@@ -2267,8 +2267,8 @@
    "box": "museum",
    "speaker": "0028",
    "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム４号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Je t'aime No. 4",
+   "status": "done"
   },
   {
    "id": "museum_137_0010",
@@ -2276,8 +2276,8 @@
    "box": "museum",
    "speaker": "0028",
    "jp": "とうとうエンジンまでもらっちゃった！　８枚の[color:4]ハート[color:7]が回転するさまは、まるでマチュマチュの愛のささやきのようにクラクラきちゃう！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Now we even got an engine! When its eight [color:4]hearts[color:7] spin, I swoon, as if Machumachu were whispering sweet nothings!",
+   "status": "done"
   },
   {
    "id": "museum_138_0012",
@@ -2285,8 +2285,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n]初代マタドール[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Matador the First",
+   "status": "done"
   },
   {
    "id": "museum_139_0010",
@@ -2294,8 +2294,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "どう？　このアタイのように美しいボディ！　たくましい男の力強さと[color:4]バラ[color:7]のようにトゲのある[color:5]妖しい美しさ[color:7]の融合・・・あぁ、うっとり・・",
-   "en": "",
-   "status": "todo"
+   "en": "Well? As gorgeous as my own body! A strapping man's strength and a [color:4]rose[color:7]'s thorny, [color:5]bewitching beauty[color:7]... Ahh, bliss...",
+   "status": "done"
   },
   {
    "id": "museum_140_0012",
@@ -2303,8 +2303,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n]２代目マタドール[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Matador the Second",
+   "status": "done"
   },
   {
    "id": "museum_141_0010",
@@ -2312,8 +2312,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "アタイったら大事なことを忘れていただわさ・・女性の美しさは脚よ、[color:4]ア・シ[color:7]！　この脚があれば、男達はもうアタイから逃げれないだわさ！",
-   "en": "",
-   "status": "todo"
+   "en": "Silly me, I forgot the key thing... A woman's beauty is her [color:4]L-E-G-S[color:7], darling! No man can escape me now!",
+   "status": "done"
   },
   {
    "id": "museum_142_0012",
@@ -2321,8 +2321,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n]３代目マタドール[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Matador the Third",
+   "status": "done"
   },
   {
    "id": "museum_143_0010",
@@ -2330,8 +2330,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "強い男性の象徴といえば・・・・　そうよ！　[color:4]大きなシンボル[color:7]だわさ！・・この大きく立派な２本のシンボルを見ていると・・もう、バカ・・",
-   "en": "",
-   "status": "todo"
+   "en": "And the mark of a strong man is... Yes! A [color:4]great big symbol[color:7]! Just look at these two, so large and splendid... Oh, you...",
+   "status": "done"
   },
   {
    "id": "museum_144_0012",
@@ -2339,8 +2339,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n]４代目マタドール[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Matador the Fourth",
+   "status": "done"
   },
   {
    "id": "museum_145_0010",
@@ -2348,8 +2348,8 @@
    "box": "museum",
    "speaker": "0021",
    "jp": "男はなんと言っても[color:4]パワー[color:7]だわさ！アタイのことを、この力強いプロペラのように力一杯抱きしめてくれる男、どこかにいないかしら？・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Men are all about [color:4]power[color:7], darling! Isn't there one out there who'll hug me as hard as this mighty propeller?...",
+   "status": "done"
   },
   {
    "id": "museum_146_0012",
@@ -2357,8 +2357,8 @@
    "box": "museum",
    "speaker": "0011",
    "jp": "[color:6]カララキラ・ロンパルタン[n]まだ未完成[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Still Unfinished",
+   "status": "done"
   },
   {
    "id": "museum_147_0010",
@@ -2366,8 +2366,8 @@
    "box": "museum",
    "speaker": "0011",
    "jp": "レースに、なんとか間に合わせたのがこの機体さ。これ、じつはエンジンついてないから、手で漕いでたんだ・・２人共ぐったりだったよ・・",
-   "en": "",
-   "status": "todo"
+   "en": "We barely got this one ready for the race. It has no engine, you see, so we cranked it by hand... We were both wiped out...",
+   "status": "done"
   },
   {
    "id": "museum_148_0012",
@@ -2375,8 +2375,8 @@
    "box": "museum",
    "speaker": "0012",
    "jp": "[color:6]カララキラ・ロンパルタン[n]カーラカラロンパルンパ１号機[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Karakara Rompalumpa No. 1",
+   "status": "done"
   },
   {
    "id": "museum_149_0010",
@@ -2384,8 +2384,8 @@
    "box": "museum",
    "speaker": "0012",
    "jp": "やっと念願だったエンジンを搭載！気球の塗装も終わってるね！[n]それに、やっとボクのトレードマークの「しっぽ」もついたしね！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "At last, the engine we longed for! The balloon's all painted, too! And it finally has my trademark \"tail\"!",
+   "status": "done"
   },
   {
    "id": "museum_150_0012",
@@ -2393,8 +2393,8 @@
    "box": "museum",
    "speaker": "0011",
    "jp": "[color:6]カララキラ・ロンパルタン[n]カーラカラロンパルンパ２号機",
-   "en": "",
-   "status": "todo"
+   "en": "Karakara Rompalumpa No. 2",
+   "status": "done"
   },
   {
    "id": "museum_151_0010",
@@ -2402,8 +2402,8 @@
    "box": "museum",
    "speaker": "0011",
    "jp": "これ、どういう仕組みかというと、気球内で熱膨張した空気を圧縮して両脇から噴射して進むんだ。[n]あんまり速くないんだけどね・・",
-   "en": "",
-   "status": "todo"
+   "en": "How does it work? Hot air expands in the balloon, then we squeeze it out both sides as jets. It's not very fast...",
+   "status": "done"
   },
   {
    "id": "museum_152_0012",
@@ -2411,8 +2411,8 @@
    "box": "museum",
    "speaker": "0012",
    "jp": "[color:6]カララキラ・ロンパルタン[n]カーラカラロンパルンパ３号機",
-   "en": "",
-   "status": "todo"
+   "en": "Karakara Rompalumpa No. 3",
+   "status": "done"
   },
   {
    "id": "museum_153_0010",
@@ -2420,8 +2420,8 @@
    "box": "museum",
    "speaker": "0012",
    "jp": "ボクらのことバカにしてた魔法学校のみんなが、カンパしてこのエンジンを買ってくれた。・・だからボクらは学校を救うために戻ったんだ。",
-   "en": "",
-   "status": "todo"
+   "en": "The Magic School crowd who used to mock us all chipped in to buy this engine. ...That's why we went back to save the school.",
+   "status": "done"
   },
   {
    "id": "museum_154_0012",
@@ -2429,8 +2429,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n]まだ仮住まい[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Still in Temporary Lodgings",
+   "status": "done"
   },
   {
    "id": "museum_155_0010",
@@ -2438,8 +2438,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "なんや、今見るとごっつみすぼらしい浮空機やなぁ。まさにカゴの中の鳥やん。あ～あ、レース始まる前にカジノ寄るんやなかったわ～・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Sheesh, what a shabby skycraft, now I look at it. A real bird in a cage! Shouldn'ta hit the casino before the race...",
+   "status": "done"
   },
   {
    "id": "museum_156_0012",
@@ -2447,8 +2447,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n]住居建設中[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Home Under Construction",
+   "status": "done"
   },
   {
    "id": "museum_157_0010",
@@ -2456,8 +2456,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "地道に笛売って、資金ができたんで改築中なのがこれや。・・ここだけの話しやけどな、少し[color:6]ドロゾフ[color:7]はんから借金したんやけどな・・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sold flutes nice an' steady, so now I'm remodelin'. ...Between us, pal, I borrowed a bit from [color:6]Dorozov[color:7]-han...",
+   "status": "done"
   },
   {
    "id": "museum_158_0012",
@@ -2465,8 +2465,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "パロパロ[n]宮殿１号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Paroparo[n]Palace No. 1",
+   "status": "done"
   },
   {
    "id": "museum_159_0010",
@@ -2474,8 +2474,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "完成したでぇっ！　見てみぃ！[n]めっちゃ豪華やろ！　それもこれも[color:6]ドロゾフ[color:7]はんのアドバイスのおかげや！　ワシも金持ちの仲間入りや！",
-   "en": "",
-   "status": "todo"
+   "en": "She's done! Get a load of this! Swanky, huh? It's all thanks to [color:6]Dorozov[color:7]-han's advice! I'm one of the rich guys now!",
+   "status": "done"
   },
   {
    "id": "museum_160_0012",
@@ -2483,8 +2483,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n]宮殿２号",
-   "en": "",
-   "status": "todo"
+   "en": "Palace No. 2",
+   "status": "done"
   },
   {
    "id": "museum_161_0010",
@@ -2492,8 +2492,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "ガッハッハッ！　ビアラの情報屋でボロ儲け！　さすがは[color:6]ドロゾフ[color:7]はんの情報や。みんな高値で売れまくりやったわ！　おかげでこの通りや！",
-   "en": "",
-   "status": "todo"
+   "en": "Gah hah hah! I cleaned up at Biara's info shop! [color:6]Dorozov[color:7]-han's tips are the goods, pal. All sold sky-high! Just look!",
+   "status": "done"
   },
   {
    "id": "museum_162_0012",
@@ -2501,8 +2501,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n]成金大宮殿号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Grand Nouveau Riche Palace",
+   "status": "done"
   },
   {
    "id": "museum_163_0010",
@@ -2510,8 +2510,8 @@
    "box": "museum",
    "speaker": "0019",
    "jp": "金ってのは、あるとこに集まるもんや。どや、この黄金のコブラ！[n]まったく、趣味がええっちゅうのはこういうことを言うんやなぁ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Money goes where the money is. Whaddaya say to this golden cobra! I'm tellin' ya, pal, THIS is what they call good taste!",
+   "status": "done"
   },
   {
    "id": "museum_164_0012",
@@ -2519,8 +2519,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Recycler",
+   "status": "done"
   },
   {
    "id": "museum_165_0010",
@@ -2528,8 +2528,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "なんだよ！　別に金がなくてこんな機体なんじゃないからな！　まだ使えるのにみんな捨てちゃうから使ってるだけさ。俺ら「エコ兄弟」さ！",
-   "en": "",
-   "status": "todo"
+   "en": "Oi! It ain't 'cause we're broke! Folks chuck out stuff that still works, so we use it. We're the \"Eco Brothers\"!",
+   "status": "done"
   },
   {
    "id": "museum_166_0012",
@@ -2537,8 +2537,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル２号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Recycler No. 2",
+   "status": "done"
   },
   {
    "id": "museum_167_0010",
@@ -2546,8 +2546,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "だからさぁ・・そんな目で見るなよ・・・そりゃあ確かに金ないよ・・・・でもなぁ、金なんかなくたって何とかなるもんなんだよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Blimey... don't look at us like that... All right, we ain't got no money... But ya can get by without it, mate!",
+   "status": "done"
   },
   {
    "id": "museum_168_0012",
@@ -2555,8 +2555,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル３号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Recycler No. 3",
+   "status": "done"
   },
   {
    "id": "museum_169_0010",
@@ -2564,8 +2564,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "言っとくけどなぁ、ただデタラメに部品をつけてるんじゃないんだぞ！弟の天才[color:6]テツ[color:7]が、ちゃーんと計算して組み上げてるんだからなっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Listen, mate, we ain't just slappin' on any old part! My genius brother [color:6]Tetsu[color:7] works it all out proper first!",
+   "status": "done"
   },
   {
    "id": "museum_170_0012",
@@ -2573,8 +2573,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル４号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Recycler No. 4",
+   "status": "done"
   },
   {
    "id": "museum_171_0010",
@@ -2582,8 +2582,8 @@
    "box": "museum",
    "speaker": "0016",
    "jp": "へへっ！　見てみろいっ！　金なんか無くたって、[color:1]ツインエンジン＋タ[color:7][color:1]ービン[color:7]のスーパーマシンだぜ！[n]勝ち残ってるのがスゴさの証さ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Heheh! Take a gander! No money, but she's a super-machine: [color:1]twin engines + turbine[color:7]! Still bein' in the race proves it!",
+   "status": "done"
   },
   {
    "id": "museum_172_0012",
@@ -2591,8 +2591,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n]人民１号",
-   "en": "",
-   "status": "todo"
+   "en": "People's No. 1",
+   "status": "done"
   },
   {
    "id": "museum_173_0010",
@@ -2600,8 +2600,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "コレ、全部竹でできてまちゅ。スゴく軽いんでちゅよ。だから自転車の動力だけで十分速いでちゅよ。でも疲れたら、花火に点火するでちゅ。",
-   "en": "",
-   "status": "todo"
+   "en": "It ith all bamboo. Very light. Tho pedal power ith fatht enough. When I am tired, I light the fireworkth.",
+   "status": "done"
   },
   {
    "id": "museum_174_0012",
@@ -2609,8 +2609,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n]人民２号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "People's No. 2",
+   "status": "done"
   },
   {
    "id": "museum_175_0010",
@@ -2618,8 +2618,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "みんなすごく速いでちゅねぇ。[n]負けちゃうから、[color:1]サウスアイランド[color:7]の木切ってプロペラ作ってつけたでちゅ。速くなったでちゅかね？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone ith very fatht. I will lothe. Tho I cut [color:1]South Island[color:7] wood and made propellerth. Am I fathter now?",
+   "status": "done"
   },
   {
    "id": "museum_176_0012",
@@ -2627,8 +2627,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n]人民３号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "People's No. 3",
+   "status": "done"
   },
   {
    "id": "museum_177_0010",
@@ -2636,8 +2636,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "この傘[color:1]ビアラ[color:7]のおみやげ屋さんで見つけたでちゅ。さっそくつけてみたでちゅ。鉄でできてるから弾とか、はじき返しちゃうでちゅよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I found thith umbrella at a [color:1]Biara[color:7] gift thop. I put it on right away. It ith iron. Bulletth bounce off.",
+   "status": "done"
   },
   {
    "id": "museum_178_0012",
@@ -2645,8 +2645,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n]人民大銀河号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "People's Great Galaxy",
+   "status": "done"
   },
   {
    "id": "museum_179_0010",
@@ -2654,8 +2654,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "[color:1]ヤプンヤ[color:7]の花火屋さん行ったら、[n]大きな花火見つけたでちゅ。花火はボクの故郷のものでちゅ。ヤプンヤのもの違うでちゅ。アガガガガー！",
-   "en": "",
-   "status": "todo"
+   "en": "I found a big firework at a [color:1]Yapunya[color:7] firework thop. Fireworkth are from my home. Not from Yapunya. Agagagaga!",
+   "status": "done"
   },
   {
    "id": "museum_180_0012",
@@ -2663,8 +2663,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n]人民の夢号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "People's Dream",
+   "status": "done"
   },
   {
    "id": "museum_181_0010",
@@ -2672,8 +2672,8 @@
    "box": "museum",
    "speaker": "0022",
    "jp": "村長さんから新型ロケット贈ってもらったでちゅ！　つけるとこなかったので傘とって、刺したでちゅ。[n]上昇が早くなったでちゅよ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The village chief gave me a new rocket! No room, tho I took off the umbrella and thtuck it in. I climb fathter now!",
+   "status": "done"
   },
   {
    "id": "museum_182_0012",
@@ -2681,8 +2681,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n]ピロシキ１号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Piroshki 1",
+   "status": "done"
   },
   {
    "id": "museum_183_0010",
@@ -2690,8 +2690,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "知っての通り、オレの国では物資が不足している。ボディのほとんどは職業柄、木を切って自分で作った。あとは軍の払い下げを使っている。",
-   "en": "",
-   "status": "todo"
+   "en": "You know my country's short on supplies. Wood's my trade, so I cut it and built most of her. The rest's army surplus.",
+   "status": "done"
   },
   {
    "id": "museum_184_0012",
@@ -2699,8 +2699,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n]ピロシキ２号",
-   "en": "",
-   "status": "todo"
+   "en": "Piroshki 2",
+   "status": "done"
   },
   {
    "id": "museum_185_0010",
@@ -2708,8 +2708,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "軍の関係者から、旧型だが中型[color:1]ボイ[color:7][color:1]ラーエンジン[color:7]２基を譲り受けた。[n]これで、馬力倍増ってわけだが・・それにしても燃費が悪い・・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "An army contact gave me two old mid-size [color:1]boiler engines[color:7]. Double the horsepower! But damn, does she guzzle fuel...",
+   "status": "done"
   },
   {
    "id": "museum_186_0012",
@@ -2717,8 +2717,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n]ピロシキ３号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Piroshki 3",
+   "status": "done"
   },
   {
    "id": "museum_187_0010",
@@ -2726,8 +2726,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "ついに、我がスターシア軍が全面的にバックについた。旧式だが大型の[color:1]ボイラーエンジン[color:7]、そして戦闘機用の主翼を提供してもらった。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Our Starsian army's fully behind me at last! They gave me an old but big [color:1]boiler engine[color:7] and a fighter's main wings.",
+   "status": "done"
   },
   {
    "id": "museum_188_0012",
@@ -2735,8 +2735,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n]ボルシチ１号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Borscht 1",
+   "status": "done"
   },
   {
    "id": "museum_189_0010",
@@ -2744,8 +2744,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "見ろ！　我がスターシア軍がその技術力でボイラーに手を加え、なんと[color:1]ジェットエンジン[color:7]に作りかえた！[n]速いんだが、やはり燃費が・・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Look! Our Starsian army's know-how turned the boiler into a [color:1]jet engine[color:7]! She's fast, but the fuel, again...",
+   "status": "done"
   },
   {
    "id": "museum_190_0012",
@@ -2753,8 +2753,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n]ボルシチ２号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Borscht 2",
+   "status": "done"
   },
   {
    "id": "museum_191_0010",
@@ -2762,8 +2762,8 @@
    "box": "museum",
    "speaker": "0030",
    "jp": "もう燃費がどうこう言ってられん！新型の[color:1]ボイラージェット[color:7]を４基装備した！　燃料に少しだけウォッカを混ぜるとこれがまた速いっ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "To hell with fuel economy! Four new [color:1]boiler jets[color:7]! Mix a drop of vodka in the fuel and she's faster still!",
+   "status": "done"
   },
   {
    "id": "museum_192_0012",
@@ -2771,8 +2771,8 @@
    "box": "museum",
    "speaker": "0015",
    "jp": "[color:6]セイロン・カレン[n]ハイブリッド１型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hybrid Type 1",
+   "status": "done"
   },
   {
    "id": "museum_193_0010",
@@ -2780,8 +2780,8 @@
    "box": "museum",
    "speaker": "0015",
    "jp": "この浮空機は、[color:6]カレン[color:7]の父親の会社飛交易公司が作ってくれたものなんだ。上半分が[color:6]カレン[color:7]、下半分がボクをイメージしたんだって。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "[color:6]Karen[color:7]'s dad's Fei Trading Company built this skycraft. Mmm... The top's meant to be [color:6]Karen[color:7], the bottom's me.",
+   "status": "done"
   },
   {
    "id": "museum_194_0012",
@@ -2789,8 +2789,8 @@
    "box": "museum",
    "speaker": "0015",
    "jp": "[color:6]セイロン・カレン[n]ハイブリッド２型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hybrid Type 2",
+   "status": "done"
   },
   {
    "id": "museum_195_0010",
@@ -2798,8 +2798,8 @@
    "box": "museum",
    "speaker": "0015",
    "jp": "[color:6]カレン[color:7]には内緒で、飛交易公司の人達が改造してくれた。[color:6]カレン[color:7]には、ボクがやったって言ってある。[n]もしバレたら・・・コワイ・・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Fei Trading Company's people did the upgrade. [color:6]Karen[color:7] doesn't know. I told [color:6]Karen[color:7] I did it. If she finds out... scary...",
+   "status": "done"
   },
   {
    "id": "museum_196_0012",
@@ -2807,8 +2807,8 @@
    "box": "museum",
    "speaker": "0014",
    "jp": "[color:6]セイロン・カレン[n]ハイブリッド３型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hybrid Type 3",
+   "status": "done"
   },
   {
    "id": "museum_197_0010",
@@ -2816,8 +2816,8 @@
    "box": "museum",
    "speaker": "0014",
    "jp": "[color:6]セイロン[color:7]って見た目と違って優秀なのよ！　だってこんなにスゴイ浮空機考えちゃうんだもの。でもよく[n]一晩で改造できちゃうわねぇ・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "[color:6]Ceylon[color:7]'s brilliant, whatever he looks like! Who else dreams up craft like this! But how does he do it overnight...?",
+   "status": "done"
   },
   {
    "id": "museum_198_0012",
@@ -2825,8 +2825,8 @@
    "box": "museum",
    "speaker": "0015",
    "jp": "[color:6]セイロン・カレン[n]ハイブリッド４型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Hybrid Type 4",
+   "status": "done"
   },
   {
    "id": "museum_199_0010",
@@ -2834,8 +2834,8 @@
    "box": "museum",
    "speaker": "0015",
    "jp": "[color:1]ヤプンヤ[color:7]で、今までボクが改造してたっていうウソがバレちゃって・・怒り爆発の彼女がデザインしたのがコレ・・コワイでしょ、グゥゥ・・",
-   "en": "",
-   "status": "todo"
+   "en": "In [color:1]Yapunya[color:7] my fib about doing the upgrades came out... She blew up and designed this... Scary, huh? Zzz...",
+   "status": "done"
   },
   {
    "id": "museum_200_0012",
@@ -2843,8 +2843,8 @@
    "box": "museum",
    "speaker": "0006",
    "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの星号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Star of Welcand",
+   "status": "done"
   },
   {
    "id": "museum_201_0010",
@@ -2852,8 +2852,8 @@
    "box": "museum",
    "speaker": "0006",
    "jp": "ウエルカンドでも言ったけど、天才[color:6]スイ[color:7]が設計したスーパー浮空機さ！前が重そうに見えるけど、反重鉄をタップリ使ってるから平気なのさ！",
-   "en": "",
-   "status": "todo"
+   "en": "Like I said in Welcand, genius [color:6]Sui[color:7] designed this super skycraft! Nose looks heavy, but it's full o' gravite!",
+   "status": "done"
   },
   {
    "id": "museum_202_0012",
@@ -2861,8 +2861,8 @@
    "box": "museum",
    "speaker": "0010",
    "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの流星号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Shooting Star of Welcand",
+   "status": "done"
   },
   {
    "id": "museum_203_0010",
@@ -2870,8 +2870,8 @@
    "box": "museum",
    "speaker": "0010",
    "jp": "あんたら結構やるじゃんか。[n]でもね、いつまでもガキ相手に勝負してらんないのサ。ガキはガキらしく、小さなプロペラで飛んでな！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "You lot ain't half bad. But I can't play with brats forever. Brats should fly like brats, with a dinky li'l propeller!",
+   "status": "done"
   },
   {
    "id": "museum_204_0012",
@@ -2879,8 +2879,8 @@
    "box": "museum",
    "speaker": "0009",
    "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの太陽号[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sun of Welcand",
+   "status": "done"
   },
   {
    "id": "museum_205_0010",
@@ -2888,8 +2888,8 @@
    "box": "museum",
    "speaker": "0009",
    "jp": "ムニャムニャ、ボクは一人で浮空学を勉強したんだ。[color:6]ゴウ[color:7]が遊んでるときもずーっと勉強してた・・だからちょっとの改造で速くなるんだ・・",
-   "en": "",
-   "status": "todo"
+   "en": "Mumble... I studied flight all alone, even while [color:6]Gou[color:7] was playing... So a little tweak makes it faster...",
+   "status": "done"
   },
   {
    "id": "museum_206_0012",
@@ -2897,8 +2897,8 @@
    "box": "museum",
    "speaker": "0006",
    "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]アムルの明星号",
-   "en": "",
-   "status": "todo"
+   "en": "Morning Star of Amur",
+   "status": "done"
   },
   {
    "id": "museum_207_0010",
@@ -2906,8 +2906,8 @@
    "box": "museum",
    "speaker": "0006",
    "jp": "仲間がどんどん減っていく・・・[n]今までみんなで操作していたから、抜けたメンバー分の機動性を補うために大幅にパワーアップしたのさ！",
-   "en": "",
-   "status": "todo"
+   "en": "The gang keeps shrinkin'... We all used to fly it together, so I cranked up the power to cover for the ones who left!",
+   "status": "done"
   },
   {
    "id": "museum_208_0012",
@@ -2915,8 +2915,8 @@
    "box": "museum",
    "speaker": "0006",
    "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの希望号",
-   "en": "",
-   "status": "todo"
+   "en": "Hope of Welcand",
+   "status": "done"
   },
   {
    "id": "museum_209_0010",
@@ -2924,8 +2924,8 @@
    "box": "museum",
    "speaker": "0006",
    "jp": "なんで顔が怒ってるか、わかるよな・・そうさ、みんな親が見つかって俺やレースのことなんて忘れちまってるんだ！！　どうせ俺には・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Ya know why it looks mad, right? Yeah, they all found their folks an' forgot me an' the race!! It's not like I got...",
+   "status": "done"
   },
   {
    "id": "museum_210_0012",
@@ -2933,8 +2933,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n]Ａ―０８型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Type A-08",
+   "status": "done"
   },
   {
    "id": "museum_211_0010",
@@ -2942,8 +2942,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "ご覧の通り、弾丸特急だ。鉄道からの払い下げじゃないぞ、特注品さ。このボディを見るたび、故郷の大地や残してきた妹を想い出すぜ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "A bullet express, as you see. Not railway surplus. Custom-made. Reminds me of home, and the sister I left there...",
+   "status": "done"
   },
   {
    "id": "museum_212_0012",
@@ -2951,8 +2951,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n]Ａ―２１型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Type A-21",
+   "status": "done"
   },
   {
    "id": "museum_213_0010",
@@ -2960,8 +2960,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "なにせ蒸気機関だからな、コイツは・・つまり燃料は石炭だ。長距離を飛ぶためにはたくさんの石炭が必要だ。だから石炭車をつけたわけだ。",
-   "en": "",
-   "status": "todo"
+   "en": "Runs on steam, this one. So the fuel's coal. Long flights take a lot of coal. That's why I hitched on a coal car.",
+   "status": "done"
   },
   {
    "id": "museum_214_0012",
@@ -2969,8 +2969,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n]Ｂ―４９型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Type B-49",
+   "status": "done"
   },
   {
    "id": "museum_215_0010",
@@ -2978,8 +2978,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "知っての通り俺は悪役レスラーだ。最近、一部で「いい人」みたいな噂が流れていて迷惑している。そこでこのギロチンウイングを装着した。",
-   "en": "",
-   "status": "todo"
+   "en": "I'm a villain wrestler, as you know. Lately some say I'm a \"nice guy.\" Damn nuisance. Hence this guillotine wing.",
+   "status": "done"
   },
   {
    "id": "museum_216_0012",
@@ -2987,8 +2987,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n]Ｃ―６２型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Type C-62",
+   "status": "done"
   },
   {
    "id": "museum_217_0010",
@@ -2996,8 +2996,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "客車に見立てた回転砲と、より悪役感を出すために先端にドリルを取り付けた。「アイツは危険だ」って[n]みんな言っている。効果は抜群だ。",
-   "en": "",
-   "status": "todo"
+   "en": "Rotary cannon, done up as a passenger car. Nose drill, for more villainy. \"He's dangerous,\" they all say. Works great.",
+   "status": "done"
   },
   {
    "id": "museum_218_0012",
@@ -3005,8 +3005,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n]Ｄ―５１型[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Type D-51",
+   "status": "done"
   },
   {
    "id": "museum_219_0010",
@@ -3014,8 +3014,8 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "最終型がこれだ。テーマは「威嚇」じつを言うと、動力はもう蒸気じゃないのさ。・・ナニかは言えんが、石炭車はただのダミーだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The final model. Theme: \"menace.\" Truth is, it's not steam anymore. Can't say what. The coal car's just a dummy.",
+   "status": "done"
   },
   {
    "id": "museum_220_0012",
@@ -3023,8 +3023,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "[color:6]パンサーカンパニー所属[n]ドロゾフスピーダー[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov Speeder",
+   "status": "done"
   },
   {
    "id": "museum_221_0010",
@@ -3032,8 +3032,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "パンサーカンパニーが最も多く所有する浮空機がこのスピーダーだ。[n]コンパクトなエンジンと９ｍｍ機銃一基を装備。旋回性能が自慢だ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The Speeder, Panther Company's most common skycraft. Compact engine, one 9mm machine gun. We're proud of how it turns.",
+   "status": "done"
   },
   {
    "id": "museum_222_0012",
@@ -3041,8 +3041,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "[color:6]パンサーカンパニー所属[n]ドロゾフ２０００[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov 2000",
+   "status": "done"
   },
   {
    "id": "museum_223_0010",
@@ -3050,8 +3050,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "２つのボディに双発エンジンを持つコイツには、向かって右に操縦士、左に機銃手が乗り込む。我がカンパニー機の中で一番の機動性を誇る。",
-   "en": "",
-   "status": "todo"
+   "en": "Two bodies, twin engines. Facing it, the pilot's on the right, the gunner on the left. The most agile in our company.",
+   "status": "done"
   },
   {
    "id": "museum_224_0012",
@@ -3059,8 +3059,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "[color:6]パンサーカンパニー所属[n]パンサー爆撃機[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Panther Bomber",
+   "status": "done"
   },
   {
    "id": "museum_225_0010",
@@ -3068,8 +3068,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "重量級の爆撃機、それがこれだ。[n]２０ｍｍ機銃２門（回転式）と特殊武器を６つ装着することができる。小型機なら背中に着艦もできるぞ。",
-   "en": "",
-   "status": "todo"
+   "en": "This is our heavy bomber. Two 20mm guns (rotating) and six special weapons. Small craft can even land on its back.",
+   "status": "done"
   },
   {
    "id": "museum_226_0012",
@@ -3077,8 +3077,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "[color:6]パンサーカンパニー所属[n]浮空キャノン[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Flying Cannon",
+   "status": "done"
   },
   {
    "id": "museum_227_0010",
@@ -3086,8 +3086,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "ここだけの話しだけど、カッコ悪くない？　・・これって[color:6]ドロゾフ[color:7]様のデザインなんだよ・・でも特殊武器ならなんでも発射できるんだぜ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Between you and me, isn't it ugly? ...[color:6]Dorozov[color:7]-sama designed it... But it can fire any special weapon there is.",
+   "status": "done"
   },
   {
    "id": "museum_228_0012",
@@ -3095,8 +3095,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "[color:6]パンサーカンパニー所属[n]小型フリゲート艦[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Small Frigate",
+   "status": "done"
   },
   {
    "id": "museum_229_0010",
@@ -3104,8 +3104,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "我がカンパニーで、最大を誇る戦艦だ。装備する武器は・・言い切れないから省略する。・・でもさ、みんな古いから老朽化が激しくて・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Our company's biggest warship. Its weapons... too many to list. ...But y'know, they're all so old, they're falling apart...",
+   "status": "done"
   },
   {
    "id": "museum_230_0012",
@@ -3113,8 +3113,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "[color:6]パンサーカンパニー所属[n]パンサーステルス[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Panther Stealth",
+   "status": "done"
   },
   {
    "id": "museum_231_0010",
@@ -3122,8 +3122,8 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "秘密なのだが、これが次世代機として開発中の実験機だ。…難しいことはわからんが、エンジンが[color:1]反重イオ[color:7][color:1]ン[color:7]ってので動いてるらしい。",
-   "en": "",
-   "status": "todo"
+   "en": "It's secret, but this is our next-gen test craft. ...The hard stuff's beyond me, but it seems to run on [color:1]gravite ions[color:7].",
+   "status": "done"
   },
   {
    "id": "museum_232_0012",
@@ -3131,8 +3131,8 @@
    "box": "museum",
    "speaker": "0093",
    "jp": "[color:6]Ｋ規格浮空機[n]タプラーＫ[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Tapler K",
+   "status": "done"
   },
   {
    "id": "museum_233_0010",
@@ -3140,8 +3140,8 @@
    "box": "museum",
    "speaker": "0093",
    "jp": "これはね、私たち主婦が買い物とかによく使う一番安いタプラーよ。だから、遅いし、もちろん攻撃なんか受けたらひとたまりもないわね。",
-   "en": "",
-   "status": "todo"
+   "en": "This is the cheapest Tapler, dear. We housewives take it shopping. So it's slow, and one hit would finish it off.",
+   "status": "done"
   },
   {
    "id": "museum_234_0012",
@@ -3149,8 +3149,8 @@
    "box": "museum",
    "speaker": "0078",
    "jp": "[color:6]ライトクロカン浮空機[n]タプラーＳＵＶ[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Tapler SUV",
+   "status": "done"
   },
   {
    "id": "museum_235_0010",
@@ -3158,8 +3158,8 @@
    "box": "museum",
    "speaker": "0078",
    "jp": "まずトルクが違うよね、そこいらの浮空機とは。おまけにこの独創的なプロペラの配置！　これで縦横無尽に飛ぶことができるのさ！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "First off, the torque! Other craft can't touch it. Plus, what an original propeller layout! It flies any which way!",
+   "status": "done"
   },
   {
    "id": "museum_236_0012",
@@ -3167,8 +3167,8 @@
    "box": "museum",
    "speaker": "0100",
    "jp": "[color:6]・・・いつかはＳクラス・・・[n]タプラーＳクラス[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Tapler S-Class",
+   "status": "done"
   },
   {
    "id": "museum_237_0010",
@@ -3176,8 +3176,8 @@
    "box": "museum",
    "speaker": "0100",
    "jp": "数あるタプラーの中で、最高級機がこのＳクラスじゃ。本皮シートなどの豪華装備やパワー、静寂性、どれをとっても最高級な１台じゃよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The S-Class is the finest Tapler of all, sonny. Real leather seats, power, quiet: top class in every way, eh?",
+   "status": "done"
   },
   {
    "id": "museum_238_0012",
@@ -3185,8 +3185,8 @@
    "box": "museum",
    "speaker": "0088",
    "jp": "[color:6]カッ飛び野郎の憧れ・・・[n]タプラーＴＸ[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Tapler TX",
+   "status": "done"
   },
   {
    "id": "museum_239_0010",
@@ -3194,8 +3194,8 @@
    "box": "museum",
    "speaker": "0088",
    "jp": "[color:6]土屋[color:7]がＳクラスをベースにチューンしたハンドメイドモデルがこれさ。軽量化の為硬度は低いが、サイドにある赤い”[color:1]Ｒ[color:7]”が高性能の証だ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The [color:6]Earth Shop[color:7] hand-tuned this from an S-Class. Light, so not so tough, but the red \"[color:1]R[color:7]\" on its side means power.",
+   "status": "done"
   },
   {
    "id": "museum_240_0012",
@@ -3203,8 +3203,8 @@
    "box": "museum",
    "speaker": "0097",
    "jp": "[color:6]大空で自由に暮らしたいなら・・[n]パワータプラー[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Power Tapler",
+   "status": "done"
   },
   {
    "id": "museum_241_0010",
@@ -3212,8 +3212,8 @@
    "box": "museum",
    "speaker": "0097",
    "jp": "住みながらにして、そのまま世界中を旅行できる浮空機が、これだ。[n]基本的に家だから、耐久性は問題ないんだが、何しろ重くて・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Live in this craft and tour the whole world! It's basically a house, so it's plenty sturdy, but boy, is it heavy...",
+   "status": "done"
   },
   {
    "id": "museum_242_0012",
@@ -3221,8 +3221,8 @@
    "box": "museum",
    "speaker": "0063",
    "jp": "[color:6]ハヤテ[n]シンデン零式[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Shinden Zero",
+   "status": "done"
   },
   {
    "id": "museum_243_0010",
@@ -3230,8 +3230,8 @@
    "box": "museum",
    "speaker": "0063",
    "jp": "父上、あなたの背中、忘れません。母上、おにぎりおいしゅうございました。弟よ妹よ、あとは頼んだぞ。欲しがりません、勝つまでは・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Father, I still see your back. Mother, the rice balls were good. Brother, sister, carry on. I want nothing till we win...",
+   "status": "done"
   },
   {
    "id": "museum_244_0012",
@@ -3239,8 +3239,8 @@
    "box": "museum",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n]ハストロン号",
-   "en": "",
-   "status": "todo"
+   "en": "Hastron",
+   "status": "done"
   },
   {
    "id": "museum_245_0010",
@@ -3248,8 +3248,8 @@
    "box": "museum",
    "speaker": "0035",
    "jp": "どうだ？　代々受け継がれてきた[n]この船の印象は？　この大きな船にあの方と２人きりで乗った夜もあった・・そして、最初で最後の・・・",
-   "en": "",
-   "status": "todo"
+   "en": "What do you think of this ship, handed down to me? One night I rode this great ship alone with him... The first and last...",
+   "status": "done"
   },
   {
    "id": "museum_246_0012",
@@ -3257,8 +3257,8 @@
    "box": "museum",
    "speaker": "0076",
    "jp": "[color:6]ボートピープル[n]漂流機[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Drifter",
+   "status": "done"
   },
   {
    "id": "museum_247_0010",
@@ -3266,8 +3266,8 @@
    "box": "museum",
    "speaker": "0076",
    "jp": "なんじゃい！　その汚いものを見るような目はっ！　空にはまぁだまだ使えるゴミが落ちとるんじゃ！[n]ホレ！　さっさと拾ってこんかい！",
-   "en": "",
-   "status": "todo"
+   "en": "What? Don't look at it like it's filth! The sky's still full of junk you can use! Well!? Hurry up and go get some!",
+   "status": "done"
   },
   {
    "id": "museum_248_0012",
@@ -3275,8 +3275,8 @@
    "box": "museum",
    "speaker": "0029",
    "jp": "[color:6]アルフレッド[n]報道機[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Press Craft",
+   "status": "done"
   },
   {
    "id": "museum_249_0010",
@@ -3284,8 +3284,8 @@
    "box": "museum",
    "speaker": "0029",
    "jp": "ハーイ！　これが[color:1]フローティア[color:7]局が誇る最新型の中継機でーす！[n]前には１キロ先のタプラーＫも写せる望遠カメラを装備していまーす！",
-   "en": "",
-   "status": "todo"
+   "en": "Hiii, folks! The [color:1]Floatia[color:7] network's pride, our newest relay craft! Its zoom can film a Tapler K 1 km ahead!",
+   "status": "done"
   },
   {
    "id": "museum_250_0012",
@@ -3293,8 +3293,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ１[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar: Blue Lizard Ver. 1",
+   "status": "done"
   },
   {
    "id": "museum_251_0010",
@@ -3302,8 +3302,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "これが前回の天空キャノンボールで優勝したときの機体だ。軽いボディにシンプルな１枚翼、そして４発のレシプロ。今でも十分に現役だ。",
-   "en": "",
-   "status": "todo"
+   "en": "This won me the last Sky Cannonball. Light body, simple single wing, four piston engines. Still up to the job.",
+   "status": "done"
   },
   {
    "id": "museum_252_0012",
@@ -3311,8 +3311,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ１．２[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar: Blue Lizard Ver. 1.2",
+   "status": "done"
   },
   {
    "id": "museum_253_0010",
@@ -3329,8 +3329,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ１．３[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar: Blue Lizard Ver. 1.3",
+   "status": "done"
   },
   {
    "id": "museum_255_0010",
@@ -3338,8 +3338,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "さすがに、みな速くなってきて、[n]馬力不足が否定できくなってきた。そこでエンジンを６気筒に増やし、３枚ペラに改良したのがこれだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The others got faster. No denying I lacked horsepower. So I went to a six-cylinder engine and a three-blade propeller.",
+   "status": "done"
   },
   {
    "id": "museum_256_0012",
@@ -3347,8 +3347,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ２[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar: Blue Lizard Ver. 2",
+   "status": "done"
   },
   {
    "id": "museum_257_0010",
@@ -3356,8 +3356,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "大馬力のエンジンを１機乗せるより２機で同等のパワーを得たほうが　はるかにバランスがいいことがわかった。ラウルの受け売りだがな。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Two engines beat one big one. Same power, far better balance. Though I got that from Raoul.",
+   "status": "done"
   },
   {
    "id": "museum_258_0012",
@@ -3365,8 +3365,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ３[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar: Blue Lizard Ver. 3",
+   "status": "done"
   },
   {
    "id": "museum_259_0010",
@@ -3374,8 +3374,8 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "やりたくはなかったが、複葉だ。[n]別にアザトスに憧れていたわけではないからな。ただ単に高速安定性を得るためにこうしただけだ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I didn't want to, but it's a biplane. Not that I ever admired Azathos. I did it for high-speed stability. That's all.",
+   "status": "done"
   },
   {
    "id": "museum_260_0012",

@@ -11,8 +11,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "浮空機の改造をします　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Remodel your skycraft",
+   "status": "done"
   },
   {
    "id": "E09E510_0020",
@@ -20,8 +20,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "話をします　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Talk to someone",
+   "status": "done"
   },
   {
    "id": "E09E510_0040",
@@ -29,8 +29,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "戻ります　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go back",
+   "status": "done"
   },
   {
    "id": "E09E510_0060",
@@ -38,8 +38,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "浮空機で島の外へ出ます　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Leave the island by skycraft",
+   "status": "done"
   },
   {
    "id": "E09E510_0080",
@@ -47,8 +47,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "外へ出ます　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go outside",
+   "status": "done"
   },
   {
    "id": "E09E510_00A0",
@@ -56,8 +56,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "睡眠を取ります　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Get some sleep",
+   "status": "done"
   },
   {
    "id": "E09E510_00C0",
@@ -65,8 +65,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "順位表を見ます　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "View the rankings",
+   "status": "done"
   },
   {
    "id": "E09E510_00E0",
@@ -92,8 +92,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "パーツをチューンします　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Tune up your parts",
+   "status": "done"
   },
   {
    "id": "E09E510_0140",
@@ -101,8 +101,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "新聞を読みます　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Read the newspaper",
+   "status": "done"
   },
   {
    "id": "E09E510_0160",
@@ -110,8 +110,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "思い出を書き留めます　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Write down your memories",
+   "status": "done"
   },
   {
    "id": "E09E510_0180",
@@ -119,8 +119,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "アイテムを売ります　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Sell items",
+   "status": "done"
   },
   {
    "id": "E09E510_01A0",
@@ -128,8 +128,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "買い物をします　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Do some shopping",
+   "status": "done"
   },
   {
    "id": "E09E510_01C0",
@@ -137,8 +137,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "過去を振り返ってみます　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Look back on the past",
+   "status": "done"
   },
   {
    "id": "E09E510_01E0",
@@ -146,8 +146,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "賞金情報一覧を見ます　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "View the bounty list",
+   "status": "done"
   },
   {
    "id": "E09E510_0200",
@@ -182,8 +182,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "自分の部屋へ行きます　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go to your room",
+   "status": "done"
   },
   {
    "id": "E09E510_0280",
@@ -236,8 +236,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "占いのお店　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Fortune-telling shop",
+   "status": "done"
   },
   {
    "id": "E09E510_0340",
@@ -245,8 +245,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "浮空機のチューンナップショップ　",
-   "en": "",
-   "status": "todo"
+   "en": "Skycraft tune-up shop",
+   "status": "done"
   },
   {
    "id": "E09E510_0360",
@@ -254,8 +254,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "浮空機のパーツショップ　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Skycraft parts shop",
+   "status": "done"
   },
   {
    "id": "E09E510_0380",
@@ -263,8 +263,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "浮空機の武装ショップ　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Skycraft weapon shop",
+   "status": "done"
   },
   {
    "id": "E09E510_03A0",
@@ -344,8 +344,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "ＶＩＰルームへ行きます　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go to the VIP room",
+   "status": "done"
   },
   {
    "id": "E09E510_04C0",
@@ -425,8 +425,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "隠し部屋へ行きます　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go to the hidden room",
+   "status": "done"
   },
   {
    "id": "E09E510_05E0",
@@ -524,8 +524,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "占いの館　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "House of fortune-telling",
+   "status": "done"
   },
   {
    "id": "E09E510_0740",
@@ -551,8 +551,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "浮空機の武装パーツショップ　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Skycraft weapon parts shop",
+   "status": "done"
   },
   {
    "id": "E09E510_07A0",
@@ -569,8 +569,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "楽器屋へ行く　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go to the music shop",
+   "status": "done"
   },
   {
    "id": "E09E510_07E0",
@@ -578,8 +578,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "大会施設に行く　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go to the race facilities",
+   "status": "done"
   },
   {
    "id": "E09E510_0800",
@@ -632,8 +632,8 @@
    "box": "town_descs",
    "max": 32,
    "jp": "豪華な部屋へ行きます　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Go to the luxury room",
+   "status": "done"
   },
   {
    "id": "E09E510_08C0",

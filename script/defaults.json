@@ -11,8 +11,8 @@
    "box": "defaults",
    "max": 6,
    "jp": "ティガロ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Tigaro",
+   "status": "done"
   },
   {
    "id": "E0979FC_0006",
@@ -20,8 +20,8 @@
    "box": "defaults",
    "max": 6,
    "jp": "アイラン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Airan",
+   "status": "done"
   },
   {
    "id": "E0979FC_000C",
@@ -29,8 +29,8 @@
    "box": "defaults",
    "max": 6,
    "jp": "ピッキィ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Picky",
+   "status": "done"
   },
   {
    "id": "E0979FC_0012",
@@ -38,8 +38,8 @@
    "box": "defaults",
    "max": 6,
    "jp": "タプラーＪｒ",
-   "en": "",
-   "status": "todo"
+   "en": "Tapler",
+   "status": "done"
   }
  ]
 }

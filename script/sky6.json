@@ -5857,8 +5857,8 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0]さっき、ゴウさんが[n]とても乱暴な調子で浮空してったんですが、何かあったんですかねぇ？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Gou-san went tearing through the sky just now... I wonder if something happened to himmm?",
+   "status": "done"
   },
   {
    "id": "sky6_185_0234",
@@ -5866,8 +5866,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うん・・・ちょっとね。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Yeah... Kind of.",
+   "status": "done"
   },
   {
    "id": "sky6_185_028C",
@@ -5875,8 +5875,8 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n][voice:0]あっ、みなさん・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, everyone...",
+   "status": "done"
   },
   {
    "id": "sky6_185_02B8",
@@ -5884,8 +5884,8 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0]何か、みんなおかしいです。[n]さっきのゴウさんといい・・・[n]みんなピリピリしてます。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Everybody's acting strange somehow. Gou-san just now, for one... They're all so tennnse.",
+   "status": "done"
   },
   {
    "id": "sky6_185_031E",
@@ -5893,8 +5893,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そういうあなたは、どうなの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And what about you?",
+   "status": "done"
   },
   {
    "id": "sky6_185_036C",
@@ -5902,8 +5902,8 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n][voice:0]ピリピリしてますよ。[n]特にこうして、あなたたちに、[n]出会ってしまったりすると・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohhh, I'm tense, all right. Especially when I go and run into you two like this...",
+   "status": "done"
   },
   {
    "id": "sky6_185_03D6",
@@ -5911,8 +5911,8 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0]また、攻撃されるんじゃないかって[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I keep thinking I'll be attacked again.",
+   "status": "done"
   },
   {
    "id": "sky6_186_003A",
@@ -5920,8 +5920,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0]おっと、またかいな。[n]いつでも勝負したるで！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, you again? I'll take ya on anytime, pal!!",
+   "status": "done"
   },
   {
    "id": "sky6_186_009A",
@@ -5929,8 +5929,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0]おっと、またでっか。[n]お互い最後まで、気ィぬけへんな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, you again? Neither of us can let up till the very end, eh, pal?",
+   "status": "done"
   },
   {
    "id": "sky6_186_00E8",
@@ -5938,8 +5938,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]ほな、さいなら。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Welp, so long!",
+   "status": "done"
   },
   {
    "id": "sky6_186_013E",
@@ -5947,8 +5947,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n]おっと、[name:A][name:B][name:C][name:D][name:E][name:F]やないか。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, if it ain't {hero}!",
+   "status": "done"
   },
   {
    "id": "sky6_186_0186",
@@ -5956,8 +5956,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うひゃ～、またパワーアップした？それにしてもスゴイわね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoooa, did you power up again? That's seriously amazing.",
+   "status": "done"
   },
   {
    "id": "sky6_186_01F0",
@@ -5965,8 +5965,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0]カッカッカッ、これでアンタらを[n]いてもうたるんや！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Kah kah kah! With this baby, I'm gonna clobber the both of ya!",
+   "status": "done"
   },
   {
    "id": "sky6_186_0254",
@@ -5974,8 +5974,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n]毎度、[name:A][name:B][name:C][name:D][name:E][name:F]はん！[n]アンタらもスターシアに行くんか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Always a pleasure, {hero}-han! You two headin' for Starsia too?",
+   "status": "done"
   },
   {
    "id": "sky6_186_02AE",
@@ -5983,8 +5983,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]しかし、[color:5]エンジェルサスラ[color:7]ってのは聞く所によると、ホンマは絶滅したと言われとったらしいで。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "But I'm tellin' ya, from what I hear, folks used to say [color:5]Angel Sasra[color:7] had actually gone extinct.",
+   "status": "done"
   },
   {
    "id": "sky6_186_0318",
@@ -5992,8 +5992,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]そんなんがホンマに、[n]おるんやろうか・・・？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ya think a thing like that's really out there...?",
+   "status": "done"
   },
   {
    "id": "sky6_187_000A",
@@ -6001,8 +6001,8 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0]あがががが！！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Agagagaga!!",
+   "status": "done"
   },
   {
    "id": "sky6_187_0030",
@@ -6010,8 +6010,8 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[voice:0]ここまで来たら、[n]優勝も不可能ではないでちゅ～！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "We made it thith far. We could even win thith thing!!",
+   "status": "done"
   },
   {
    "id": "sky6_187_0076",
@@ -6019,8 +6019,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ななっ、あんただけには[n]絶対負けるもんですかっ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-Wh-Why, you're the ONE person I am absolutely NOT losing to!!",
+   "status": "done"
   },
   {
    "id": "sky6_188_000A",
@@ -6028,8 +6028,8 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n][voice:0]さあて、面白くなってきたぜ。[n][voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well now, this is gettin' interesting.",
+   "status": "done"
   },
   {
    "id": "sky6_188_003E",
@@ -6037,8 +6037,8 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0]最終ゴール、[color:1]ハイソヒルズ[color:7]の位置は我が[color:1]スターシア大陸[color:7]の、すぐ近くらしいぜ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Word is the final goal, [color:1]Haiso Hills[color:7], is right near our own continent of [color:1]Starsia[color:7]!!",
+   "status": "done"
   },
   {
    "id": "sky6_189_000A",
@@ -6046,8 +6046,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ、ゴウ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, Gou!!",
+   "status": "done"
   },
   {
    "id": "sky6_189_004A",
@@ -6064,8 +6064,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、ゴウ・・・[n]ゴウってば！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, Gou... I said, GOU!!",
+   "status": "done"
   },
   {
    "id": "sky6_189_00B8",
@@ -6073,8 +6073,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ダメだ、ピリピリしちゃって[n]全然聞こえてないわ。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "It's no use, he's so wound up he can't hear a thing.",
+   "status": "done"
   },
   {
    "id": "sky6_190_000A",
@@ -6082,8 +6082,8 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0]悪いな・・[color:4]エンジェルサスラ[color:7]は[n]この俺様がいただくっ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry... But [color:4]Angel Sasra[color:7] is mine!!",
+   "status": "done"
   },
   {
    "id": "sky6_190_0070",
@@ -6091,8 +6091,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]こっちだって[n]負けないんだから！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, we're not gonna lose either!!",
+   "status": "done"
   },
   {
    "id": "sky6_191_000A",
@@ -6100,8 +6100,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ・・・ク、クェーサー[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah... Q-Quasar.",
+   "status": "done"
   },
   {
    "id": "sky6_191_0054",
@@ -6118,8 +6118,8 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]さん！ここまで来たら、私だって[n]優勝を狙いますよっ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}-san! Now that I've come this far, even I am going for the win!!",
+   "status": "done"
   },
   {
    "id": "sky6_192_007A",
@@ -6127,8 +6127,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あらら、[n]なんだいつものムハーダと[n]様子がちがうわね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh wow, Muhada's not his usual self at all.",
+   "status": "done"
   },
   {
    "id": "sky6_193_000A",
@@ -6136,8 +6136,8 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]はん！[n]とくとご覧あれ！[n]これがウチの最終形態やで！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}-han! Feast yer eyes on this! This here's my final form, pal!!",
+   "status": "done"
   },
   {
    "id": "sky6_193_007A",
@@ -6145,8 +6145,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわっ、こりゃまたスゴイわ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, now THAT is something else!",
+   "status": "done"
   },
   {
    "id": "sky6_194_000A",
@@ -6154,8 +6154,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ、みんな！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, everyone!!",
+   "status": "done"
   },
   {
    "id": "sky6_194_004C",
@@ -6163,8 +6163,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]いくぞ、[name:A][name:B][name:C][name:D][name:E][name:F][n]最後の勝負だ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Let's go, {hero}! This is our last showdown!!",
+   "status": "done"
   },
   {
    "id": "sky6_194_0098",
@@ -6172,8 +6172,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]すっかり、もとのゴウに戻って[n]よかったわ・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm so glad Gou's completely back to his old self...",
+   "status": "done"
   },
   {
    "id": "sky6_194_00F8",
@@ -6181,8 +6181,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]うるせぇい！！[n]のんきな事を、言ってると[n]痛い目を見るぞ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Aw, shaddup!! Keep yappin' without a care like that and yer gonna get hurt!!",
+   "status": "done"
   },
   {
    "id": "sky6_194_0152",
@@ -6190,8 +6190,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]アハハ！[n]あんたらなんかに[n]付き合ってるヒマはないのよ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahaha! We don't have time to waste on the likes of you!",
+   "status": "done"
   },
   {
    "id": "sky6_195_000A",
@@ -6199,8 +6199,8 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！[n]ここからが、最後の追い込み、[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! From here on, it's the final sprint.",
+   "status": "done"
   },
   {
    "id": "sky6_195_0062",
@@ -6208,8 +6208,8 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[voice:0]勝っても負けても恨みっこなしだ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Win or lose, no hard feelings!",
+   "status": "done"
   },
   {
    "id": "sky6_196_000A",
@@ -6217,8 +6217,8 @@
    "box": "dialogue",
    "speaker": "0032",
    "jp": "[color:6]貿易商[n]いや～、まいったなぁ。[n][color:1]ヤプンヤ[color:7]で大事な商談が[n]あるってのに。",
-   "en": "",
-   "status": "todo"
+   "en": "Oh maaan, what a mess. And me with a big business deal waiting in [color:1]Yapunya[color:7].",
+   "status": "done"
   },
   {
    "id": "sky6_196_005E",
@@ -6226,8 +6226,8 @@
    "box": "dialogue",
    "speaker": "0032",
    "jp": "遮断風のおかげで[color:2]高空層[color:7]に[n]のぼれやしない！！[n]時間も無いってのにどうしよう。",
-   "en": "",
-   "status": "todo"
+   "en": "Thanks to the Barrier Wind, I can't climb up to the [color:2]High Sky[color:7]!! And I'm running out of time. What am I gonna do?",
+   "status": "done"
   },
   {
    "id": "sky6_196_00B4",
@@ -6235,8 +6235,8 @@
    "box": "dialogue",
    "speaker": "0032",
    "jp": "一瞬でヤプンヤまで行く方法は[n]ないもんかね。[n]せっかくの、でかい商談だったのに",
-   "en": "",
-   "status": "todo"
+   "en": "Isn't there some way to get to Yapunya in an instant? And it was such a huge deal, too.",
+   "status": "done"
   },
   {
    "id": "sky6_197_0016",
@@ -6244,8 +6244,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[sound:0009][color:6]アルフレッドの放送[n][speed:01]な、なんと！[n][speed:01]ただ今入った情報によりますと[speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-What's this, folks!? [speed:01]According to a report that's just come in...",
+   "status": "done"
   },
   {
    "id": "sky6_197_0082",
@@ -6253,8 +6253,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01][color:1]スターシア[color:7]よりクェーサー選手が[n][speed:01][color:5]エンジェルサスラ[color:7]を持って、[n][speed:01]ゴールへ向かった模様です！！[sound:0010][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar has left [color:1]Starsia[color:7] [speed:01]with [color:5]Angel Sasra[color:7] [speed:01]and appears to be heading for the goal!!",
+   "status": "done"
   },
   {
    "id": "sky6_197_011A",
@@ -6262,8 +6262,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]優勝、最有力候補クェーサー選手！[speed:01]これで、連続優勝記録を伸ばすこと[speed:01]ができるか？[speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar's the clear favorite, folks! [speed:01]Can he extend his record-breaking [speed:01]winning streak?",
+   "status": "done"
   },
   {
    "id": "sky6_197_018C",
@@ -6271,8 +6271,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]第１１３回天空キャノンボールも[n][speed:01]大詰めを迎えようとしています！！[speed:01]以上、実況は、[n][speed:01]アルフレッドでした。[sound:0010][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "The 113th Sky Cannonball [speed:01]is about to reach its climax!! [speed:01]This has been your commentator, [speed:01]Alfred.",
+   "status": "done"
   },
   {
    "id": "sky6_198_0010",
@@ -6280,8 +6280,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[sound:0009][color:6]アルフレッドの実況[n][speed:01]いよいよ、天空キャノンボールも[n][speed:01]大詰めを迎えております。[speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "At long last, folks, the Sky Cannonball [speed:01]is reaching its climax.",
+   "status": "done"
   },
   {
    "id": "sky6_198_008A",
@@ -6289,8 +6289,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]数々の異常現象の為、一時は、[n][speed:01]中止も危ぶまれた今大会ですが[n][speed:01]ゴール地点、[color:1]ハイソヒルズ[color:7]に向けて[speed:01]選手達が飛び立っていきました。[sound:0010][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "With all the strange phenomena, for a time [speed:01]this race was in danger of being called off, but now [speed:01]the racers have taken off for the goal, [color:1]Haiso Hills[color:7][speed:01]!",
+   "status": "done"
   },
   {
    "id": "sky6_198_014C",
@@ -6298,8 +6298,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]よし！　泣いても笑っても[n][speed:01]これで最後よ、がんばりましょ！[voice:2][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "All right! Come what may, [speed:01]this is the home stretch! Let's give it everything we've got!",
+   "status": "done"
   },
   {
    "id": "sky6_199_002A",
@@ -6307,8 +6307,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[sound:3999][sound:2008][screen:1]ウァ～ッ！！[speed:35]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "WAAAH!!",
+   "status": "done"
   },
   {
    "id": "sky6_199_006C",
@@ -6316,8 +6316,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]私の、私の[color:1]ハイソヒルズ[color:7]がッ！[n][color:1]ハイソヒルズ[color:7]があーッ！！[voice:3][speed:35]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "My... My [color:1]Haiso Hills[color:7]! [color:1]Haiso Hills[color:7] is...!!",
+   "status": "done"
   },
   {
    "id": "sky6_199_00F0",
@@ -6325,8 +6325,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:3][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィー！[speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiii!",
+   "status": "done"
   },
   {
    "id": "sky6_199_013A",
@@ -6334,8 +6334,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ドロゾフ・・・[speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0184",
@@ -6343,8 +6343,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]うぅ・・崩れていくぅ・・・[voice:4][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh... It's crumbling away...",
+   "status": "done"
   },
   {
    "id": "sky6_199_01C8",
@@ -6352,8 +6352,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[sound:2008][voice:0]こ、こんなに、いとも簡単に・・・[voice:4][speed:35]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "S-So easily, just like that...",
+   "status": "done"
   },
   {
    "id": "sky6_199_020E",
@@ -6361,8 +6361,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]むあぁぁぁ・・[color:2]トゥルーラ[color:7]めッ！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Gaaaah... Damn you, [color:2]Trula[color:7]!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0240",
@@ -6370,8 +6370,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]大量に集めた[color:5]天空魚[color:7]が、[n]ヤツを呼びよせてしまったのかぁ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "All those [color:5]sky fish[color:7] I gathered... Did they draw that thing here!?",
+   "status": "done"
   },
   {
    "id": "sky6_199_0294",
@@ -6379,8 +6379,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ドロゾフ！！　早く逃げないと[n]あんたまで・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov!! Hurry up and get out of here, or you'll...",
+   "status": "done"
   },
   {
    "id": "sky6_199_02F4",
@@ -6388,8 +6388,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:4][screen:1]ア～ハハハハハ[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Aaah hah hah hah hah!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0310",
@@ -6397,8 +6397,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:2][speed:10][screen:1]イァ～ア～[voice:4][voice:2][voice:3][speed:01][screen:1]ヒィヒヒィッ！[voice:4][voice:2][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Eeeaaah...[voice:4][voice:2][voice:3][speed:01][screen:1]Hee hee heeee!",
+   "status": "done"
   },
   {
    "id": "sky6_199_036E",
@@ -6406,8 +6406,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキェ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Pikyeh...",
+   "status": "done"
   },
   {
    "id": "sky6_199_03A8",
@@ -6415,8 +6415,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:04]やだ・・・ドロゾフ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no... Dorozov...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0408",
@@ -6424,8 +6424,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:4][color:6]ドロゾフ[n][voice:0]・・・いつも、私は何かに追い立てられていた。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Something was always driving me on.",
+   "status": "done"
   },
   {
    "id": "sky6_199_0450",
@@ -6433,8 +6433,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[sound:2999][voice:0]背中を強く押されるがまま、[n]進んでいく道は、狭くて長く・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I felt a hand pushing hard against my back, driving me down a long, narrow road...",
+   "status": "done"
   },
   {
    "id": "sky6_199_04A0",
@@ -6442,8 +6442,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[sound:2003][voice:0]それでも、立ち止まることさえ、[n]できやしなかった・・・[voice:5][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "And yet I couldn't stop, even for a moment...",
+   "status": "done"
   },
   {
    "id": "sky6_199_04FC",
@@ -6451,8 +6451,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]あらゆるプレッシャーが、強く、重たくのしかかり・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The weight of it all pressed down on me...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0538",
@@ -6460,8 +6460,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]いつも誰かに見張られているような息苦しさを感じていた。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I could hardly breathe. It always felt as if someone were watching me.",
+   "status": "done"
   },
   {
    "id": "sky6_199_0578",
@@ -6469,8 +6469,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]そんな、私を初めて空に連れ出してくれたのは、おじいちゃんだった。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The one who first took me out into the sky was my grandpa.",
+   "status": "done"
   },
   {
    "id": "sky6_199_05C2",
@@ -6478,8 +6478,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]こんなに伸び伸びとした、[n]大きな世界があったなんて・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "To think there was such a big, wide-open world...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0604",
@@ -6487,8 +6487,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]私にとって、空とは・・・[n]浮空することは、全ての事から開放されることだった・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "To me, the sky... Flying meant being set free from everything...",
+   "status": "done"
   },
   {
    "id": "sky6_199_065E",
@@ -6496,8 +6496,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]そんな、おじいちゃんと、この空が私は何よりも大好きだった。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I loved my grandpa, and this sky, more than anything.",
+   "status": "done"
   },
   {
    "id": "sky6_199_06A2",
@@ -6505,8 +6505,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]世間や、まわりから、バカだ無能だと言われようが構わない。[n][voice:5][wait][voice:0]使命や血族のことだって、本当に理解してる訳じゃない。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The world can call me a fool and an incompetent. I don't care. [voice:5][wait][voice:0]Even my mission, my bloodline... It's not as if I truly understand them.",
+   "status": "done"
   },
   {
    "id": "sky6_199_0724",
@@ -6514,8 +6514,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]ただ、おじいちゃんの守ってきた、この大陸や世界を、私は私なりに、[wait]守ろうとしていたのだ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "But this continent, this world that Grandpa protected... In my own way, [wait]I was trying to protect them!!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0792",
@@ -6523,8 +6523,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・ドロゾフ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "...Dorozov...",
+   "status": "done"
   },
   {
    "id": "sky6_199_07D4",
@@ -6532,8 +6532,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]そうだ！[n]私には、まだやり残した事がっ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right! There's still something I have left to do!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0814",
@@ -6541,8 +6541,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]あの、オスたちを開放せねば・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I must set those males free...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0848",
@@ -6559,8 +6559,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]・・・このフローティアの未来は、[voice:5][wait][voice:0]お前たちに、まかせたぞ。[n][voice:5][wait]ホラ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "...The future of Floatia [voice:5][wait][voice:0]is in your hands now. [voice:5][wait]Here...",
+   "status": "done"
   },
   {
    "id": "sky6_199_08EA",
@@ -6568,8 +6568,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[sound:1033][color:3]キーマスターのペンダント　ＧＥＴ[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "Got the Keymaster's Pendant",
+   "status": "done"
   },
   {
    "id": "sky6_199_0928",
@@ -6577,8 +6577,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]私が、手にしたときには、すでに欠けてしまっていた・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "By the time it came to me, it was already chipped...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0976",
@@ -6586,8 +6586,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]おそらく、１０年前・・・[n][voice:5][wait][voice:0]アザトスが最後の瞬間に・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Most likely, 10 years ago... [voice:5][wait][voice:0]in Azathos's final moments...",
+   "status": "done"
   },
   {
    "id": "sky6_199_09C0",
@@ -6595,8 +6595,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]・・・[n]お前にも、ラヴクトの血が流れているのだ・・・[voice:5][speed:50]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}... The blood of the Lovects flows in you, too...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0A28",
@@ -6604,8 +6604,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]しっかりな・・・[voice:5][speed:50]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Stay strong...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0A54",
@@ -6613,8 +6613,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[sound:0010][voice:0][color:1]ハイソヒルズ[color:7]、応答せよ！！[n]こちら、ドロゾフ！！[voice:5][speed:30]　[n][speed:01][voice:0]ドロゾフ・マッキンタイアだ！！[voice:3][sound:0009][sound:0010]",
-   "en": "",
-   "status": "todo"
+   "en": "[color:1]Haiso Hills[color:7], come in!! This is Dorozov!! [voice:5][speed:30] [speed:01][voice:0]Dorozov McIntyre!!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0AEA",
@@ -6622,8 +6622,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]格納庫は無事か！[voice:3][sound:0009]",
-   "en": "",
-   "status": "todo"
+   "en": "Is the hangar intact!?",
+   "status": "done"
   },
   {
    "id": "sky6_199_0B14",
@@ -6631,8 +6631,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]無線の声[n]・・・ゾフ・・さま・・・[sound:0010]",
-   "en": "",
-   "status": "todo"
+   "en": "...ozov...sama...",
+   "status": "done"
   },
   {
    "id": "sky6_199_0B50",
@@ -6640,8 +6640,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]第３８ブロック！[n]天空魚エリアに通ずるゲート！[n][wait]開放！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Block 38! The gate to the sky fish area! [wait]Open it!!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0BA2",
@@ -6649,8 +6649,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]そして、ハイソヒルズに残る、[n]全カンパニースタッフに命ずる！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And now, to all Company staff remaining on Haiso Hills!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0BE8",
@@ -6658,8 +6658,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]これから、最後の命を下す！[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I will give you my final order!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0C0E",
@@ -6667,8 +6667,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]全司令を放棄し、直ちに退出せよ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Disregard all previous orders and evacuate at once!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0C42",
@@ -6676,8 +6676,8 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]ドロゾフ機！[n][voice:5][wait][voice:0]ただちに、急降下する！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This is Dorozov's craft! [voice:5][wait][voice:0]Going into a dive now!!",
+   "status": "done"
   },
   {
    "id": "sky6_199_0C94",
@@ -6685,8 +6685,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、ドロゾフ、[n]何をする気・・・まさかあなた？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, Dorozov, what are you going to do... You're not...?",
+   "status": "done"
   },
   {
    "id": "sky6_200_002E",
@@ -6694,8 +6694,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:6]ライネスからの無線[n]・・・おい、聞こえるか。[n]こちら、ライネ・・",
-   "en": "",
-   "status": "todo"
+   "en": "...Do you hear me? This is Raine...",
+   "status": "done"
   },
   {
    "id": "sky6_200_0074",
@@ -6703,8 +6703,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[sound:0010]・・[name:I][name:J]・、[name:A][name:B][name:C][name:D][name:E][name:F]、[n]聞こえるか！！",
-   "en": "",
-   "status": "todo"
+   "en": "...[name:I][name:J]..., {hero}, do you hear me!!",
+   "status": "done"
   },
   {
    "id": "sky6_200_00C4",
@@ -6712,8 +6712,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ライネスからだわ！[n]はい、ちゃんと聞こえてます！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It's Raines! Yes, we hear you loud and clear!!",
+   "status": "done"
   },
   {
    "id": "sky6_200_011E",
@@ -6721,8 +6721,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]いったい、この状況は、なに！？[n][color:1]ハイソヒルズ[color:7]が崩壊しちゃったわ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What on earth is going on!? [color:1]Haiso Hills[color:7] just collapsed!",
+   "status": "done"
   },
   {
    "id": "sky6_200_0176",
@@ -6730,8 +6730,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[sound:0010][color:6]ライネスからの無線[n][color:1]ハイソヒルズ[color:7]だけではない、[n]今、フローティアの大陸ほとんどが下降しはじめているっ！！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "It is not only [color:1]Haiso Hills[color:7]. Nearly all of Floatia's continents have now begun to sink!!",
+   "status": "done"
   },
   {
    "id": "sky6_200_01F8",
@@ -6739,8 +6739,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "このままでは、最下層の暗雲にのまれ世界は崩壊してしまう！！",
-   "en": "",
-   "status": "todo"
+   "en": "At this rate, they will be swallowed by the dark clouds of the lowest layer, and the world will collapse!!",
+   "status": "done"
   },
   {
    "id": "sky6_200_023E",
@@ -6748,8 +6748,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:3]なんですって！！",
-   "en": "",
-   "status": "todo"
+   "en": "WHAT!?",
+   "status": "done"
   },
   {
    "id": "sky6_200_0286",
@@ -6757,8 +6757,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:4]ピキ、ピ、ピ、ピッキー！！",
-   "en": "",
-   "status": "todo"
+   "en": "Piki, pi, pi, pikkiii!!",
+   "status": "done"
   },
   {
    "id": "sky6_200_02CA",
@@ -6766,8 +6766,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:0010][color:6]ライネスからの無線[n][name:A][name:B][name:C][name:D][name:E][name:F]！！[n]すぐに、[color:1]要塞島[color:7]へ来い。[n]ザジからの呼び出しがかかった。",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}!! Come to [color:1]Fortress Island[color:7] at once. A summons has come from Zaji.",
+   "status": "done"
   },
   {
    "id": "sky6_200_034A",
@@ -6775,8 +6775,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "グダグダしてる時間はない、[n]急いでくれ！！",
-   "en": "",
-   "status": "todo"
+   "en": "There is no time to waste. Make haste!!",
+   "status": "done"
   },
   {
    "id": "sky6_201_0010",
@@ -6784,8 +6784,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、[name:A][name:B][name:C][name:D][name:E][name:F]ってば！！[n]いつまでもフラフラしてないで[n]早く[color:1]要塞島[color:7]へ行きましょうよ！！[voice:3][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, {hero}!! Quit drifting around and let's get to [color:1]Fortress Island[color:7] already!!",
+   "status": "done"
   },
   {
    "id": "sky6_201_00CC",
@@ -6802,8 +6802,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んもう・・じれったいんだから[n]代わって！！[voice:4][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohhh, you are SO slow! Give me the controls!!",
+   "status": "done"
   },
   {
    "id": "sky6_201_018C",
@@ -6811,8 +6811,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ようーし！！　フルスロットルで[n]いざ、[color:1]要塞島[color:7]へ発進！！[voice:3][speed:45]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Okaaay!! Full throttle! Next stop, [color:1]Fortress Island[color:7]!!",
+   "status": "done"
   },
   {
    "id": "sky6_202_0010",
@@ -6820,8 +6820,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]・・・そうか、[n]マッキンタイアが・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...I see. So McIntyre has...",
+   "status": "done"
   },
   {
    "id": "sky6_202_004E",
@@ -6829,8 +6829,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]ドロゾフも最後の使命を[n]まっとうする為に、いったか・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "So Dorozov, too, has gone to fulfill his final mission...",
+   "status": "done"
   },
   {
    "id": "sky6_202_009A",
@@ -6847,8 +6847,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]古来、ラヴクト家の男たちは、[n]翼の持つ限界を超え、その風を我がものとした。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Since ancient times, the men of the Lovect family have surpassed the limits of their wings and made that wind their own.",
+   "status": "done"
   },
   {
    "id": "sky6_202_0130",
@@ -6856,8 +6856,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]・ラヴクト。[n][voice:5][wait][voice:0]その風、お前もつかんでみろ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero} Lovect. [voice:5][wait][voice:0]Seize that wind for yourself.",
+   "status": "done"
   },
   {
    "id": "sky6_202_0190",
@@ -6874,8 +6874,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]さあ、[color:1]クラウシア[color:7]が見えてきたぞ。すぐに、ザジのところへ行ってくれ[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Look, [color:1]Clausia[color:7] has come into view. Go to Zaji at once.",
+   "status": "done"
   },
   {
    "id": "sky6_202_0234",
@@ -6883,8 +6883,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ、一緒に行かないの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Aw, you're not coming with us?",
+   "status": "done"
   },
   {
    "id": "sky6_202_0290",
@@ -6892,8 +6892,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]頼んだぞ・・・[n][voice:5][wait][name:A][name:B][name:C][name:D][name:E][name:F]。[speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "I am counting on you... [voice:5][wait]{hero}.",
+   "status": "done"
   },
   {
    "id": "sky6_203_000A",
@@ -6901,8 +6901,8 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0]なんとか、お前たちも[n]逃げ出せたようだな！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Looks like you two made it out too!",
+   "status": "done"
   },
   {
    "id": "sky6_203_005C",
@@ -6910,8 +6910,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]他のみんなは？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What about everybody else?",
+   "status": "done"
   },
   {
    "id": "sky6_203_009C",
@@ -6919,8 +6919,8 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0]大丈夫だ、観光客を含めて[n]大半は空に飛び立ったようだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "They're fine. Most of 'em got airborne. Tourists, too.",
+   "status": "done"
   },
   {
    "id": "sky6_203_0104",
@@ -6928,8 +6928,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]きゃっ！！[n]・・・あの鳴き声は！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Eek!! ...That cry!!",
+   "status": "done"
   },
   {
    "id": "sky6_203_0154",
@@ -6937,8 +6937,8 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0]どうやら、[color:1]ハイソヒルズ[color:7]に突っ込んだ後、何かを求めて、階下の層に向かったようだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Seems it rammed into [color:1]Haiso Hills[color:7], then headed for the layers below. Looking for something.",
+   "status": "done"
   },
   {
    "id": "sky6_203_01C8",
@@ -6946,8 +6946,8 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[voice:0]俺は、これから[color:1]サウスアイランド[color:7]に戻るつもりだ。[n]お前らも、気をつけろよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Me, I'm heading back to [color:1]South Island[color:7]. You two watch yourselves.",
+   "status": "done"
   },
   {
    "id": "sky6_204_000A",
@@ -6955,8 +6955,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうしよう、とりあえず私たちも[color:5]天空魚[color:7]を手に入れないと。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What do we do? First off, we've gotta get our hands on a [color:5]sky fish[color:7] too.",
+   "status": "done"
   },
   {
    "id": "sky6_204_007A",
@@ -6964,8 +6964,8 @@
    "box": "dialogue",
    "speaker": "0109",
    "jp": "[color:6]グウヤ人[n]ガウチュ、ガウチュ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Gauchu, gauchu!!",
+   "status": "done"
   },
   {
    "id": "sky6_204_00AA",
@@ -6973,8 +6973,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]えっ、[color:5]天空魚[color:7]を持ってきてるの！？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? You brought a [color:5]sky fish[color:7] with you!?",
+   "status": "done"
   },
   {
    "id": "sky6_204_0104",
@@ -6982,8 +6982,8 @@
    "box": "dialogue",
    "speaker": "0109",
    "jp": "[color:6]グウヤ人[n]スタシア、スタシア！！",
-   "en": "",
-   "status": "todo"
+   "en": "Stasia, Stasia!!",
+   "status": "done"
   },
   {
    "id": "sky6_204_013E",
@@ -7000,8 +7000,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あー、よかった。[n]とりあえずそれでゴールは・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Aaah, thank goodness. So with that, we can finish the...",
+   "status": "done"
   },
   {
    "id": "sky6_204_01D6",
@@ -7009,8 +7009,8 @@
    "box": "dialogue",
    "speaker": "0109",
    "jp": "[color:6]グウヤ人[n]・・・・・・ババキア。",
-   "en": "",
-   "status": "todo"
+   "en": "......Babakia.",
+   "status": "done"
   },
   {
    "id": "sky6_204_0206",
@@ -7018,8 +7018,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうしたの？[n]まさか、どこかに忘れてきたんじゃ[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "What's wrong? Don't tell me you left it somewhere...",
+   "status": "done"
   },
   {
    "id": "sky6_204_0266",
@@ -7036,8 +7036,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:4]ピキィ・・",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiii...",
+   "status": "done"
   },
   {
    "id": "sky6_204_02CE",
@@ -7045,8 +7045,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]えぇー！！　どこに忘れたか[n]思い出しなさいよッ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat!! Then REMEMBER where you left it!!",
+   "status": "done"
   },
   {
    "id": "sky6_204_0328",
@@ -7054,8 +7054,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]いったい、どこなんだろう、[n][name:A][name:B][name:C][name:D][name:E][name:F]・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Where in the world could it be, {hero}...",
+   "status": "done"
   },
   {
    "id": "sky6_205_001C",
@@ -7063,8 +7063,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][color:1]ハイソヒルズ[color:7]へ着陸します！[voice:5][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Landing at [color:1]Haiso Hills[color:7]!",
+   "status": "done"
   },
   {
    "id": "sky6_206_0032",

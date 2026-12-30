@@ -20,8 +20,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "パスポート     ",
-   "en": "",
-   "status": "todo"
+   "en": "Passport",
+   "status": "done"
   },
   {
    "id": "E0967D4_000A",
@@ -29,8 +29,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "てがみ１      ",
-   "en": "",
-   "status": "todo"
+   "en": "Letter 1",
+   "status": "done"
   },
   {
    "id": "E0967D4_0014",
@@ -38,8 +38,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "てがみ２      ",
-   "en": "",
-   "status": "todo"
+   "en": "Letter 2",
+   "status": "done"
   },
   {
    "id": "E0967D4_001E",
@@ -47,8 +47,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "てがみ３      ",
-   "en": "",
-   "status": "todo"
+   "en": "Letter 3",
+   "status": "done"
   },
   {
    "id": "E0967D4_0028",
@@ -56,8 +56,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅきのきれはし１ ",
-   "en": "",
-   "status": "todo"
+   "en": "Memoir Scrap 1",
+   "status": "done"
   },
   {
    "id": "E0967D4_0032",
@@ -65,8 +65,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅきのきれはし２ ",
-   "en": "",
-   "status": "todo"
+   "en": "Memoir Scrap 2",
+   "status": "done"
   },
   {
    "id": "E0967D4_003C",
@@ -74,8 +74,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅきのきれはし３ ",
-   "en": "",
-   "status": "todo"
+   "en": "Memoir Scrap 3",
+   "status": "done"
   },
   {
    "id": "E0967D4_0046",
@@ -83,8 +83,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅきのきれはし４ ",
-   "en": "",
-   "status": "todo"
+   "en": "Memoir Scrap 4",
+   "status": "done"
   },
   {
    "id": "E0967D4_0050",
@@ -92,8 +92,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "はたけのつち    ",
-   "en": "",
-   "status": "todo"
+   "en": "Field Soil",
+   "status": "done"
   },
   {
    "id": "E0967D4_005A",
@@ -101,8 +101,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ラヴクトのしょ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Book of Lovect",
+   "status": "done"
   },
   {
    "id": "E0967D4_0064",
@@ -110,8 +110,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "かけたペンダント  ",
-   "en": "",
-   "status": "todo"
+   "en": "Chipped Pendant",
+   "status": "done"
   },
   {
    "id": "E0967D4_006E",
@@ -119,8 +119,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エンジェルサスラ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Angel Sasra",
+   "status": "done"
   },
   {
    "id": "E0967D4_0078",
@@ -128,8 +128,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "くうぞくのつめ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Sky Pirate's Claw",
+   "status": "done"
   },
   {
    "id": "E0967D4_0082",
@@ -137,8 +137,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "あやしげなカギ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Suspicious Key",
+   "status": "done"
   },
   {
    "id": "E0967D4_008C",
@@ -146,8 +146,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フィルム      ",
-   "en": "",
-   "status": "todo"
+   "en": "Film",
+   "status": "done"
   },
   {
    "id": "E0967D4_0096",
@@ -155,8 +155,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "カメラ       ",
-   "en": "",
-   "status": "todo"
+   "en": "Camera",
+   "status": "done"
   },
   {
    "id": "E0967D4_00A0",
@@ -164,8 +164,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "７つどうぐ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Seven Tools",
+   "status": "done"
   },
   {
    "id": "E0967D4_00AA",
@@ -173,8 +173,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "かわのかばん    ",
-   "en": "",
-   "status": "todo"
+   "en": "Leather Bag",
+   "status": "done"
   },
   {
    "id": "E0967D4_00B4",
@@ -182,8 +182,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しあわせのふえ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Flute of Happiness",
+   "status": "done"
   },
   {
    "id": "E0967D4_00BE",
@@ -191,8 +191,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "こづつみ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Parcel",
+   "status": "done"
   },
   {
    "id": "E0967D4_00C8",
@@ -200,8 +200,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "モモンガにんぎょう ",
-   "en": "",
-   "status": "todo"
+   "en": "Flying Squirrel Doll",
+   "status": "done"
   },
   {
    "id": "E0967D4_00D2",
@@ -209,8 +209,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ふゆうゴミ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Floating Trash",
+   "status": "done"
   },
   {
    "id": "E0967D4_00DC",
@@ -218,8 +218,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "リュウセイのしゃしん",
-   "en": "",
-   "status": "todo"
+   "en": "Meteor Photo",
+   "status": "done"
   },
   {
    "id": "E0967D4_00E6",
@@ -227,8 +227,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ふるいオルゴール  ",
-   "en": "",
-   "status": "todo"
+   "en": "Old Music Box",
+   "status": "done"
   },
   {
    "id": "E0967D4_00F0",
@@ -236,8 +236,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フェルル      ",
-   "en": "",
-   "status": "todo"
+   "en": "Ferulu",
+   "status": "done"
   },
   {
    "id": "E0967D4_00FA",
@@ -245,8 +245,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅうりざい    ",
-   "en": "",
-   "status": "todo"
+   "en": "Repair Kit",
+   "status": "done"
   },
   {
    "id": "E0967D4_0104",
@@ -254,8 +254,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅうりざいＳ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Repair Kit S",
+   "status": "done"
   },
   {
    "id": "E0967D4_010E",
@@ -263,8 +263,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅうりざいＡＬＬ ",
-   "en": "",
-   "status": "todo"
+   "en": "Repair Kit ALL",
+   "status": "done"
   },
   {
    "id": "E0967D4_0118",
@@ -272,8 +272,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ラヴリーフ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Love Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_0122",
@@ -281,8 +281,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ショックリーフ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Shock Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_012C",
@@ -290,8 +290,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "オキシリーフ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Oxy Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_0136",
@@ -299,8 +299,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アクアリーフ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Aqua Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_0140",
@@ -308,8 +308,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ウォームリーフ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Warm Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_014A",
@@ -317,8 +317,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ウェイクリーフ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Wake Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_0154",
@@ -326,8 +326,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ジーザスリーフ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Jesus Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_015E",
@@ -335,8 +335,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ヘブンズリーフ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Heaven's Leaf",
+   "status": "done"
   },
   {
    "id": "E0967D4_0168",
@@ -344,8 +344,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スクリームホーン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Scream Horn",
+   "status": "done"
   },
   {
    "id": "E0967D4_0172",
@@ -353,8 +353,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "わるぐちホーン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Insult Horn",
+   "status": "done"
   },
   {
    "id": "E0967D4_017C",
@@ -362,8 +362,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ばせいホーン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Tirade Horn",
+   "status": "done"
   },
   {
    "id": "E0967D4_0186",
@@ -371,8 +371,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ゆうわくホーン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Temptation Horn",
+   "status": "done"
   },
   {
    "id": "E0967D4_0190",
@@ -380,8 +380,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "みわくのコロン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Alluring Cologne",
+   "status": "done"
   },
   {
    "id": "E0967D4_019A",
@@ -389,8 +389,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "あいのコロン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Love Cologne",
+   "status": "done"
   },
   {
    "id": "E0967D4_01A4",
@@ -398,8 +398,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しゅうちゅうコロン ",
-   "en": "",
-   "status": "todo"
+   "en": "Focus Cologne",
+   "status": "done"
   },
   {
    "id": "E0967D4_01AE",
@@ -407,8 +407,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スピードオイル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Speed Oil",
+   "status": "done"
   },
   {
    "id": "E0967D4_01B8",
@@ -416,8 +416,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "クイックオイル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Quick Oil",
+   "status": "done"
   },
   {
    "id": "E0967D4_01C2",
@@ -425,8 +425,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ハイパーオイル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Hyper Oil",
+   "status": "done"
   },
   {
    "id": "E0967D4_01CC",
@@ -434,8 +434,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スペシャルオイル  ",
-   "en": "",
-   "status": "todo"
+   "en": "Special Oil",
+   "status": "done"
   },
   {
    "id": "E0967D4_01D6",
@@ -443,8 +443,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "まちぶせオイル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Ambush Oil",
+   "status": "done"
   },
   {
    "id": "E0967D4_01E0",
@@ -452,8 +452,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "かみなりだま    ",
-   "en": "",
-   "status": "todo"
+   "en": "Thunder Ball",
+   "status": "done"
   },
   {
    "id": "E0967D4_01EA",
@@ -461,8 +461,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "こおりだま     ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Ball",
+   "status": "done"
   },
   {
    "id": "E0967D4_01F4",
@@ -470,8 +470,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ひのたま      ",
-   "en": "",
-   "status": "todo"
+   "en": "Fire Ball",
+   "status": "done"
   },
   {
    "id": "E0967D4_01FE",
@@ -479,8 +479,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "しょうげきだま   ",
-   "en": "",
-   "status": "todo"
+   "en": "Shock Ball",
+   "status": "done"
   },
   {
    "id": "E0967D4_0208",
@@ -488,8 +488,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "においだま     ",
-   "en": "",
-   "status": "todo"
+   "en": "Stink Ball",
+   "status": "done"
   },
   {
    "id": "E0967D4_0212",
@@ -497,8 +497,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "タブリス      ",
-   "en": "",
-   "status": "todo"
+   "en": "Tabris",
+   "status": "done"
   },
   {
    "id": "E0967D4_021C",
@@ -506,8 +506,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ダラ        ",
-   "en": "",
-   "status": "todo"
+   "en": "Dara",
+   "status": "done"
   },
   {
    "id": "E0967D4_0226",
@@ -515,8 +515,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アカイア      ",
-   "en": "",
-   "status": "todo"
+   "en": "Achaiah",
+   "status": "done"
   },
   {
    "id": "E0967D4_0230",
@@ -524,8 +524,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ライラ       ",
-   "en": "",
-   "status": "todo"
+   "en": "Lailah",
+   "status": "done"
   },
   {
    "id": "E0967D4_023A",
@@ -533,8 +533,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "クイックアロマ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Quick Aroma",
+   "status": "done"
   },
   {
    "id": "E0967D4_0244",
@@ -542,8 +542,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スキルアロマ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Skill Aroma",
+   "status": "done"
   },
   {
    "id": "E0967D4_024E",
@@ -551,8 +551,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "マインドアロマ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Mind Aroma",
+   "status": "done"
   },
   {
    "id": "E0967D4_0258",
@@ -560,8 +560,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フィールアロマ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Feel Aroma",
+   "status": "done"
   },
   {
    "id": "E0967D4_0262",
@@ -569,8 +569,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ラッキーアロマ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Lucky Aroma",
+   "status": "done"
   },
   {
    "id": "E0967D4_026C",
@@ -578,8 +578,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ニューアロマ    ",
-   "en": "",
-   "status": "todo"
+   "en": "New Aroma",
+   "status": "done"
   },
   {
    "id": "E0967D4_0276",
@@ -587,8 +587,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ダミー       ",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy",
+   "status": "done"
   },
   {
    "id": "E0967D4_0280",
@@ -596,8 +596,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "タイニーシェル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Tiny Shell",
+   "status": "done"
   },
   {
    "id": "E0967D4_028A",
@@ -605,8 +605,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "タイニーシェル〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Tiny Shell+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0294",
@@ -614,8 +614,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ブレードシェル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Blade Shell",
+   "status": "done"
   },
   {
    "id": "E0967D4_029E",
@@ -623,8 +623,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ブレードシェル〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Blade Shell+",
+   "status": "done"
   },
   {
    "id": "E0967D4_02A8",
@@ -632,8 +632,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エアーズシェル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Airs Shell",
+   "status": "done"
   },
   {
    "id": "E0967D4_02B2",
@@ -641,8 +641,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エアーズシェル〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Airs Shell+",
+   "status": "done"
   },
   {
    "id": "E0967D4_02BC",
@@ -650,8 +650,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スクラップシェル  ",
-   "en": "",
-   "status": "todo"
+   "en": "Scrap Shell",
+   "status": "done"
   },
   {
    "id": "E0967D4_02C6",
@@ -659,8 +659,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エッジチューン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Edge Tune",
+   "status": "done"
   },
   {
    "id": "E0967D4_02D0",
@@ -668,8 +668,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "テトラカイトＦ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Tetra Kite F",
+   "status": "done"
   },
   {
    "id": "E0967D4_02DA",
@@ -677,8 +677,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "テトラカイトＦ〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Tetra Kite F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_02E4",
@@ -686,8 +686,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スパロービークＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Sparrow Beak F",
+   "status": "done"
   },
   {
    "id": "E0967D4_02EE",
@@ -695,8 +695,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スパロービークＦ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Sparrow Beak F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_02F8",
@@ -704,8 +704,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ライガＦ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Raiga F",
+   "status": "done"
   },
   {
    "id": "E0967D4_0302",
@@ -713,8 +713,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ライガＦ〕     ",
-   "en": "",
-   "status": "todo"
+   "en": "Raiga F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_030C",
@@ -722,8 +722,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "イーグルアローＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Eagle Arrow F",
+   "status": "done"
   },
   {
    "id": "E0967D4_0316",
@@ -731,8 +731,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "イーグルアローＦ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Eagle Arrow F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0320",
@@ -740,8 +740,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ダミーづら     ",
-   "en": "",
-   "status": "todo"
+   "en": "Dummy Face",
+   "status": "done"
   },
   {
    "id": "E0967D4_032A",
@@ -749,8 +749,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ヘカトンエインＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Hecaton Ein F",
+   "status": "done"
   },
   {
    "id": "E0967D4_0334",
@@ -758,8 +758,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アインファントＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Einfant F",
+   "status": "done"
   },
   {
    "id": "E0967D4_033E",
@@ -767,8 +767,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アインファントＦ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Einfant F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0348",
@@ -776,8 +776,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルフアンカーＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Gulf Anchor F",
+   "status": "done"
   },
   {
    "id": "E0967D4_0352",
@@ -785,8 +785,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルフアンカーＦ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Gulf Anchor F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_035C",
@@ -794,8 +794,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガンリュウＦ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Ganryu F",
+   "status": "done"
   },
   {
    "id": "E0967D4_0366",
@@ -803,8 +803,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガンリュウＦ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "Ganryu F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0370",
@@ -812,8 +812,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ジオガイドＦ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Geo Guide F",
+   "status": "done"
   },
   {
    "id": "E0967D4_037A",
@@ -821,8 +821,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ジオガイドＦ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "Geo Guide F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0384",
@@ -839,8 +839,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ホーゲルエインＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Vogel Ein F",
+   "status": "done"
   },
   {
    "id": "E0967D4_0398",
@@ -848,8 +848,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "レイディーバードＦ ",
-   "en": "",
-   "status": "todo"
+   "en": "Lady Bird F",
+   "status": "done"
   },
   {
    "id": "E0967D4_03A2",
@@ -857,8 +857,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "レイディーバードＦ〕",
-   "en": "",
-   "status": "todo"
+   "en": "Lady Bird F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_03AC",
@@ -866,8 +866,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガーベルハンガーＦ ",
-   "en": "",
-   "status": "todo"
+   "en": "Gabel Hanger F",
+   "status": "done"
   },
   {
    "id": "E0967D4_03B6",
@@ -875,8 +875,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガーベルハンガーＦ〕",
-   "en": "",
-   "status": "todo"
+   "en": "Gabel Hanger F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_03C0",
@@ -884,8 +884,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "デンコウ・カイＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Denko Kai F",
+   "status": "done"
   },
   {
    "id": "E0967D4_03CA",
@@ -893,8 +893,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "デンコウ・カイＦ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Denko Kai F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_03D4",
@@ -902,8 +902,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルグライドＦ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Gull Glide F",
+   "status": "done"
   },
   {
    "id": "E0967D4_03DE",
@@ -911,8 +911,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルグライドＦ〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Gull Glide F+",
+   "status": "done"
   },
   {
    "id": "E0967D4_03E8",
@@ -929,8 +929,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エインホッパーＦ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Ein Hopper F",
+   "status": "done"
   },
   {
    "id": "E0967D4_03FC",
@@ -938,8 +938,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スクラップ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Scrap",
+   "status": "done"
   },
   {
    "id": "E0967D4_0406",
@@ -956,8 +956,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "テトラカイトＲ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Tetra Kite R",
+   "status": "done"
   },
   {
    "id": "E0967D4_041A",
@@ -965,8 +965,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "テトラカイトＲ〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Tetra Kite R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0424",
@@ -974,8 +974,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スパロービークＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Sparrow Beak R",
+   "status": "done"
   },
   {
    "id": "E0967D4_042E",
@@ -983,8 +983,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スパロービークＲ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Sparrow Beak R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0438",
@@ -992,8 +992,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ライガＲ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Raiga R",
+   "status": "done"
   },
   {
    "id": "E0967D4_0442",
@@ -1001,8 +1001,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ライガＲ〕     ",
-   "en": "",
-   "status": "todo"
+   "en": "Raiga R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_044C",
@@ -1010,8 +1010,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "イーグルアローＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Eagle Arrow R",
+   "status": "done"
   },
   {
    "id": "E0967D4_0456",
@@ -1019,8 +1019,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "イーグルアローＲ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Eagle Arrow R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0460",
@@ -1037,8 +1037,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ヘカトンエインＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Hecaton Ein R",
+   "status": "done"
   },
   {
    "id": "E0967D4_0474",
@@ -1046,8 +1046,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アインファントＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Einfant R",
+   "status": "done"
   },
   {
    "id": "E0967D4_047E",
@@ -1055,8 +1055,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アインファントＲ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Einfant R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0488",
@@ -1064,8 +1064,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルフアンカーＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Gulf Anchor R",
+   "status": "done"
   },
   {
    "id": "E0967D4_0492",
@@ -1073,8 +1073,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルフアンカーＲ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Gulf Anchor R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_049C",
@@ -1082,8 +1082,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガンリュウＲ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Ganryu R",
+   "status": "done"
   },
   {
    "id": "E0967D4_04A6",
@@ -1091,8 +1091,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガンリュウＲ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "Ganryu R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_04B0",
@@ -1100,8 +1100,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ジオガイドＲ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Geo Guide R",
+   "status": "done"
   },
   {
    "id": "E0967D4_04BA",
@@ -1109,8 +1109,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ジオガイドＲ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "Geo Guide R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_04C4",
@@ -1127,8 +1127,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ホーゲルエインＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Vogel Ein R",
+   "status": "done"
   },
   {
    "id": "E0967D4_04D8",
@@ -1136,8 +1136,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "レイディーバードＲ ",
-   "en": "",
-   "status": "todo"
+   "en": "Lady Bird R",
+   "status": "done"
   },
   {
    "id": "E0967D4_04E2",
@@ -1145,8 +1145,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "レイディーバードＲ〕",
-   "en": "",
-   "status": "todo"
+   "en": "Lady Bird R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_04EC",
@@ -1154,8 +1154,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガーベルハンガーＲ ",
-   "en": "",
-   "status": "todo"
+   "en": "Gabel Hanger R",
+   "status": "done"
   },
   {
    "id": "E0967D4_04F6",
@@ -1163,8 +1163,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガーベルハンガーＲ〕",
-   "en": "",
-   "status": "todo"
+   "en": "Gabel Hanger R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0500",
@@ -1172,8 +1172,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "デンコウ・カイＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Denko Kai R",
+   "status": "done"
   },
   {
    "id": "E0967D4_050A",
@@ -1181,8 +1181,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "デンコウ・カイＲ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Denko Kai R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0514",
@@ -1190,8 +1190,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルグライドＲ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Gull Glide R",
+   "status": "done"
   },
   {
    "id": "E0967D4_051E",
@@ -1199,8 +1199,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ガルグライドＲ〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Gull Glide R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0528",
@@ -1217,8 +1217,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エインホッパーＲ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Ein Hopper R",
+   "status": "done"
   },
   {
    "id": "E0967D4_053C",
@@ -1244,8 +1244,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ１ｓｔ    ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 1st",
+   "status": "done"
   },
   {
    "id": "E0967D4_055A",
@@ -1253,8 +1253,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ１ｓｔ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 1st+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0564",
@@ -1262,8 +1262,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ２ｎｄ    ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 2nd",
+   "status": "done"
   },
   {
    "id": "E0967D4_056E",
@@ -1271,8 +1271,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ２ｎｄ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 2nd+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0578",
@@ -1280,8 +1280,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ３ｒｄ    ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 3rd",
+   "status": "done"
   },
   {
    "id": "E0967D4_0582",
@@ -1289,8 +1289,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ３ｒｄ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 3rd+",
+   "status": "done"
   },
   {
    "id": "E0967D4_058C",
@@ -1298,8 +1298,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ４ｔｈ    ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 4th",
+   "status": "done"
   },
   {
    "id": "E0967D4_0596",
@@ -1307,8 +1307,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＲＭＥ４ｔｈ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "RME 4th+",
+   "status": "done"
   },
   {
    "id": "E0967D4_05A0",
@@ -1325,8 +1325,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エインファストーＭ ",
-   "en": "",
-   "status": "todo"
+   "en": "Ein Fast-M",
+   "status": "done"
   },
   {
    "id": "E0967D4_05B4",
@@ -1334,8 +1334,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＨＴＣＥ      ",
-   "en": "",
-   "status": "todo"
+   "en": "HTCE",
+   "status": "done"
   },
   {
    "id": "E0967D4_05BE",
@@ -1343,8 +1343,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＨＴＣＥ〕     ",
-   "en": "",
-   "status": "todo"
+   "en": "HTCE+",
+   "status": "done"
   },
   {
    "id": "E0967D4_05C8",
@@ -1352,8 +1352,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＨーＨＴＣ     ",
-   "en": "",
-   "status": "todo"
+   "en": "H-HTC",
+   "status": "done"
   },
   {
    "id": "E0967D4_05D2",
@@ -1361,8 +1361,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＨーＨＴＣ〕    ",
-   "en": "",
-   "status": "todo"
+   "en": "H-HTC+",
+   "status": "done"
   },
   {
    "id": "E0967D4_05DC",
@@ -1370,8 +1370,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＳーＨＴＣ     ",
-   "en": "",
-   "status": "todo"
+   "en": "S-HTC",
+   "status": "done"
   },
   {
    "id": "E0967D4_05E6",
@@ -1379,8 +1379,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＳーＨＴＣ〕    ",
-   "en": "",
-   "status": "todo"
+   "en": "S-HTC+",
+   "status": "done"
   },
   {
    "id": "E0967D4_05F0",
@@ -1388,8 +1388,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＥＳーＨＴＣ    ",
-   "en": "",
-   "status": "todo"
+   "en": "ES-HTC",
+   "status": "done"
   },
   {
    "id": "E0967D4_05FA",
@@ -1397,8 +1397,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＥＳーＨＴＣ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "ES-HTC+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0604",
@@ -1415,8 +1415,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エインファストーＨ ",
-   "en": "",
-   "status": "todo"
+   "en": "Ein Fast-H",
+   "status": "done"
   },
   {
    "id": "E0967D4_0618",
@@ -1424,8 +1424,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＥ   ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-E",
+   "status": "done"
   },
   {
    "id": "E0967D4_0622",
@@ -1433,8 +1433,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＥ〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-E+",
+   "status": "done"
   },
   {
    "id": "E0967D4_062C",
@@ -1442,8 +1442,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＳ   ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-S",
+   "status": "done"
   },
   {
    "id": "E0967D4_0636",
@@ -1451,8 +1451,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＳ〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-S+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0640",
@@ -1460,8 +1460,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＳＩ  ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-SI",
+   "status": "done"
   },
   {
    "id": "E0967D4_064A",
@@ -1469,8 +1469,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＳＩ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-SI+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0654",
@@ -1478,8 +1478,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＲ   ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-R",
+   "status": "done"
   },
   {
    "id": "E0967D4_065E",
@@ -1487,8 +1487,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ＶＤＬＥＣーＲ〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "VDLEC-R+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0668",
@@ -1505,8 +1505,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "エインファストーＥ ",
-   "en": "",
-   "status": "todo"
+   "en": "Ein Fast-E",
+   "status": "done"
   },
   {
    "id": "E0967D4_067C",
@@ -1514,8 +1514,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "クズＲＭＥ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Junk RME",
+   "status": "done"
   },
   {
    "id": "E0967D4_0686",
@@ -1532,8 +1532,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スパークエナジー  ",
-   "en": "",
-   "status": "todo"
+   "en": "Spark Energy",
+   "status": "done"
   },
   {
    "id": "E0967D4_069A",
@@ -1541,8 +1541,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スパークエナジー〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Spark Energy+",
+   "status": "done"
   },
   {
    "id": "E0967D4_06A4",
@@ -1550,8 +1550,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "サンダーエナジー  ",
-   "en": "",
-   "status": "todo"
+   "en": "Bolt Energy",
+   "status": "done"
   },
   {
    "id": "E0967D4_06AE",
@@ -1559,8 +1559,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "サンダーエナジー〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Bolt Energy+",
+   "status": "done"
   },
   {
    "id": "E0967D4_06B8",
@@ -1568,8 +1568,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "プラズマエナジー  ",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Energy",
+   "status": "done"
   },
   {
    "id": "E0967D4_06C2",
@@ -1577,8 +1577,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "プラズマエナジー〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Energy+",
+   "status": "done"
   },
   {
    "id": "E0967D4_06CC",
@@ -1586,8 +1586,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "プラズマワイド   ",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Wide",
+   "status": "done"
   },
   {
    "id": "E0967D4_06D6",
@@ -1595,8 +1595,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "プラズマワイド〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Wide+",
+   "status": "done"
   },
   {
    "id": "E0967D4_06E0",
@@ -1604,8 +1604,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "プラズマリターン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Return",
+   "status": "done"
   },
   {
    "id": "E0967D4_06EA",
@@ -1613,8 +1613,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "プラズマリターン〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Plasma Return+",
+   "status": "done"
   },
   {
    "id": "E0967D4_06F4",
@@ -1622,8 +1622,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ソニックウエーヴ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Wave",
+   "status": "done"
   },
   {
    "id": "E0967D4_06FE",
@@ -1631,8 +1631,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ソニックウエーヴ〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Wave+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0708",
@@ -1640,8 +1640,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ソニックプレス   ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Press",
+   "status": "done"
   },
   {
    "id": "E0967D4_0712",
@@ -1649,8 +1649,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ソニックプレス〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Press+",
+   "status": "done"
   },
   {
    "id": "E0967D4_071C",
@@ -1658,8 +1658,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ソニックヴーム   ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Boom",
+   "status": "done"
   },
   {
    "id": "E0967D4_0726",
@@ -1667,8 +1667,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ソニックヴーム〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Sonic Boom+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0730",
@@ -1676,8 +1676,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ノヴァ       ",
-   "en": "",
-   "status": "todo"
+   "en": "Nova",
+   "status": "done"
   },
   {
    "id": "E0967D4_073A",
@@ -1685,8 +1685,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ノヴァ〕      ",
-   "en": "",
-   "status": "todo"
+   "en": "Nova+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0744",
@@ -1694,8 +1694,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "パワーノヴァ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Power Nova",
+   "status": "done"
   },
   {
    "id": "E0967D4_074E",
@@ -1703,8 +1703,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "パワーノヴァ〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "Power Nova+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0758",
@@ -1712,8 +1712,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "コールドショット  ",
-   "en": "",
-   "status": "todo"
+   "en": "Cold Shot",
+   "status": "done"
   },
   {
    "id": "E0967D4_0762",
@@ -1721,8 +1721,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "コールドショット〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Cold Shot+",
+   "status": "done"
   },
   {
    "id": "E0967D4_076C",
@@ -1730,8 +1730,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アイスショット   ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Shot",
+   "status": "done"
   },
   {
    "id": "E0967D4_0776",
@@ -1739,8 +1739,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アイスショット〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Shot+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0780",
@@ -1748,8 +1748,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フリーズショット  ",
-   "en": "",
-   "status": "todo"
+   "en": "Freeze Shot",
+   "status": "done"
   },
   {
    "id": "E0967D4_078A",
@@ -1757,8 +1757,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フリーズショット〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Freeze Shot+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0794",
@@ -1766,8 +1766,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アイスドリル    ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Drill",
+   "status": "done"
   },
   {
    "id": "E0967D4_079E",
@@ -1775,8 +1775,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アイスドリル〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Drill+",
+   "status": "done"
   },
   {
    "id": "E0967D4_07A8",
@@ -1784,8 +1784,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アイスストーム   ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Storm",
+   "status": "done"
   },
   {
    "id": "E0967D4_07B2",
@@ -1793,8 +1793,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "アイスストーム〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Ice Storm+",
+   "status": "done"
   },
   {
    "id": "E0967D4_07BC",
@@ -1802,8 +1802,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スリープボム    ",
-   "en": "",
-   "status": "todo"
+   "en": "Sleep Bomb",
+   "status": "done"
   },
   {
    "id": "E0967D4_07C6",
@@ -1811,8 +1811,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "スリープボム〕   ",
-   "en": "",
-   "status": "todo"
+   "en": "Sleep Bomb+",
+   "status": "done"
   },
   {
    "id": "E0967D4_07D0",
@@ -1820,8 +1820,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ネオスリープボム  ",
-   "en": "",
-   "status": "todo"
+   "en": "Neo Sleep Bomb",
+   "status": "done"
   },
   {
    "id": "E0967D4_07DA",
@@ -1829,8 +1829,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ネオスリープボム〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Neo Sleep Bomb+",
+   "status": "done"
   },
   {
    "id": "E0967D4_07E4",
@@ -1838,8 +1838,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ブラインドボム   ",
-   "en": "",
-   "status": "todo"
+   "en": "Blind Bomb",
+   "status": "done"
   },
   {
    "id": "E0967D4_07EE",
@@ -1847,8 +1847,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ブラインドボム〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Blind Bomb+",
+   "status": "done"
   },
   {
    "id": "E0967D4_07F8",
@@ -1856,8 +1856,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "パラリシスボム   ",
-   "en": "",
-   "status": "todo"
+   "en": "Paralysis Bomb",
+   "status": "done"
   },
   {
    "id": "E0967D4_0802",
@@ -1865,8 +1865,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "パラリシスボム〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Paralysis Bomb+",
+   "status": "done"
   },
   {
    "id": "E0967D4_080C",
@@ -1874,8 +1874,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "バイオボム     ",
-   "en": "",
-   "status": "todo"
+   "en": "Bio Bomb",
+   "status": "done"
   },
   {
    "id": "E0967D4_0816",
@@ -1883,8 +1883,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "バイオボム〕    ",
-   "en": "",
-   "status": "todo"
+   "en": "Bio Bomb+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0820",
@@ -1892,8 +1892,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ファイアキャノン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Fire Cannon",
+   "status": "done"
   },
   {
    "id": "E0967D4_082A",
@@ -1901,8 +1901,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ファイアキャノン〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Fire Cannon+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0834",
@@ -1910,8 +1910,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フレイムキャノン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Flame Cannon",
+   "status": "done"
   },
   {
    "id": "E0967D4_083E",
@@ -1919,8 +1919,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フレイムキャノン〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Flame Cannon+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0848",
@@ -1928,8 +1928,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フレアキャノン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Flare Cannon",
+   "status": "done"
   },
   {
    "id": "E0967D4_0852",
@@ -1937,8 +1937,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "フレアキャノン〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Flare Cannon+",
+   "status": "done"
   },
   {
    "id": "E0967D4_085C",
@@ -1946,8 +1946,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ブレイクキャノン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Break Cannon",
+   "status": "done"
   },
   {
    "id": "E0967D4_0866",
@@ -1955,8 +1955,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ブレイクキャノン〕 ",
-   "en": "",
-   "status": "todo"
+   "en": "Break Cannon+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0870",
@@ -1964,8 +1964,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "マキシキャノン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Maxi Cannon",
+   "status": "done"
   },
   {
    "id": "E0967D4_087A",
@@ -1973,8 +1973,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "マキシキャノン〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Maxi Cannon+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0884",
@@ -1982,8 +1982,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ラストキャノン   ",
-   "en": "",
-   "status": "todo"
+   "en": "Last Cannon",
+   "status": "done"
   },
   {
    "id": "E0967D4_088E",
@@ -1991,8 +1991,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "ラストキャノン〕  ",
-   "en": "",
-   "status": "todo"
+   "en": "Last Cannon+",
+   "status": "done"
   },
   {
    "id": "E0967D4_0898",
@@ -2081,8 +2081,8 @@
    "box": "item_names",
    "max": 10,
    "jp": "なにもありません  ",
-   "en": "",
-   "status": "todo"
+   "en": "Nothing here",
+   "status": "done"
   },
   {
    "id": "E0967D4_08FC",
@@ -2108,8 +2108,8 @@
    "box": "exit",
    "max": 10,
    "jp": "ＥＸＩＴ      ",
-   "en": "",
-   "status": "todo"
+   "en": "EXIT",
+   "status": "done"
   },
   {
    "id": "E0967D4_091C",
@@ -2117,8 +2117,8 @@
    "box": "tune",
    "max": 10,
    "jp": "ノーマルパーツ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Normal Part",
+   "status": "done"
   },
   {
    "id": "E0967D4_0926",
@@ -2126,8 +2126,8 @@
    "box": "tune",
    "max": 10,
    "jp": "Ｌｖ．２チューン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Lv. 2 Tune",
+   "status": "done"
   },
   {
    "id": "E0967D4_0930",
@@ -2135,8 +2135,8 @@
    "box": "tune",
    "max": 10,
    "jp": "チューンＭＡＸです ",
-   "en": "",
-   "status": "todo"
+   "en": "Tuned to MAX",
+   "status": "done"
   },
   {
    "id": "E0967D4_093C",
@@ -2144,8 +2144,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "りだつ１      ",
-   "en": "",
-   "status": "todo"
+   "en": "Escape 1",
+   "status": "done"
   },
   {
    "id": "E0967D4_0946",
@@ -2153,8 +2153,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "せっきんふくう１  ",
-   "en": "",
-   "status": "todo"
+   "en": "Close-In Flight 1",
+   "status": "done"
   },
   {
    "id": "E0967D4_0950",
@@ -2162,8 +2162,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "こうげきかいひ１  ",
-   "en": "",
-   "status": "todo"
+   "en": "Evasion 1",
+   "status": "done"
   },
   {
    "id": "E0967D4_095A",
@@ -2171,8 +2171,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "りだつ２      ",
-   "en": "",
-   "status": "todo"
+   "en": "Escape 2",
+   "status": "done"
   },
   {
    "id": "E0967D4_0964",
@@ -2180,8 +2180,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "こうげきかいひ２  ",
-   "en": "",
-   "status": "todo"
+   "en": "Evasion 2",
+   "status": "done"
   },
   {
    "id": "E0967D4_096E",
@@ -2189,8 +2189,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "しゅうちゅうほうか ",
-   "en": "",
-   "status": "todo"
+   "en": "Focused Fire",
+   "status": "done"
   },
   {
    "id": "E0967D4_0978",
@@ -2198,8 +2198,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "かいてんそうしゃ１ ",
-   "en": "",
-   "status": "todo"
+   "en": "Spinning Strafe 1",
+   "status": "done"
   },
   {
    "id": "E0967D4_0982",
@@ -2207,8 +2207,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "りだつ３      ",
-   "en": "",
-   "status": "todo"
+   "en": "Escape 3",
+   "status": "done"
   },
   {
    "id": "E0967D4_098C",
@@ -2216,8 +2216,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "せっきんふくう２  ",
-   "en": "",
-   "status": "todo"
+   "en": "Close-In Flight 2",
+   "status": "done"
   },
   {
    "id": "E0967D4_0996",
@@ -2225,8 +2225,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "こうげきかいひ３  ",
-   "en": "",
-   "status": "todo"
+   "en": "Evasion 3",
+   "status": "done"
   },
   {
    "id": "E0967D4_09A0",
@@ -2234,8 +2234,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "しゅうちゅうほうか２",
-   "en": "",
-   "status": "todo"
+   "en": "Focused Fire 2",
+   "status": "done"
   },
   {
    "id": "E0967D4_09AA",
@@ -2243,8 +2243,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "かいてんそうしゃ２ ",
-   "en": "",
-   "status": "todo"
+   "en": "Spinning Strafe 2",
+   "status": "done"
   },
   {
    "id": "E0967D4_09B4",
@@ -2288,8 +2288,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "しんこきゅう    ",
-   "en": "",
-   "status": "todo"
+   "en": "Deep Breath",
+   "status": "done"
   },
   {
    "id": "E0967D4_09E6",
@@ -2297,8 +2297,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ひめい       ",
-   "en": "",
-   "status": "todo"
+   "en": "Scream",
+   "status": "done"
   },
   {
    "id": "E0967D4_09F0",
@@ -2306,8 +2306,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "らんしゃ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Wild Shots",
+   "status": "done"
   },
   {
    "id": "E0967D4_09FA",
@@ -2315,8 +2315,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "わるぐち      ",
-   "en": "",
-   "status": "todo"
+   "en": "Insult",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A04",
@@ -2324,8 +2324,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "おおきくしんこきゅう",
-   "en": "",
-   "status": "todo"
+   "en": "Big Deep Breath",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A0E",
@@ -2333,8 +2333,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "こいのつぶやき   ",
-   "en": "",
-   "status": "todo"
+   "en": "Lovesick Murmur",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A18",
@@ -2342,8 +2342,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ばせい       ",
-   "en": "",
-   "status": "todo"
+   "en": "Tirade",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A22",
@@ -2351,8 +2351,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "きょうらんしゃ！  ",
-   "en": "",
-   "status": "todo"
+   "en": "Wilder Shots!",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A2C",
@@ -2360,8 +2360,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "あいのビンタ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Slap of Love",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A36",
@@ -2369,8 +2369,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "なげキッス     ",
-   "en": "",
-   "status": "todo"
+   "en": "Blown Kiss",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A40",
@@ -2378,8 +2378,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "あいのささやき   ",
-   "en": "",
-   "status": "todo"
+   "en": "Whisper of Love",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A4A",
@@ -2387,8 +2387,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "いかりの２れんぱつ ",
-   "en": "",
-   "status": "todo"
+   "en": "Angry Double Shot",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A54",
@@ -2396,8 +2396,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ごくらんしゃ！！  ",
-   "en": "",
-   "status": "todo"
+   "en": "Wildest Shots!!",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A5E",
@@ -2405,8 +2405,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "オールファイア！  ",
-   "en": "",
-   "status": "todo"
+   "en": "Fire Everything!",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A68",
@@ -2432,8 +2432,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "しゅうり      ",
-   "en": "",
-   "status": "todo"
+   "en": "Repair",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A86",
@@ -2441,8 +2441,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "そうてんてつだい  ",
-   "en": "",
-   "status": "todo"
+   "en": "Reload Assist",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A90",
@@ -2450,8 +2450,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "こうそくそうてん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Fast Reload",
+   "status": "done"
   },
   {
    "id": "E0967D4_0A9A",
@@ -2459,8 +2459,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ひっかき      ",
-   "en": "",
-   "status": "todo"
+   "en": "Scratch",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AA4",
@@ -2468,8 +2468,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ぜんぶしゅうり   ",
-   "en": "",
-   "status": "todo"
+   "en": "Repair All",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AAE",
@@ -2477,8 +2477,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "だいしゅうり    ",
-   "en": "",
-   "status": "todo"
+   "en": "Major Repair",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AB8",
@@ -2486,8 +2486,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "きじゅうせいび   ",
-   "en": "",
-   "status": "todo"
+   "en": "Gun Maintenance",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AC2",
@@ -2495,8 +2495,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ハイパーそうてん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Hyper Reload",
+   "status": "done"
   },
   {
    "id": "E0967D4_0ACC",
@@ -2504,8 +2504,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "かんぜんしゅうり  ",
-   "en": "",
-   "status": "todo"
+   "en": "Full Repair",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AD6",
@@ -2513,8 +2513,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ぜんぶそうてん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Reload All",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AE0",
@@ -2522,8 +2522,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "そうてんかんりょう！",
-   "en": "",
-   "status": "todo"
+   "en": "Reload Complete!",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AEA",
@@ -2531,8 +2531,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ぜんぶだいしゅうり ",
-   "en": "",
-   "status": "todo"
+   "en": "Major Repair All",
+   "status": "done"
   },
   {
    "id": "E0967D4_0AF4",
@@ -2567,8 +2567,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "ツインそうてん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Twin Reload",
+   "status": "done"
   },
   {
    "id": "E0967D4_0B1C",
@@ -2585,8 +2585,8 @@
    "box": "menu_skills",
    "max": 10,
    "jp": "   ナシ     ",
-   "en": "",
-   "status": "todo"
+   "en": "   None",
+   "status": "done"
   }
  ]
 }

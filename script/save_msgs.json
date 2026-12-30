@@ -12,8 +12,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "メモリーカード、チェック中・・・・　メモリーカードに触っちゃダメよん　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Checking the MEMORY CARD...[n]Don't touch the MEMORY CARD, okay?",
+   "status": "done"
   },
   {
    "id": "E09B424_006C",
@@ -21,8 +21,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "どこにセーブするか教えて　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me where to save.",
+   "status": "done"
   },
   {
    "id": "E09B424_00D8",
@@ -30,8 +30,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "メモリーカードが差さってないよ・・・これでどうやってセーブすればいいの？　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "There's no MEMORY CARD inserted...[n]How am I supposed to save like this?",
+   "status": "done"
   },
   {
    "id": "E09B424_0144",
@@ -39,8 +39,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "あのね、このメモリーカード・・・・　壊れてるみたい・・・　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Um, this MEMORY CARD...[n]It seems to be damaged...",
+   "status": "done"
   },
   {
    "id": "E09B424_01B0",
@@ -48,8 +48,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "あのね、このメモリーカード・・・・　初期化されてないみたい・・・　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Um, this MEMORY CARD...[n]It doesn't seem to be formatted...",
+   "status": "done"
   },
   {
    "id": "E09B424_021C",
@@ -57,8 +57,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "メモリーカード、初期化していい？　　　　　　　　　　　　　　　　　　　　　　「いいよ」　　　　　　「いやだ」",
-   "en": "",
-   "status": "todo"
+   "en": "Can I format the MEMORY CARD?[n][n]    \"Sure\"                \"No way\"",
+   "status": "done"
   },
   {
    "id": "E09B424_0288",
@@ -66,8 +66,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "初期化できないよ～　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "I can't format it!",
+   "status": "done"
   },
   {
    "id": "E09B424_02F4",
@@ -75,8 +75,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "空きブロックが足りないよぉ～　　　　別のメモリーカードを差すか、　　　　データを消してからまた来てね　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "There aren't enough free blocks![n]Insert another MEMORY CARD, or[n]delete some data and come back.",
+   "status": "done"
   },
   {
    "id": "E09B424_0360",
@@ -84,8 +84,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "前のデータ消えちゃうけど、　　　　　ほんとにセーブしちゃっていいの？　　　　「いいよ」　　　　　　「ダメ」　",
-   "en": "",
-   "status": "todo"
+   "en": "Your old data will be erased.[n]Is it really okay to save?[n]    \"Sure\"                \"No\"",
+   "status": "done"
   },
   {
    "id": "E09B424_03CC",
@@ -93,8 +93,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ中で～す　　　　　　　　　　　メモリーカードを抜いたり、　　　　　電源を切ったりしちゃダメだよ！　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Saving![n]Do not remove the MEMORY CARD[n]or turn off the power!",
+   "status": "done"
   },
   {
    "id": "E09B424_0438",
@@ -102,8 +102,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ、失敗しちゃった～　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Oh no, the save failed!",
+   "status": "done"
   },
   {
    "id": "E09B424_04A4",
@@ -111,8 +111,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ終了～！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Save complete!",
+   "status": "done"
   },
   {
    "id": "E09B424_0510",
@@ -120,8 +120,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "メモリーカードチェック中だよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Checking the MEMORY CARD.",
+   "status": "done"
   },
   {
    "id": "E09B424_057C",
@@ -129,8 +129,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "初期化中だよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Formatting the MEMORY CARD.",
+   "status": "done"
   },
   {
    "id": "E09B424_05E8",
@@ -138,8 +138,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ中にカード抜いちゃだめだよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Do not remove the MEMORY CARD[n]while saving!",
+   "status": "done"
   },
   {
    "id": "E09B424_0654",
@@ -147,8 +147,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "通信エラーだよ　　　　　　　　　　　　カードを確かめてね　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Communication error.[n]Please check the MEMORY CARD.",
+   "status": "done"
   },
   {
    "id": "E09B424_06C0",
@@ -156,8 +156,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ中にカードを交換しちゃダメ！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Do not swap the MEMORY CARD[n]while saving!",
+   "status": "done"
   },
   {
    "id": "E09B424_072C",
@@ -165,8 +165,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "データがいっぱいなのです　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "There's no room for more data.",
+   "status": "done"
   },
   {
    "id": "E09B424_0798",
@@ -174,8 +174,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "あれれ？　　　　　　　　　　　　　　同じファイルがあるよ！　　　　　　　もう一度やり直してみて・・・　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Huh?[n]The same file is already there![n]Please try again...",
+   "status": "done"
   },
   {
    "id": "E09B424_0804",
@@ -183,8 +183,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "あれれ？　　　　　　　　　　　　　　ファイルが見つからないよ　　　　　　もう一度やり直してみて・・・　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Huh?[n]I can't find the file.[n]Please try again...",
+   "status": "done"
   },
   {
    "id": "E09B424_0870",
@@ -192,8 +192,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "初期化成功！！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Format complete!!",
+   "status": "done"
   },
   {
    "id": "E09B424_08DC",
@@ -201,8 +201,8 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "初期化中にカード抜いちゃダメよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Do not remove the MEMORY CARD[n]while formatting!",
+   "status": "done"
   }
  ]
 }

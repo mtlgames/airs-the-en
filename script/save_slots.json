@@ -11,8 +11,8 @@
    "box": "save_slots",
    "max": 24,
    "jp": "   メモリーカードをしらべちゅうなのです。  ",
-   "en": "",
-   "status": "todo"
+   "en": " Checking MEMORY CARD...",
+   "status": "done"
   },
   {
    "id": "E000F44_0018",
@@ -20,8 +20,8 @@
    "box": "save_slots",
    "max": 24,
    "jp": "         あいています。        ",
-   "en": "",
-   "status": "todo"
+   "en": "         Empty",
+   "status": "done"
   },
   {
    "id": "E000F44_0030",
@@ -29,8 +29,8 @@
    "box": "save_slots",
    "max": 24,
    "jp": "        おかしなデータです       ",
-   "en": "",
-   "status": "todo"
+   "en": "     Corrupted data",
+   "status": "done"
   }
  ]
 }

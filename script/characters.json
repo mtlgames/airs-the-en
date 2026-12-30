@@ -11,8 +11,8 @@
    "box": "characters",
    "max": 8,
    "jp": "キャラテスト  ",
-   "en": "",
-   "status": "todo"
+   "en": "Character Test",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0008",
@@ -20,8 +20,8 @@
    "box": "characters",
    "max": 8,
    "jp": "じょうほうテスト",
-   "en": "",
-   "status": "todo"
+   "en": "Info Test",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0010",
@@ -47,8 +47,8 @@
    "box": "characters",
    "max": 8,
    "jp": "アザトス    ",
-   "en": "",
-   "status": "todo"
+   "en": "Azathos",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0028",
@@ -56,8 +56,8 @@
    "box": "characters",
    "max": 8,
    "jp": "クエーサー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0030",
@@ -65,8 +65,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ゴウ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Gou",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0038",
@@ -74,8 +74,8 @@
    "box": "characters",
    "max": 8,
    "jp": "シキ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Shiki",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0040",
@@ -83,8 +83,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ジュウ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Juu",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0048",
@@ -92,8 +92,8 @@
    "box": "characters",
    "max": 8,
    "jp": "スイ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Sui",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0050",
@@ -101,8 +101,8 @@
    "box": "characters",
    "max": 8,
    "jp": "セン      ",
-   "en": "",
-   "status": "todo"
+   "en": "Sen",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0058",
@@ -110,8 +110,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カララキラ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Kararakira",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0060",
@@ -119,8 +119,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ロンパルタン  ",
-   "en": "",
-   "status": "todo"
+   "en": "Rompaltan",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0068",
@@ -128,8 +128,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ワイルドボーイ ",
-   "en": "",
-   "status": "todo"
+   "en": "Wild Boy",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0070",
@@ -137,8 +137,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カレン     ",
-   "en": "",
-   "status": "todo"
+   "en": "Karen",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0078",
@@ -146,8 +146,8 @@
    "box": "characters",
    "max": 8,
    "jp": "セイロン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Ceylon",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0080",
@@ -155,8 +155,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ゲン      ",
-   "en": "",
-   "status": "todo"
+   "en": "Gen",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0088",
@@ -164,8 +164,8 @@
    "box": "characters",
    "max": 8,
    "jp": "テツ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Tetsu",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0090",
@@ -173,8 +173,8 @@
    "box": "characters",
    "max": 8,
    "jp": "マサ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Masa",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0098",
@@ -182,8 +182,8 @@
    "box": "characters",
    "max": 8,
    "jp": "パロパロ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Paroparo",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00A0",
@@ -191,8 +191,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ムハーダ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Muhada",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00A8",
@@ -200,8 +200,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カンタール   ",
-   "en": "",
-   "status": "todo"
+   "en": "Cantar",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00B0",
@@ -209,8 +209,8 @@
    "box": "characters",
    "max": 8,
    "jp": "フェイ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Fei",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00B8",
@@ -218,8 +218,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ドロゾフ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00C0",
@@ -227,8 +227,8 @@
    "box": "characters",
    "max": 8,
    "jp": "レオポルド   ",
-   "en": "",
-   "status": "todo"
+   "en": "Leopold",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00C8",
@@ -236,8 +236,8 @@
    "box": "characters",
    "max": 8,
    "jp": "アポード    ",
-   "en": "",
-   "status": "todo"
+   "en": "Apode",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00D0",
@@ -245,8 +245,8 @@
    "box": "characters",
    "max": 8,
    "jp": "シュミット   ",
-   "en": "",
-   "status": "todo"
+   "en": "Shumit",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00D8",
@@ -254,8 +254,8 @@
    "box": "characters",
    "max": 8,
    "jp": "マチュマチュ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Machumachu",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00E0",
@@ -263,8 +263,8 @@
    "box": "characters",
    "max": 8,
    "jp": "プペプペ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Pupepupe",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00E8",
@@ -272,8 +272,8 @@
    "box": "characters",
    "max": 8,
    "jp": "アルフレッド  ",
-   "en": "",
-   "status": "todo"
+   "en": "Alfred",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00F0",
@@ -281,8 +281,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ボルツ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Boltz",
+   "status": "done"
   },
   {
    "id": "E09FBC8_00F8",
@@ -290,8 +290,8 @@
    "box": "characters",
    "max": 8,
    "jp": "マスター    ",
-   "en": "",
-   "status": "todo"
+   "en": "Barkeep",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0100",
@@ -299,8 +299,8 @@
    "box": "characters",
    "max": 8,
    "jp": "スターシアへい ",
-   "en": "",
-   "status": "todo"
+   "en": "Starsia Soldier",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0108",
@@ -308,8 +308,8 @@
    "box": "characters",
    "max": 8,
    "jp": "バカラッチ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Bakarazzi",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0110",
@@ -317,8 +317,8 @@
    "box": "characters",
    "max": 8,
    "jp": "フェンネル   ",
-   "en": "",
-   "status": "todo"
+   "en": "Fennel",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0118",
@@ -326,8 +326,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ライネス    ",
-   "en": "",
-   "status": "todo"
+   "en": "Raines",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0120",
@@ -335,8 +335,8 @@
    "box": "characters",
    "max": 8,
    "jp": "サワラン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Sawaran",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0128",
@@ -344,8 +344,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ドリポリー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Dripolly",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0130",
@@ -353,8 +353,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カンロ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Kanro",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0138",
@@ -362,8 +362,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ラウル     ",
-   "en": "",
-   "status": "todo"
+   "en": "Raoul",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0140",
@@ -371,8 +371,8 @@
    "box": "characters",
    "max": 8,
    "jp": "エッジ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Edge",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0148",
@@ -380,8 +380,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ジェニファー  ",
-   "en": "",
-   "status": "todo"
+   "en": "Jennifer",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0150",
@@ -389,8 +389,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チューナー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Tuner",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0158",
@@ -398,8 +398,8 @@
    "box": "characters",
    "max": 8,
    "jp": "おやっさん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Pops",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0160",
@@ -407,8 +407,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カレン・パパ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Karen's Papa",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0168",
@@ -416,8 +416,8 @@
    "box": "characters",
    "max": 8,
    "jp": "せいとＡ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Student A",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0170",
@@ -425,8 +425,8 @@
    "box": "characters",
    "max": 8,
    "jp": "せいとＢ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Student B",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0178",
@@ -434,8 +434,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ぐんじん    ",
-   "en": "",
-   "status": "todo"
+   "en": "Soldier",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0180",
@@ -443,8 +443,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ローウェイ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Lowei",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0188",
@@ -452,8 +452,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ザジ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Zaji",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0190",
@@ -461,8 +461,8 @@
    "box": "characters",
    "max": 8,
    "jp": "パンダちょうろう",
-   "en": "",
-   "status": "todo"
+   "en": "Panda Elder",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0198",
@@ -470,8 +470,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ペールポップ  ",
-   "en": "",
-   "status": "todo"
+   "en": "Palehop",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01A0",
@@ -479,8 +479,8 @@
    "box": "characters",
    "max": 8,
    "jp": "とうぎゅう   ",
-   "en": "",
-   "status": "todo"
+   "en": "Fighting Bull",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01A8",
@@ -488,8 +488,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カゲプミーシャ ",
-   "en": "",
-   "status": "todo"
+   "en": "Kagep Misha",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01B0",
@@ -497,8 +497,8 @@
    "box": "characters",
    "max": 8,
    "jp": "グウヤじん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Guuya",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01B8",
@@ -506,8 +506,8 @@
    "box": "characters",
    "max": 8,
    "jp": "レイラ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Leila",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01C0",
@@ -515,8 +515,8 @@
    "box": "characters",
    "max": 8,
    "jp": "アムルえんちょう",
-   "en": "",
-   "status": "todo"
+   "en": "Director Amur",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01C8",
@@ -524,8 +524,8 @@
    "box": "characters",
    "max": 8,
    "jp": "こうきなひと  ",
-   "en": "",
-   "status": "todo"
+   "en": "Noble",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01D0",
@@ -533,8 +533,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ひしょ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Secretary",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01D8",
@@ -542,8 +542,8 @@
    "box": "characters",
    "max": 8,
    "jp": "じぬし     ",
-   "en": "",
-   "status": "todo"
+   "en": "Landlord",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01E0",
@@ -551,8 +551,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チャナ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Chana",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01E8",
@@ -560,8 +560,8 @@
    "box": "characters",
    "max": 8,
    "jp": "フォーチュナー ",
-   "en": "",
-   "status": "todo"
+   "en": "Fortune-Teller",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01F0",
@@ -569,8 +569,8 @@
    "box": "characters",
    "max": 8,
    "jp": "うりこ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Vendor",
+   "status": "done"
   },
   {
    "id": "E09FBC8_01F8",
@@ -578,8 +578,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ハヤテ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Hayate",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0200",
@@ -587,8 +587,8 @@
    "box": "characters",
    "max": 8,
    "jp": "マッコイ    ",
-   "en": "",
-   "status": "todo"
+   "en": "McCoy",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0208",
@@ -596,8 +596,8 @@
    "box": "characters",
    "max": 8,
    "jp": "アントン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Anton",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0210",
@@ -605,8 +605,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ピーダーズ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Beedazoo",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0218",
@@ -614,8 +614,8 @@
    "box": "characters",
    "max": 8,
    "jp": "Ｄｒ．ＫＣ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Dr. KC",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0220",
@@ -623,8 +623,8 @@
    "box": "characters",
    "max": 8,
    "jp": "イゾラ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Isola",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0228",
@@ -632,8 +632,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チンピラ１   ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman1",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0230",
@@ -641,8 +641,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チンピラ２   ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman2",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0238",
@@ -650,8 +650,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チンピラ３   ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman3",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0240",
@@ -659,8 +659,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チンピラ４   ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman4",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0248",
@@ -668,8 +668,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チンピラ５   ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman5",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0250",
@@ -677,8 +677,8 @@
    "box": "characters",
    "max": 8,
    "jp": "チンピラ６   ",
-   "en": "",
-   "status": "todo"
+   "en": "Henchman6",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0258",
@@ -686,8 +686,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ウシ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Bull",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0260",
@@ -695,8 +695,8 @@
    "box": "characters",
    "max": 8,
    "jp": "おじいちゃん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Old Man",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0268",
@@ -704,8 +704,8 @@
    "box": "characters",
    "max": 8,
    "jp": "おばあちゃん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Old Woman",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0270",
@@ -713,8 +713,8 @@
    "box": "characters",
    "max": 8,
    "jp": "おにいちゃん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Young Man",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0278",
@@ -722,8 +722,8 @@
    "box": "characters",
    "max": 8,
    "jp": "おねぇちゃん  ",
-   "en": "",
-   "status": "todo"
+   "en": "Young Woman",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0280",
@@ -731,8 +731,8 @@
    "box": "characters",
    "max": 8,
    "jp": "しょうねん   ",
-   "en": "",
-   "status": "todo"
+   "en": "Boy",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0288",
@@ -740,8 +740,8 @@
    "box": "characters",
    "max": 8,
    "jp": "しょうじょ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Girl",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0290",
@@ -749,8 +749,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カバ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Hippo",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0298",
@@ -758,8 +758,8 @@
    "box": "characters",
    "max": 8,
    "jp": "カンガルー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Kangaroo",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02A0",
@@ -767,8 +767,8 @@
    "box": "characters",
    "max": 8,
    "jp": "キツネ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Fox",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02A8",
@@ -776,8 +776,8 @@
    "box": "characters",
    "max": 8,
    "jp": "キリン     ",
-   "en": "",
-   "status": "todo"
+   "en": "Giraffe",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02B0",
@@ -785,8 +785,8 @@
    "box": "characters",
    "max": 8,
    "jp": "クマ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Bear",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02B8",
@@ -794,8 +794,8 @@
    "box": "characters",
    "max": 8,
    "jp": "シカ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Deer",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02C0",
@@ -803,8 +803,8 @@
    "box": "characters",
    "max": 8,
    "jp": "シマウマ    ",
-   "en": "",
-   "status": "todo"
+   "en": "Zebra",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02C8",
@@ -812,8 +812,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ゾウ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Elephant",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02D0",
@@ -821,8 +821,8 @@
    "box": "characters",
    "max": 8,
    "jp": "タヌキ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Tanuki",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02D8",
@@ -830,8 +830,8 @@
    "box": "characters",
    "max": 8,
    "jp": "トラ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Tiger",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02E0",
@@ -839,8 +839,8 @@
    "box": "characters",
    "max": 8,
    "jp": "パンダ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Panda",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02E8",
@@ -848,8 +848,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ひつじ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Sheep",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02F0",
@@ -857,8 +857,8 @@
    "box": "characters",
    "max": 8,
    "jp": "フラミンゴ   ",
-   "en": "",
-   "status": "todo"
+   "en": "Flamingo",
+   "status": "done"
   },
   {
    "id": "E09FBC8_02F8",
@@ -866,8 +866,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ペンギン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Penguin",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0300",
@@ -875,8 +875,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ライオン    ",
-   "en": "",
-   "status": "todo"
+   "en": "Lion",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0308",
@@ -884,8 +884,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ラクダ     ",
-   "en": "",
-   "status": "todo"
+   "en": "Camel",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0310",
@@ -893,8 +893,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ネコ      ",
-   "en": "",
-   "status": "todo"
+   "en": "Cat",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0318",
@@ -902,8 +902,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ナース     ",
-   "en": "",
-   "status": "todo"
+   "en": "Nurse",
+   "status": "done"
   },
   {
    "id": "E09FBC8_0320",
@@ -911,8 +911,8 @@
    "box": "characters",
    "max": 8,
    "jp": "ティチャー   ",
-   "en": "",
-   "status": "todo"
+   "en": "Teacher",
+   "status": "done"
   }
  ]
 }

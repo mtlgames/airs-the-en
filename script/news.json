@@ -12,8 +12,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "情報屋マニュアル[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Info Shop Manual",
+   "status": "done"
   },
   {
    "id": "C462800_0014",
@@ -21,8 +21,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "エッジの操縦ガイド１",
-   "en": "",
-   "status": "todo"
+   "en": "Edge's Pilot Guide 1",
+   "status": "done"
   },
   {
    "id": "C462800_0028",
@@ -30,8 +30,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "反重鉄の重さって！？",
-   "en": "",
-   "status": "todo"
+   "en": "Is Gravite Heavy!?",
+   "status": "done"
   },
   {
    "id": "C462800_003C",
@@ -39,8 +39,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "追跡！空賊２４時[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Sky Pirate Patrol 24",
+   "status": "done"
   },
   {
    "id": "C462800_0050",
@@ -48,8 +48,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "執念の男[pad][pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Obsessed Man",
+   "status": "done"
   },
   {
    "id": "C462800_0064",
@@ -57,8 +57,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "パンサーを排除せよ[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Eliminate Panther",
+   "status": "done"
   },
   {
    "id": "C462800_0078",
@@ -66,8 +66,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アイドル生写真[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Idol Snapshots",
+   "status": "done"
   },
   {
    "id": "C462800_008C",
@@ -75,8 +75,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "カギの秘密[pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Secret of the Keys",
+   "status": "done"
   },
   {
    "id": "C462800_00A0",
@@ -84,8 +84,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "某大企業の策略[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "A Big Firm's Scheme",
+   "status": "done"
   },
   {
    "id": "C462800_00B4",
@@ -93,8 +93,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "お見合い情報[pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Matchmaking Info",
+   "status": "done"
   },
   {
    "id": "C462800_00C8",
@@ -102,8 +102,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "個人情報[pad][pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Personal Data",
+   "status": "done"
   },
   {
    "id": "C462800_00DC",
@@ -111,8 +111,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "見つけたらスグに！[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Seen Them? Act Fast!",
+   "status": "done"
   },
   {
    "id": "C462800_00F0",
@@ -120,8 +120,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "不作の予感[pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Bad Harvest Ahead",
+   "status": "done"
   },
   {
    "id": "C462800_0104",
@@ -129,8 +129,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "情報屋の「裏情報」[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Info Shop Hot Tips",
+   "status": "done"
   },
   {
    "id": "C462800_0118",
@@ -138,8 +138,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "美味なる氷[pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Delicious Ice",
+   "status": "done"
   },
   {
    "id": "C462800_012C",
@@ -147,8 +147,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "大陸ナビシステム[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Continent Nav System",
+   "status": "done"
   },
   {
    "id": "C462800_0140",
@@ -156,8 +156,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "何でも揃うバザー開催",
-   "en": "",
-   "status": "todo"
+   "en": "All-You-Need Bazaar",
+   "status": "done"
   },
   {
    "id": "C462800_0154",
@@ -165,8 +165,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ショップの秘密[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Shop Secrets",
+   "status": "done"
   },
   {
    "id": "C462800_0168",
@@ -174,8 +174,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アシェップカ民族[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Tribes of Ashepka",
+   "status": "done"
   },
   {
    "id": "C462800_017C",
@@ -183,8 +183,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "世界の危機[pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "World in Crisis",
+   "status": "done"
   },
   {
    "id": "C462800_0190",
@@ -192,8 +192,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アシェップカの天空樹",
-   "en": "",
-   "status": "todo"
+   "en": "Sky Tree of Ashepka",
+   "status": "done"
   },
   {
    "id": "C462800_01A4",
@@ -201,8 +201,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "壁面文字の解読法[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Reading Wall Writing",
+   "status": "done"
   },
   {
    "id": "C462800_01B8",
@@ -210,8 +210,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "いにしえの言葉[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Ancient Words",
+   "status": "done"
   },
   {
    "id": "C462800_01CC",
@@ -219,8 +219,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "マッキンタイアの秘密",
-   "en": "",
-   "status": "todo"
+   "en": "The McIntyre Secret",
+   "status": "done"
   },
   {
    "id": "C462800_01E0",
@@ -228,8 +228,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "遊び人の最期[pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The End of a Playboy",
+   "status": "done"
   },
   {
    "id": "C462800_01F4",
@@ -237,8 +237,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アルフレッドの眼鏡は",
-   "en": "",
-   "status": "todo"
+   "en": "Alfred's Glasses...",
+   "status": "done"
   },
   {
    "id": "C462800_0208",
@@ -246,8 +246,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "マチュマチュの肖像[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Machumachu Portrait",
+   "status": "done"
   },
   {
    "id": "C462800_021C",
@@ -255,8 +255,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "暮らしに役立つ反重鉄",
-   "en": "",
-   "status": "todo"
+   "en": "Everyday Gravite",
+   "status": "done"
   },
   {
    "id": "C462800_0230",
@@ -264,8 +264,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アザトス、謎の事故死",
-   "en": "",
-   "status": "todo"
+   "en": "How Did Azathos Die?",
+   "status": "done"
   },
   {
    "id": "C462800_0244",
@@ -273,8 +273,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ラフラン・ガイド[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Guide to Lafran",
+   "status": "done"
   },
   {
    "id": "C462800_0258",
@@ -282,8 +282,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "イカサマ必勝法[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "How to Cheat and Win",
+   "status": "done"
   },
   {
    "id": "C462800_026C",
@@ -291,8 +291,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ブロマイドあります[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Star Photos for Sale",
+   "status": "done"
   },
   {
    "id": "C462800_0280",
@@ -300,8 +300,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "北西産業ルート表[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Northwest Routes",
+   "status": "done"
   },
   {
    "id": "C462800_0294",
@@ -309,8 +309,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "バトルしっぷ[pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Battle Plaster",
+   "status": "done"
   },
   {
    "id": "C462800_02A8",
@@ -318,8 +318,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "エッジの操縦ガイド２",
-   "en": "",
-   "status": "todo"
+   "en": "Edge's Pilot Guide 2",
+   "status": "done"
   },
   {
    "id": "C462800_02BC",
@@ -327,8 +327,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "今年の流行色はこれだ",
-   "en": "",
-   "status": "todo"
+   "en": "Color of the Year!",
+   "status": "done"
   },
   {
    "id": "C462800_02D0",
@@ -336,8 +336,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "南東企画ルート表[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Southeast Routes",
+   "status": "done"
   },
   {
    "id": "C462800_02E4",
@@ -345,8 +345,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "浮空機のカスタマイズ",
-   "en": "",
-   "status": "todo"
+   "en": "Customize Your Craft",
+   "status": "done"
   },
   {
    "id": "C462800_02F8",
@@ -354,8 +354,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "睡眠の効果について[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Effects of Sleep",
+   "status": "done"
   },
   {
    "id": "C462800_030C",
@@ -363,8 +363,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "黄金伝説の真相[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Gold Legend Exposed",
+   "status": "done"
   },
   {
    "id": "C462800_0320",
@@ -372,8 +372,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "エアロナビ情報[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Aero-Navi Info",
+   "status": "done"
   },
   {
    "id": "C462800_0334",
@@ -381,8 +381,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ナイトトラベル裏情報",
-   "en": "",
-   "status": "todo"
+   "en": "Night Travel Hot Tip",
+   "status": "done"
   },
   {
    "id": "C462800_0348",
@@ -390,8 +390,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "からだ屋の改造必勝法",
-   "en": "",
-   "status": "todo"
+   "en": "Body Shop Mod Tips",
+   "status": "done"
   },
   {
    "id": "C462800_035C",
@@ -399,8 +399,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "暗黒屋の属性必勝法[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Dark Shop Elements",
+   "status": "done"
   },
   {
    "id": "C462800_0370",
@@ -408,8 +408,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "情報マーケットとは？",
-   "en": "",
-   "status": "todo"
+   "en": "What Is Info Market?",
+   "status": "done"
   },
   {
    "id": "C462800_0384",
@@ -417,8 +417,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "リングゲートとは！？",
-   "en": "",
-   "status": "todo"
+   "en": "What's a Ring Gate!?",
+   "status": "done"
   },
   {
    "id": "C462800_0398",
@@ -426,8 +426,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "伝説のトゥルーラ[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Legendary Trula",
+   "status": "done"
   },
   {
    "id": "C462800_03AC",
@@ -435,8 +435,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "大きな穴！？[pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "A Giant Hole!?",
+   "status": "done"
   },
   {
    "id": "C462800_03C0",
@@ -444,8 +444,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ロッパンドの謎の女[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Roppand Mystery Lady",
+   "status": "done"
   },
   {
    "id": "C462800_03D4",
@@ -453,8 +453,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "よく当たる占い師[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Ace Fortune-Teller",
+   "status": "done"
   },
   {
    "id": "C462800_03E8",
@@ -462,8 +462,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "謎の高層建築物[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Mystery Skyscraper",
+   "status": "done"
   },
   {
    "id": "C462800_03FC",
@@ -471,8 +471,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "第４ＣＰ・ガイド[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Checkpoint 4 Guide",
+   "status": "done"
   },
   {
    "id": "C462800_0410",
@@ -480,8 +480,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "浮空病院の院長は・・",
-   "en": "",
-   "status": "todo"
+   "en": "Flying Hospital Boss",
+   "status": "done"
   },
   {
    "id": "C462800_0424",
@@ -489,8 +489,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "謎の民族、目撃談[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Mystery Tribe Seen!",
+   "status": "done"
   },
   {
    "id": "C462800_0438",
@@ -498,8 +498,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "東西商事ルート表[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "East-West Routes",
+   "status": "done"
   },
   {
    "id": "C462800_044C",
@@ -507,8 +507,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "フローティアンレシピ",
-   "en": "",
-   "status": "todo"
+   "en": "Floatian Recipes",
+   "status": "done"
   },
   {
    "id": "C462800_0460",
@@ -516,8 +516,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "南北興業ルート表[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "North-South Routes",
+   "status": "done"
   },
   {
    "id": "C462800_0474",
@@ -525,8 +525,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "天空魚の化石！[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Sky Fish Fossils!",
+   "status": "done"
   },
   {
    "id": "C462800_0488",
@@ -534,8 +534,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "年中無休！浮空病院[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Flying Hospital 24/7",
+   "status": "done"
   },
   {
    "id": "C462800_049C",
@@ -543,8 +543,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "エンジェルサスラ情報",
-   "en": "",
-   "status": "todo"
+   "en": "Angel Sasra Info",
+   "status": "done"
   },
   {
    "id": "C462800_04B0",
@@ -552,8 +552,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "エンジェルサスラが！",
-   "en": "",
-   "status": "todo"
+   "en": "Angel Sasra Spotted!",
+   "status": "done"
   },
   {
    "id": "C462800_04C4",
@@ -561,8 +561,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "タコスのうまい店[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Great Taco Joint",
+   "status": "done"
   },
   {
    "id": "C462800_04D8",
@@ -570,8 +570,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "センの母親の情報[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "News of Sen's Mother",
+   "status": "done"
   },
   {
    "id": "C462800_04EC",
@@ -579,8 +579,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "乱気流で財宝が散乱？",
-   "en": "",
-   "status": "todo"
+   "en": "Turbulence Treasure?",
+   "status": "done"
   },
   {
    "id": "C462800_0500",
@@ -588,8 +588,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アシェップカの乱気流",
-   "en": "",
-   "status": "todo"
+   "en": "Ashepka Turbulence",
+   "status": "done"
   },
   {
    "id": "C462800_0514",
@@ -597,8 +597,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "英雄の知られざる過去",
-   "en": "",
-   "status": "todo"
+   "en": "A Hero's Hidden Past",
+   "status": "done"
   },
   {
    "id": "C462800_0528",
@@ -606,8 +606,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "幻の大陸クラウシア[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Phantom Land Clausia",
+   "status": "done"
   },
   {
    "id": "C462800_053C",
@@ -615,8 +615,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "デンジャラスライン[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Danger Line",
+   "status": "done"
   },
   {
    "id": "C462800_0550",
@@ -624,8 +624,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "さかさまに浮かぶ島[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Upside-Down Island",
+   "status": "done"
   },
   {
    "id": "C462800_0564",
@@ -633,8 +633,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "真実の城・リーラ城[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Leela Castle's Truth",
+   "status": "done"
   },
   {
    "id": "C462800_0578",
@@ -642,8 +642,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ナイアテップ号の謎[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Riddle of the Nyatep",
+   "status": "done"
   },
   {
    "id": "C462800_058C",
@@ -651,8 +651,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "コーザンばばの大予言",
-   "en": "",
-   "status": "todo"
+   "en": "Granny Kozan's Omen",
+   "status": "done"
   },
   {
    "id": "C462800_05A0",
@@ -660,8 +660,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "もう挫折しない！！[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "No More Giving Up!!",
+   "status": "done"
   },
   {
    "id": "C462800_05B4",
@@ -669,8 +669,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "第１ＣＰガイド[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Checkpoint 1 Guide",
+   "status": "done"
   },
   {
    "id": "C462800_05C8",
@@ -678,8 +678,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "街いちばんの情報家[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Town Know-It-All",
+   "status": "done"
   },
   {
    "id": "C462800_05DC",
@@ -687,8 +687,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "遮断風しゃだんふう[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Barrier Wind",
+   "status": "done"
   },
   {
    "id": "C462800_05F0",
@@ -696,8 +696,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "大陸情報（低空層）[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Low Sky Continents",
+   "status": "done"
   },
   {
    "id": "C462800_0604",
@@ -705,8 +705,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "求む！やる気ある方[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Wanted! Go-Getters",
+   "status": "done"
   },
   {
    "id": "C462800_0618",
@@ -714,8 +714,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "急募！体力のある方[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Strong Hands Wanted!",
+   "status": "done"
   },
   {
    "id": "C462800_062C",
@@ -723,8 +723,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "パロパロの天空魚情報",
-   "en": "",
-   "status": "todo"
+   "en": "Paroparo's Fish Tip",
+   "status": "done"
   },
   {
    "id": "C462800_0640",
@@ -732,8 +732,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ムハーダの天空魚情報",
-   "en": "",
-   "status": "todo"
+   "en": "Muhada's Fish Tip",
+   "status": "done"
   },
   {
    "id": "C462800_0654",
@@ -741,8 +741,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "上手な風邪の治し方[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "How to Cure a Cold",
+   "status": "done"
   },
   {
    "id": "C462800_0668",
@@ -750,8 +750,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "安売り情報[pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Bargain Info",
+   "status": "done"
   },
   {
    "id": "C462800_067C",
@@ -759,8 +759,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "芸人さんいらっしゃい",
-   "en": "",
-   "status": "todo"
+   "en": "Entertainers Welcome",
+   "status": "done"
   },
   {
    "id": "C462800_0690",
@@ -768,8 +768,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "第２ＣＰ・ガイド[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Checkpoint 2 Guide",
+   "status": "done"
   },
   {
    "id": "C462800_06A4",
@@ -777,8 +777,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アシェップカ・ガイド",
-   "en": "",
-   "status": "todo"
+   "en": "Guide to Ashepka",
+   "status": "done"
   },
   {
    "id": "C462800_06B8",
@@ -786,8 +786,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "アンナセンド・ガイド",
-   "en": "",
-   "status": "todo"
+   "en": "Guide to Annasend",
+   "status": "done"
   },
   {
    "id": "C462800_06CC",
@@ -795,8 +795,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "シャンチェン・ガイド",
-   "en": "",
-   "status": "todo"
+   "en": "Guide to Shanchen",
+   "status": "done"
   },
   {
    "id": "C462800_06E0",
@@ -804,8 +804,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "スターシア・ガイド[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Guide to Starsia",
+   "status": "done"
   },
   {
    "id": "C462800_06F4",
@@ -813,8 +813,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ホワイクロットエリア",
-   "en": "",
-   "status": "todo"
+   "en": "The Whyclot Area",
+   "status": "done"
   },
   {
    "id": "C462800_0708",
@@ -822,8 +822,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "Ｐカンパニー会社概要",
-   "en": "",
-   "status": "todo"
+   "en": "Panther Company Info",
+   "status": "done"
   },
   {
    "id": "C462800_071C",
@@ -831,8 +831,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "不老長寿の秘薬[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Eternal Youth Elixir",
+   "status": "done"
   },
   {
    "id": "C462800_0730",
@@ -840,8 +840,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "（秘）天空魚情報１[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Secret Fish Tip 1",
+   "status": "done"
   },
   {
    "id": "C462800_0744",
@@ -849,8 +849,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "（秘）天空魚情報２[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Secret Fish Tip 2",
+   "status": "done"
   },
   {
    "id": "C462800_0758",
@@ -858,8 +858,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "第３ＣＰ・ガイド[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Checkpoint 3 Guide",
+   "status": "done"
   },
   {
    "id": "C462800_076C",
@@ -867,8 +867,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "失意の男[pad][pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Dejected Man",
+   "status": "done"
   },
   {
    "id": "C462800_0780",
@@ -876,8 +876,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "空で迷わない為には[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "How Not to Get Lost",
+   "status": "done"
   },
   {
    "id": "C462800_0794",
@@ -885,8 +885,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "フローティアの昔話[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Tales of Old Floatia",
+   "status": "done"
   },
   {
    "id": "C462800_07A8",
@@ -894,8 +894,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "行方不明の子供情報[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Missing Children",
+   "status": "done"
   },
   {
    "id": "C462800_07BC",
@@ -903,8 +903,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ネズミ３兄弟の情報[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Three Mouse Brothers",
+   "status": "done"
   },
   {
    "id": "C462800_07D0",
@@ -912,8 +912,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "パンサー情報求む[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Panther Info Wanted",
+   "status": "done"
   },
   {
    "id": "C462800_07E4",
@@ -921,8 +921,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "集まれ冒険野郎たち[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Adventurers, Unite!",
+   "status": "done"
   },
   {
    "id": "C462800_07F8",
@@ -930,8 +930,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "人工島のつくり方[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Make Your Own Island",
+   "status": "done"
   },
   {
    "id": "C462800_080C",
@@ -939,8 +939,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "笹マンの上手な調理法",
-   "en": "",
-   "status": "todo"
+   "en": "Perfect Bamboo Buns",
+   "status": "done"
   },
   {
    "id": "C462800_0820",
@@ -948,8 +948,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "格安浮空機情報[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Cheap Skycraft Info",
+   "status": "done"
   },
   {
    "id": "C462800_0834",
@@ -957,8 +957,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "天空魚のウロコ保存法",
-   "en": "",
-   "status": "todo"
+   "en": "Sky Fish Scale Care",
+   "status": "done"
   },
   {
    "id": "C462800_0848",
@@ -966,8 +966,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "イカサマ必勝法[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "How to Cheat and Win",
+   "status": "done"
   },
   {
    "id": "C462800_085C",
@@ -975,8 +975,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "個人情報[pad][pad][pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Personal Data",
+   "status": "done"
   },
   {
    "id": "C462800_0870",
@@ -984,8 +984,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "フライングサーカス[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Flying Circus",
+   "status": "done"
   },
   {
    "id": "C462800_0884",
@@ -993,8 +993,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "大陸の見つけ方[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Finding Continents",
+   "status": "done"
   },
   {
    "id": "C462800_0898",
@@ -1002,8 +1002,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "実践！天気予測術[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Hands-On Forecasting",
+   "status": "done"
   },
   {
    "id": "C462800_08AC",
@@ -1011,8 +1011,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "今年の遮断風情報[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Barrier Wind Update",
+   "status": "done"
   },
   {
    "id": "C462800_08C0",
@@ -1020,8 +1020,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "占い師になるには[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Be a Fortune-Teller!",
+   "status": "done"
   },
   {
    "id": "C462800_08D4",
@@ -1029,8 +1029,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "新しい反重鉄鉱脈[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "New Gravite Vein",
+   "status": "done"
   },
   {
    "id": "C462800_08E8",
@@ -1038,8 +1038,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "Ｂｅｆ１観戦チケット",
-   "en": "",
-   "status": "todo"
+   "en": "Bef-1 Tickets",
+   "status": "done"
   },
   {
    "id": "C462800_08FC",
@@ -1047,8 +1047,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ひから麦の栽培法[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Growing Hikara Wheat",
+   "status": "done"
   },
   {
    "id": "C462800_0910",
@@ -1056,8 +1056,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ボンベカエルの生息地",
-   "en": "",
-   "status": "todo"
+   "en": "Bombe Frog's Home",
+   "status": "done"
   },
   {
    "id": "C462800_0924",
@@ -1065,8 +1065,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "ラヴァーズリング[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Lovers' Ring",
+   "status": "done"
   },
   {
    "id": "C462800_0938",
@@ -1074,8 +1074,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "おじいちゃんの知恵袋",
-   "en": "",
-   "status": "todo"
+   "en": "Grandpa's Wisdom",
+   "status": "done"
   },
   {
    "id": "C462800_094C",
@@ -1083,8 +1083,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "天体好きとの交流求む",
-   "en": "",
-   "status": "todo"
+   "en": "Seeking Stargazers",
+   "status": "done"
   },
   {
    "id": "C462800_0960",
@@ -1092,8 +1092,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "限界にチャレンジ！[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Push Your Limits!",
+   "status": "done"
   },
   {
    "id": "C462800_0974",
@@ -1101,8 +1101,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "エンジェルサスラ生態",
-   "en": "",
-   "status": "todo"
+   "en": "Life of Angel Sasra",
+   "status": "done"
   },
   {
    "id": "C462800_0988",
@@ -1110,8 +1110,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "浮遊大陸のしくみ[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "How Continents Float",
+   "status": "done"
   },
   {
    "id": "C462800_099C",
@@ -1119,8 +1119,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "反重鉄のしくみ[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "How Gravite Works",
+   "status": "done"
   },
   {
    "id": "C462800_09B0",
@@ -1128,8 +1128,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "キャノンボールの歴史",
-   "en": "",
-   "status": "todo"
+   "en": "Cannonball History",
+   "status": "done"
   },
   {
    "id": "C462800_09C4",
@@ -1137,8 +1137,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "時間の流れについて[pad]",
-   "en": "",
-   "status": "todo"
+   "en": "The Flow of Time",
+   "status": "done"
   },
   {
    "id": "C462800_09D8",
@@ -1146,8 +1146,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "世界の層について[pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Layers of the World",
+   "status": "done"
   },
   {
    "id": "C462800_09EC",
@@ -1155,8 +1155,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "熱い温泉の場所[pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Hot Spring Hot Spot",
+   "status": "done"
   },
   {
    "id": "C462800_0A00",
@@ -1164,8 +1164,8 @@
    "box": "news_titles",
    "max": 20,
    "jp": "賞金情報一覧[pad][pad][pad][pad]",
-   "en": "",
-   "status": "todo"
+   "en": "Bounty Info List",
+   "status": "done"
   },
   {
    "id": "C462800_0A14",
@@ -1173,8 +1173,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "この度は、当情報マーケットをご利用いただきまして誠にありがとうございます当店の情報は約１０日ごとにラインナップが替わりますので、必要な情報はお早めにお求めください　　情報屋　店主　",
-   "en": "",
-   "status": "todo"
+   "en": "Thank you very much for using our Info Market. Our selection changes about every 10 days, so please buy the info you need soon. The Info Shop Manager",
+   "status": "done"
   },
   {
    "id": "C462800_0AC8",
@@ -1182,8 +1182,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "　　方向キーを下で上昇、上で下降　　　　　左で左旋回、右で右旋回　　　　　　加速／○ボタンを押しつづける　　　　減速／×ボタンを押しつづける　　　何も押さない時は現状速度キープ　　",
-   "en": "",
-   "status": "todo"
+   "en": " D-pad: Down climbs, Up dives, Left turns left, Right turns right. Hold the Circle button to speed up, the X button to slow down. Press nothing to keep your speed.",
+   "status": "done"
   },
   {
    "id": "C462800_0B7C",
@@ -1191,8 +1191,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "反重鉄は自ら反重力場を発する為、軽そうに見える。純度の高い鉱石ならそのままでも浮く。ただそれらは某大企業が買い占めた為、最近は見かけない。噂ではどこかの泉に浮かぶ鉱石があるらしい。",
-   "en": "",
-   "status": "todo"
+   "en": "Gravite makes an antigravity field, so it looks light. Pure ore floats as is, but a certain big company bought it all up. Rumor says some floats in a spring somewhere.",
+   "status": "done"
   },
   {
    "id": "C462800_0C30",
@@ -1200,8 +1200,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "高空層の南東エリアにアジトを構えるハストロン空戦団の長・ライネスは、次々に悪行の限りをつくし金品財宝を民間機から奪いたおしてゆく！　そして、遂に取材陣がそこで見たものは・・・！？　",
-   "en": "",
-   "status": "todo"
+   "en": "From a hideout in the southeast High Sky, Raines, chief of the Hastron Air Corps, does evil and robs civilian craft! And what our crew saw there at last was...!?",
+   "status": "done"
   },
   {
    "id": "C462800_0CE4",
@@ -1209,8 +1209,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "消息不明の子供たちを捜してる男がいる子守りの最中に不注意で浮空機から落としてしまったらしいが今でも遺体が発見されていない。そのジュウとスイという兄弟は生きていれば現在１３才ぐらい。",
-   "en": "",
-   "status": "todo"
+   "en": "A man seeks two lost boys. While babysitting, he carelessly dropped them from a craft. No bodies were found. The brothers, Juu and Sui, would now be about 13 if alive.",
+   "status": "done"
   },
   {
    "id": "C462800_0D98",
@@ -1218,8 +1218,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "パンサーカンパニーが公正取引委員会から排除勧告を受けたらしい。　もちろんパンサー側は勧告には応じない姿勢。　委員会側はミルクハウスを通じてパンサーカンパニー情報を求めているようだ。",
-   "en": "",
-   "status": "todo"
+   "en": "The Fair Trade Commission has ordered Panther Company to stop its practices. Panther won't comply, of course. The commission seeks Panther Company info via Milk Houses.",
+   "status": "done"
   },
   {
    "id": "C462800_0E4C",
@@ -1227,8 +1227,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "もっかブレイク寸前、話題沸騰中の新人アイドル、ミャンチョリャショフちゃん（１６歳・ブタ族）の生写真プレゼント限定１００枚。　お早めに！　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "About to break big! The new idol everyone's talking about, Myanchoryashov-chan (16, Pig Clan)! We're giving away her snapshots, only 100 of them. Hurry!",
+   "status": "done"
   },
   {
    "id": "C462800_0F00",
@@ -1236,8 +1236,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "大破した盗賊船に積んである６枚の石板「ザラザラの石板」「傷だらけの石板」の２枚を使えば、その建物は開くようになっているという。　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Six stone tablets lie aboard a wrecked thief ship. They say that two of them, the \"Rough Tablet\" and the \"Scarred Tablet,\" will open that building.",
+   "status": "done"
   },
   {
    "id": "C462800_0FB4",
@@ -1245,8 +1245,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ホワイクロットエリアの急激な下降や、氷が溶け出すという異常現象は、近年の某大企業による反重鉄乱獲が原因。　　フローティア中の反重鉄をかき集め、　さらなる策略を企てている。　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The Whyclot Area's sudden sinking and melting ice come from a certain big company's overmining of gravite. It's hoarding all of Floatia's gravite for yet another scheme.",
+   "status": "done"
   },
   {
    "id": "C462800_1068",
@@ -1254,8 +1254,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "趣味／読書とお花、特技／編み物、　　好きな言葉／実直、真面目だけが取り柄の気の利かない女ですが、こんな私でよかったら結婚を前提にお付き合いしませんか？　　ウエルカンド／教師　３３才",
-   "en": "",
-   "status": "todo"
+   "en": "Hobbies: books, flowers. Skill: knitting. Favorite word: honesty. I'm a dull woman, merely earnest. Would you date me, with marriage in mind? Teacher, 33, Welcand",
+   "status": "done"
   },
   {
    "id": "C462800_111C",
@@ -1263,8 +1263,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "個人情報ファイルＮＯ．４８　　　　　ロー・ウェイ・タイガー／男／３７歳　ヤプンヤ一帯を取りしきるタイガーマフィアの長。　無類のクイズマニア。　　義理人情に熱いが、怒らせると危険。　",
-   "en": "",
-   "status": "todo"
+   "en": "Personal Data File No. 48: Lowei Tiger, male, 37. Head of the Tiger Mafia, which runs all Yapunya. Crazy about quizzes. Loyal and warm, but dangerous when angry.",
+   "status": "done"
   },
   {
    "id": "C462800_11D0",
@@ -1272,8 +1272,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "現在、天空キャノンボールに出場中のネズミの３兄弟、ゲン、マサ、テツの目撃情報をヤプンヤのタイガーマフィアがミルクハウスで募集している。　目撃した証拠として情報と合わせて写真が必要。",
-   "en": "",
-   "status": "todo"
+   "en": "At Milk Houses, Yapunya's Tiger Mafia seeks sightings of Gen, Masa and Tetsu, three mouse brothers now in the Sky Cannonball. Bring your info and a photo as proof.",
+   "status": "done"
   },
   {
    "id": "C462800_1284",
@@ -1281,8 +1281,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "今年は異常気象だったせいか、作物の出来が悪そう。今のうちに食べ物を買い込んでおくと食費が安く済むようだ。特に価格上昇が予測されるのはサウス産のハイコーンで最低でも例年の２倍ほどに。",
-   "en": "",
-   "status": "todo"
+   "en": "Freak weather means poor crops this year. Stock up on food now to save money. High corn from South Island should rise most: at least double the usual price.",
+   "status": "done"
   },
   {
    "id": "C462800_1338",
@@ -1290,8 +1290,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ビアラ上空にある情報屋には「裏情報」とよばれる特別な情報が存在し、よほどの「交渉上手」か「ヤリ手」でないと、その情報の販売はおろか、タイトルさえ見せてもらえないらしい。　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The info shop in the sky above Biara has special info called \"hot tips.\" Unless you're a \"good negotiator\" or a \"hotshot,\" they won't even show you the titles.",
+   "status": "done"
   },
   {
    "id": "C462800_13EC",
@@ -1299,8 +1299,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ホワイクロットの氷が実はとても美味しいって知ってます？　水割りやジュース又、かき氷にして食べたら、もう格別！今なら１パック５０エアでお譲りします完全冷却空送で世界中どこでもお届け！",
-   "en": "",
-   "status": "todo"
+   "en": "Did you know that Whyclot ice is really delicious? In whisky, juice or shaved ice, it's superb! Now 50 Air a pack, shipped fully frozen anywhere in the world!",
+   "status": "done"
   },
   {
    "id": "C462800_14A0",
@@ -1308,8 +1308,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "浮空中、近くに大陸や浮遊物がある場合マップ上の自機が反応し点滅を始める。また、その対象物との高度差によって、上下３段階のマーカーが表示される。　　　　　　　　　　　　　ラウルより　",
-   "en": "",
-   "status": "todo"
+   "en": "When you fly near a continent or floating object, your craft blinks on the map. A marker with three levels, up and down, shows the altitude difference. From Raoul",
+   "status": "done"
   },
   {
    "id": "C462800_1554",
@@ -1317,8 +1317,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "毎月１日～３日の午前７時～午後３時にジャンク屋のバザーが開催。　　　　　場所は、毎回移動するので、旅行代理店で確認の上、お越し下さい。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The junk dealers' bazaar is held on the 1st to 3rd of every month, AM 7:00 to PM 3:00. The place changes each time, so check with a travel agency before you come.",
+   "status": "done"
   },
   {
    "id": "C462800_1608",
@@ -1326,8 +1326,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ショッピングモールの商品の在庫管理は秀逸でほとんど「品切れ」がない。その秘密は、時間帯により陳列品目を変化させているところにあるようだ。　試しに午前と午後に分けて来店してみるといい",
-   "en": "",
-   "status": "todo"
+   "en": "The mall manages stock so well that it's almost never sold out. The secret: the goods on display change with the time of day. Try visiting once before and once after noon.",
+   "status": "done"
   },
   {
    "id": "C462800_16BC",
@@ -1335,8 +1335,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "アシェップカは現在無人島であるが、昔は幾つかの少数民族が住んでいたらしい各々の民族は自分たちの文明度を競い合い、争いが絶えなかった。エスカレートする争いの末、やがては互いに滅びた　",
-   "en": "",
-   "status": "todo"
+   "en": "Ashepka is uninhabited now, but several small tribes once lived there. Each claimed the greater civilization, and the endless fighting grew until all perished.",
+   "status": "done"
   },
   {
    "id": "C462800_1770",
@@ -1344,8 +1344,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "１０年前、世界は危機に見舞われ、多大な被害と死者を出した。惨事の傷跡は、今もアンナセンドの異常気象やアシェップカの遺跡崩壊などに生々しく残っている。　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Ten years ago a crisis struck the world, causing great damage and many deaths. Its scars are still raw in Annasend's freak weather and Ashepka's collapsed ruins.",
+   "status": "done"
   },
   {
    "id": "C462800_1824",
@@ -1353,8 +1353,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "天空魚と共に何千年も生きてきた、大木達で「天空樹」とも呼ばれている。秋に実る果実や葉は、薬として重宝され様々な強壮効果がある。有名な物ではアクアリーフやショックリーフなど　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Great trees that have lived with sky fish for thousands of years, or \"Sky Trees.\" Their autumn fruit and leaves are prized as tonics, like Aqua Leaf or Shock Leaf.",
+   "status": "done"
   },
   {
    "id": "C462800_18D8",
@@ -1362,8 +1362,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "古代遺跡によく見られる壁面文字の解読法を伝授！　同じ色が続く部分の２文字目を拾いあげ順番に並べてみると、あら不思議？　また、３つ続く場合は、その２文字目と３文字目を拾い上げるべし！",
-   "en": "",
-   "status": "todo"
+   "en": "Reading the wall writing in ancient ruins! Where a color repeats, take the 2nd letter, then line them up. Presto! If there are 3 in a row, take the 2nd and 3rd!",
+   "status": "done"
   },
   {
    "id": "C462800_198C",
@@ -1371,8 +1371,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "愚者ゆえの、愚行により、滅びし母なるサスラ。　時を超え、この世に蘇りしははじまりのおわり・・・おわりのはじまり・・・さすれば十年ごとに高まる鼓動しずめる使命果たされし　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "By fools' folly perished Mother Sasra. Beyond time reborn, the end of the beginning... the beginning of the end... Thus is stilled the pulse that swells every ten years.",
+   "status": "done"
   },
   {
    "id": "C462800_1A40",
@@ -1380,8 +1380,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "フローティアの磁力バランスを取る為に存在している天空魚。その管理の役割を担っているが、フローティアを支える　「トリニティー」のひとつ「マッキンタイア家」ではないかと言われている。　",
-   "en": "",
-   "status": "todo"
+   "en": "Sky fish exist to keep Floatia's magnetic balance. Those who manage them are said to be the McIntyre family, one of the \"Trinity\" that supports Floatia.",
+   "status": "done"
   },
   {
    "id": "C462800_1AF4",
@@ -1389,8 +1389,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "あの天下の遊び人、チャップ君がついに結婚するらしい。　彼は「何としても結婚したい女性がいる」と周りにもらしている。　結婚式は彼に泣かされた女性達で大いに、にぎわうことだろう。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Chap-kun, king of the playboys, is getting married at last! \"There's a woman I simply must marry,\" he tells all. The women he made cry should pack the wedding.",
+   "status": "done"
   },
   {
    "id": "C462800_1BA8",
@@ -1398,8 +1398,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ダテ眼鏡なのだ！　では、なぜそんな物をしているのか？　どうやら怪しげな店で買った「モテるようになる魔法がかけられた眼鏡」だかららしい。眼鏡の効果のほどは本人が一番よくご存知であろう",
-   "en": "",
-   "status": "todo"
+   "en": "...are fake! So why wear them? It seems he bought them at a shady shop, as \"glasses enchanted to make you popular.\" Do they work? He'd know that best of all.",
+   "status": "done"
   },
   {
    "id": "C462800_1C5C",
@@ -1407,8 +1407,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "マチュマチュはクサイ台詞を恥ずかしげもなく使うが、あの台詞は彼の父親の受け売りであることが判明。ちなみに彼の父親は売れない恋愛小説家だったとか。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Machumachu spouts corny lines without a blush, but it turns out they're all borrowed from his father. The father, they say, was a romance novelist who never sold.",
+   "status": "done"
   },
   {
    "id": "C462800_1D10",
@@ -1416,8 +1416,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "その名の通り、重力に反発する鉄であり浮遊文明にとって無くてはならない物。限りある資源だが、最近、某大企業が、これを乱獲しているという。　　　　　一連の異状現象は、その為なのかっ！？",
-   "en": "",
-   "status": "todo"
+   "en": "As its name says, it's iron that resists gravity, vital to our floating culture. It's limited, yet a certain big company overmines it. Is that behind the strange events!?",
+   "status": "done"
   },
   {
    "id": "C462800_1DC4",
@@ -1425,8 +1425,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "前回のレースで事故死したとされているアザトスだが、その死因には謎が多い。後半戦で１位を独走していたが、ゴール直前で姿を消したという。遺体はおろか彼の浮空機さえも、いまだ見つからず。",
-   "en": "",
-   "status": "todo"
+   "en": "Azathos is said to have died in the last race, but how is a mystery. Far in the lead, he vanished just short of the goal. Neither his body nor his skycraft was ever found.",
+   "status": "done"
   },
   {
    "id": "C462800_1E78",
@@ -1434,8 +1434,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "キャノンボールのスタート地となる、　ラフランは、ウエルカンドのひとつ上の中空層、西側のエリアに浮かぶ大陸。　小さいながらも、オシャレで華やかな、街並みは、女性たちに人気も高い。　　",
-   "en": "",
-   "status": "todo"
+   "en": "Lafran, where the Cannonball starts, floats in the west of the Mid Sky, one layer above Welcand. It's small, but its chic, glamorous streets are a hit with women.",
+   "status": "done"
   },
   {
    "id": "C462800_1F2C",
@@ -1443,8 +1443,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "イカサマの神と呼ばれたＳ．ゲーが、勝ちたい貴方のために究極のイカサマ法をそしてカジノの店員のために究極のイカサマ防衛策を伝授。場所はハイソヒルズ教授料は１回１０００エアで受け付け中",
-   "en": "",
-   "status": "todo"
+   "en": "S. Lick, god of cheating, teaches the ultimate tricks to you who want to win, and the ultimate defense to casino staff. In Haiso Hills. 1,000 Air a lesson. Apply now!",
+   "status": "done"
   },
   {
    "id": "C462800_1FE0",
@@ -1452,8 +1452,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "有名・著名人のブロマイドを販売しますただいま期間限定品として「強豪キャノンボーラーベスト１０」限定セットを、８００エアで発売中！　　マルベール　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Star photos of the famous for sale! For a limited time, get the limited \"Top 10 Mighty Cannonballers\" set for 800 Air! Malbert",
+   "status": "done"
   },
   {
    "id": "C462800_2094",
@@ -1461,8 +1461,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "北西産業ルート表　　　　　　　　　　ＡＭ１０：００　サウスアイランド近空ＰＭ　０：００　ヤプンヤ近空　　　　ＰＭ　２：００　ロッパンド近空　　　ＰＭ　４：００　ビアラ近空　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Northwest Industries route: AM 10:00 near South Island, PM 0:00 near Yapunya, PM 2:00 near Roppand, PM 4:00 near Biara",
+   "status": "done"
   },
   {
    "id": "C462800_2148",
@@ -1470,8 +1470,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "魂を賭けた熱き戦い・・キャノンボール熱戦の後に残る、体中の筋肉痛は、　　この冷湿布でいやしましょう！　　　　よく冷え・よく効く・バトルしっぷ　　　　　　　　　　　　　パンサー製薬　",
-   "en": "",
-   "status": "todo"
+   "en": "The Cannonball, a hot battle of souls... Sore all over afterward? Soothe your muscles with this cold pack! Cools well, works well: Battle Plaster! Panther Pharmaceuticals",
+   "status": "done"
   },
   {
    "id": "C462800_21FC",
@@ -1479,8 +1479,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "　　　視点切り替え／Ｒ１ボタン　　　　　　メニュー見る／　△ボタン　　　　※Ｌ１ボタンは◎ボタンと同機能　　　　Ｌ２ボタンは×ボタンと同機能　　　　　　　　　　　　以上、エッジより",
-   "en": "",
-   "status": "todo"
+   "en": " R1 button: change view. Triangle button: open the menu. The L1 button works like the Circle button, the L2 button like the X button. That's all from Edge!",
+   "status": "done"
   },
   {
    "id": "C462800_22B0",
@@ -1488,8 +1488,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "先日、華やかに行なわれた、ラフラン・コレクションでは、スカイブルーが主流１０年ぶりに定番色の復活のきざしと、ファッション業界では早くも流行色を取り入れたデザインを流通させている。　",
-   "en": "",
-   "status": "todo"
+   "en": "At the dazzling Lafran Collection, sky blue ruled. The classic shade looks set for its first comeback in 10 years, and fashion houses are already selling designs in it.",
+   "status": "done"
   },
   {
    "id": "C462800_2364",
@@ -1497,8 +1497,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "南東企画ルート表　　　　　　　　　　ＡＭ１０：００　要塞島近空　　　　　ＰＭ　０：００　ビアラ近空　　　　　ＰＭ　２：００　ラフラン近空　　　　ＰＭ　４：００　要塞島近空　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Southeast Planning route: AM 10:00 near Fortress Island, PM 0:00 near Biara, PM 2:00 near Lafran, PM 4:00 near Fortress Island",
+   "status": "done"
   },
   {
    "id": "C462800_2418",
@@ -1506,8 +1506,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "自分の思った通りの浮空機にするのは、結構大変な事だろうと思う。　　　　　単に能力重視ではつまらないし、ここは一つ「見た目」に思いっきりこだわってみるのも面白いのではないか。　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Getting a skycraft just the way you want it must be quite hard work. But going for ability alone is dull. Why not have some fun and go all out on its \"looks\"?",
+   "status": "done"
   },
   {
    "id": "C462800_24CC",
@@ -1515,8 +1515,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "睡眠の効果については、さまざまな研究結果が発表されているが、一番の効果は潜在能力のリフレッシュらしい。　消費した自分のスキルポイントは、「寝る」ことによって、最大値まで回復する。　",
-   "en": "",
-   "status": "todo"
+   "en": "Many studies have been published on the effects of sleep. The best one seems to be refreshed potential: \"sleeping\" restores your spent skill points to the maximum.",
+   "status": "done"
   },
   {
    "id": "C462800_2580",
@@ -1524,8 +1524,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "最近、騒がれている、アンナセンドの　黄金埋蔵の真相は、実はアッサムという地主の狂言であるらしい。所有する土地を高騰させようと、自ら仕込んだ金塊をこれみよがしに自慢したという噂である",
-   "en": "",
-   "status": "todo"
+   "en": "The truth about the buried gold in Annasend: it seems to be a hoax by a landowner, Assam. Rumor says he planted gold and flaunted it to drive up his land's price.",
+   "status": "done"
   },
   {
    "id": "C462800_2634",
@@ -1533,8 +1533,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "大陸と大陸を結ぶ航路は、必ずしも一方向だけではない。　視野を広げ、時には逆サイドから回り込んでみるのも有効な手段である。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The air routes between continents don't run in only one direction. Widen your view: at times, circling round from the opposite side is a good move.",
+   "status": "done"
   },
   {
    "id": "C462800_26E8",
@@ -1542,8 +1542,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ナイトトラベルにあるパンフレットを、全て読んだお客様には、特別に（秘）情報を教えてくれるという。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "They say that customers who read every one of the pamphlets at Night Travel are let in on some special, top-secret info.",
+   "status": "done"
   },
   {
    "id": "C462800_279C",
@@ -1551,8 +1551,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "からだ屋のパーツには、３タイプある。スピード重視の「高機動型」と、　　　耐久性重視の「重装甲型」と、　　　　平均的な作りの「汎用型」があり、　　うまく使い分ける事が、大切である。　",
-   "en": "",
-   "status": "todo"
+   "en": "Body Shop parts come in three types: \"High Mobility\" for speed, \"Heavy Armor\" for durability, and the balanced \"All-Purpose.\" It's vital to use each where it fits.",
+   "status": "done"
   },
   {
    "id": "C462800_2850",
@@ -1560,8 +1560,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "武器にはそれぞれ属性があって、相手の浮空機の抵抗属性に対して、別の属性を持つ武器を使うと、大きなダメージを与えることが出来るという。　購入の際にチェックしてみよう　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Every weapon has its own element. Hit a craft with an element other than the one it resists, they say, and you'll deal heavy damage. Check before you buy.",
+   "status": "done"
   },
   {
    "id": "C462800_2904",
@@ -1569,8 +1569,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "一部のミルクハウスで情報の買い取りを行う店があり、持っている情報をエアと交換することが可能。また、ビアラ上空には情報の大市場がある。　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Some Milk Houses buy info, so you can trade the info you have for Air. There is also a giant info market in the sky above Biara.",
+   "status": "done"
   },
   {
    "id": "C462800_29B8",
@@ -1578,8 +1578,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "要塞島の南に浮かんでいる時空の入り口通称リングゲートは、その中をくぐると世界に点在する他のゲートまで、瞬時に移動できるという。　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "South of Fortress Island floats a gateway in space-time, the so-called Ring Gate. Pass through it, they say, and you jump at once to other gates around the world.",
+   "status": "done"
   },
   {
    "id": "C462800_2A6C",
@@ -1587,8 +1587,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ホワイクロットの氷柱に眠るトゥルーラと呼ばれる古代天空魚がいる。その昔、伝説の天空魚、女王エンジェルサスラの守護をする種であったという説があるがサスラ亡き現代では、その役目なしか？",
-   "en": "",
-   "status": "todo"
+   "en": "The ancient sky fish Trula sleeps in Whyclot's ice pillar. Some say its kind once guarded the legendary queen, Angel Sasra. With the Sasra gone, is its duty over?",
+   "status": "done"
   },
   {
    "id": "C462800_2B20",
@@ -1596,8 +1596,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "１０年に一度、危低層に巨大な穴が開きそこから光の柱が出現するという。その光を見て、無傷で帰ってきた者は居らず命を落とす者もいるという。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Once every 10 years a huge hole opens in the Danger Sky and a pillar of light appears. No one who saw it has come back unharmed, they say, and some have lost their lives.",
+   "status": "done"
   },
   {
    "id": "C462800_2BD4",
@@ -1605,8 +1605,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ロッパンドの闘牛場近くでは、夜な夜な現れては悲しそうに立っている女がいるという。　ウワサでは、かのリーラ貴族最後の使用人だとか・・・　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Night after night, a woman appears near Roppand's bullring and just stands there, looking sad. Rumor has it she was the last servant of the Leela nobles...",
+   "status": "done"
   },
   {
    "id": "C462800_2C88",
@@ -1614,8 +1614,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ロッパンドのショッピングモールに占い師にしては珍しい「よく当たる占い師」がいる。　世界中の占いファンが毎日のように訪れるという。　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Roppand's shopping mall has a rarity among fortune-tellers: the \"Ace Fortune-Teller.\" Fans from all over the world visit every day, they say.",
+   "status": "done"
   },
   {
    "id": "C462800_2D3C",
@@ -1623,8 +1623,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ハイソヒルズへ行ったことのある者なら目にしたことがあるだろう。あの大陸の下にある高層建築物を。あれはハイソヒルズ大陸を動かす動力源なのだという。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Anyone who's been to Haiso Hills must have seen it: the tall building beneath the continent. They say it's the power source that moves the Haiso Hills continent.",
+   "status": "done"
   },
   {
    "id": "C462800_2DF0",
@@ -1632,8 +1632,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "第１１３回天空キャノンボール第４ＣＰ　　　　＜＜ロッパンド＞＞　　　　　　高空層・東エリア・高度やや低め　　　　　主な出身選手／カンタール　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "113th Sky Cannonball, Checkpoint 4: <Roppand>. High Sky, east area, slightly low altitude. Main racer from here: Cantar",
+   "status": "done"
   },
   {
    "id": "C462800_2EA4",
@@ -1641,8 +1641,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "なんと、その昔リーラ貴族に仕えていたことがあるという。　それだけに実力は確かなもので、患者の信頼も厚い。　　リーラ城に関する、多くの秘密を知っているというウワサ。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Believe it or not, he once served the Leela nobles. His skill is beyond doubt, and his patients trust him deeply. Rumor says he knows many secrets of Leela Castle.",
+   "status": "done"
   },
   {
    "id": "C462800_2F58",
@@ -1650,8 +1650,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "アシェップカの遺跡付近で、謎の民族を目撃。言葉は原始的で理解不可能。明確な意思表示というよりニュアンスを伝える程度。意思伝達にジェスチャーを用い叫びたてるが、やはり意味不明だった。",
-   "en": "",
-   "status": "todo"
+   "en": "Mystery tribe sighted near Ashepka's ruins. Their primitive speech is impossible to follow and conveys only nuance. They gestured and shouted, but it made no sense.",
+   "status": "done"
   },
   {
    "id": "C462800_300C",
@@ -1659,8 +1659,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "東西商事ルート表　　　　　　　　　　ＡＭ１０：００　ラフラン近空　　　　ＰＭ　０：００　ホワイクロット近空　ＰＭ　２：００　サウスアイランド近空ＰＭ　４：００　ロッパンド近空　　　",
-   "en": "",
-   "status": "todo"
+   "en": "East-West Trading route: AM 10:00 near Lafran, PM 0:00 near Whyclot, PM 2:00 near South Island, PM 4:00 near Roppand",
+   "status": "done"
   },
   {
    "id": "C462800_30C0",
@@ -1668,8 +1668,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "誰でも、お手軽簡単なヤプンヤ料理の　「浮回廊」から、超一流シェフも推せんラフラン料理「エール・ドゥ・フランボワーズ」まで、１０８品目にもおよぶ、世界の料理レシピ集。　好評発売中！　",
-   "en": "",
-   "status": "todo"
+   "en": "From \"Twice-Floated Pork,\" a quick and easy Yapunya dish, to Lafran's \"Aile de Framboise,\" praised by top chefs: 108 recipes from around the world. Now on sale!",
+   "status": "done"
   },
   {
    "id": "C462800_3174",
@@ -1677,8 +1677,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "南北興業ルート表　　　　　　　　　　ＡＭ１０：００　ビアラ近空　　　　　ＰＭ　０：００　サウスアイランド近空ＰＭ　２：００　ホワイクロット近空　ＰＭ　４：００　ラフラン近空　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "North-South Enterprises route: AM 10:00 near Biara, PM 0:00 near South Island, PM 2:00 near Whyclot, PM 4:00 near Lafran",
+   "status": "done"
   },
   {
    "id": "C462800_3228",
@@ -1686,8 +1686,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "古代の天空魚の化石売ります！　　　　アシェップカで取れた本場モン！！　　欲しい人はラフランまで取りに来て！　ただし破片なんだけど。　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Fossils of ancient sky fish for sale! The real deal, dug up in Ashepka!! If you want one, come and get it in Lafran! It's only a fragment, though.",
+   "status": "done"
   },
   {
    "id": "C462800_32DC",
@@ -1695,8 +1695,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "２４時間完全体制で、あなたと共に憎き病と戦います。　　　　　　　　　　　　　　　　　　　中空層北東エリア　　　　　　　ロッパンド大陸のすぐ脇　　　　　浮空病院　院長　ドクトル・ホセ",
-   "en": "",
-   "status": "todo"
+   "en": "Fully staffed 24 hours a day, we fight hateful disease alongside you. Mid Sky, northeast area, right beside the Roppand continent. Flying Hospital, Director Dr. Jose",
+   "status": "done"
   },
   {
    "id": "C462800_3390",
@@ -1704,8 +1704,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "一発逆転のスペシャルアイテムになった「エンジェルサスラ」は、なんとスターシアで目撃されたことがあるという。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "\"Angel Sasra\" is now the special item that can turn it all around, and it has been sighted in Starsia, of all places, they say.",
+   "status": "done"
   },
   {
    "id": "C462800_3444",
@@ -1713,8 +1713,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "一発逆転のスペシャルアイテムとなった「エンジェルサスラ」が、なんとアシェップカで目撃されたことがあるという。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "\"Angel Sasra\" is now the special item that can turn it all around, and it has been sighted in Ashepka, of all places, they say.",
+   "status": "done"
   },
   {
    "id": "C462800_34F8",
@@ -1722,8 +1722,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "うまいタコスが食べたかったら、サウスアイランドのジェニファーズ・カフェへ一度足を運んでみることをすすめる。　そのとろけるような食感と、ピリッと舌を刺激する、ほどよい辛さが絶品。　　",
-   "en": "",
-   "status": "todo"
+   "en": "If you want delicious tacos, I suggest a visit to Jennifer's Cafe on South Island. They melt in your mouth, with just enough heat to prick your tongue. Superb.",
+   "status": "done"
   },
   {
    "id": "C462800_35AC",
@@ -1731,8 +1731,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "サル軍団の紅一点、センの母親の消息がつかめた。母親は、やむにやまれぬ事情により娘を置いて蒸発。だが今は、深く反省しているとのこと。　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "There's word of the mother of Sen, the only girl in the monkey gang. Forced by circumstances, she left her daughter and vanished. But now, they say, she is deeply sorry.",
+   "status": "done"
   },
   {
    "id": "C462800_3660",
@@ -1740,8 +1740,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "過去に起きた乱気流により、大量の財宝を積んだ浮空機が座礁。　これにより、その事故現場付近には今でも財宝が散乱している・・・かもしれない　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Turbulence in the past wrecked a skycraft loaded with a mass of treasure. The treasure still lies scattered around the crash site... maybe.",
+   "status": "done"
   },
   {
    "id": "C462800_3714",
@@ -1749,8 +1749,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "低空層南西にある無人大陸アシェップカその周辺には乱気流が多く発生し、まるで来る者を拒むかのようだ。　付近にはその昔、乱気流に突っ込み大破した盗賊機が、今も浮遊しているらしい。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Ashepka is an empty continent in the southwest Low Sky. Turbulence rings it, as if to turn visitors away. A thief craft wrecked there long ago still drifts nearby, they say.",
+   "status": "done"
   },
   {
    "id": "C462800_37C8",
@@ -1758,8 +1758,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "フローティアで最も速いといわれている英雄クェーサー。　彼は奥さんを若い頃に亡くしていて、どこかにその子供までいるらしい。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar, the hero said to be the fastest in Floatia. They say he lost his wife when he was young, and that he even has a child out there somewhere.",
+   "status": "done"
   },
   {
    "id": "C462800_387C",
@@ -1767,8 +1767,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "まだ誰も見た事がないが、このフローティアのどこかに幻の大陸があるという。伝承によれば、そこは世にも美しいパラダイスであるという　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "No one has seen it yet, but somewhere in Floatia there is said to be a phantom continent. According to legend, it is a paradise of unearthly beauty.",
+   "status": "done"
   },
   {
    "id": "C462800_3930",
@@ -1776,8 +1776,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "フローティアの最下層である危低層。　その真下に広がる暗雲からは、高電磁波が飛びかっており、その中に入れば確実に命はないという。　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The Danger Sky is Floatia's lowest layer. The dark clouds that spread right below it are full of high electromagnetic waves. Go in, and you will surely die, they say.",
+   "status": "done"
   },
   {
    "id": "C462800_39E4",
@@ -1785,8 +1785,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "危低層に逆さまに浮かぶ島がある。通称ハリアンナと呼ばれるこの島は、一般的にはただの岩としか認識されていないが実はれっきとした大陸であるらしく、人知れず生活している者がいるらしい。　",
-   "en": "",
-   "status": "todo"
+   "en": "An island floats upside down in the Danger Sky. Harianna, as it's known, is taken for a mere rock, but it's really a true continent, and some may live there in secret.",
+   "status": "done"
   },
   {
    "id": "C462800_3A98",
@@ -1794,8 +1794,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ロッパンドの主なき古城、リーラ城。　一代栄華を築いたリーラ貴族たちは、　当時、配下にあったスパルタン貴族たちの悪質な策にはまり攻め落とされた。　「ＲＥＡＬＡ」とは「真実の」の意。　",
-   "en": "",
-   "status": "todo"
+   "en": "Leela Castle, Roppand's lordless old castle. The Leela nobles, once so glorious, fell to a vile trick by their vassals, the Spartan nobles. \"REALA\" means \"of truth.\"",
+   "status": "done"
   },
   {
    "id": "C462800_3B4C",
@@ -1803,8 +1803,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "死者たちを乗せ、遠く光の彼方から現れる巨大幽霊船ナイアテップ号。その全長は数千Ｋｍで大陸と見間違える程らしい亡くなった女房が乗ってたとか、いや、ただの幻だとか、各地で様々な噂が・・",
-   "en": "",
-   "status": "todo"
+   "en": "The giant ghost ship Nyatep comes from beyond a far light, bearing the dead. Thousands of km long, it's like a continent. Some saw a late wife on it, some a mere illusion...",
+   "status": "done"
   },
   {
    "id": "C462800_3C00",
@@ -1812,8 +1812,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "悠久の時を超え、再びよみがえりし、　天空魚の女王。その絶大なエネルギーは正も負も同等に力を増強させ、世界に大きな混乱をもたらすであろう。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Across the ages she revives once more, the queen of the sky fish. Her vast energy shall swell good and ill alike, and bring great chaos upon the world.",
+   "status": "done"
   },
   {
    "id": "C462800_3CB4",
@@ -1821,8 +1821,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "もう、挫折しない！きっとあなたも長続きするダイエット法！！　効果バッチリ究極の「くびれ」は決して夢じゃない！まずは説明会セミナーにお越しください　　　　　　　美と健康を科学する会　",
-   "en": "",
-   "status": "todo"
+   "en": "No more giving up! A diet that even you can stick to!! It works! The ultimate \"waist\" is no dream! First, come to our seminar. The Society for the Science of Beauty and Health",
+   "status": "done"
   },
   {
    "id": "C462800_3D68",
@@ -1830,8 +1830,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "第１１３回天空キャノンボール第１ＣＰ　　　＜＜サウスアイランド＞＞　　　　中空層・東エリア・高度かなり低め　　　主な出身選手／ワイルドボウイ　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "113th Sky Cannonball, Checkpoint 1: <South Island>. Mid Sky, east area, very low altitude. Main racer from here: Wild Boy",
+   "status": "done"
   },
   {
    "id": "C462800_3E1C",
@@ -1839,8 +1839,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "同級生のシキは、ウエルカンドいちの　情報家で、この街の事で知らない事は、ほとんどないらしい　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Our classmate Shiki knows more than anyone in Welcand. They say there's hardly a thing about this town that he doesn't know.",
+   "status": "done"
   },
   {
    "id": "C462800_3ED0",
@@ -1848,8 +1848,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "フローティアに吹く季節風で、低空層と中空層の間をさえぎっている。風が止むまで、上の層にはあがれないらしい。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A seasonal wind that blows in Floatia, cutting off the Low Sky from the Mid Sky. Until it stops, nobody can climb to the layers above, they say.",
+   "status": "done"
   },
   {
    "id": "C462800_3F84",
@@ -1857,8 +1857,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "低空層の大陸は全部で４つある。ウエルカンドを中心に見て、南東側にはハイソヒルズ、北側にはシャンチェン大陸、　南西側にはアシェップカがある。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The Low Sky has 4 continents in all. Seen from Welcand in the center, Haiso Hills lies to the southeast, Shanchen to the north, and Ashepka to the southwest.",
+   "status": "done"
   },
   {
    "id": "C462800_4038",
@@ -1866,8 +1866,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "求む！　やる気がある方と長続きする方健康な３０才以上の方で、過去に大病の経験のない方。　簡単な薬物実験の被験者になるというお仕事です。　　　　　　　　　　　　　　浮空病院　　院長　",
-   "en": "",
-   "status": "todo"
+   "en": "Wanted! Motivated people who stick with things: healthy, 30 or over, no serious past illness. The job: be a subject in a simple drug test. Flying Hospital, Director",
+   "status": "done"
   },
   {
    "id": "C462800_40EC",
@@ -1875,8 +1875,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "急募！　体力のある方と真面目な方。　簡単な商品在庫管理のお仕事です。　　とても働きやすい、明るい職場ですヨ。経験不問。　　　　　　　　　　　　　　　ロッパンド／ショッピングモール　",
-   "en": "",
-   "status": "todo"
+   "en": "Urgent! Strong, serious people wanted for simple stock-keeping. It's a cheerful place that's very easy to work in! No experience needed. Roppand Shopping Mall",
+   "status": "done"
   },
   {
    "id": "C462800_41A0",
@@ -1884,8 +1884,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "オウムのパロパロ選手の話では、低空層の南西方面にある、アシェップカという大陸に、珍しい天空魚がいるらしい。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "According to the racer Paroparo, the parrot, there's a rare sky fish on Ashepka, a continent to the southwest in the Low Sky.",
+   "status": "done"
   },
   {
    "id": "C462800_4254",
@@ -1893,8 +1893,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ゾウのムハーダ選手の話では、中空層の北方にあるホワイクロットエリアという所に、とっておきの天空魚がいるらしい　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "According to the racer Muhada, the elephant, there's a very special sky fish in the Whyclot Area, in the north of the Mid Sky.",
+   "status": "done"
   },
   {
    "id": "C462800_4308",
@@ -1902,8 +1902,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "１に睡眠、２に睡眠、　　　　　　　　３、４がなくて、５に睡眠。　　　　　それでもダメなら、お薬出します。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　浮空病院　院長　",
-   "en": "",
-   "status": "todo"
+   "en": "First, sleep. Second, sleep. No third or fourth, and fifth, sleep. If that still doesn't work, we'll give you medicine. Flying Hospital, Director",
+   "status": "done"
   },
   {
    "id": "C462800_43BC",
@@ -1911,8 +1911,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "毎月「５」のつく日は、　　　　　　　　　　　全品２０％ＯＦＦ！　　　　　お買い物は、飛交易公司グループの　　ショッピングモールへどうぞ！　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "20% OFF everything on every day of the month with a \"5\" in it! Do your shopping at the shopping malls of the Fei Trading Company Group!",
+   "status": "done"
   },
   {
    "id": "C462800_4470",
@@ -1920,8 +1920,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "明日のエンターテイナーを志す、　　　熱き芸人さんを大募集。　　　　　　　面接・実技（５分ほどのネタ見せ）の　試験あり。　住み込み可。　　　　　　　　　　　　　　見世物小屋／支配人　",
-   "en": "",
-   "status": "todo"
+   "en": "Calling all fiery performers who aim to be tomorrow's entertainers! There will be an interview and an audition (a 5-minute act). Live-in OK. Show Tent, Manager",
+   "status": "done"
   },
   {
    "id": "C462800_4524",
@@ -1929,8 +1929,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "第１１３回天空キャノンボール第２ＣＰ　　　　＜＜　ビアラ　＞＞　　　　　　中空層・南東エリア・高度やや低め　　主な出身選手／パロパロ・ムハーダ　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "113th Sky Cannonball, Checkpoint 2: <Biara>. Mid Sky, southeast area, slightly low altitude. Main racers from here: Paroparo, Muhada",
+   "status": "done"
   },
   {
    "id": "C462800_45D8",
@@ -1938,8 +1938,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "住人が居ない無人大陸。昔は一大帝国を築き上げたアシェップカ人だったが、今は遺跡が残るだけとなっている。観光客がたまに来るが、ほとんどは学者達の研究の場となっている。低空層南西エリア",
-   "en": "",
-   "status": "todo"
+   "en": "No one lives here. The Ashepkans once built a great empire, but only ruins remain. Some tourists come, but mostly scholars, for research. Low Sky, southwest area",
+   "status": "done"
   },
   {
    "id": "C462800_468C",
@@ -1947,8 +1947,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "一年中、雨が降り続ける熱帯雨林の大陸気候と所在位置の為あらゆる面での流動が鈍く今なお発展途上の地。そのせいか現代でも魔法というものが残っており、生活の一端を担う。　危低層北西エリア",
-   "en": "",
-   "status": "todo"
+   "en": "A rainforest continent, rainy all year. Climate and location keep it cut off and undeveloped. Maybe that's why magic lives on in daily life. Danger Sky, northwest area",
+   "status": "done"
   },
   {
    "id": "C462800_4740",
@@ -1956,8 +1956,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "所有観念が皆無のパンダ族が住む大陸　フローティアの中でもかなり小さい大陸村がポツンポツンと有るくらいで、　　後は竹と山で埋め尽くされている。　　名物は笹マン。　　　低空層北エリア　",
-   "en": "",
-   "status": "todo"
+   "en": "Home of the Panda Clan, who have no idea of ownership. One of Floatia's smallest: a few villages, then all bamboo and hills. Famed for bamboo buns. Low Sky, north area",
+   "status": "done"
   },
   {
    "id": "C462800_47F4",
@@ -1965,8 +1965,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "共産主義の大陸。他大陸との関係を避け独自の文化を築き上げてきた。ハイソヒルズに強いライバル心を抱き自分の大陸こそがフローティアで最も優れた大陸であると主張する。　　高空層北西エリア",
-   "en": "",
-   "status": "todo"
+   "en": "A communist continent. It shuns the others and has its own culture. Fierce rival of Haiso Hills, it claims to be the finest in all Floatia. High Sky, northwest area",
+   "status": "done"
   },
   {
    "id": "C462800_48A8",
@@ -1974,8 +1974,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ある天空魚の襲撃によって崩壊。　今は反重鉄を含む一部分がプカプカと浮かぶエリアとなった。その天空魚はホワイクロットの崩壊に巻き込まれたのか、氷の中に今も閉じこめられている。　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Destroyed by a certain sky fish. Now only the parts that hold gravite bob about here. Was the fish caught in Whyclot's collapse? It is still locked in the ice today.",
+   "status": "done"
   },
   {
    "id": "C462800_495C",
@@ -1983,8 +1983,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "反重鉄マテリアル事業・アミューズメント・運輸・出版・アパレル事業などを　中心とした、資本金１１０億エア、　　従業員２２３８１名の総合企業である　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A conglomerate centered on gravite materials, amusement, transport, publishing and apparel, with 11 billion Air in capital and 22,381 employees.",
+   "status": "done"
   },
   {
    "id": "C462800_4A10",
@@ -1992,8 +1992,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "シャンチェンに古くから伝わる、秘伝の薬があるという。　永遠の命を保証するという怪しい触れ込みもあるが、とにかく体には良いそうだ　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "They say a secret medicine has been handed down in Shanchen since old times. The claim that it grants eternal life is fishy, but at any rate it's good for you.",
+   "status": "done"
   },
   {
    "id": "C462800_4AC4",
@@ -2001,8 +2001,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ホワイクロットエリアに浮遊している、頑固者のじいさんがいる。彼が所有している天空魚は、かなりな値打ち物らしいただし、このじいさんがクセ者で、接触するのもひと苦労。　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A stubborn old man drifts around the Whyclot Area. The sky fish he owns is worth quite a lot, they say. But he's a tricky one, and even getting near him is a struggle.",
+   "status": "done"
   },
   {
    "id": "C462800_4B78",
@@ -2010,8 +2010,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "アシェップカのどこかに、密閉された建物があるらしい。そこは、かつて天空魚の養殖を試みようと設けられたプラントだったらしいので、かなり有力な情報。ただし建物の中に入れればの話だが・・",
-   "en": "",
-   "status": "todo"
+   "en": "There's said to be a sealed building somewhere in Ashepka. It was a plant built to try farming sky fish, so this is a pretty hot lead. That is, if you can get inside...",
+   "status": "done"
   },
   {
    "id": "C462800_4C2C",
@@ -2019,8 +2019,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "第１１３回天空キャノンボール第３ＣＰ　　　　　＜＜ヤプンヤ＞＞　　　　　　高空層・南エリア・高度かなり低め　　主な出身選手／ゲン・マサ・テツ　　　　　　　　　　カレン・セイロン　　",
-   "en": "",
-   "status": "todo"
+   "en": "113th Sky Cannonball, Checkpoint 3: <Yapunya>. High Sky, south area, very low altitude. Main racers from here: Gen, Masa, Tetsu, Karen, Ceylon",
+   "status": "done"
   },
   {
    "id": "C462800_4CE0",
@@ -2028,8 +2028,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ビアラのミルクハウスで情報一覧に目をやり、毎日のように肩を落としては酒におぼれる日々を繰り返している男がいる１０年前、子守りをしていた大富豪の子供を不注意から死なせてしまったらしい",
-   "en": "",
-   "status": "todo"
+   "en": "At Biara's Milk House, a man checks the info list daily, slumps, and drowns in drink. Ten years ago, while babysitting, he carelessly let a tycoon's children die, it seems.",
+   "status": "done"
   },
   {
    "id": "C462800_4D94",
@@ -2037,8 +2037,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "フローティアの全空層を、スミからスミまで完全に網羅したパーフェクトガイドこれさえあれば、もう空で迷う事は決してないのだ！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A perfect guide that covers every sky layer of Floatia from corner to corner. With this, you'll never, ever get lost in the sky again!",
+   "status": "done"
   },
   {
    "id": "C462800_4E48",
@@ -2046,8 +2046,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "フローティアには、数々の口承伝説があるが、各大陸によって多少の違いがあるその違いをビアラにいる学者が調査している。　ミルクハウスを通じてその情報を買い取ってくれているようだ。　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Floatia has many oral legends, and they differ a little on each continent. A scholar in Biara is studying the differences, and buys such info through the Milk House.",
+   "status": "done"
   },
   {
    "id": "C462800_4EFC",
@@ -2055,8 +2055,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "１０年前に不注意から子供を落としてしまったために、その執事の苦悩の日々が始まったという。　しかし子供たちが、あのジュウとスイであったとは驚いた。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Ten years ago he carelessly dropped the children, and so began that butler's days of torment. But what a surprise that the children were none other than Juu and Sui.",
+   "status": "done"
   },
   {
    "id": "C462800_4FB0",
@@ -2064,8 +2064,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "ネズミ３兄弟は、東側のラインをまわり込んで浮空する予定らしい。　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The Three Mouse Brothers plan to fly round by the eastern line, it seems.",
+   "status": "done"
   },
   {
    "id": "C462800_5064",
@@ -2073,8 +2073,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "公正取引委員会の勧告に対し、ドロゾフたちは、何か仕返しを企んでいるらしいドロゾフよりもレオポルドの方が、意外と危ない男かも・・・　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Dorozov's bunch seem to be plotting some revenge for the Fair Trade Commission's order. Leopold may well be a more dangerous man than Dorozov...",
+   "status": "done"
   },
   {
    "id": "C462800_5118",
@@ -2082,8 +2082,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "未だ、発見されぬ、伝説の大陸「クラウシア」。　その存在を明らかにすべく、我が探検隊は勇敢な冒険野郎を募集している。　　集え！　冒険者達！！　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The legendary continent \"Clausia,\" still undiscovered. To prove that it exists, our expedition is looking for brave adventurers. Unite, adventurers!!",
+   "status": "done"
   },
   {
    "id": "C462800_51CC",
@@ -2091,8 +2091,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "まず大量の反重鉄を用意します。それを核となる無人島に集めて固めます。反重鉄の特性を逆に利用して、小さな浮遊岩を集める（磁力で引き合わせる）。植物や水を持ってきて終わり。簡単でしょ？",
-   "en": "",
-   "status": "todo"
+   "en": "Get lots of gravite. Pack it onto a deserted island as the core. Use its nature in reverse to draw in small floating rocks (magnetism). Add plants and water. Easy, right?",
+   "status": "done"
   },
   {
    "id": "C462800_5280",
@@ -2100,8 +2100,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "シャンチェンの竹で出来たセイロに、　笹の葉をしきつめて、笹マンを置く。　片手ぐらいの少量の水を上にかけて、　蒸すこと１０分。　できあがり！　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Line a steamer made of Shanchen bamboo with bamboo leaves and set the bamboo buns on top. Sprinkle on a small handful of water and steam for 10 minutes. All done!",
+   "status": "done"
   },
   {
    "id": "C462800_5334",
@@ -2109,8 +2109,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "昨年、購入したばかりの浮空機売りますＳクラスでは希少のワインカラー。　　浮空５６０００ｋｍで、年式のわりには浮空距離は少なく、内・外装ともに美。早いもの勝ち！！　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Selling my skycraft, bought just last year! Wine red, rare for an S-Class. 56,000 km flown, low for its age. Beautiful inside and out. First come, first served!!",
+   "status": "done"
   },
   {
    "id": "C462800_53E8",
@@ -2118,8 +2118,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "天空魚のウロコは淡い蛍光色の光を放っているが、はがれ落ちるとすぐ色あせるしかし輝きを保ったままのウロコ所有法を発見！「塩水」である。「塩水」に漬けておけばある程度の輝きは保たれる。",
-   "en": "",
-   "status": "todo"
+   "en": "A sky fish's scales give off a pale glow, but fade once they fall off. Now there's a way to keep them shining: \"salt water\"! Soak them in it and some of the glow will last.",
+   "status": "done"
   },
   {
    "id": "C462800_549C",
@@ -2127,8 +2127,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "イカサマの神と呼ばれたＳ．ゲーが、勝ちたい貴方のために究極のイカサマ法をそしてカジノの店員のために究極のイカサマ防衛策を伝授。場所はハイソヒルズ教授料は１回１０００エアで受け付け中",
-   "en": "",
-   "status": "todo"
+   "en": "S. Lick, god of cheating, teaches the ultimate tricks to you who want to win, and the ultimate defense to casino staff. In Haiso Hills. 1,000 Air a lesson. Apply now!",
+   "status": "done"
   },
   {
    "id": "C462800_5550",
@@ -2136,8 +2136,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "個人情報ファイルＮＯ．４４　　　　　レイモンド・ウー／男／５２歳　　　　ヤプンヤに本社を構える一流商社、　　「飛交易公司」の社長。　　現在、娘のカレンは天空キャノンボールに出場中　",
-   "en": "",
-   "status": "todo"
+   "en": "Personal Data File No. 44: Raymond Wu, male, 52. President of Fei Trading Company, a top firm based in Yapunya. His daughter Karen is now racing in the Sky Cannonball.",
+   "status": "done"
   },
   {
    "id": "C462800_5604",
@@ -2145,8 +2145,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "天空キャノンボールに次ぐ世界的レースフライングサーカスの開催日時が決定！地の月１２日開催。　出場資格は１８歳以上、過去に大きな大会で功績を残した者で男女不問。　詳細は実行委員会まで",
-   "en": "",
-   "status": "todo"
+   "en": "The Flying Circus, a world race second only to the Sky Cannonball, is set for the 12th of Land Month! Men and women 18 or over with major race results. Ask the committee.",
+   "status": "done"
   },
   {
    "id": "C462800_56B8",
@@ -2154,8 +2154,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "あるはずの大陸が見あたらない。意外とよくあること。そんな時はまずマップを見て、その大陸に近づいたらスロットルを下げ、旋回ダ！　こうするだけで発見率がぐんと上がるはずネ！　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The continent should be here, but it's not. It happens a lot. First check the map, get close, throttle down, and circle, yeah! Your odds of finding it shoot up, see!",
+   "status": "done"
   },
   {
    "id": "C462800_576C",
@@ -2163,8 +2163,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "夕時の風向きと、くちびるのかわき具合を確かめ、１年間の統計をとります。　それにより、翌日の天候は、大体予測が立てられるようになるハズ！　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Check the evening wind and how dry your lips are, and keep records for one year. Then you should be able to predict most of the next day's weather!",
+   "status": "done"
   },
   {
    "id": "C462800_5820",
@@ -2172,8 +2172,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "低空層と中空層を分断する遮断風だが、今年の吹き始めは変則的だ。　水の月の４日頃にいったん止み、土の月の２５日頃からふたたび吹き始めるというのが、今年の気象予測として発表されている。",
-   "en": "",
-   "status": "todo"
+   "en": "The Barrier Wind between the Low Sky and Mid Sky is irregular this year. The forecast: it stops around the 4th of Water Month and returns around the 25th of Earth Month.",
+   "status": "done"
   },
   {
    "id": "C462800_58D4",
@@ -2181,8 +2181,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "占い師を募集しているらしい。　給料は出来高制で、有名になれば、ものすごい収入が期待できるようだ。　有名になるコツは、とにかく何でも大げさにやればいいらしいのだが・・・　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Fortune-tellers wanted, it seems. You're paid by results, and if you get famous, the income is huge. The trick to getting famous is just to overdo everything, apparently...",
+   "status": "done"
   },
   {
    "id": "C462800_5988",
@@ -2190,8 +2190,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "どこかで新しい反重鉄鉱脈が発見されたまだ場所は公にされないのに盗掘が後を絶たない。　結局、反重鉄は誰もが欲しがる鉱物なのだ。　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "A new gravite vein has been found somewhere. The site isn't public yet, but there's no end to the illegal mining. In the end, gravite is a mineral everyone wants.",
+   "status": "done"
   },
   {
    "id": "C462800_5A3C",
@@ -2199,8 +2199,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "カンタールの復活で開催が決定した、　今年のＢｅｆ１観戦チケットがあまっているので、１番高値を付けてくださった方にお譲りします。　　　　　　　　　　　　　　　　ロッパンド／ポコ　　　",
-   "en": "",
-   "status": "todo"
+   "en": "With Cantar's comeback, this year's Bef-1 is on! I have spare tickets, so I'll let them go to whoever offers the highest price. Poco, Roppand",
+   "status": "done"
   },
   {
    "id": "C462800_5AF0",
@@ -2208,8 +2208,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "世界中で愛され、最もポピュラーな主食であるヒカラ麦パン。　その原料であるヒカラ麦は、浮遊する大陸ならではの、特異な栽培方法をとる。　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Hikara wheat bread is loved all over the world as the most popular staple food. Hikara wheat itself is grown in a peculiar way, possible only on floating continents.",
+   "status": "done"
   },
   {
    "id": "C462800_5BA4",
@@ -2217,8 +2217,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "背中にボンベをしょった姿に似ている所から、こう名づけられた。　アンナセンドの沼地で見たという者がいたが、その真偽は定かではない　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "So named because it looks as if it has a gas tank, or bombe, on its back. Someone claims to have seen one in an Annasend swamp, but there's no telling if it's true.",
+   "status": "done"
   },
   {
    "id": "C462800_5C58",
@@ -2226,8 +2226,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "フローティアの若者たちの間で、密かなブームになっているファッションリング某有名ミュージシャンが、デザインしたそのシルエットは実に妖艶である。　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The fashion ring that's a quiet craze among Floatia's young people. Designed by a certain famous musician, its silhouette is truly bewitching.",
+   "status": "done"
   },
   {
    "id": "C462800_5D0C",
@@ -2235,8 +2235,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "空で方向が分からなくなったときは、　この言葉を唱えてみるといい。　　　　「南を向いて、ひだり側、ひーひー東」南を向いた時、左側は東なのだ。　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "When you lose your bearings in the sky, try chanting this: \"Face the south, and on your left, eee, eee, east!\" When you face south, your left side is east.",
+   "status": "done"
   },
   {
    "id": "C462800_5DC0",
@@ -2244,8 +2244,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "サウスアイランドで楽器店を営んでいるペールポップ氏は、大の天体マニアだ。つい最近も、２００年に１度の流星群の到来に、仕事も手に付かぬ状態だった。　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Palehop, who runs a music shop on South Island, is mad about the stars. Just lately, a meteor shower that comes once in 200 years left him unable to do any work.",
+   "status": "done"
   },
   {
    "id": "C462800_5E74",
@@ -2253,8 +2253,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "浮空機に現時点で可能な限りのフル装備を整え、目指すは最上層の高空層。　　そしてフルスロットルでさらに上昇！！その果てには一体何が！？　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Fit your skycraft with the best gear you can get right now and head for the top layer, the High Sky. Then climb even more at full throttle!! What in the world lies beyond!?",
+   "status": "done"
   },
   {
    "id": "C462800_5F28",
@@ -2262,8 +2262,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "世界に一匹しか存在しないと言われる、メスの天空魚。１０年に一度の産卵期になると、オスは大挙して１匹のメスの元へ集まってくるという。　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The female sky fish, said to be the only one in the world. In the laying season, once every 10 years, the males gather in droves around that single female.",
+   "status": "done"
   },
   {
    "id": "C462800_5FDC",
@@ -2271,8 +2271,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "大陸には、反重鉄と呼ばれる鉱物が大量に埋まっている。　反重鉄は文字どおり重力に逆らう性質を持ち、この力により大陸は浮いているわけだ。　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Huge amounts of an ore called gravite lie buried in the continents. As its name says, gravite defies gravity, and that power keeps the continents afloat.",
+   "status": "done"
   },
   {
    "id": "C462800_6090",
@@ -2280,8 +2280,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "反重鉄はなぜ浮くのか？　　　　　　　それは、反重鉄に含まれる磁力成分が、危低層中の特殊磁力粒子と反発しあい、宙に浮くことが出来るのだ。　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Why does gravite float? Because the magnetic matter inside it repels the special magnetic particles in the Danger Sky, and that lets it hang in the air.",
+   "status": "done"
   },
   {
    "id": "C462800_6144",
@@ -2289,8 +2289,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "今年で１１３回目となるこの大会は、　１０年に１度開催されている。　　　　すなわち１１３０年の歴史を持つのだ。レース発祥時は風力を利用したものなどもあったという。　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "This year's race is the 113th, and it's held once every 10 years. That gives it 1,130 years of history. In the early days, some craft even ran on wind power, they say.",
+   "status": "done"
   },
   {
    "id": "C462800_61F8",
@@ -2298,8 +2298,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "楽しい時はあっという間に時間が過ぎ、退屈な時はその逆に感じるというアレだゲームをやってると、１時間が１分位に感じたりしませんか？　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Time flies when you're having fun, and crawls when you're bored. You know the one. When you're playing a game, doesn't 1 hour feel like about 1 minute?",
+   "status": "done"
   },
   {
    "id": "C462800_62AC",
@@ -2307,8 +2307,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "私たちの住む世界には、上から順に、　高空層・中空層・低空層・危低層の　　４つがある。　ウワサでは、もう一つ上にも層があるということだが・・・　　　　　　　　　　　　　　　　　　　　",
-   "en": "",
-   "status": "todo"
+   "en": "The world we live in has 4 layers. From the top: High Sky, Mid Sky, Low Sky and Danger Sky. But rumor has it that there's one more layer above...",
+   "status": "done"
   },
   {
    "id": "C462800_6360",
@@ -2316,8 +2316,8 @@
    "box": "news_articles",
    "max": 180,
    "jp": "先日、大陸の一部が崩壊してしまった、サウスアイランドから、なんと温泉が吹き出したというウワサ・・・　　　　　過疎化が進むなか、新しい観光スポットとしての再建も夢じゃない？？？　　　",
-   "en": "",
-   "status": "todo"
+   "en": "Rumor says a hot spring has burst out on South Island, where part of the continent just collapsed... With people moving away, could it be reborn as a new tourist spot???",
+   "status": "done"
   }
  ]
 }
