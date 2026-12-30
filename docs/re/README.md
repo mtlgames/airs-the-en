@@ -12,8 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| `disc.md` | Prior work, ISO layout, `CDIMG.BIN` master table (`0x800B5F6C`), dynamic slots, STR/XA LBAs, Phase 3 rebuild plan | **verified** (disassembly + full unpack; unused gap roles marked guess) |
-| `compression.md` | LZSS bitstream (`0x80015E40`), roundtrip recompressor, `0x80`/`0x800` sub-block container headers | **verified** (disassembly + 24-block roundtrip + all 2,532 scripts decompressed) |
+| `disc.md` | Prior work, ISO layout, `CDIMG.BIN` master table (`0x800B5F6C`), dynamic slots, STR/XA LBAs, fixed-LBA rebuild | **verified** (disassembly and byte-identical repack, unused gap roles marked guess) |
+| `compression.md` | LZSS bitstream (`0x80015E40`), roundtrip recompressor, `0x80`/`0x800` sub-block container headers | **verified** (disassembly and roundtrip of all 2,532 scripts, compressed text tables and graphics) |
 | `text.md` | All 3 text encodings (BE-SJIS scripts, LE-SJIS fixed tables, 1-byte custom font tables), all 2,532 scripts, complete control code table | **verified** (disassembly + full 2,532-script control-code walk, 0 errors) |
 | `font.md` | Both font engines (`0x8001AE74` BIOS `Krom2RawAdd` + 7 callers; `e1_s57` 1-byte bitmap font + `0x800C17CC`), Phase 5 English plan | **verified** (disassembly + rendered font atlas) |
 | `memory.md` | `SLPS_019.16` header, RAM map, task scheduler & game-state variables, verified EXE free-space caves | **verified** (disassembly + live Phase 2 warp/save/strview runs + `watch.lua` free-space sweep) |

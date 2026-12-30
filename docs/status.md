@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build (not started; phase 2 finished 2026-12-30). Last build: an unpatched copy of the dump.
+- **Phase:** 4. Extract (not started). Last build is the byte-identical Japanese disc.
 - **Done:**
   - Phase 0: template filled in, dump pinned in `rom.sha1`, pre-commit hook + guard hook wired, PCSX-Redux QA fork +
     SCPH-5500 BIOS + mkpsxiso, armips, xdelta3 fetched into `tools/`, selfcheck & boot smoke pass.
@@ -38,11 +38,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Verified free-space candidates via `watch.lua` + static xref scan (`docs/re/memory.md`):
       `0x800A3588..0x800A3758` (464 B) and `0x800BB054..0x800BB8C4` (2,160 B) = **2,624 B verified FREE**;
       `0x800C65D8..0x800C69FC`, `0x800C701D..0x800C8088`, and `0x80110000..0x80157FFF` (`malloc3` heap) = **NOT FREE**.
-- **Next:** phase 3 (Identity build).
-  - Build in-place PS1 Mode 2 Form 1 image unpack/repack (`CDIMG.BIN` + `SLPS_019.16`) with exact EDC/ECC recomputation
-    (bypassing `dumpsxiso` 2.30 which segfaults on this disc; see `docs/re/disc.md`).
-  - Wire `tools/build.py` to produce a byte-identical rebuild of `rom/Airs, The (Japan).bin` (SHA-1 matching `rom.sha1`)
-    and add the identity test to `tools/check.py`.
+  - Phase 3 (2026-12-30): `tools/disc.py` unpacks and rewrites `CDIMG.BIN` and `SLPS_019.16` at fixed LBAs,
+    regenerating Mode 2 Form 1 EDC and P/Q parity on all 13,629 sectors. `tools/build.py` produced
+    `build/airs_en.bin` (727,466,544 bytes, SHA-1 `c7a5704df2d0ff3ea3dbc890204d0bf3ef8183d3`).
+    `python -X utf8 tools/check.py --compression` passed all 14 tests including full disc comparison,
+    changed-sector parity and LZSS script/table/graphics roundtrips. Normal checks include disc identity
+    and omit the two slow compression tests.
+- **Next:** phase 4 (Extract).
+  - Use `disc.unpack(ROM)` and the maps in `docs/re/text.md` to extract the three encodings to `script/`.
+    Keep control codes, offsets and original byte variants. Test byte-exact re-encoding and complete
+    coverage of the text ranges against the original dump.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (scripted input works); Redump hash comparison; FMV audio
   tracks (`ALLMOV.STR`, `S1..S6_2`) for spoken Japanese (check in Phase 6).

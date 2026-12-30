@@ -32,15 +32,22 @@ Adventure*, which is an unrelated game). Only Japanese fan wikis/databases exist
 | 278673 | 30474 | S777.STR | byte-identical to S6_1.STR (**verified**, sha1) |
 | 309147 | 150 | (none) | empty sectors: submode 0, payload all zero (**verified**) |
 
-## Disc access and Phase 3 rebuild plan
+## Disc access and in-place rebuild
 
 - The EXE does **not** use `CdSearchFile` or ISO filenames for `CDIMG.BIN`, `*.STR`, or `*.XA`: every file is read by
   **hardcoded absolute disc LBA** (`CdIntToPos` at `0x800905D4`, `CdRead` at `0x80092468`). **verified** by
   disassembling `0x8003388C..0x80034038` and finding all LBA tables in `SLPS_019.16`.
 - `dumpsxiso` 2.30 segfaults (exit 139) after extracting `S777.STR` and leaves `layout.xml` empty.
-- **Phase 3 rebuild plan:** patch `CDIMG.BIN` (LBA `265044`, 13213 sectors) and `SLPS_019.16` (LBA `278257`, 416
-  sectors) in-place inside a copy of `rom/Airs, The (Japan).bin`, recomputing Mode 2 Form 1 EDC/ECC for each modified
-  sector. No disc files shift LBAs, so all hardcoded STR/XA/CDIMG LBAs remain valid.
+- **Verified rebuild** in `tools/disc.py` and `tests/test_disc.py`. After `check_rom.check()`, call
+  `files = disc.unpack(ROM)`. Edit the bytearrays `files[disc.CDIMG]` and `files[disc.EXE]` at **file** offsets,
+  keeping their lengths fixed. `disc.repack(ROM, OUT, files)` copies the track and rewrites all 13,629 sectors
+  of those two files. The other LBAs, including XA and movies, stay untouched.
+- Each 2,352-byte sector keeps its 24-byte header. EDC covers both copies of the XA subheader and the 2,048
+  user bytes. For ECC, zero the four address/mode bytes in the calculation only. Compute P first and include
+  it when computing Q. The test swaps two real EXE payloads with matching subheaders and checks every output
+  byte against their known parity and the original sector addresses.
+- `python -X utf8 tools/check.py` rebuilds in a temporary directory and compares every byte against the SHA-1
+  checked original. This remains an identity test when the normal build starts applying edits.
 
 ## `CDIMG.BIN` file table (EXE `0x800B5F6C`, file `0x0A676C`)
 

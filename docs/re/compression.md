@@ -31,8 +31,11 @@ There is only **one** compression algorithm in the entire game (`0x80015E40(src=
   `EXE_0x800AC378`, `CDIMG_e1_83`, and 20 town scripts) with 100% decompress-equal output in 0.75 s, coming within
   ~0.5–1.5% of the original compressed sizes (e.g. `15,181` vs `15,170` B on `e1_83`, `+0 B` on `e3_s1`). Adding lazy
   matching in Phase 3/4 should beat or match the original sizes on every block.
-- For Phase 3 **identity build**, unmodified compressed blocks can be preserved verbatim, while our compressor/decompressor
-  pair is tested on every block for exact roundtrip (`decompress(compress(raw)) == raw`).
+- The **identity build** keeps compressed streams and gaps verbatim. `python -X utf8 tools/check.py --compression`
+  also verifies `decompress(compress(raw)) == raw` and exact consumption of the new stream for all 2,532 dialogue
+  scripts, the three compressed text tables, the EXE status graphic, seven title/menu screens and distinct
+  opcode-0 VRAM pages (`tests/slow_compression.py`). This checks content. Edited streams still need a size
+  check against their allocation before insertion.
 
 ## Sub-block container headers (`CDIMG.BIN`)
 
