@@ -9,7 +9,9 @@
 gfx/<name>.tsv: x, y, w, h (the box cleared and redrawn), jp, en, style. Only boxes change. en: [n] starts a line,
 "=" keeps the original, "-" only clears. style, space separated: size=small|normal|tall (capitals 7, 9, 11 px) bold
 align=l|c|r track=N lead=N dx=N dy=N zoom=N ink=N bg=N outline=N shadow=N (palette indices) from=X,Y (clean background)
-warp=TOP>BOTTOM,.. (rebuild straight edges behind the box: their x in the row above it and in the row below it)."""
+warp=TOP>BOTTOM,.. (rebuild straight edges behind the box: their x in the row above it and in the row below it)
+tail (two small lines in 16 px: the last pixel row of a p, g or y may be cut off).
+render also holds the labels to glossary.md."""
 import struct
 import sys
 
@@ -133,7 +135,7 @@ def rows(name):
 
 
 STYLES = {"size", "bold", "align", "track", "ink", "bg", "outline", "shadow", "from", "dx", "dy", "lead", "zoom",
-          "warp"}
+          "warp", "tail"}
 
 
 def draw(image, box, text, style):
@@ -185,7 +187,7 @@ def draw(image, box, text, style):
         for (i, j), colour in [*under.items(), *((p, ink) for p in ink_at)]:
             if x <= i < x + w and y <= j < y + h:
                 px[i, j] = colour
-            elif colour == ink and (i, j) in ink_at:
+            elif colour == ink and (i, j) in ink_at and not ("tail" in style and j == y + h):
                 bad.append(line)
     return [f"{line!r} does not fit {w}x{h} at {x},{y} ({pixelfont.width(line, bold, track) * zoom} px wide)" for line in dict.fromkeys(bad)]
 
@@ -213,11 +215,30 @@ def strays(name, image, table):
     return bad
 
 
+def term_problems(name):
+    """Labels whose Japanese holds a glossary term and whose English doesn't, so a sign says what the script says."""
+    import batches
+    bad, terms = [], batches.glossary()
+    for line in (ROWS / f"{name}.tsv").read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith(("#", "x\t")):
+            bad += label_problems(*line.split("\t")[4:6], terms)
+    return bad
+
+
+def label_problems(jp, en, terms):
+    import batches
+    if en in ("=", "-"):
+        return []
+    said = " ".join(en.replace("[n]", " ").split()).lower()
+    return [f"glossary: {jp} -> {ens[0]}, not {en}" for jps, ens, _ in terms
+            if any(batches.has_term(jp, j) for j in jps) and not any(e.lower() in said for e in ens)]
+
+
 def render(name):
     """Draw gfx/<name>.tsv over the original; returns the problems."""
     image = Image.open(JP / f"{name}.png")
     before, table = image.copy(), rows(name)
-    bad = []
+    bad = term_problems(name)
     for n, (box, text, style) in enumerate(table):
         x, y, w, h = box
         if x < 0 or y < 0 or x + w > image.width or y + h > image.height:

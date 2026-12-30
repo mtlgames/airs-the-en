@@ -3,7 +3,7 @@ x	y	w	h	jp	en	style
 64	0	64	16	ショッピングモール	Shopping Mall	size=normal align=c bg=0
 128	0	64	16	ミルクハウス	Milk House	size=normal align=c bg=0
 192	0	63	16	土屋	Earth Shop	size=normal align=c bg=0
-0	16	64	16	パンサーカンパニー	Panther HQ	size=normal align=c bg=0
+0	16	64	16	パンサーカンパニー	Panther[n]Company	size=small align=c bg=0 lead=8 tail
 64	16	64	16	マッキンパーク	McIntyre Park	size=normal align=c bg=0
 128	16	64	16	イベントホール	Event Hall	size=normal align=c bg=0
 192	16	63	16	カジノ	Casino	size=normal align=c bg=0

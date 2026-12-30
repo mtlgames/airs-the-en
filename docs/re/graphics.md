@@ -65,6 +65,11 @@ multiplication sign at 104,128, which is no text and stays.
 `python -X utf8 tools/gfx.py render` also runs the skill's `rectcover.py` rule: strokes that leave a box must land in another
 redrawn box. The two places listed in `NEIGHBOURS` run into art that stays (the `LV` beside 次の, the frame beside 分).
 
+`render` and `tests/test_gfx.py` also hold every label to `glossary.md`, so a term changed in the script fails here until its sign
+follows (`大会施設` said Race Facilities on six banners after the script had moved to "race center"). Names too long for one line
+of a 16 px box stand in two small lines: Edge's Workshop, Amur's Orphanage, Panther Company, Fei Trading Company, Earth Shop,
+Dark Shop.
+
 The status sheet also holds the menu font. Six marks the English never uses are redrawn as letter pairs for the default
 names (`tools/names.py`, `font.md`).
 
@@ -86,6 +91,6 @@ captured rectangle (race labels, the 32x32 battle words, `OFFICIAL REPAIR DONE!!
 - **`*.STR` FMVs**: `ALLMOV.STR`, `LOOP.STR`, `ROLE.STR`, `S1.STR`, `S3.STR`, `S4.STR`, `S6_1.STR`, `S6_2.STR`
   (`S777.STR` = `S6_1.STR`). All are 320×240 15 fps MDEC + 37.8 kHz stereo XA audio.
   - **Wrong in phase 1:** `S1`, `S3`, `S4`, `S6_1`, `S6_2` and `LOOP` do carry Japanese text. Found and replaced in phase 6:
-    `movies.md`. `ROLE.STR` is English. No movie has speech.
+    `movies.md` (with the `エアーズ` in the moving logo of `S1` and `LOOP`). `ROLE.STR` is English. No movie has speech.
   - **Follow-up:** verify whether `e1_s74` (`12,180 B` boot VRAM upload) or `e2_s105`/`e2_s115` contain any small
     unflagged labels during the Phase 5 marker tour.

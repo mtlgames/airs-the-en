@@ -13,7 +13,9 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Everything | Not started: setting up the tools |
+| Script, menus, graphics, movie subtitles | Translated and reviewed |
+| Putting it all into the disc image | Next |
+| Playtest, release | Not started |
 
 ## What's here
 

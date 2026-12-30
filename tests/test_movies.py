@@ -7,6 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
+import numpy as np
+
 import disc
 import movies
 
@@ -67,6 +69,30 @@ class TestMovies(unittest.TestCase):
             with self.assertRaises(ValueError):
                 movies.layout([row, later])
         movies.layout([row, (25, 28, 40, 44, "1", "c", "a race"), (10, 12, 20, 24, "2", "c", "a race")])
+
+    def test_logo_is_painted_out(self):
+        """Only the macroblocks of the logo sheet change, the result fits its sectors and shows the sheet's pixels."""
+        for movie, number in (("s1", 759), ("s1", 836), ("s1", 866), ("loop", 297), ("loop", 390), ("loop", 401)):
+            data, sectors = load(movie, number)
+            rows, paint = movies.layout(movies.cues()[movie]), movies.logo(movie, number)
+            self.assertFalse([r for r in rows if r[0] <= number <= r[3]], (movie, number))
+            new = movies.frame(data, sectors, number, rows, movie)
+            self.assertLessEqual(len(new), sectors * movies.CHUNK)
+            q = struct.unpack("<H", data[4:6])[0]
+            old, new = movies.to_bits(data[8:]), movies.to_bits(new[8:])
+            a, b = movies.split(old), movies.split(new)
+            for n in range(300):
+                before, after = old[a[n]:a[n + 1]], new[b[n]:b[n + 1]]
+                place = divmod(n, movies.ROWS)
+                if place in paint:
+                    mask, light, _, _ = paint[place]
+                    mb = movies.decode(after, q)
+                    shown = np.block([[mb[2], mb[3]], [mb[4], mb[5]]])
+                    self.assertLess(np.abs(shown - light)[mask].mean(), 16, (movie, number, place))
+                elif before != after:  # an unlisted block between two listed ones is encoded again
+                    self.assertLess(np.abs(movies.decode(after, q) - movies.decode(before, q)).mean(), 4, (movie, number, place))
+        self.assertEqual(movies.logo("s1", 758), {})
+        self.assertEqual(movies.logo("s3", 300), {})
 
     def test_table(self):
         for movie, rows in movies.cues().items():

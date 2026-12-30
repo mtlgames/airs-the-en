@@ -341,3 +341,7 @@
 - [ ] town06_164_0D36 | Unnatural bargain between friends | Let's go look for him after all. But you two have to wait right here!!
 - [ ] town10_114_019C | Stiff phrasing blunts the woman's anguish | No, there must've been something we could've done! It didn't have to end like this...
 - [ ] town10_126_0330 | Awkward phrasing weakens Cantar's resolve | I want to stay here with my people, after all. Yours truly is bowing out of the race, darlings.
+- [ ] E09BB2C_087A | "Nearsighted eyes" is awkward (reviewer's "Leaf that cures nearsightedness." doesn't fit 14x5) | Restores nearsighted vision.
+- [ ] E09BB2C_14C8 | Loses the image of lightning tearing the air (shortened to fit 14x5) | Class 3 all-purpose front part. Cuts air like lightning.
+- [ ] E0A16A4_06D8 | Loafers is too specific for 革靴; "Leather Shoes" is over the 64 px slot | Man in Shoes
+- [ ] C462800_1068 | Loses the teacher's self-deprecation (shortened to fit 36x5) | Hobbies: reading, flowers. Skill: knitting. Favorite word: honesty. Awkward; sincerity's my only virtue. Would you court me with marriage in mind? Teacher, 33, Welcand

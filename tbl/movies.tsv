@@ -163,6 +163,7 @@ loop	676	678	685	688	2	60	正と負	Plus and Minus
 loop	689	691	703	706	1	60	カダスゲート	Kadath Gate
 loop	689	691	700	703	2	60	天高層	High Sky
 loop	707	709	720	722	1	60	改造	Mods
+loop	722	725	731	734	2	180	繁殖	Breeding
 loop	723	725	730	732	1	60	追跡パーツ	Tracking Parts
 loop	723	725	735	738	2	60	沈下	Sinking
 loop	733	735	745	747	1	60	ラヴクトの血	Blood of the Lovects

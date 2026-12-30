@@ -5,7 +5,8 @@
 
 STR version 2 stores every macroblock on its own (the DC level is absolute), so only the 16x16 blocks that hold text are
 encoded again. All other blocks keep their exact bits, and each column is padded back to its old 16-bit phase, so the
-picture is not touched and the patch does not carry it."""
+picture is not touched and the patch does not carry it. The one change to the picture: the small エアーズ across the moving
+logo is painted out with gfx/movies/logo_<movie>.png (LOGO)."""
 from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 import math
@@ -30,6 +31,11 @@ CLEAR = 184  # first pixel row that is text only; blasts in the picture bleed do
 TOP = {"1": 187, "2": 202}
 CHUNK = 2016
 END = "0111111111"
+# movie: (first frame, last, box x, y, w, h). The sheet holds that box of every frame, LOGO_COLUMNS in a row; alpha marks
+# the pixels to replace, in whole 2x2 cells (one colour sample).
+LOGO = {"s1": (759, 866, 46, 82, 228, 58), "loop": (297, 401, 0, 80, 154, 90)}
+LOGO_COLUMNS = 6
+LOGO_SHEETS = ROOT / "gfx" / "movies"
 
 # MPEG-1 AC codes in (run, level) order: levels 1.. of run 0, then of run 1, ... as code/length.
 _LEVELS = [40, 18, 5, 4, 3, 3, 3] + [2] * 10 + [1] * 15
@@ -210,24 +216,55 @@ def layout(rows):
     return out
 
 
-def frame(data, chunks, number, rows):
-    """The frame's bitstream with its subtitles in English, or None when no row covers it."""
+@lru_cache(None)
+def logo_sheet(movie):
+    from PIL import Image
+    return np.asarray(Image.open(LOGO_SHEETS / f"logo_{movie}.png").convert("RGBA")).astype(float)
+
+
+def logo(movie, number):
+    """{(column, row): (mask, Y, Cr, Cb)} of the macroblocks whose katakana is painted out in this frame."""
+    first, last, x, y, w, h = LOGO.get(movie, (0, -1, 0, 0, 0, 0))
+    if not first <= number <= last:
+        return {}
+    down, across = divmod(number - first, LOGO_COLUMNS)
+    screen = np.zeros((ROWS * 16, COLUMNS * 16, 4))
+    screen[y:y + h, x:x + w] = logo_sheet(movie)[down * h:down * h + h, across * w:across * w + w]
+    r, g, b = (screen[..., i] for i in range(3))
+    light = 0.299 * r + 0.587 * g + 0.114 * b
+    red, blue = (r - light) / 1.402 + 128, (b - light) / 1.772 + 128
+    out = {}
+    for col in range(COLUMNS):
+        for row in range(ROWS):
+            part = np.s_[row * 16:row * 16 + 16, col * 16:col * 16 + 16]
+            if (mask := screen[part][..., 3] > 0).any():
+                small = [v[part].reshape(8, 2, 8, 2).mean((1, 3)) for v in (red, blue)]
+                out[col, row] = mask, light[part], *small
+    return out
+
+
+def frame(data, chunks, number, rows, movie=None):
+    """The frame's bitstream with its subtitles in English and its logo clean, or None when it has neither."""
     active = [r for r in rows if r[0] <= number <= r[3]]
-    if not active:
+    paint = logo(movie, number)
+    if not active and not paint:
         return None
     q = struct.unpack("<H", data[4:6])[0]
     bits = to_bits(data[8:])
     marks = split(bits)
     source = {}
     for col in range(COLUMNS):
-        for row in range(CLEAR // 16, ROWS):
+        for row in range(min([CLEAR // 16, *(r for _, r in paint)]), ROWS):
             n = col * ROWS + row
             source[col, row] = decode(bits[marks[n]:marks[n + 1]], q)
     plane = np.zeros((ROWS * 16, COLUMNS * 16))
     for (col, row), mb in source.items():
         plane[row * 16:row * 16 + 16, col * 16:col * 16 + 16] = np.block([[mb[2], mb[3]], [mb[4], mb[5]]])
     canvas = plane.copy()
-    canvas[CLEAR:] = 0
+    if active:
+        canvas[CLEAR:] = 0
+    for (col, row), (mask, light, _, _) in paint.items():
+        canvas[row * 16:row * 16 + 16, col * 16:col * 16 + 16][mask] = light[mask]
     for first, full, last, gone, line, x, en in active:
         light = 255 * min(1, (number - first + 1) / (full - first + 1), (gone - number + 1) / (gone - last + 1))
         if line == "fit":
@@ -238,12 +275,12 @@ def frame(data, chunks, number, rows):
         else:
             draw(en, x, TOP[line], light, canvas)
     change = np.abs(canvas - plane).reshape(ROWS, 16, COLUMNS, 16).max((1, 3))
-    dirty = {(col, row) for col, row in source if change[row, col] > 6}
+    dirty = {(col, row) for col, row in source if change[row, col] > 6 or (col, row) in paint}
     for floor, pad in ((1, True), (1, False), (2, False), (4, False)):
         out, size = [], 0
         for col in range(COLUMNS):
             base = col * ROWS
-            hit = [r for r in range(CLEAR // 16, ROWS) if (col, r) in dirty]
+            hit = [r for r in range(ROWS) if (col, r) in dirty]
             if not hit:
                 part = [bits[marks[base]:marks[base + ROWS]]]
             else:
@@ -253,7 +290,11 @@ def frame(data, chunks, number, rows):
                     if row in hit:
                         y = canvas[row * 16:row * 16 + 16, col * 16:col * 16 + 16]
                         mb[2:] = y[:8, :8], y[:8, 8:], y[8:, :8], y[8:, 8:]
-                        mb[:2, max(0, CLEAR - row * 16) // 2:] = 128  # above that: colour of the picture's glow
+                        if active:
+                            mb[:2, max(0, CLEAR - row * 16) // 2:] = 128  # above that: colour of the picture's glow
+                        if (col, row) in paint:
+                            mask, _, red, blue = paint[col, row]
+                            mb[0][mask[::2, ::2]], mb[1][mask[::2, ::2]] = red[mask[::2, ::2]], blue[mask[::2, ::2]]
                     codes += encode(mb.tobytes(), q, floor)
                 head, stop = bits[marks[base]:marks[base + hit[0]]], marks[base + hit[-1] + 1]
                 if pad:
@@ -283,7 +324,7 @@ def work(job):
                 raw.append(f.read(disc.DATA))
             size = struct.unpack("<I", raw[0][12:16])[0]
             old = b"".join(r[32:] for r in raw)[:size]
-            new = frame(old, len(raw), number, rows)
+            new = frame(old, len(raw), number, rows, movie)
             if new is None:
                 continue
             filled = new.ljust(CHUNK * len(raw), b"\0")
@@ -301,7 +342,7 @@ def work(job):
 
 
 def jobs():
-    """Runs of 40 frames that hold subtitles. Frames count from 0, as ffmpeg numbers them."""
+    """Runs of 40 frames that hold subtitles or the logo. Frames count from 0, as ffmpeg numbers them."""
     out = []
     with ROM.open("rb") as f:
         for movie, rows in cues().items():
@@ -313,7 +354,8 @@ def jobs():
                 head = data[s * disc.RAW + 24:s * disc.RAW + 56]
                 if head[:4] == b"\x60\x01\x01\x80":
                     frames.setdefault(struct.unpack("<I", head[8:12])[0] - 1, []).append(s)
-            due = [(n, s) for n, s in sorted(frames.items()) if any(r[0] <= n <= r[3] for r in rows)]
+            first, last = LOGO.get(movie, (0, -1))[:2]
+            due = [(n, s) for n, s in sorted(frames.items()) if first <= n <= last or any(r[0] <= n <= r[3] for r in rows)]
             out += [(movie, rows, due[i:i + 40]) for i in range(0, len(due), 40)]
     return out
 
