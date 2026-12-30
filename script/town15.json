@@ -4404,7 +4404,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[color:6]サワラン[n][voice:0]えっ、カンロちゃんが？[n][speed:05]それは、心配ねぇ・・・[voice:4]",
-   "en": "What, Kanro-chan is?[speed:05] Oh, how worrying...",
+   "en": "What!? Kanro-chan's missing?[speed:05] Oh, how worrying...",
    "status": "done"
   },
   {
@@ -5556,7 +5556,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]時には厳しく、優しさを捨てなけれ[color:3]ばいけない時が来るかもしれないが[color:3]それが勝負の世界だ・・・",
-   "en": "There may come a time when I have to be hard on him and cast kindness aside. But that is what it means to live by winning and losing...",
+   "en": "Sometimes I may have to be tough on him and put kindness aside. That's the way it is in the world of competition...",
    "status": "done"
   },
   {
@@ -5979,7 +5979,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]・・・フフフ、そうか。[n]やっぱり親子、おまえたちにも[n]同じ血が流れてんだなァ",
-   "en": "...Heh heh heh, is that so. Like father, like son. The same blood's runnin' in you two, I tell ya.",
+   "en": "...Heh heh heh, is that so? Like parents, like kids, eh? Flyin's in yer blood, both of ya.",
    "status": "done"
   },
   {
@@ -6510,7 +6510,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[color:6]ラウル[n][voice:0]大陸には反重鉄と呼ばれる鉱物が[n]大量に眠っているのさ[n][voice:5]",
-   "en": "There's a whole lot of an ore called gravite sleepin' inside the continents, see.",
+   "en": "There's a whole lot of an ore called gravite buried deep in the continents, see.",
    "status": "done"
   },
   {
@@ -6636,7 +6636,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][color:6]エッジ[n]なんとかカンロを連れ戻してくれ。なァ、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:3]",
-   "en": "You've gotta bring Kanro back somehow. Please, {hero}, man!",
+   "en": "You've gotta bring Kanro back somehow. Please, {hero}!",
    "status": "done"
   },
   {
@@ -6744,7 +6744,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ふぅ・・・やっと到着！！[n]いろいろ、あったけど[n]楽しい浮空旅行だったね！[voice:2]",
-   "en": "Phew... Here at last!! A whole lot happened, but wasn't that a fun flying trip?",
+   "en": "Phew... Here at last!! A whole lot happened, but that was a fun flight, wasn't it?",
    "status": "done"
   },
   {
@@ -6933,7 +6933,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[color:6]カンロ[n]わ～い、わ～い！！[n]お兄ちゃまと、お空だ～！！[n]じゃあ、また、あとでねッ。[voice:2]",
-   "en": "Yaaay, yaaay!! Up in the sky with Big Bwother!! Okay, see you water!",
+   "en": "Yaaay, yaaay!! Up in the sky with Big Bwother!! Okay, see you soon!",
    "status": "done"
   },
   {
@@ -7257,7 +7257,7 @@
    "box": "dialogue",
    "speaker": "0042",
    "jp": "[color:6]土屋のおやじ[n][voice:0]はい、じゃあ今後も[n]よろしくお願いしますね。[voice:2]",
-   "en": "Here you go. We look forward to your business from now on.",
+   "en": "Here you go. Hope to see you back here soon!",
    "status": "done"
   },
   {
@@ -8886,7 +8886,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0]あ～！　こんな所にいたッ！！[n][name:G][name:H][name:I][name:J][name:K][name:L]、大変だよ！！[voice:3][sound:0141]",
-   "en": "Ahhh! HERE you are!! {girl}, man, it's bad!!",
+   "en": "Ahhh! HERE you are!! {girl}, we've got trouble!!",
    "status": "done"
   },
   {
@@ -9066,7 +9066,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[voice:0][color:6]ジュウ[n]ああ、キャノンボールはレベルが[n]高いからのぉ・・・なめてかかると痛い目みぃるんだぁぞぉ。[voice:5]",
-   "en": "Aye, the level's awfu' high in the Cannonball, ye see... Go takin' it lightly an' ye'll get hurt, so ye will.",
+   "en": "Aye, the competition's fierce in the Cannonball... Take it lightly an' ye'll be sorry, lad.",
    "status": "done"
   },
   {
@@ -9354,7 +9354,7 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[sound:1033][color:4]「シャンチェン・ガイド」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "\"Guide to Shanchen\" was added to your info",
+   "en": "\"Guide to Shanchen\" was added to your info.",
    "status": "done"
   },
   {
@@ -9948,7 +9948,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ここまで頑張ってきて、エントリーに遅れたら悲しすぎるわ。[n]また明日の朝、迎えに来るから。[voice:2]",
-   "en": "We've worked so hard to get here. It'd be just too sad if we were late for the entry. I'll come get you again tomorrow morning.",
+   "en": "We've worked so hard to get this far. I'd just die if we missed the entry deadline! I'll come get you again tomorrow morning.",
    "status": "done"
   },
   {
@@ -10389,7 +10389,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ここまで頑張ってきて、[n]エントリーに遅れたら悲しすぎるわじゃあ、また明日の朝、迎えに来るからねっ！[voice:2]",
-   "en": "We've worked so hard to get here. It'd be just too sad if we were late for the entry. So I'll come get you again tomorrow morning, okay!",
+   "en": "We've worked so hard to get this far. I'd just die if we missed the entry deadline! So I'll come get you again tomorrow morning, okay?",
    "status": "done"
   },
   {
@@ -10713,7 +10713,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]スゴイ、スゴイー！！[n]さすがラウル、くさってもタイね！[voice:2]",
-   "en": "Wow, wowww!! That's Raoul for you! You're not washed up yet!",
+   "en": "Wow, wowww!! That's Raoul for you! Even over the hill, he's still got it!",
    "status": "done"
   },
   {
@@ -11037,7 +11037,7 @@
    "box": "choice",
    "speaker": "0039",
    "jp": "[color:3]あいつは、絶対大物のパイロットに[color:3]なるぞ！　ハハハ・・・我ながら、[color:3]親バカだなと最近よく思う。",
-   "en": "That boy's going to be a big-time pilot, I just know it! Hahaha... I've been thinking a lot lately what a doting dad I am, if I do say so myself.",
+   "en": "That boy's going to be a big-time pilot, I just know it! Hahaha... Lately I've been catching myself turning into one of those dads who think their kid can do no wrong.",
    "status": "done"
   },
   {
@@ -11064,7 +11064,7 @@
    "box": "choice",
    "speaker": "0039",
    "jp": "[color:3]オヤジが言うには、いつか見た幽霊[color:3]船が再び現れやがったせいだとさ。[color:3]気の利かない冗談をはき、無理して[color:3]笑うオヤジの背中・・・",
-   "en": "The way he tells it, it's because a ghost ship he'd once seen went and showed up again. My old man's back, as he cracked his clumsy jokes and forced himself to laugh...",
+   "en": "The way he tells it, it's because a ghost ship he'd once seen went and showed up again. I can still picture my old man with his back to me, cracking lousy jokes and forcing a laugh...",
    "status": "done"
   },
   {
@@ -11559,7 +11559,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][color:6]エッジ[n]よかったな！[n][name:A][name:B][name:C][name:D][name:E][name:F]！[voice:2]",
-   "en": "That's great, man! {hero}!",
+   "en": "That's great news, {hero}!",
    "status": "done"
   },
   {
@@ -11577,7 +11577,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0][speed:04]必ず[speed:30]、[speed:04]帰ってきなさいね。[speed:01][voice:5]",
-   "en": "Make sure[speed:30], [speed:04]you come home to me.",
+   "en": "Promise me[speed:30]...[speed:04] you'll come home.",
    "status": "done"
   },
   {
@@ -11640,7 +11640,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[speed:03]どうか、あの子を[speed:05]、[n][speed:03]守ってやってください・・・",
-   "en": "then please, that boy[speed:05]... [speed:03]please protect him...",
+   "en": "then please[speed:05]... [speed:03]watch over our boy...",
    "status": "done"
   },
   {
@@ -11793,7 +11793,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "彼女と言葉を交わしたのは、[n]もう、かれこれ・・・[n]１５年ぶりぐらいじゃッ！",
-   "en": "Last time she and I had words must've been, oh... a good 15 years ago, I'd say!",
+   "en": "Why, it's been, oh... a good 15 years since she and I last spoke!",
    "status": "done"
   },
   {
@@ -11820,7 +11820,7 @@
    "box": "dialogue",
    "speaker": "0077",
    "jp": "たしか、２０年ぶりのはずなのに",
-   "en": "And here it must have been 20 years, too.",
+   "en": "Why, I'm sure it's been 20 years!",
    "status": "done"
   },
   {
@@ -12279,7 +12279,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ここまで頑張ってきて、エントリーに遅れたら悲しすぎるわ。[n]また明日の朝、迎えに行くから。[voice:2]",
-   "en": "We've worked so hard to get here. It'd be just too sad if we were late for the entry. I'll come get you again tomorrow morning.",
+   "en": "We've worked so hard to get here. It'd be awful to miss the entry deadline! I'll come get you again tomorrow morning.",
    "status": "done"
   },
   {
@@ -12396,7 +12396,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:0][color:6]カンロ[n]また、お空のデートちまちょ！[voice:2]",
-   "en": "Let's go on another sky date!",
+   "en": "Let's go on anothew sky date!",
    "status": "done"
   },
   {
@@ -12684,7 +12684,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]マスター！　バナナシェイク、[n]もう一杯おかわりぃ～！！[voice:2]",
-   "en": "Barkeep! Anither banana shake ower heeere, if ye please!!",
+   "en": "Barkeep! Another banana shake over heeere, if ye please!!",
    "status": "done"
   },
   {
@@ -13953,7 +13953,7 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "じゃあ、さっそくグラスワインでももらおうかな、今日は白にしよう。・・・あとそれから、ヒカラ麦パンをつけてもらおう",
-   "en": "Then perhaps I'll start with a Glass of Wine. Let's go with White today. ...Oh, and I'll take a Hikara Rye Bun with that.",
+   "en": "Then perhaps I'll start with a Glass of White Wine today. ...Oh, and I'll take a Hikara Rye Bun with that.",
    "status": "done"
   },
   {

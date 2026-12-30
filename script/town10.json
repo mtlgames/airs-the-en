@@ -8682,7 +8682,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]鉄人をめざす男[n]でも、なかなかレパートリーが[n]増えなくて・・・[n]何か、いい本はないものかなあ？",
-   "en": "But my repertoire just won't grow... I wonder if there's a good book out there somewhere?",
+   "en": "But I'm having trouble adding new dishes to my repertoire... I wonder if there's a good book that could help?",
    "status": "done"
   },
   {
@@ -8808,7 +8808,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "あ～あ、なにかいい。[n]レシピ集はないかなぁ？",
-   "en": "Ahh, if only I had something good. Isn't there a nice recipe collection somewhere?",
+   "en": "Ahh, I wish I could find a good collection of recipes somewhere...",
    "status": "done"
   },
   {
@@ -9150,7 +9150,7 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]マスター[n]いらっしゃい！[n]当店は、庶民の味方。[n]今日は大盛り無料サービス！",
-   "en": "Welcome! We're on the side of the common folk here. Today, large portions are free!",
+   "en": "Welcome! We're on the side of the common folk here. Today, get a large portion at no extra charge!",
    "status": "done"
   },
   {
@@ -11274,7 +11274,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "カンタールよ、永遠なれ・・・[n]あなたの勇姿は、この胸に[n]熱く刻まれし。",
-   "en": "Cantar, may you live forever... Your gallant figure is burned into this heart of mine.",
+   "en": "Cantar, may your legend live forever... I'll always carry the memory of your courage in my heart.",
    "status": "done"
   },
   {
@@ -11706,7 +11706,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:3]かなり激しい乱気流があると聞くが[color:3]なあに、このオレ様に、怖いものは[color:3]何もないのだ！",
-   "en": "I hear there's some pretty violent turbulence there, but hah! The great me fears nothing!",
+   "en": "I hear there's some pretty violent turbulence there, but hah! There's nothing in this world that scares a man of my caliber!",
    "status": "done"
   },
   {
@@ -11895,7 +11895,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ、なんで知ってるの？[n]それも占いで？[voice:5]",
-   "en": "Whoa, how do you know that? Did your fortune-telling tell you?",
+   "en": "Whoa, how do you know that? Did you see that in our fortune, too?",
    "status": "done"
   },
   {
@@ -12057,7 +12057,7 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "Ａｈｈ・・滅びし太古の城・・・閉ざされた闇に光りを与えしは、[n]・・・なつかしい音のことば・・・",
-   "en": "Ahh... An ancient castle, fallen to ruin... What brings light to its sealed darkness is... the words of a sound from long ago...",
+   "en": "Ahh... An ancient castle, fallen to ruin... What brings light to its sealed darkness is... the language of a familiar melody...",
    "status": "done"
   },
   {
@@ -12201,7 +12201,7 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]占い師[n]ムムッ！　あいや待たれい！[n]あなたは今、空金受難の星巡り！[n]キ、キ、キェーイ！！",
-   "en": "Mmmgh! Halt, I say! You were born under the star of the empty purse! Kee, kee, keeeyah!!",
+   "en": "Mmmgh! Halt, I say! The star of the empty purse hangs over you this very moment! Kee, kee, keeeyah!!",
    "status": "done"
   },
   {
@@ -12408,7 +12408,7 @@
    "box": "dialogue",
    "speaker": "0024",
    "jp": "[voice:0]今後も、私どもの良き[n]パートナーになれる資質を、[n]お持ちのようだし。[voice:2]",
-   "en": "You seem to possess the qualities of a good partner to us in the future as well.",
+   "en": "You appear to have all the makings of a valued partner in our future endeavors.",
    "status": "done"
   },
   {
@@ -13443,7 +13443,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "人には、それぞれ事情というものがありますから、ハァハァ・・・[n]うげっぷ、ひぃ～！",
-   "en": "Everyone has... their own circumstances, hahh, hahh... Urrrp, hiiigh!",
+   "en": "Everyone has... their own reasons, hahh, hahh... Urrrp, eeeek!",
    "status": "done"
   },
   {
@@ -14487,7 +14487,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[voice:0][speed:03]スタートタイムは、[n][speed:03][color:3]土の月１６日[color:7]の[n][speed:03][color:3]ＡＭ８：００以降[color:7]です。[voice:5]",
-   "en": "The start time is [speed:03][speed:03][color:3]any time after AM 8:00[color:7] on the [color:3]16th of Earth Month[color:7].",
+   "en": "You may start on the [speed:03][color:3]16th of Earth Month[color:7] at [speed:03][color:3]AM 8:00 or later[color:7].",
    "status": "done"
   },
   {
@@ -14766,7 +14766,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[voice:0][speed:03]スタートタイムは[n][speed:03][color:3]土の月１６日[color:7]の[color:3]ＡＭ８：００以降[color:7]だな[voice:5]",
-   "en": "Start time's [speed:03][color:3]any time after AM 8:00[color:7] on the [color:3]16th of Earth Month[color:7], got it?",
+   "en": "You lot can start on the [speed:03][color:3]16th of Earth Month[color:7] at [color:3]AM 8:00 or later[color:7], got it?",
    "status": "done"
   },
   {
@@ -14820,7 +14820,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "この時期はロッパンド恒例の[n]ストライキ中なんだ。",
-   "en": "This time of year, Roppand always has its annual strike.",
+   "en": "We're in the middle of Roppand's annual strike.",
    "status": "done"
   },
   {
@@ -16998,7 +16998,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]私たち、他人にできるのは、[n]それぐらいなのよ・・・[voice:5]",
-   "en": "That's about all we can do for you, since we're not you...",
+   "en": "We're just outsiders. That's about all we can do for you...",
    "status": "done"
   },
   {

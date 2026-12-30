@@ -3640,7 +3640,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]でも、[name:A][name:B][name:C][name:D][name:E][name:F]、[n]いい体験が一杯出来てよかったわ。宿題の自由研究用のネタも、[n]いーっぱい、あることだし！[voice:2]",
-   "en": "But you know, {hero}, I'm glad we got to do so many great things. And we've got TONS of stuff for our free-study homework, too!",
+   "en": "But you know, {hero}, I'm glad we got to do so many great things. And we've got TONS of ideas for our independent study projects, too!",
    "status": "done"
   },
   {
@@ -4171,7 +4171,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]ここまで来たら、[n]行くっきゃないでしょう[voice:5]",
-   "en": "We've come this far. No choice but to go for it, right?",
+   "en": "You've come this far. No choice but to go for it, right?",
    "status": "done"
   },
   {
@@ -4954,7 +4954,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]・・・私はまた、[name:A][name:B][name:C][name:D][name:E][name:F]が[n]悲しませるような事を[n]したのかと思ったわ。[voice:5]",
-   "en": "...And here I thought {hero} might have done something to make you sad again.",
+   "en": "...And here I thought {hero} might have done something to upset you.",
    "status": "done"
   },
   {
@@ -5593,7 +5593,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:0][color:6]カンロ[n][speed:04]どうちまちたか・・・[n][speed:02]あ、お兄ちゃまにお姉ちゃま！[voice:2]",
-   "en": "What'th wong...? [speed:02]Oh, Big Bwother and Big Sister!",
+   "en": "What's wong...? [speed:02]Oh, Big Bwother and Big Sister!",
    "status": "done"
   },
   {
@@ -5791,7 +5791,7 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "[voice:0][color:6]アムル園長[n]みんなと一緒に過ごした[n]あんなに長い時間を[n]忘れちゃったの！？[voice:5]",
-   "en": "Have you forgotten all that long time you spent together with them!?",
+   "en": "Have you forgotten all those years you spent together!?",
    "status": "done"
   },
   {
@@ -6394,7 +6394,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][speed:03]サワランが[name:A][name:B][name:C][name:D][name:E][name:F]を[n]心から大切に思っているように[n]アムル園長も、あなたのことを[n]大切に思っているのよ。[voice:5]",
-   "en": "Just as Sawaran loves {hero} from the bottom of her heart, Director Amur cares very deeply for you.",
+   "en": "Just as Sawaran loves {hero} with all her heart, Director Amur loves you with all hers.",
    "status": "done"
   },
   {
@@ -6448,7 +6448,7 @@
    "box": "dialogue",
    "speaker": "0077",
    "jp": "先々代のモガンダ様は[n]それは、りりしい御方じゃった。[n]どこでどう、ねじ曲がってしまったんかのう・・・",
-   "en": "Moganda-sama, two heads back, now there was a gallant gentleman. Where and how did they ever get so twisted...?",
+   "en": "Now, Moganda-sama, the chairman two generations ago, was a gallant gentleman. Where did the family go so wrong, I wonder...?",
    "status": "done"
   },
   {
@@ -6673,7 +6673,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さて、どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]発表は、たしか[color:3]ＰＭ０：００[color:7]から[n]だったわよね？[voice:5]",
-   "en": "So, what now, {hero}? The announcement was from [color:3]PM 0:00[color:7], wasn't it?",
+   "en": "So, what now, {hero}? The announcement's at [color:3]PM 0:00[color:7], right?",
    "status": "done"
   },
   {
@@ -6691,7 +6691,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さて、どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]スタートは、たしか明日の[n][color:3]ＡＭ９：００[color:7]だったわよね？[voice:5]",
-   "en": "So, what now, {hero}? The start was tomorrow at [color:3]AM 9:00[color:7], wasn't it?",
+   "en": "So, what now, {hero}? We start tomorrow at [color:3]AM 9:00[color:7], right?",
    "status": "done"
   },
   {
@@ -7105,7 +7105,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]そんなことより、[n]お前たちを呼んだのは他でもない。[voice:5]",
-   "en": "Never mind that. There's just one reason I called ya here.",
+   "en": "Never mind that. Let me tell ya why I called you two here.",
    "status": "done"
   },
   {
@@ -7294,7 +7294,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]そう、わしの宿命のライバル[n][name:A][name:B][name:C][name:D][name:E][name:F]のじいさんだ。[voice:2]",
-   "en": "That's right, my destined rival. {hero}'s grandpa.",
+   "en": "That's right, my lifelong rival. {hero}'s grandpa.",
    "status": "done"
   },
   {
@@ -7420,7 +7420,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]いや・・・ザックリと崩れ落ちた[n]大陸の階層から妙なものが[n]頭を出しておったんじゃ・・・[voice:5]",
-   "en": "Well, ya see... the continent sheared clean off, and there was somethin' strange pokin' its head out of the layers...",
+   "en": "Well, ya see... where that big chunk of the continent broke away, somethin' strange was pokin' out of the exposed rock...",
    "status": "done"
   },
   {
@@ -7942,7 +7942,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×２９７０枚[n][wait][color:3]　＝２９７０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 2970 photos[wait] = Got 297,000 Air!!",
+   "en": "100 Air[wait] x 2,970 photos[wait] = Got 297,000 Air!!",
    "status": "done"
   },
   {
@@ -8014,7 +8014,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１０エア[wait]　×２９７０枚[n][wait][color:3]　＝　２９７００エア　ＧＥＴ！！",
-   "en": "10 Air[wait] x 2970 photos[wait] = Got 29,700 Air!!",
+   "en": "10 Air[wait] x 2,970 photos[wait] = Got 29,700 Air!!",
    "status": "done"
   },
   {
@@ -9742,7 +9742,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]いつまでも私を子供扱いするな～ッ父親と比較してオレを見るな～ッ[n]バカ～ッ！！[voice:4]",
-   "en": "Quit treating me like a child! Quit holding me up against my father! You HYPOCRIIITES!!",
+   "en": "Quit treating me like a child! Quit comparing me to my father! You HYPOCRIIITE!!",
    "status": "done"
   },
   {
@@ -9895,7 +9895,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]あの人の苦しみを、[n]ただ遠くで見守っているしか[n]できなかったなんて・・・[voice:4]",
-   "en": "And yet all I could do was watch over his suffering from far away...",
+   "en": "And yet all I could do was watch him suffer from afar...",
    "status": "done"
   },
   {
@@ -10084,7 +10084,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]お母さん、大切なあなたを、[n]自らの手で危険な目に会わすなんて本当はしたくないんだけれど・・・[voice:4]",
-   "en": "You're precious to me. Your mother doesn't really want to send you into danger with her own two hands...",
+   "en": "You're so precious to me. The last thing I want to do is send you into danger myself...",
    "status": "done"
   },
   {
@@ -10489,7 +10489,7 @@
    "box": "dialogue",
    "speaker": "0025",
    "jp": "[voice:0]みんなは、自分たちの事だけを[n]考えて、自由に生きているけれド[n]会長は、自分の意志とは関係なく、血族の為だけに生かされているド[voice:5]",
-   "en": "Everybody else gets to live free, only thinkin' about themselves. But the chairman's got no say in it. He's kept alive just for the sake of the bloodline, doh.",
+   "en": "Everybody else gets to live free, only thinkin' about themselves. But the chairman's got no say in it. He's gotta live his whole life for the family, doh.",
    "status": "done"
   },
   {
@@ -10714,7 +10714,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・馬鹿ねあんた[n]そんなこと教えないで[n]独り占めしたらよかったのに[n][voice:5]",
-   "en": "...You big dummy. You could've kept that to yourself and had her all for your own.",
+   "en": "...You big dummy. You could've kept that to yourself and had her all to yourself, too!",
    "status": "done"
   },
   {
@@ -10741,7 +10741,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0]でも、おまえらならイイさ[n]共にパンサーカンパニーを[n]憎んでいる同志だと思ってるから[n]だっはっはっは！！[voice:2]",
-   "en": "Ah, you two are all right, though. I figure we're comrades who both hate the Panther Company. Bwah hah hah hah!!",
+   "en": "Ah, you two are all right, though. Far as I'm concerned, we're comrades. We all hate the Panther Company! Bwah hah hah hah!!",
    "status": "done"
   },
   {

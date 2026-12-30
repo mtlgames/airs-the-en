@@ -49,11 +49,21 @@ where columns `256..319` wrap into the bottom-left strips):
 | # | CDIMG source | Sector | Japanese labels |
 |---|---|---|---|
 | G24 | `entry[52]` `#47` | `1540` | `中空層`, `ラフラン`, `サウスアイランド` |
-| G25 | `entry[52]` `#48` | `1568` | `中空層`, `サウスアイランド`, `ヒマラ` |
-| G26 | `entry[52]` `#49` | `1596` | `高空層`, `中空層`, `ヤプンヤ`, `ヒマラ` |
+| G25 | `entry[52]` `#48` | `1568` | `中空層`, `サウスアイランド`, `ビアラ` |
+| G26 | `entry[52]` `#49` | `1596` | `高空層`, `中空層`, `ヤプンヤ`, `ビアラ` |
 | G27 | `entry[52]` `#50` | `1624` | `高空層`, `ヤプンヤ`, `ロッパンド` |
 | G28 | `entry[52]` `#51` | `1652` | `高空層`, `低空層`, `ウエルカンド`, `ロッパンド` |
 | G29 | `entry[52]` `#52` | `1680` | `高空層`, `低空層`, `ハイソヒルズ`, `ウエルカンド` |
+
+### Redraws (phase 6)
+
+All 29 are redrawn: one table per sheet in `gfx/<name>.tsv`, drawn by `tools/gfx.py render` with `tools/pixelfont.py`. The
+two 320x240 screens (G1, G9) keep their 512 B CLUT after the pixels, not before. Still Japanese on purpose: two 8x12 glyphs on
+the status sheet at 72,128 and 104,128 (unread; no captured screen draws them).
+
+Abbreviated because the game's cut-out rectangle is too narrow; per D4 phase 7 looks at widening these first: status sheet
+Hard, Luk, F.Under, `R L U`, `d h m`, `mo.`, the month cells W E A L, tiles S G Sh; garage Qty; race No., CPs. Boxes without a
+captured rectangle (race labels, the 32x32 battle words, `OFFICIAL REPAIR DONE!!`) must be checked in the emulator.
 
 ## 4. Confirmed English / No-Text Graphics & FMVs
 

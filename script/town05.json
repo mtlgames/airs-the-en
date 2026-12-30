@@ -5843,7 +5843,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]はーい！　[color:3]ＡＭ１１：００[color:7]の時点でチェックアウトタイムが過ぎたぞ。[voice:5]",
-   "en": "Listen up! It's gone [color:3]AM 11:00[color:7], so check-out time is over, you lot.",
+   "en": "Listen up! It's past [color:3]AM 11:00[color:7], so you lot can check out now.",
    "status": "done"
   },
   {
@@ -6104,7 +6104,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][speed:03]スタートタイムは、[color:3]水の月１５日[color:7]の[speed:03][color:3]ＡＭ１１：００以降[color:7]だぞ。[voice:5]",
-   "en": "The start time is [speed:03][color:3]any time after AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
+   "en": "You can start [speed:03][color:3]anytime from AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
    "status": "done"
   },
   {
@@ -6239,7 +6239,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][speed:03]スタートタイムは[color:3]水の月１５日[color:7]の、[speed:03][color:3]ＡＭ１１：００以降[color:7]だぞ。[voice:5]",
-   "en": "The start time is [speed:03][color:3]any time after AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
+   "en": "You can start [speed:03][color:3]anytime from AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
    "status": "done"
   },
   {
@@ -6545,7 +6545,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　８０枚[n][wait][color:3]　　＝　８０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 80 photos[wait] = Got 8,000 Air!!",
+   "en": "100 Air[wait] x 80 photos[wait]... Got 8,000 Air!!",
    "status": "done"
   },
   {
@@ -6554,7 +6554,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　５５枚[n][wait][color:3]　　＝　５５００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 55 photos[wait] = Got 5,500 Air!!",
+   "en": "100 Air[wait] x 55 photos[wait]... Got 5,500 Air!!",
    "status": "done"
   },
   {
@@ -6563,7 +6563,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×２０枚[n][wait][color:3]　　＝　２０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 20 photos[wait] = Got 2,000 Air!!",
+   "en": "100 Air[wait] x 20 photos[wait]... Got 2,000 Air!!",
    "status": "done"
   },
   {
@@ -6716,7 +6716,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n][voice:0]そういえば、ドックで、アポードとバタバタやってたな。[voice:5]",
-   "en": "Come to think of it, he was having some kind of scuffle with Apode at the dock.",
+   "en": "Come to think of it, I saw him rushing around with Apode at the dock.",
    "status": "done"
   },
   {
@@ -6797,7 +6797,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]やっぱり腕に自信があるっていうかチャンピオンの余裕とでもいうか、並みのパイロットとは違うわね。[voice:2]",
-   "en": "I guess it's faith in his own skills, or a champion's composure. He's just not like your average pilot.",
+   "en": "I guess when you're THAT good, you've got nothing to worry about. That's a champion for you! He's no ordinary pilot.",
    "status": "done"
   },
   {
@@ -7427,7 +7427,7 @@
    "box": "dialogue",
    "speaker": "0041",
    "jp": "[color:6]ジェニファー[n][voice:3][voice:0]それにしても、[n]パンサーカンパニーの連中だけは、絶対許せないわ！[voice:3]",
-   "en": "All the same, that Panther Company bunch is one thing I will never, ever forgive!",
+   "en": "Still, I'll never, ever forgive those people at the Panther Company!",
    "status": "done"
   },
   {
@@ -7589,7 +7589,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]うわっ、高そうなカメラじゃない！今の男のものかしら・・・[voice:4]",
-   "en": "Whoa, this camera looks expensive! I wonder if it belongs to that man just now...",
+   "en": "Whoa, this camera looks expensive! I wonder if it belongs to that guy who just ran past...",
    "status": "done"
   },
   {
@@ -7625,7 +7625,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "どこかで、売ってないかしら。[voice:5]",
-   "en": "I wonder if they sell any somewhere.",
+   "en": "I wonder where we could buy some.",
    "status": "done"
   },
   {
@@ -7715,7 +7715,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]それまでは、体に気ィつけて。[n][color:3]長生きしてまっててくれよ。[n][color:3]　　　　　　　　　　　息子より",
-   "en": "Until then, take care of yourself. Live a long life and wait for me. From your son",
+   "en": "Till then, take care of yourself, Dad. Stay healthy and hang in there till I come home. Love, your son",
    "status": "done"
   },
   {
@@ -8219,7 +8219,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]それまでは、体に気ィつけて[n][color:3]長生きしてまっててくれよ。[n][color:3]　　　　　　　　　　　息子より",
-   "en": "Until then, take care of yourself. Live a long life and wait for me. From your son",
+   "en": "Till then, take care of yourself, Dad. Stay healthy and hang in there till I come home. Love, your son",
    "status": "done"
   },
   {
@@ -8390,7 +8390,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]ロジャー[n]ここから先はメヒカンの村だ。[n]もう住んでるものは、ほとんどおらんがのォ・・・",
-   "en": "Past here is the village of the Mehicans. Not that there's hardly anybody livin' there no more...",
+   "en": "Up ahead's Mehican Village. Hardly anybody lives there anymore, though...",
    "status": "done"
   },
   {
@@ -8741,7 +8741,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]それまでは、体に気ィつけて[n][color:3]長生きしてまっててくれよ[n][color:3]　　　　　　　　　　　息子より",
-   "en": "Until then, take care of yourself. Live a long life and wait for me. From your son",
+   "en": "Till then, take care of yourself, Dad. Stay healthy and hang in there till I come home. Love, your son",
    "status": "done"
   },
   {
@@ -9839,7 +9839,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]のぼせる女[n]う～ん、たまらないわ。[n]高からず低からず、[n]セクシーな響き具合！",
-   "en": "Mmmmm, I can't stand it. Not too high, not too low, what a sexy ring it has!",
+   "en": "Mmmmm, I can't get enough of it! Not too high, not too low... Such a sexy voice!",
    "status": "done"
   },
   {
@@ -10343,7 +10343,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[voice:0]うは～、う、うつくしぃ・・・[n]是非、これをワシに譲ってくれ！[n]これだけの枚数だ、[n]全部で、１０００エアをだそう！[voice:5]",
-   "en": "Oooooh, b-beautifullll... Please, you must let this old man have these! For this many, I'll pay you 1,000 Air for the lot!",
+   "en": "Oooooh, b-beautifullll... Please, let this old man have them! For that many photos, I'll give you 1,000 Air for the lot!",
    "status": "done"
   },
   {
@@ -10874,7 +10874,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[color:6]ペールホップ[n][voice:0]２００年に１度の流星がよォ、[n]たくさん落ちていったんだ[n]そりゃあ美しい光景だったはずさ。[voice:5]",
-   "en": "The once-in-200-years meteors, whole loads of them, came falling down! It must've been a beautiful sight.",
+   "en": "A whole shower of shooting stars, the kind you only see once every 200 years! Must've been a beautiful sight.",
    "status": "done"
   },
   {
@@ -10901,7 +10901,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[voice:0]あ～ぁ・・・写真でもいいから[n]ひとめ見てみたかったな・・・[n]買ってもいいぐらいだった。[n][color:5]天空魚[color:7]と取り替えてもいい[voice:5]",
-   "en": "Ahhh... Even a photo would've done. I just wanted one look at them... I'd even have paid for it. I'd even have traded a [color:5]sky fish[color:7].",
+   "en": "Ahhh... Even a photo would do. I just want one look at them... I'd pay good money for it. I'd even trade you a [color:5]sky fish[color:7].",
    "status": "done"
   },
   {
@@ -10928,7 +10928,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[color:6]ペールホップ[n][voice:0]だから、さっきも言ったろ[n]２００年に１度の大スペクタクル[n]だったんだよォ～！！[voice:5]",
-   "en": "I just told you, didn't I? It was a once-in-200-years grand spectaculaaar!!",
+   "en": "I just told you, didn't I? You only get a show like that once every 200 yeeears!!",
    "status": "done"
   },
   {
@@ -11162,7 +11162,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[color:6]ペールホップ[n][voice:0]きしょーッ！！[n]わかるか？　あんた、[n]このくやしさを！[voice:5]",
-   "en": "Blast it all!! Do you understand? Do you, how bitter this is!?",
+   "en": "Blast it all!! Do you have ANY idea how frustrating this is!?",
    "status": "done"
   },
   {
@@ -11198,7 +11198,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[voice:0]ずっと、ずっと、[n]くやしいんだよー！！[n]とうとう見れなかったんだぞー！！[voice:5]",
-   "en": "It's much, MUCH more bitter than thaaat!! I never got to see them at aaall!!",
+   "en": "It's a hundred times worse than all of thaaat!! I never got to see them at aaall!!",
    "status": "done"
   },
   {
@@ -11540,7 +11540,7 @@
    "box": "dialogue",
    "speaker": "0024",
    "jp": "[voice:0]今後のレース展開の上で、お互いにメリットがある話です。[voice:5]",
-   "en": "It is a proposal of merit to both our parties, as regards the further course of the race.",
+   "en": "I believe this arrangement would benefit us both as the race progresses.",
    "status": "done"
   },
   {
@@ -11549,7 +11549,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]何かしら、メリットって？[voice:5]",
-   "en": "I wonder what kind of merit that would be?",
+   "en": "So what's in it for us?",
    "status": "done"
   },
   {
@@ -11621,7 +11621,7 @@
    "box": "dialogue",
    "speaker": "0024",
    "jp": "[color:6]レオポルド[n][voice:0]なぁに、私どもの仕込んだ酔っ払い客と一緒にジェニファーズカフェに行くだけでいいのです。[voice:5]",
-   "en": "Why, you need only go to Jennifer's Cafe, together with a drunken customer whom we have arranged.",
+   "en": "Why, you need only accompany a man we have hired to play the part of a drunken customer at Jennifer's Cafe.",
    "status": "done"
   },
   {
@@ -11675,7 +11675,7 @@
    "box": "dialogue",
    "speaker": "0024",
    "jp": "[color:6]レオポルド[n][voice:0]これからのレースにおいて、浮空機も、どんどんパワーアップを重ねていかねばならぬでしょう。[voice:5]",
-   "en": "In the races to come, you will no doubt need to go on powering up your skycraft again and again.",
+   "en": "As the race progresses, you will no doubt need to keep upgrading your skycraft.",
    "status": "done"
   },
   {
@@ -11909,7 +11909,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]しっかりして、[name:A][name:B][name:C][name:D][name:E][name:F]！[n][voice:4][wait][voice:0]なにすんのよ！[n]よくも、私の大切な・・・[voice:3][speed:40]　[speed:01]",
-   "en": "Hang in there, {hero}! [voice:4][wait][voice:0]What did you do that for!? How dare you, to my precious...",
+   "en": "Hang in there, {hero}! [voice:4][wait][voice:0]What did you do that for!? How dare you hurt my precious...",
    "status": "done"
   },
   {
@@ -11918,7 +11918,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n][voice:0]た、大変だ！[n]女の人がさらわれていったぞう！[n]あれは、確かワイル・・・あら？[voice:5]",
-   "en": "Th-This is terrible! They've tusken a woman awaaay! I'm sure she was Wild... ohhh?",
+   "en": "Th-This is terrible! They've carried a woman awaaay right under my trunk! Wasn't that Wild... ohhh?",
    "status": "done"
   },
   {
@@ -13628,7 +13628,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やーね、ほんとよォ。[n]娘さんに、伝えてあげてほしいって頼まれてきたんだから・・・[voice:5]",
-   "en": "Oh, come ON, it's true! She asked us to pass it on to her daughter, and that's why we came...",
+   "en": "Oh, come ON, it's true! We were asked to make sure the message got to her daughter...",
    "status": "done"
   },
   {
@@ -14933,7 +14933,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "東の空に捨ててきてやる！！",
-   "en": "We're gonna go dump ya in the eastern sky!!",
+   "en": "We're gonna go dump her in the eastern sky!!",
    "status": "done"
   },
   {
@@ -15815,7 +15815,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]区間賞金が入りました。[n]この金額はチェックインした順位によって変わります。[voice:5]",
-   "en": "You have received a leg prize. The amount varies with the place you check in at.",
+   "en": "You have received your leg prize. The amount depends on your ranking at check-in.",
    "status": "done"
   },
   {
@@ -15842,7 +15842,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][speed:03]スタートタイムは[color:3]水の月１５日[color:7]の、[speed:03][color:3]ＡＭ１１：００以降[color:7]です。[voice:5]",
-   "en": "The start time is [speed:03][color:3]any time after AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
+   "en": "On the [color:3]15th of Water Month[color:7], you may start [speed:03][color:3]at AM 11:00 or later[color:7].",
    "status": "done"
   },
   {
@@ -16130,7 +16130,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]区間賞金が入ったぞ！[n]この金額はチェックインした順位によって変わるのさ。[voice:5]",
-   "en": "You've got a leg prize coming! The amount changes with the place you check in at, see.",
+   "en": "There's your leg prize! How much you get depends on your ranking at check-in, see?",
    "status": "done"
   },
   {
@@ -16157,7 +16157,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][speed:03]スタートタイムは[color:3]水の月１５日[color:7]の、[speed:03][color:3]ＡＭ１１：００以降[color:7]だ。[voice:5]",
-   "en": "The start time's [speed:03][color:3]any time after AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
+   "en": "On the [color:3]15th of Water Month[color:7], you can start [speed:03][color:3]at AM 11:00 or later[color:7].",
    "status": "done"
   },
   {
@@ -17030,7 +17030,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]しょうがない、その大破した盗賊船の写真を撮りに行きましょう。[voice:2]",
-   "en": "There's nothing else for it. Let's go and take pictures of that wrecked thief ship.",
+   "en": "Oh well, let's go take pictures of that wrecked thief craft.",
    "status": "done"
   },
   {
@@ -17327,7 +17327,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "[color:6]天体写真家[n]そうか、君たちはキャノンボーラーだったのか？[n]",
-   "en": "I see, so you two were Cannonballers?",
+   "en": "Oh, so you two are Cannonballers?",
    "status": "done"
   },
   {

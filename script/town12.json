@@ -1403,7 +1403,7 @@
    "box": "dialogue",
    "speaker": "0032",
    "jp": "[voice:0]あんまり頭が悪いんで、[n]医者に包帯でも巻かれちまったか？ハッハッハッ！！[voice:2]",
-   "en": "Was your head in such bad shape that the doctor had to bandage it up? Hah hah hah!!",
+   "en": "Are you so thickheaded the doctor had to wrap your head in bandages? Hah hah hah!!",
    "status": "done"
   },
   {
@@ -1448,7 +1448,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0][color:6]ムハーダ[n]・・・んむぅぅ、[n]パロパロさんをバカにすると[n]僕が承知しないぞうっ！！[voice:3]",
-   "en": "...Nnnrgh, make fun of Paroparo-san and I'll never forget it! Elephants never dooo!!",
+   "en": "...Nnnrgh, make fun of Paroparo-san and this elephant won't forgive OR forget!!",
    "status": "done"
   },
   {
@@ -1565,7 +1565,7 @@
    "box": "dialogue",
    "speaker": "0053",
    "jp": "しばらくは、復興するまで[n]ここから先には進めません[n]どうぞ、お引きとり願います。",
-   "en": "Until it is rebuilt, no one may go beyond this point for the time being. I must ask you to turn back.",
+   "en": "No one may go beyond this point until reconstruction is complete. I must ask you to turn back.",
    "status": "done"
   },
   {
@@ -1826,7 +1826,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]しばられた男[n]管理・管理・管理！[n]何から、何まで、管理されまくり！",
-   "en": "Control, control, control! Everything we do, from A to Z, is under control!",
+   "en": "Control, control, control! They control every last thing we do!",
    "status": "done"
   },
   {
@@ -2141,7 +2141,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]待って！　待って！[n]今、冗談だってことを説得するからでしょ？　[name:A][name:B][name:C][name:D][name:E][name:F]っ？[voice:3]",
-   "en": "Wait! Wait! I'm about to talk him into it being a joke! Right, {hero}?",
+   "en": "Wait! Wait! I'll convince him he was joking! Right, {hero}?",
    "status": "done"
   },
   {
@@ -2627,7 +2627,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]汚いわね・・・[n]さっき空で私たちを行かせたのは[n]ここで、確実にとどめる為ねっ！[voice:5]",
-   "en": "That's dirty... You only let us go in the sky so you could finish us off here for sure!",
+   "en": "That's dirty... You only let us through up there so you could make sure we'd be stuck here!",
    "status": "done"
   },
   {
@@ -3365,7 +3365,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]まあ、俺の方は何とも思っちゃあ[n]いないんだが・・・[voice:5]",
-   "en": "Not that I think anything of him...",
+   "en": "Me, I hardly give it a thought...",
    "status": "done"
   },
   {
@@ -3401,7 +3401,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n]あ、そういえば、[n]いい忘れたが、フェイの野郎は[n]すっかりここに馴染んじまって[voice:5]",
-   "en": "Oh yeah, I forgot to tell you. That Fei's gotten right at home here,",
+   "en": "Oh yeah, I forgot to tell you. That Fei's made himself right at home here,",
    "status": "done"
   },
   {
@@ -3824,7 +3824,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]門番が眠っちまったら、[n]この後、どうしようもないだろう。もっと順序を考えるべきだな！[voice:3]",
-   "en": "With the guard asleep, there's nothing more we can do. Think harder about the order.",
+   "en": "With the guard asleep, we're stuck. You should've thought about what to do first.",
    "status": "done"
   },
   {
@@ -3914,7 +3914,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0][color:6]クェーサー[n]そうだな、みそこなったぜ！[voice:5]",
-   "en": "She's right. I misjudged you.",
+   "en": "She's right. I expected better of you.",
    "status": "done"
   },
   {
@@ -4319,7 +4319,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0]ここから、表には一歩も出さねえぜそこを動くなっ！！[n]この最新型の、火薬銃が見えるか？[voice:5]",
-   "en": "Nobody sets one foot outside. Don't you move!! See this gun? It's the very latest model.",
+   "en": "Nobody sets one foot outside. Don't you move!! See this gun? Latest model. Runs on gunpowder.",
    "status": "done"
   },
   {
@@ -4418,7 +4418,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0]それでも、そんなバカ息子の為によオヤジは、影で応援してくれた。[n]近所からは、軍人の家族と後ろ指をさされながらも、応援してくれた[voice:5]",
-   "en": "Even so, my old man quietly rooted for his fool of a son. The neighbors pointed fingers at him, called him army kin behind his back, and he still rooted for me.",
+   "en": "Even so, my old man was always rootin' for his fool of a son behind the scenes. Even when the neighbors whispered behind his back about his boy bein' in the military, he still rooted for me.",
    "status": "done"
   },
   {
@@ -4454,7 +4454,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0][speed:02]一緒に、死んだオヤジの所いって、ひとこと挨拶してくれねえか？[n][voice:5]",
-   "en": "Come with me to where my dead old man is, and say a word to him, would you?",
+   "en": "How 'bout comin' with me to the other side and sayin' hello to my old man?",
    "status": "done"
   },
   {

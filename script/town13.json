@@ -1825,7 +1825,7 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]では、この要塞島の[color:2]南側[color:7]にあるリングゲートに、まっすぐ突っ込めばよい。[voice:5]",
-   "en": "Then you need only plunge straight into the Ring Gate on the [color:2]south side[color:7] of this Fortress Island.",
+   "en": "Then you need only plunge straight into the Ring Gate on the [color:2]south side[color:7] of Fortress Island.",
    "status": "done"
   },
   {
@@ -2410,7 +2410,7 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]はい、まだ先代の・・[n]ライネス様のお母様が、仕切っておられたかと。[voice:5]",
-   "en": "Yes. Your predecessor... Raines-sama's mother was still in charge then, I recall.",
+   "en": "Yes. Your predecessor... your mother, Raines-sama, was still in charge then, I believe.",
    "status": "done"
   },
   {
@@ -2869,7 +2869,7 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ああ、これは、お嬢様。[voice:5]",
-   "en": "Ah, why, it is you, my young lady.",
+   "en": "Ah, the young lady of the house!",
    "status": "done"
   },
   {
@@ -2896,7 +2896,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・お嬢様って、誰の？[voice:5]",
-   "en": "...\"My young lady\"? Whose?",
+   "en": "...The young lady of the house? Wait, whose daughter is she?",
    "status": "done"
   },
   {
@@ -3274,7 +3274,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]これは、ライネスに会って直接聞くしかないわね。[voice:2]",
-   "en": "Nothing for it but to go see Raines and ask her straight out.",
+   "en": "Guess we'll just have to ask Raines ourselves!",
    "status": "done"
   },
   {
@@ -3688,7 +3688,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]さて、これから、お前たちに・・・行ってもらわねばならぬ所がある。[voice:5]",
-   "en": "Now then, there is a place to which I must... have you go.",
+   "en": "Now then, there is somewhere... I must send you.",
    "status": "done"
   },
   {
@@ -3985,7 +3985,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]知らない方が幸せなこともある。[voice:5]",
-   "en": "Some people are happier not knowing.",
+   "en": "There are some things one is better off not knowing.",
    "status": "done"
   },
   {
@@ -4327,7 +4327,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n][name:A][name:B][name:C][name:D][name:E][name:F]も・・・[n]いい子を見つけたものだ。[voice:2]",
-   "en": "{hero}... has found himself a fine girl.",
+   "en": "{hero}, too... has found himself a fine girl.",
    "status": "done"
   },
   {
@@ -4480,7 +4480,7 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]時間が経つのは早いもので、失い[n][color:3]かけている遠い過去の記憶をひも[n][color:3]とかねばならない。",
-   "en": "Time goes by so quickly. I must unroll memories of a distant past that I am beginning to lose.",
+   "en": "How quickly time passes. I must search my memory for those distant days before they fade away entirely.",
    "status": "done"
   },
   {
@@ -4507,7 +4507,7 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]もちろんマシュー家にもそれなりの[color:3]苦しみがあるのだろう。[n][color:3]女を長として成立させ、外の世界と[color:3]一線を引き続けるマシュー家。",
-   "en": "Of course, the Matthew family must have sorrows of its own. The Matthews, who set a woman at their head and go on drawing a line between themselves and the outside world.",
+   "en": "Of course, the Matthew family must have sorrows of its own. With a woman always at their head, the Matthews have kept themselves apart from the outside world.",
    "status": "done"
   },
   {
@@ -4561,7 +4561,7 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]勝ち気で男まさりの影にひそむ、[n][color:3]優しく女らしいお前が好きだった。[color:3]いい思い出をありがとう・・・",
-   "en": "Behind that strong will, bolder than any man's, there was a gentle and womanly you, and I loved her. Thank you for the beautiful memories...",
+   "en": "I loved the gentle, feminine side of you that lay hidden beneath that fierce, headstrong spirit. Thank you for the beautiful memories...",
    "status": "done"
   },
   {
@@ -4723,7 +4723,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]以前のように娘が手引きしなくてもこれからはいつでも使わせてやる。[voice:2]",
-   "en": "You need no longer have my daughter sneak you in, as before. From now on, you may use it whenever you like.",
+   "en": "From now on, you may use it whenever you wish. You will no longer need my daughter's help to slip away as you did before.",
    "status": "done"
   },
   {
@@ -4903,7 +4903,7 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]時間が経つのは早いもので、失い[n][color:3]かけている遠い過去の記憶をひも[n][color:3]とかねばならない。",
-   "en": "Time goes by so quickly. I must unroll memories of a distant past that I am beginning to lose.",
+   "en": "How quickly time passes. I must search my memory for those distant days before they fade away entirely.",
    "status": "done"
   },
   {
@@ -4930,7 +4930,7 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]もちろんマシュー家にもそれなりの[color:3]苦しみがあるのだろう。[n][color:3]女を長として成立させ、外の世界と[color:3]一線を引き続けるマシュー家。",
-   "en": "Of course, the Matthew family must have sorrows of its own. The Matthews, who set a woman at their head and go on drawing a line between themselves and the outside world.",
+   "en": "Of course, the Matthew family must have sorrows of its own. With a woman always at their head, the Matthews have kept themselves apart from the outside world.",
    "status": "done"
   },
   {
@@ -4984,7 +4984,7 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]勝ち気で男まさりの影にひそむ、[n][color:3]優しく女らしいお前が好きだった。[color:3]いい思い出をありがとう・・・",
-   "en": "Behind that strong will, bolder than any man's, there was a gentle and womanly you, and I loved her. Thank you for the beautiful memories...",
+   "en": "I loved the gentle, feminine side of you that lay hidden beneath that fierce, headstrong spirit. Thank you for the beautiful memories...",
    "status": "done"
   },
   {

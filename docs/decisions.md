@@ -16,4 +16,5 @@ D1-D8 come from the owner's standing answers in the harness prompt, not from a q
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint |
 | D7 | 2026-12-30 | Existing saves or savestates | user supplies, none | None: build the debug tool |
 | D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
+| D10 | 2026-12-30 | Remarks on the 13-year-olds' bodies, groping gags | literal, tone down | Toned down so the joke still works (agent's default, the owner wasn't asked); listed in `glossary.md` Rulings |
 | D9 | 2026-12-30 | Publishing | agent publishes, owner publishes | The run ends at a built, verified release zip: no `gh release create`, no change to the repo's visibility |

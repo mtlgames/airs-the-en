@@ -4867,7 +4867,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "チェックアウトは、[n][speed:03][color:3]土の月５日[color:7]の[color:3]ＰＭ６：００[color:7]以降となります！！",
-   "en": "You can check out [speed:03]any time after [color:3]PM 6:00[color:7] on the [color:3]5th of Earth Month[color:7]!!",
+   "en": "You can check out [speed:03]at or after [color:3]PM 6:00[color:7] on the [color:3]5th of Earth Month[color:7]!!",
    "status": "done"
   },
   {
@@ -4876,7 +4876,7 @@
    "box": "dialogue",
    "speaker": "1017",
    "jp": "[sound:1033][color:4]「第４ＣＰ・ガイド」が[n][color:4]情報としてプールされました",
-   "en": "\"Checkpoint 4 Guide\" was added to your info",
+   "en": "\"Checkpoint 4 Guide\" was added to your info.",
    "status": "done"
   },
   {
@@ -5317,7 +5317,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "チェックアウトは、[n][speed:03][color:3]土の月５日[color:7]の[color:3]ＰＭ６：００[color:7]以降と[n][speed:03]なります！！",
-   "en": "You can check out [speed:03]any time after [color:3]PM 6:00[color:7] on the [color:3]5th of Earth Month[color:7][speed:03]!!",
+   "en": "You can check out [speed:03]at or after [color:3]PM 6:00[color:7] on the [color:3]5th of Earth Month[color:7][speed:03]!!",
    "status": "done"
   },
   {
@@ -5407,7 +5407,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[speed:03]現在の順位からいきますと・・・[n][speed:03]チェックアウトは、[n][speed:03][color:3]土の月５日[color:7]の[color:3]ＰＭ６：００[color:7]以降と[n][speed:03]なります！！",
-   "en": "Going by your current rank, [speed:03]you can check out [speed:03]any time after [color:3]PM 6:00[color:7] on the [color:3]5th of Earth Month[color:7][speed:03]!!",
+   "en": "Going by your current rank, [speed:03]you can check out [speed:03]at or after [color:3]PM 6:00[color:7] on the [color:3]5th of Earth Month[color:7][speed:03]!!",
    "status": "done"
   },
   {
@@ -5488,7 +5488,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[sound:1033][color:4]「追跡！空賊２４時」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "\"Sky Pirate Patrol 24\" was added to your info",
+   "en": "\"Sky Pirate Patrol 24\" was added to your info.",
    "status": "done"
   },
   {
@@ -5704,7 +5704,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[speed:03]第４ＣＰ目指して[n][speed:03]がんばってください！！[n][speed:03]クリアタイムは[color:3]土の月１１日[color:7]の[n][speed:03][color:3]ＰＭ７：００[color:7]です。",
-   "en": "Good luck getting to Checkpoint 4!! [speed:03][speed:03]The time to beat is [speed:03][color:3]PM 7:00[color:7] on the [color:3]11th of Earth Month[color:7].",
+   "en": "Good luck [speed:03]getting to Checkpoint 4!! [speed:03]The deadline is [speed:03][color:3]PM 7:00[color:7] on the [color:3]11th of Earth Month[color:7].",
    "status": "done"
   },
   {
@@ -5992,7 +5992,7 @@
    "box": "dialogue",
    "speaker": "0027",
    "jp": "[voice:0]おかしいなあ、[n]聞こえてくるのは、[n]君を目の前にして高鳴る。[n][speed:04]鼓動[speed:02]だけさ・・・[voice:5]",
-   "en": "How strange. All I can hear is the [speed:04]pounding[speed:02] it does whenever you are before me, mon amour...",
+   "en": "How strange. All I hear is my heart [speed:04]pounding[speed:02] at the sight of you, mon amour...",
    "status": "done"
   },
   {
@@ -7180,7 +7180,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "アニキたちも、そこらじゅうを飛び回ってるから、オレが留守を守ってるんだじぇ！",
-   "en": "The big brothersh are flyin' around all over the place, too, sho I'm the one holdin' down the fort!",
+   "en": "The big guysh are flyin' around all over the place, too, sho I'm the one holdin' down the fort!",
    "status": "done"
   },
   {

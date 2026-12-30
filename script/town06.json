@@ -10225,7 +10225,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "一生、こんな小さな所で、[n]くすぶってなんかいられるか[n]それを引き留める権利は[n]私には、ないんだよ。",
-   "en": "Who'd want to smolder away in a little place like this all their life? I've got no right to hold them back.",
+   "en": "Who'd want to spend their whole life going nowhere in a little place like this? I've got no right to hold them back.",
    "status": "done"
   },
   {
@@ -10279,7 +10279,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "奴なんか、金に目がくらんで[n]パンサーカンパニーの所に[n]転がり込んだらしいじゃん。",
-   "en": "I hear the money went to his head, and he went and moved in with the Panther Company.",
+   "en": "I hear the lure of all that money sent him running straight to the Panther Company.",
    "status": "done"
   },
   {
@@ -10612,7 +10612,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "でへ・・・[voice:0]でもプロからみて、[n]私に何か素質を、[n]感じちゃったのかしら・・・[voice:5]",
-   "en": "Teehee... [voice:0]But maybe, just maybe, your professional eye sensed some kind of talent in me...",
+   "en": "Teehee... [voice:0]But you're a pro... Maybe you spotted a little something special in me?",
    "status": "done"
   },
   {
@@ -10783,7 +10783,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さあ、私たちの浮空機を[n]取り戻して、一刻も早く[n]帰って来てね！！[voice:5]",
-   "en": "Okay, you go get our skycraft back, and hurry home as fast as you can!!",
+   "en": "Okay, go get our skycraft back and hurry back here as fast as you can!!",
    "status": "done"
   },
   {
@@ -11431,7 +11431,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]私たちの浮空機を[n]取り戻して、一刻も早く[n]帰って来てね！！[voice:2]",
-   "en": "Go get our skycraft back, and hurry home as fast as you can!!",
+   "en": "Go get our skycraft back and hurry back here as fast as you can!!",
    "status": "done"
   },
   {
@@ -12700,7 +12700,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]ただ、全ての体毛に効果があるためいつの間にか長毛種になってしまう住民が続出とか。",
-   "en": "However, it works on every hair on the body, and resident after resident has turned into a long-haired breed before they knew it.",
+   "en": "Trouble is, it works on every hair on your body. More and more residents are waking up to find they're long-haired breeds!",
    "status": "done"
   },
   {
@@ -13204,7 +13204,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:4]「パンサー情報求む」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "\"Panther Info Wanted\" was added to your info",
+   "en": "\"Panther Info Wanted\" was added to your info.",
    "status": "done"
   },
   {
@@ -13267,7 +13267,7 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[sound:1033][color:4]「もう挫折しない！！」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "\"No More Giving Up!!\" was added to your info",
+   "en": "\"No More Giving Up!!\" was added to your info.",
    "status": "done"
   },
   {
@@ -13330,7 +13330,7 @@
    "box": "dialogue",
    "speaker": "0092",
    "jp": "一家のサイフを預かる者の、[n]真の姿とわたしは思ってるのよ。",
-   "en": "That, I say, is the true form of a woman entrusted with the family purse.",
+   "en": "That's what I call a woman who knows how to manage the family budget!",
    "status": "done"
   },
   {
@@ -13402,8 +13402,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『教える』[n]　『教えない』",
-   "en": "",
-   "status": "todo"
+   "en": "'Tell her.'[n]'Don't tell her.'",
+   "status": "done"
   },
   {
    "id": "town06_151_0494",
@@ -13483,8 +13483,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『教える』[n]　『教えない』",
-   "en": "",
-   "status": "todo"
+   "en": "'Tell her.'[n]'Don't tell her.'",
+   "status": "done"
   },
   {
    "id": "town06_151_082E",
@@ -13564,7 +13564,7 @@
    "box": "dialogue",
    "speaker": "0092",
    "jp": "[sound:1033][color:4]情報をプールしました[color:7]",
-   "en": "It was added to your info",
+   "en": "It was added to your info.",
    "status": "done"
   },
   {
@@ -13861,7 +13861,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[sound:1033][color:4]「失意の男」を[n][color:4]情報としてプールしました[color:7]",
-   "en": "\"The Dejected Man\" was added to your info",
+   "en": "\"The Dejected Man\" was added to your info.",
    "status": "done"
   },
   {
@@ -14095,7 +14095,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ハミット[n]おお・・・見つかったらしいな。[n]しかし、お前がいない間に[n]あの娘、すごいことになってるぞ[voice:2]",
-   "en": "Well, well... So you found it. But that girl's gotten herself into quite a spot while you were gone.",
+   "en": "Well, well... So you found it. Just wait till you see what's happened to that girl while you were gone.",
    "status": "done"
   },
   {
@@ -14527,7 +14527,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]シキちゃんとちがって[n]僕たち情報収集がヘタだから。あんまり、よくわからないだび。[voice:5]",
-   "en": "We're dot good at gatherig info like Shiki-chan is. So we haven't foud out very buch.",
+   "en": "We're no good at digging up info like Shiki-chan. We haven't found out very buch.",
    "status": "done"
   },
   {
@@ -14635,7 +14635,7 @@
    "box": "dialogue",
    "speaker": "0027",
    "jp": "[sound:1033][color:4]「情報マーケットとは？」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "\"What Is Info Market?\" was added to your info",
+   "en": "\"What Is Info Market?\" was added to your info.",
    "status": "done"
   },
   {
@@ -14968,7 +14968,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:6]しきる女[n]ホラッ！[wait]　何やってるの！[n][wait]早く見つけないと、[n]私たちの首があぶないんだよ！",
-   "en": "Hey! [wait]What are you doing!? [wait]Hurry up and start searching, or it's our necks on the line!",
+   "en": "Hey! [wait]What are you doing!? [wait]We'd better find her fast, or it's our necks on the line!",
    "status": "done"
   },
   {
@@ -15193,7 +15193,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]ボートピープルのおばさんの所に[n]行ったら、ちょうどお母さんがいて・・感動のご対面だ・・ムニャ。[voice:5]",
-   "en": "We went to see the Boat People lady, and Mom was right there... It was such a touching reunion... mmnya.",
+   "en": "We went to see the Boat People lady, and Sen's mom was right there... It was such a touching reunion... mmnya.",
    "status": "done"
   },
   {
@@ -16003,7 +16003,7 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "[color:4]個人情報[color:7]を情報屋から買い取って[n]右から左へ流すだけで儲けるなんてチョロい、チョロい！",
-   "en": "Buy [color:4]personal data[color:7] off the info shop, pass it from my right hand to my left, and rake it in. Easy money, easy money!",
+   "en": "Buy [color:4]personal data[color:7] off the info shop, turn around and sell it for a profit. Easy money, easy money!",
    "status": "done"
   },
   {
@@ -16525,7 +16525,7 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "[sound:1033][color:4]『情報屋の「裏情報」』が[n][color:4]情報としてプールされました[color:7]",
-   "en": "\"Info Shop Hot Tips\" was added to your info",
+   "en": "\"Info Shop Hot Tips\" was added to your info.",
    "status": "done"
   },
   {
@@ -17065,7 +17065,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]なんだか、また眠くなってき・・ムニャムニャ・・・[voice:4]",
-   "en": "I'm getting sort of sleepy agaid... Mmnya, mmnya...",
+   "en": "I'm getting kinda sleepy again... Mmnya, mmnya...",
    "status": "done"
   },
   {
@@ -17677,7 +17677,7 @@
    "box": "dialogue",
    "speaker": "0042",
    "jp": "さて何か情報を聞か・・・ヤヤッ！[voice:5]",
-   "en": "Now then, let's hear some info... Yowch!",
+   "en": "Now then, let's hear some info... What's this!?",
    "status": "done"
   },
   {
@@ -18370,7 +18370,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]ほらぁ、じいや！！[n]早く早くぅ！！[voice:5]",
-   "en": "Come on, Jiiya!! Hurry, hurry!!",
+   "en": "Come on, Gramps!! Hurry, hurry!!",
    "status": "done"
   },
   {
@@ -18523,7 +18523,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]じいや[n]・・・あなたは、ラヴクト家の血を引くものなのですか？",
-   "en": "...Are you of the blood of the Lovect family?",
+   "en": "...Are you a descendant of the Lovect family?",
    "status": "done"
   },
   {
@@ -18613,7 +18613,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]正式にはリタイアじゃなくて[n]チームから除名ってことだびな。[voice:5]",
-   "en": "Officially, it's dot called retirig. We're beig taken off the teab.",
+   "en": "Officially, we're dot retiring. We're being taken off the teab.",
    "status": "done"
   },
   {
@@ -19099,7 +19099,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]やりましたね、[name:A][name:B][name:C][name:D][name:E][name:F]さん[n]トップでチェックインですよ！！[voice:2]",
-   "en": "You did it, {hero}-san! You have checked in at the very top!!",
+   "en": "You did it, {hero}-san! You checked in first!!",
    "status": "done"
   },
   {
@@ -19135,7 +19135,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]やりましたね、[name:A][name:B][name:C][name:D][name:E][name:F]さん[n]２位でチェックインですよ！！[voice:2]",
-   "en": "You did it, {hero}-san! You have checked in at 2nd place!!",
+   "en": "You did it, {hero}-san! You checked in in second place!!",
    "status": "done"
   },
   {
@@ -19324,7 +19324,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[voice:0]スタートタイムは[color:3]水の月２５日[color:7]の[n][color:3]ＰＭ２：００以降[color:7]です！[voice:5]",
-   "en": "The start time is [color:3]any time after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7]!",
+   "en": "You may start [color:3]at or after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7]!",
    "status": "done"
   },
   {
@@ -19333,7 +19333,7 @@
    "box": "dialogue",
    "speaker": "1017",
    "jp": "[sound:1033][color:4]「第３ＣＰ・ガイド」が[n][color:4]情報としてプールされました",
-   "en": "\"Checkpoint 3 Guide\" was added to your info",
+   "en": "\"Checkpoint 3 Guide\" was added to your info.",
    "status": "done"
   },
   {
@@ -19612,7 +19612,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[voice:0][speed:03]スタートタイムは[color:3]水の月２５日[color:7]の[n][speed:03][color:3]ＰＭ２：００以降[color:7]だ！[voice:5]",
-   "en": "The start time is [speed:03][color:3]any time after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7], got it!?",
+   "en": "You can start [speed:03][color:3]at or after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7], got it!?",
    "status": "done"
   },
   {
@@ -19900,7 +19900,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[voice:0][speed:03]スタートタイムは[color:3]水の月２５日[color:7]の[n][speed:03][color:3]ＰＭ２：００以降[color:7]です。[voice:5]",
-   "en": "The start time is [speed:03][color:3]any time after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7].",
+   "en": "You may start [speed:03][color:3]at or after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7].",
    "status": "done"
   },
   {
@@ -20188,7 +20188,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[voice:0][speed:03]スタートタイムは[color:3]水の月２５日[color:7]の[n][speed:03][color:3]ＰＭ２：００以降[color:7]だ。[voice:5]",
-   "en": "The start time is [speed:03][color:3]any time after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7], you hear?",
+   "en": "You can start [speed:03][color:3]at or after PM 2:00[color:7] on the [color:3]25th of Water Month[color:7], you hear?",
    "status": "done"
   },
   {

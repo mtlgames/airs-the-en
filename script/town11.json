@@ -517,7 +517,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『・・・』[n]　『何かの間違いだよ・・』[n]　『泣くな、バカッ！！』[n]　『現実を受け入れるんだ』",
-   "en": "'...'[n]'It must be some mistake...'[n]'Stop crying, dummy!!'[n]'You must accept reality.'",
+   "en": "'...'[n]'It must be some mistake...'[n]'Stop crying, dummy!!'[n]'You've gotta face it.'",
    "status": "done"
   },
   {
@@ -553,7 +553,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:06]すぐに平気になるから！[n][speed:02]こんな泣き顔・・・[n][name:A][name:B][name:C][name:D][name:E][name:F]の前だけに[n][speed:05]するから・・・[voice:4]",
-   "en": "I'll be okay in no time! [speed:02]And a weepy face like this... [speed:05]nobody but you gets to see it, {hero}...",
+   "en": "I'll be okay soon! [speed:02]You're the only one I'll ever let [speed:05]see me cry like this, {hero}...",
    "status": "done"
   },
   {
@@ -778,7 +778,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "きゃはっ、なにこれ[n]この横で肩を抱かれている人[n]もしかして奥さん？[n]なに、結構かわいいじゃない。",
-   "en": "Kyaha, what's this? The person next to him, with his arm around her... Is that his wife? Hey, she's pretty cute.",
+   "en": "Hee hee, what's this? That woman he's got his arm around... Is that his wife? Hey, she's pretty cute.",
    "status": "done"
   },
   {
@@ -823,7 +823,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:09]・・・だ、だって[n][speed:02]これはお母さんがお守りにって[n]くれたハズの[speed:05]・・・",
-   "en": "...B-But [speed:02]this is the one my mother gave me as a good-luck charm[speed:05]...",
+   "en": "...B-But [speed:02]I thought my mother gave me this as a good-luck charm[speed:05]...",
    "status": "done"
   },
   {
@@ -1030,7 +1030,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "きゃはっ、なにこれ[n]この横で肩を抱かれている人[n]もしかして奥さん？[n]なに、結構かわいいじゃない",
-   "en": "Kyaha, what's this? The person next to him, with his arm around her... Is that his wife? Hey, she's pretty cute.",
+   "en": "Hee hee, what's this? That woman he's got his arm around... Is that his wife? Hey, she's pretty cute.",
    "status": "done"
   },
   {
