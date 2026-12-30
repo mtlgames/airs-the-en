@@ -1,5 +1,7 @@
 """Fixed-LBA unpack/repack for The Airs, single raw MODE2/2352 track."""
+from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass
+import os
 from pathlib import Path
 import shutil
 
@@ -89,11 +91,12 @@ def repack(original: Path, output: Path, files: dict[Extent, bytearray]) -> None
         if len(data) != file.sectors * DATA:
             raise ValueError(f"{file.name} must occupy exactly {file.sectors} sectors")
     shutil.copyfile(original, output)
-    with output.open("r+b") as f:
+    with output.open("r+b") as f, ProcessPoolExecutor(min(6, os.cpu_count() or 1)) as pool:
         for file, data in files.items():
             f.seek(file.lba * RAW)
             raw = f.read(file.sectors * RAW)
             f.seek(file.lba * RAW)
-            for n in range(file.sectors):
-                header = raw[n * RAW:n * RAW + 24]
-                f.write(form1(header, data[n * DATA:(n + 1) * DATA]))
+            headers = [raw[i:i + 24] for i in range(0, len(raw), RAW)]
+            payloads = [bytes(data[i:i + DATA]) for i in range(0, len(data), DATA)]
+            for sector in pool.map(form1, headers, payloads, chunksize=256):
+                f.write(sector)

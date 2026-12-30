@@ -123,11 +123,12 @@ def pack(raw):
     return packed
 
 
-def install(files):
-    QA.mkdir(parents=True, exist_ok=True)
-    codec = Codec({k: (ROOT / f"tbl/{k}.tbl").read_text("utf-8").splitlines() for k in ("bitmap", "jp")})
-    by_name = {f.name: data for f, data in files.items()}
-    exe = files[disc.EXE]
+def load_codec():
+    return Codec({k: (ROOT / f"tbl/{k}.tbl").read_text("utf-8").splitlines() for k in ("bitmap", "jp")})
+
+
+def install_font(exe):
+    """Assemble the paired-letter hook and font into the EXE and check nothing else moved."""
     original = bytes(exe)
     temp = BUILD / "marker.exe"
     temp.write_bytes(original)
@@ -142,7 +143,14 @@ def install(files):
             or exe[date+0x50:hi] != original[date+0x50:hi]
             or exe[hi+2160:] != original[hi+2160:] or latin.font() not in exe[hi:hi+2160]):
         raise ValueError("unexpected assembly output")
-    lines = ["id\tgroup\tjp\ten\tmarker"]
+
+
+def install(files):
+    QA.mkdir(parents=True, exist_ok=True)
+    codec = load_codec()
+    by_name = {f.name: data for f, data in files.items()}
+    install_font(files[disc.EXE])
+    lines =["id\tgroup\tjp\ten\tmarker"]
     variants = []
     sizes = []
     for path in sorted((ROOT / "script").glob("*.json")):

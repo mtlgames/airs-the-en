@@ -2,7 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (not started). The current disc is a diagnostic marker build.
+- **Phase:** 6. Translate (in progress). The current disc is a diagnostic marker build.
+- **Phase 6 workflow:** `tools/batches.py` (split/check/merge/lint) over `tools/corpus.py` (translator form of the script),
+  `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box, extra
+  pages by itself) and `tools/insert.py` (bank sizes: `python -X utf8 tools/insert.py`). Batches b001-b121 in `work/tl/`.
+  Reference docs: `docs/translator-brief.md`, `docs/style-reference.md`, `docs/synopsis.md` + `docs/synopsis/`, `glossary.md`,
+  speaker labels `tbl/speakers.tsv`. Phase 6 is done when `lint` passes, reviews have no Critical/Important, every story chapter has
+  a verdict, and all 29 textures of `docs/re/graphics.md` are redrawn.
+- **For phase 7:** a 566-byte LZSS dictionary preset took the pilot from 1.10x to 0.93x of the original size (tested, not built).
 - **Done:**
   - Phase 0: template filled in, dump pinned in `rom.sha1`, pre-commit hook + guard hook wired, PCSX-Redux QA fork +
     SCPH-5500 BIOS + mkpsxiso, armips, xdelta3 fetched into `tools/`, selfcheck & boot smoke pass.
