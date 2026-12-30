@@ -14169,7 +14169,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:3]時給２００エア[wait]　×　５時間[n][wait][color:3]　　　　　　　　＝１０００エア[n][wait][color:1]　　　　　ミス[wait]　×　３回[n][wait][color:1]　　　　　　　　＝　－３０エア",
-   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1000 Air [wait][color:1]Mistakes[wait] x 3 [wait]= -30 Air[color:7]",
+   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1,000 Air [wait][color:1]Mistakes[wait] x 3 [wait]= -30 Air[color:7]",
    "status": "done"
   },
   {
@@ -14250,7 +14250,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:3]時給２００エア[wait]　×　５時間[n][wait][color:3]　　　　　　　　＝１０００エア[n][wait][color:1]　　　　　ミス[wait]　×　２回[n][wait][color:1]　　　　　　　　＝　－２０エア",
-   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1000 Air [wait][color:1]Mistakes[wait] x 2 [wait]= -20 Air[color:7]",
+   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1,000 Air [wait][color:1]Mistakes[wait] x 2 [wait]= -20 Air[color:7]",
    "status": "done"
   },
   {
@@ -14331,7 +14331,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:3]時給２００エア[wait]　×　５時間[n][wait][color:3]　　　　　　　　＝１０００エア[n][wait][color:1]　　　　　ミス[wait]　×　１回[n][wait][color:1]　　　　　　　　＝　－１０エア",
-   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1000 Air [wait][color:1]Mistakes[wait] x 1 [wait]= -10 Air[color:7]",
+   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1,000 Air [wait][color:1]Mistakes[wait] x 1 [wait]= -10 Air[color:7]",
    "status": "done"
   },
   {
@@ -14412,7 +14412,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:3]時給２００エア[wait]　×　５時間[n][wait][color:3]　　　　　　　　＝１０００エア[n][wait][color:1]　　　　　ミス[wait]　×　なし[n]",
-   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1000 Air [wait][color:1]Mistakes[wait] x none[color:7]",
+   "en": "[color:3]200 Air an hour[wait] x 5 hours [wait]= 1,000 Air [wait][color:1]Mistakes[wait] x none[color:7]",
    "status": "done"
   },
   {
@@ -14421,7 +14421,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:3]合計　１０００　エア　ＧＥＴ！！",
-   "en": "Got 1000 Air in total!!",
+   "en": "Got 1,000 Air in total!!",
    "status": "done"
   },
   {
@@ -15510,7 +15510,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『土屋・・・・５００エア』[n]　『暗黒屋・・１０００エア』[n]　『やっぱりやめる』[n]",
-   "en": "'Earth Shop....500 Air'[n]'Dark Shop....1000 Air'[n]'Never mind after all.'",
+   "en": "'Earth Shop....500 Air'[n]'Dark Shop....1,000 Air'[n]'Never mind after all.'",
    "status": "done"
   },
   {
@@ -15519,7 +15519,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『からだ屋・・３００エア』[n]　『暗黒屋・・１０００エア』[n]　『やっぱりやめる』[n]",
-   "en": "'Body Shop.....300 Air'[n]'Dark Shop....1000 Air'[n]'Never mind after all.'",
+   "en": "'Body Shop.....300 Air'[n]'Dark Shop....1,000 Air'[n]'Never mind after all.'",
    "status": "done"
   },
   {
@@ -15537,7 +15537,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『暗黒屋・・１０００エア』[n]　『やっぱりやめる』",
-   "en": "'Dark Shop....1000 Air'[n]'Never mind after all.'",
+   "en": "'Dark Shop....1,000 Air'[n]'Never mind after all.'",
    "status": "done"
   },
   {
@@ -15699,7 +15699,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『からだ屋・・３００エア』[n]　『土屋・・・・５００エア』[n]　『暗黒屋・・１０００エア』[n]　『やっぱりやめる』",
-   "en": "'Body Shop.....300 Air'[n]'Earth Shop....500 Air'[n]'Dark Shop....1000 Air'[n]'Never mind after all.'",
+   "en": "'Body Shop.....300 Air'[n]'Earth Shop....500 Air'[n]'Dark Shop....1,000 Air'[n]'Never mind after all.'",
    "status": "done"
   },
   {
@@ -15933,7 +15933,7 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[color:3]１０００エアＧＥＴ！[color:7]",
-   "en": "Got 1000 Air!",
+   "en": "Got 1,000 Air!",
    "status": "done"
   },
   {

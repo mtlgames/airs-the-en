@@ -10804,7 +10804,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]区間２位はドロゾフチーム！[n][color:1]サウスアイランド[color:7]に続き、高順位をキープしております！[speed:45]　[speed:01]",
-   "en": "Second in this leg is Team Dorozov! They held a high place at [color:1]South Island[color:7], and they're holding one still!",
+   "en": "Team Dorozov takes second in this leg! They're still up among the leaders after [color:1]South Island[color:7]!",
    "status": "done"
   },
   {
@@ -10921,7 +10921,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]さて、さて、今回の順位ですが、[n]第１区間、総合共にランキングは、以下のとおりとなっております！[speed:45]　[speed:01]",
-   "en": "Now, now, now, for the standings! After the first leg, the leg and overall rankings are as follows!",
+   "en": "And now for the standings, folks! Here are the rankings for the first leg and the race overall!",
    "status": "done"
   },
   {
@@ -11227,7 +11227,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ほんっとに、なんでもポイポイ捨ててく最低の男ねっ！！[n]何様のつもりかしら！？[voice:5]",
-   "en": "Honestly, he just throws everything away! What a creep!! Who does he think he is!?",
+   "en": "Honestly, that creep just dumps everything and everyone!! Who does he think he is!?",
    "status": "done"
   },
   {
@@ -11767,7 +11767,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]デコペラおやじ[n]♪お～とこォ～ひとォすぅじィ～[n]よんじゅううう～ごねん～[n]っときたもんだ！",
-   "en": "♪Forty-fiiive long yeeears, a one-road maaan... Yessirree!",
+   "en": "♪Forty-fiiive long yeeears on the straight and narrooow... Yessirree!",
    "status": "done"
   },
   {
@@ -11812,7 +11812,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[sound:1034]ぽーい[speed:10]　[screen:1][speed:20]　[screen:0]",
-   "en": "Yeet!",
+   "en": "Out she goooes!",
    "status": "done"
   },
   {
@@ -12073,7 +12073,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]良くない良くない！！[voice:5]",
-   "en": "So plenty! So plenty!!",
+   "en": "No, it's NOT okay! Not one bit!!",
    "status": "done"
   },
   {
@@ -12100,7 +12100,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なっ・・なんて女！[n][voice:3]",
-   "en": "Wh-What a woman!",
+   "en": "Wh-What a nerve!",
    "status": "done"
   },
   {
@@ -12199,7 +12199,7 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "これがサラリーマンの[n]つらさだよなあ。",
-   "en": "Ain't that the misery of a company man...",
+   "en": "That's the trouble with workin' for somebody else...",
    "status": "done"
   },
   {
@@ -12739,7 +12739,7 @@
    "box": "dialogue",
    "speaker": "0074",
    "jp": "[color:6]不安定な女[n]ハァハァ・・・[n]お前たちには、わからんだろう。[n][color:4]情報[color:7]を知ることの恐さを・・・",
-   "en": "*Pant, pant*... You two wouldn't understand. How frightening it is to know a piece of [color:4]information[color:7]...",
+   "en": "*Pant, pant*... You two wouldn't understand how scary it is to know too much [color:4]information[color:7]...",
    "status": "done"
   },
   {
@@ -12856,7 +12856,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "それでもまだ、第１ＣＰにたどり着こうとする浮空機の姿が、数多く見うけられます！[sound:0010][speed:45]　[speed:01]",
-   "en": "And even so, I can see plenty of skycraft out there still struggling to reach Checkpoint 1!",
+   "en": "I can still see plenty of skycraft out there struggling to reach Checkpoint 1!",
    "status": "done"
   },
   {
@@ -12946,7 +12946,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んもう、なにそれ！[n]私がモデルじゃ、気がのらないとでも言うわけ？[voice:3]",
-   "en": "Oh, what's THAT supposed to mean!? You can't get in the mood with me as your model, is that it?",
+   "en": "Oh, what's THAT supposed to mean!? You're not interested in taking pictures if I'M the model, is that it?",
    "status": "done"
   },
   {

@@ -1717,7 +1717,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]もうひとつの特殊な力が・・・[voice:4]",
-   "en": "The other power, the special one...",
+   "en": "Another special power...",
    "status": "done"
   },
   {
@@ -1753,7 +1753,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]こうなったら、仕方がない[n]特別な浮空機を渡そう。[voice:5]",
-   "en": "If it has come to this, there is no choice. A special skycraft, I give you.",
+   "en": "It has come to this. I have no choice. I shall give you a special skycraft.",
    "status": "done"
   },
   {
@@ -1816,7 +1816,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]予測もしないアクシデント。[n]飛び込んだのは、自らの意志。[n]使命を果たす、強い意志。[voice:5]",
-   "en": "An accident no one foresaw. He flew in by his own will. A strong will, to fulfill his mission.",
+   "en": "An accident no one foresaw. He chose to fly in. He was determined to fulfill his mission.",
    "status": "done"
   },
   {
@@ -2131,7 +2131,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "ラヴクトの浮空能力同様、[n]その改造能力も、優れている。[n][voice:5]",
-   "en": "As with their skill in flight, so, too, the Lovects are gifted in tuning their craft.",
+   "en": "The Lovects are as gifted at tuning their craft as they are at flying them.",
    "status": "done"
   },
   {
@@ -3031,7 +3031,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]ラヴクト！[n][voice:3][wait][voice:0]レースは終了してしまったんだな。[voice:3][wait][voice:0]終わりの終わりなんだな。[voice:3]",
-   "en": "Lovect! [voice:3][wait][voice:0]The race is over, it is. [voice:3][wait][voice:0]The end of the end, it is.",
+   "en": "Lovect! [voice:3][wait][voice:0]So the race has ended. [voice:3][wait][voice:0]The end of the end.",
    "status": "done"
   },
   {
@@ -3445,7 +3445,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]おろか者！[n]ラヴクトの証をたてぬ者に、渡すわけにはいかん！[voice:3]",
-   "en": "Fool! I cannot hand one to those who have not shown the proof of a Lovect!",
+   "en": "Fool! I cannot give you one until you have proven yourself a Lovect!",
    "status": "done"
   },
   {
@@ -3454,7 +3454,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:3]ピキキモノ！",
-   "en": "Pikifool!",
+   "en": "Pikifuuu!",
    "status": "done"
   },
   {

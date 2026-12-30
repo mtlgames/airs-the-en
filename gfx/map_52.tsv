@@ -1,0 +1,5 @@
+x	y	w	h	jp	en	style
+22	58	40	12	高空層	High Sky	size=normal align=c ink=9 bg=10 shadow=11
+22	106	40	12	低空層	Low Sky	size=normal align=c ink=9 bg=10 shadow=11
+34	11	43	9	ハイソヒルズ	Haiso Hills	align=c ink=13 bg=12
+180	83	42	9	ウエルカンド	Welcand	align=c ink=13 bg=138

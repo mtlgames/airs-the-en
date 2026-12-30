@@ -5456,7 +5456,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]チーム！[n][name:S][name:T][name:U][name:V][name:W][name:X]号！[n]ぎりぎりセーフでチェックイン！[voice:5]",
-   "en": "Team {hero}! The {ship}! Checking in, safe by a hair!",
+   "en": "Team {hero}! The {ship}! Checking in just in the nick of time!",
    "status": "done"
   },
   {
@@ -5681,7 +5681,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]よっぽど、食い意地が張ってんだなあのネズ公ども・・・[n]１本でも取ろうもんなら、恐ろしい顔して、かみついて来やがる。[voice:3]",
-   "en": "Those little rats must be real gluttons... Try and take even one ear, and they make a scary face and bite you.",
+   "en": "Those little rats sure are greedy... Try taking even one ear and they bare their teeth and sink 'em into you!",
    "status": "done"
   },
   {
@@ -5771,7 +5771,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n][voice:0]さあ、準備しなくっちゃ！[voice:5]",
-   "en": "Well, we gotta go get ready, so there!",
+   "en": "Come on, we've gotta get ready!",
    "status": "done"
   },
   {
@@ -5789,7 +5789,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]はーい！　[color:3]ＡＭ１１：００[color:7]の時点でチェックアウトタイムが過ぎたよ。[voice:5]",
-   "en": "Okaaay! It's gone [color:3]AM 11:00[color:7], so check-out time has passed.",
+   "en": "Okaaay! It's past [color:3]AM 11:00[color:7], so you can check out now!",
    "status": "done"
   },
   {
@@ -6545,7 +6545,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　８０枚[n][wait][color:3]　　＝　８０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 80 photos[wait] = Got 8000 Air!!",
+   "en": "100 Air[wait] x 80 photos[wait] = Got 8,000 Air!!",
    "status": "done"
   },
   {
@@ -6554,7 +6554,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　５５枚[n][wait][color:3]　　＝　５５００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 55 photos[wait] = Got 5500 Air!!",
+   "en": "100 Air[wait] x 55 photos[wait] = Got 5,500 Air!!",
    "status": "done"
   },
   {
@@ -6563,7 +6563,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×２０枚[n][wait][color:3]　　＝　２０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 20 photos[wait] = Got 2000 Air!!",
+   "en": "100 Air[wait] x 20 photos[wait] = Got 2,000 Air!!",
    "status": "done"
   },
   {
@@ -10343,7 +10343,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[voice:0]うは～、う、うつくしぃ・・・[n]是非、これをワシに譲ってくれ！[n]これだけの枚数だ、[n]全部で、１０００エアをだそう！[voice:5]",
-   "en": "Oooooh, b-beautifullll... Please, you must let this old man have these! For this many, I'll pay you 1000 Air for the lot!",
+   "en": "Oooooh, b-beautifullll... Please, you must let this old man have these! For this many, I'll pay you 1,000 Air for the lot!",
    "status": "done"
   },
   {
@@ -10370,7 +10370,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[sound:1033][color:3]１０００エアＧＥＴ！[n]",
-   "en": "Got 1000 Air!",
+   "en": "Got 1,000 Air!",
    "status": "done"
   },
   {
@@ -10991,7 +10991,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[voice:0]うは～、う、うつくしぃ・・・[n]是非、これを私に譲ってくれ！[n]これだけの枚数だ、[n]全部で、１０００エアをだそう！[voice:5]",
-   "en": "Oooooh, b-beautifullll... Please, you must let me have these! For this many, I'll pay you 1000 Air for the lot!",
+   "en": "Oooooh, b-beautifullll... Please, you must let me have these! For this many, I'll pay you 1,000 Air for the lot!",
    "status": "done"
   },
   {
@@ -11648,7 +11648,7 @@
    "box": "dialogue",
    "speaker": "0024",
    "jp": "[voice:0]もちろん、うまくいったら、お礼に１００００エアを差し上げます。[voice:5]",
-   "en": "Naturally, should all go well, we shall present you with 10000 Air as a token of our gratitude.",
+   "en": "Naturally, should all go well, we shall present you with 10,000 Air as a token of our gratitude.",
    "status": "done"
   },
   {
@@ -11657,7 +11657,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]１００００エア！？[voice:3]",
-   "en": "10000 Air!?",
+   "en": "10,000 Air!?",
    "status": "done"
   },
   {
@@ -15599,7 +15599,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]２００００エアＧＥＴ！",
-   "en": "Leg prize: Got 20000 Air!",
+   "en": "Leg prize: Got 20,000 Air!",
    "status": "done"
   },
   {
@@ -15635,7 +15635,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]１００００エアＧＥＴ！",
-   "en": "Leg prize: Got 10000 Air!",
+   "en": "Leg prize: Got 10,000 Air!",
    "status": "done"
   },
   {
@@ -15671,7 +15671,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]５０００エアＧＥＴ！",
-   "en": "Leg prize: Got 5000 Air!",
+   "en": "Leg prize: Got 5,000 Air!",
    "status": "done"
   },
   {
@@ -15707,7 +15707,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]２５００エアＧＥＴ！",
-   "en": "Leg prize: Got 2500 Air!",
+   "en": "Leg prize: Got 2,500 Air!",
    "status": "done"
   },
   {
@@ -15743,7 +15743,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]１２５０エアＧＥＴ！",
-   "en": "Leg prize: Got 1250 Air!",
+   "en": "Leg prize: Got 1,250 Air!",
    "status": "done"
   },
   {
@@ -15914,7 +15914,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]２００００エアＧＥＴ！",
-   "en": "Leg prize: Got 20000 Air!",
+   "en": "Leg prize: Got 20,000 Air!",
    "status": "done"
   },
   {
@@ -17624,7 +17624,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうよねぇ・・・[n][color:5]天空魚[color:7]が、どうとかも言ってたし、なんだか気になるなぁ。[voice:4]",
-   "en": "Yeah, me too... And they said something about a [color:5]sky fish[color:7]. Now I'm really curious.",
+   "en": "That's what I thought... And they said something about a [color:5]sky fish[color:7]. Now I'm really curious.",
    "status": "done"
   },
   {
@@ -17705,7 +17705,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]いやあ、[name:A][name:B][name:C][name:D][name:E][name:F]くん。[n]絶好調じゃないか！！[voice:2]",
-   "en": "Well, well, {hero}, my boy. You're on fire!!",
+   "en": "Well, well, {hero}-kun. You're on fire!!",
    "status": "done"
   },
   {
@@ -17732,7 +17732,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]そうだとも。[n][name:A][name:B][name:C][name:D][name:E][name:F]くんは、[n]我々の良き協力者だものなァ？[voice:2]",
-   "en": "Right you are! {hero} here is our good little collaborator, aren't ya, boy?",
+   "en": "Right you are! You're our good little collaborator, aren't ya, {hero}-kun?",
    "status": "done"
   },
   {
@@ -17750,7 +17750,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]いやあ、[name:A][name:B][name:C][name:D][name:E][name:F]くん。[n]意外とやるじゃないか！！[voice:2]",
-   "en": "Well, well, {hero}, my boy. You're better than you look!!",
+   "en": "Well, well, {hero}-kun. You're better than you look!!",
    "status": "done"
   },
   {
@@ -17795,7 +17795,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]いやあ、[name:A][name:B][name:C][name:D][name:E][name:F]くん。[n]とりあえず、チェックインはできたようだな。[voice:2]",
-   "en": "Well, well, {hero}, my boy. Looks like you managed to check in, at least.",
+   "en": "Well, well, {hero}-kun. Looks like you managed to check in, at least.",
    "status": "done"
   },
   {
@@ -17822,7 +17822,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]そうだとも、[n][name:A][name:B][name:C][name:D][name:E][name:F]くんは、[n]我々の良き協力者だものなァ？[voice:2]",
-   "en": "Right you are! {hero} here is our good little collaborator, aren't ya, boy?",
+   "en": "Right you are! You're our good little collaborator, aren't ya, {hero}-kun?",
    "status": "done"
   },
   {
@@ -18254,7 +18254,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]はいはい。[n]負けおしみは、いくらでも聞きますよ。[n][voice:5]",
-   "en": "Yeah, yeah. We can listen to sour grapes all day long.",
+   "en": "Yeah, yeah. Go ahead and whine about losing. I've got all day.",
    "status": "done"
   },
   {
@@ -19046,7 +19046,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『代わりに届けよう』[n]　『どうにもできない』",
-   "en": "'We'll deliver it for him.'[n]'There's nothing we can do.'",
+   "en": "'We'll take them for him.'[n]'There's nothing we can do.'",
    "status": "done"
   },
   {
@@ -19055,7 +19055,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]写真家の助手[n]ええっ！？　君たちが代わりに？[n]それは助かるよ！",
-   "en": "Whaaat!? You two will take it for me? That would be such a help!",
+   "en": "Whaaat!? You two will take them for me? That would be such a help!",
    "status": "done"
   },
   {
@@ -19073,7 +19073,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]よし！　そうときまれば、[n]誰に届けたらいいのか説明して！[voice:5]",
-   "en": "Okay! Now that that's settled, tell us who we're delivering it to!",
+   "en": "Okay! Now that that's settled, tell us who we're delivering them to!",
    "status": "done"
   },
   {
@@ -20225,7 +20225,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]ヤツらとつるんで、[n]いい目を見ようなんて１０年早ぇ。[voice:5]",
-   "en": "You think you'll get fat by cozying up to that bunch? You're ten years too early.",
+   "en": "Think you can cozy up to them and cash in? Try again in ten years.",
    "status": "done"
   },
   {
@@ -20243,7 +20243,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[color:6]クェーサー[n][voice:0]バカが・・非道な行動を繰り返せばヤツらは、そこに付け入ってくると言ってるんだ！[voice:5]",
-   "en": "Fool.. Keep up the dirty deeds, and that's just the opening they'll use to get at you. That's what I'm saying.",
+   "en": "Fool... Keep playing dirty and they'll use it against you.",
    "status": "done"
   },
   {
@@ -20648,7 +20648,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]８０００エア　ＧＥＴ！[color:7]",
-   "en": "Got 8000 Air!",
+   "en": "Got 8,000 Air!",
    "status": "done"
   },
   {
@@ -20657,7 +20657,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あ、あれっ？[n]確か１００００エアって話じゃ？[voice:5]",
-   "en": "H-huh? Wasn't it supposed to be 10000 Air?",
+   "en": "H-huh? Wasn't it supposed to be 10,000 Air?",
    "status": "done"
   },
   {
@@ -20747,7 +20747,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]１００００エア　ＧＥＴ！[color:7]",
-   "en": "Got 10000 Air!",
+   "en": "Got 10,000 Air!",
    "status": "done"
   },
   {
@@ -21521,7 +21521,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうね・・・[n]残り時間は、少ないけど！[n][voice:5]",
-   "en": "You're right... There isn't much time left, but!",
+   "en": "You're right... We don't have much time left, though!",
    "status": "done"
   },
   {
@@ -22736,7 +22736,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]写真家の助手[n]先生！　僕、行きます。[n]浮空機なら、なんとかしますから！",
-   "en": "Sir! I'll go. I'll manage a skycraft somehow!",
+   "en": "Sir! I'll go. I'll find a skycraft somehow!",
    "status": "done"
   },
   {
@@ -23420,7 +23420,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]フン、にくたらしい！[n]・・・３位でチェックインだよ。[voice:3]",
-   "en": "Hmph, you little pests! ...You're checking in at 3rd place.",
+   "en": "Hmph, you little pests! ...You're checking in in 3rd place.",
    "status": "done"
   },
   {
@@ -23456,7 +23456,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]フン、にくたらしい！[n]・・・４位でチェックインだよ。[voice:3]",
-   "en": "Hmph, you little pests! ...You're checking in at 4th place.",
+   "en": "Hmph, you little pests! ...You're checking in in 4th place.",
    "status": "done"
   },
   {

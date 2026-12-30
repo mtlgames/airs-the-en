@@ -4807,7 +4807,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]まいったわね。[n]チェックアウトの時間が、過ぎちゃった・・・あれ？[voice:5]",
-   "en": "Oh, great. We missed the check-out time... Huh?",
+   "en": "Oh, great. It's already past time to check out... Huh?",
    "status": "done"
   },
   {
@@ -5113,7 +5113,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0]いや、さっきハイエナたちが、[n]他の連中とガタガタやってて、[n]何か変だなとは、思ったんですぅ。[voice:5]",
-   "en": "Well, a little while ago, some hyenas were rattling around with some other fellows, and I thought, hmmm, that's a bit straaange.",
+   "en": "Well, a little while ago, some hyenas and a few other fellows were making quite a racket, and I thought, hmmm, that's a bit straaange.",
    "status": "done"
   },
   {
@@ -5500,7 +5500,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:01][color:3]２５００エアＧＥＴ！！",
-   "en": "Got 2500 Air!!",
+   "en": "Got 2,500 Air!!",
    "status": "done"
   },
   {
@@ -5527,7 +5527,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:01][color:3]３０００エアＧＥＴ！！",
-   "en": "Got 3000 Air!!",
+   "en": "Got 3,000 Air!!",
    "status": "done"
   },
   {
@@ -5671,7 +5671,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ああ、お前さんに丁度いいや。[n]これで、ダイエットにはげんでみたらどうだ？[voice:5]",
-   "en": "Yeah, this one's just perfect for you, missy. Why not use it to put your back into a diet?",
+   "en": "Yeah, this one's perfect for you, missy. Maybe now you'll finally stick to a diet!",
    "status": "done"
   },
   {
@@ -5887,7 +5887,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×１６０枚[n][wait][color:3]　　＝１６０００エア　ＧＥＴ！！",
-   "en": "100 Air [wait]x 160 copies... [wait]Got 16000 Air!!",
+   "en": "100 Air [wait]x 160 copies... [wait]Got 16,000 Air!!",
    "status": "done"
   },
   {
@@ -5905,7 +5905,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　３０枚[n][wait][color:3]　　＝　３０００エア　ＧＥＴ！！",
-   "en": "100 Air [wait]x 30 copies... [wait]Got 3000 Air!!",
+   "en": "100 Air [wait]x 30 copies... [wait]Got 3,000 Air!!",
    "status": "done"
   },
   {
@@ -6112,7 +6112,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0][color:6]ドロゾフ[n][speed:04]うあー[speed:02]すっきりした。[voice:5]",
-   "en": "Ahhh, [speed:02]that hit the spot.",
+   "en": "Ahhh, [speed:02]what a relief.",
    "status": "done"
   },
   {
@@ -6967,7 +6967,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]もう、大富豪とか聞いてたから、[n]全然気が付かなかったわよ。[voice:5]",
-   "en": "We kept hearing about some tycoon, so it never even crossed our minds!",
+   "en": "We kept hearing they were some tycoon's sons, so we never would've guessed!",
    "status": "done"
   },
   {
@@ -6985,7 +6985,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]酔った男[n]や、やはり、ジュウ様とスイ様は、[wait]生きておられるのか！？",
-   "en": "Th-then Master Juu and Master Sui... [wait]they really are alive!?",
+   "en": "Th-then Juu-sama and Sui-sama... [wait]they really are alive!?",
    "status": "done"
   },
   {
@@ -7345,7 +7345,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "じゃが、遺体が見つかってないので万が一にもと、[color:4]情報[color:7]を集めては[n]いるんじゃが・・・",
-   "en": "But their bodies were never found, so on the slim chance, I've gone on gathering [color:4]info[color:7]...",
+   "en": "But they never found their bodies, so I've kept gathering [color:4]info[color:7], just in case they're still alive...",
    "status": "done"
   },
   {
@@ -8326,7 +8326,7 @@
    "box": "dialogue",
    "speaker": "0031",
    "jp": "[voice:0]よし、他にも買い物がしたかったら言ってくれ・・・[n]あんたらとは、商売させてもらうよ[voice:2]",
-   "en": "All right, if there's anything else you want to buy, just say so... You two, I'll do business with.",
+   "en": "All right, if there's anything else you want to buy, just say so... I'll gladly do business with you two.",
    "status": "done"
   },
   {
@@ -8713,7 +8713,7 @@
    "box": "dialogue",
    "speaker": "0042",
    "jp": "[voice:0]それから、チューンがしたかったら俺に言ってくれ・・・[n]あんたらとは、商売させてもらうよ[voice:2]",
-   "en": "And if you ever want a tune-up, just say the word... You two, I'll do business with.",
+   "en": "And if you ever want a tune-up, just say the word... I'll gladly do business with you two.",
    "status": "done"
   },
   {
@@ -9118,7 +9118,7 @@
    "box": "dialogue",
    "speaker": "0096",
    "jp": "[color:6]マニアな男[n]僕の部屋の中は[n]彼女の写真や、グッズでいっぱいさ",
-   "en": "My room's packed full of photos and goodies of her!",
+   "en": "My room's packed with photos of her and all kinds of Myanchori merchandise!",
    "status": "done"
   },
   {

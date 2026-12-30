@@ -1,0 +1,95 @@
+x	y	w	h	jp	en	style
+24	128	8	16	月	M	align=c
+32	128	8	16	日	d	align=c
+40	128	8	16	水	W	align=c
+48	128	8	16	土	E	align=c
+56	128	8	16	風	A	align=c
+64	128	8	16	地	L	align=c
+80	128	8	16	号	-	align=c
+88	128	8	16	時	h	align=c
+96	128	8	16	分	m	align=c
+112	128	32	16	アイテム	Items	align=c
+144	128	24	16	リヤ	Rear	align=c
+168	128	48	16	チューンLV	Tune LV	align=c
+0	144	40	16	フロント右	Front R	align=c
+40	144	40	16	フロント左	Front L	align=c
+80	144	40	16	フロント下	F.Under	align=c
+120	144	56	16	装着しますか	Equip?	align=c
+176	144	24	16	はい	Yes	align=c
+200	144	24	16	いいえ	No	align=c
+80	160	16	16	の月	mo.	align=c
+112	160	8	16	日	-	align=c
+0	176	48	8	いまのじかん	Time Now	align=c
+48	176	48	8	おきるじかん	Wake Time	align=c
+96	184	32	8	すすめる	Ahead	align=c
+136	184	24	8	もどる	Exit	align=c
+168	184	24	8	セット	Set	align=c
+160	200	48	8	いまのレベル	Level	align=c
+208	200	48	8	エクイップ	EQUIP	align=c
+256	0	32	16	情報	Info	align=c
+288	0	32	16	重量	Weight	align=c
+320	0	31	16	硬度	Hard	align=c
+352	0	16	16	運	Luk	align=c
+368	0	48	16	抵抗属性	Resistance	align=c
+416	0	24	16	以上	Over	align=c
+440	0	40	16	俊敏度	Agility	align=c
+256	16	32	16	攻撃	Attack	align=c
+288	16	16	16	入手	Got	align=c
+304	16	48	16	旋回能力	Turning	align=c
+352	16	24	16	整理	Sort	align=c
+400	16	40	16	熟練度	Skill	align=c
+440	16	40	16	覚醒度	Awaken	align=c
+256	32	40	16	最高速	Speed	align=c
+296	32	40	16	機動性	Handling	align=c
+336	32	40	16	店情報	Shop info	align=c
+376	32	40	16	表面積	Surface	align=c
+416	32	24	16	馬力	Power	align=c
+440	32	32	16	整理	Sort	dx=-4 align=c
+472	32	39	16	直感	Intuition	align=c
+256	48	40	16	精神力	Willpower	align=c
+296	48	16	16	次の	To	align=c
+312	48	48	16	武器性能	Weapons	align=c
+360	48	8	16	右	R	align=c
+368	48	8	16	左	L	align=c
+376	48	8	16	下	U	align=c
+384	48	48	16	機銃性能	Guns	align=c
+432	48	40	16	破壊力	Damage	align=c
+472	48	40	16	動け	Move!	ink=13 outline=4 align=c
+256	64	48	16	装填速度	Reload	align=c
+304	64	48	16	攻撃属性	Element	align=c
+352	64	32	16	修理	Repair	align=c
+384	64	32	16	修得	Learn	align=c
+416	64	32	16	着陸	Land	align=c
+448	64	32	16	情報交換	Trade	align=c
+256	80	48	16	ゴッドスキル	God Skill	align=c
+400	80	32	16	ない！	None!	ink=13 outline=4 align=c
+432	80	32	16	つかう	Use	align=c
+256	96	40	16	ステータス	Status	align=c
+296	96	64	16	トータルスペック	Total Spec	align=c
+360	96	56	16	フロントパーツ	Front Parts	size=small ink=4 shadow=5 align=c
+416	96	40	16	リヤパーツ	Rear	size=small ink=4 shadow=5 align=c
+456	96	40	16	キャノピー	Canopy	size=small ink=4 shadow=5 align=c
+272	112	32	16	経験値	EXP	align=c
+304	112	48	16	特殊武器	Special	align=c
+352	112	48	16	装填補助	Load Assist	align=c
+424	112	48	16	想い出す	Recall	align=c
+472	112	32	16	エンジン	Engine	size=small ink=4 shadow=5 align=c
+256	128	24	24	第	No.	size=small ink=4 shadow=5 size=tall align=c
+280	128	192	24	チェックポイント区間順位	Checkpoint Leg Standings	size=small ink=4 shadow=5 size=tall align=c
+472	128	32	24	アイテム	Items	align=c
+256	152	40	16	総合	Total	size=small ink=4 shadow=5 align=c
+336	152	16	8	エア	Air	align=c
+360	152	48	16	浮空機	Craft	size=small ink=4 shadow=5 align=c
+408	152	32	16	名前	Name	size=small ink=4 shadow=5 align=c
+440	152	16	16	日	Day	size=small ink=4 shadow=5 align=c
+456	152	16	16	時	Hr	size=small ink=4 shadow=5 align=c
+472	152	16	16	分	Min	size=small ink=4 shadow=5 align=c
+488	152	16	16	位	.	size=small ink=4 shadow=5 align=l
+336	160	8	8	日	d	size=small ink=4 shadow=5 align=c
+344	160	8	8	時	h	size=small ink=4 shadow=5 align=c
+352	160	8	8	分	m	size=small ink=4 shadow=5 align=c
+368	168	32	8	ストック	Stock	align=c
+400	168	32	8	ごうけい	Total	align=c
+322	186	12	12	発	S	size=normal bold bg=14 ink=1 align=c
+338	186	12	12	着	G	size=normal bold bg=14 ink=1 align=c
+354	186	12	12	店	Sh	size=small bg=14 ink=1 align=c

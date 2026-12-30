@@ -3010,7 +3010,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]６００００エアＧＥＴ！",
-   "en": "Leg prize: Got 60000 Air!",
+   "en": "Leg prize: Got 60,000 Air!",
    "status": "done"
   },
   {
@@ -3046,7 +3046,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]１５０００エアＧＥＴ！",
-   "en": "Leg prize: Got 15000 Air!",
+   "en": "Leg prize: Got 15,000 Air!",
    "status": "done"
   },
   {
@@ -3064,7 +3064,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]７５００エアＧＥＴ！",
-   "en": "Leg prize: Got 7500 Air!",
+   "en": "Leg prize: Got 7,500 Air!",
    "status": "done"
   },
   {
@@ -3082,7 +3082,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]３７５０エアＧＥＴ！",
-   "en": "Leg prize: Got 3750 Air!",
+   "en": "Leg prize: Got 3,750 Air!",
    "status": "done"
   },
   {
@@ -3253,7 +3253,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]６００００エアＧＥＴ！",
-   "en": "Leg prize: Got 60000 Air!",
+   "en": "Leg prize: Got 60,000 Air!",
    "status": "done"
   },
   {
@@ -3325,7 +3325,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]３２５０エアＧＥＴ！",
-   "en": "Leg prize: Got 3250 Air!",
+   "en": "Leg prize: Got 3,250 Air!",
    "status": "done"
   },
   {
@@ -7942,7 +7942,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×２９７０枚[n][wait][color:3]　＝２９７０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 2970 photos[wait] = Got 297000 Air!!",
+   "en": "100 Air[wait] x 2970 photos[wait] = Got 297,000 Air!!",
    "status": "done"
   },
   {
@@ -7951,7 +7951,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　６４０枚[n][wait][color:3]　　＝６４０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 640 photos[wait] = Got 64000 Air!!",
+   "en": "100 Air[wait] x 640 photos[wait] = Got 64,000 Air!!",
    "status": "done"
   },
   {
@@ -7960,7 +7960,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　１０４枚[n][wait][color:3]　　＝１０４００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 104 photos[wait] = Got 10400 Air!!",
+   "en": "100 Air[wait] x 104 photos[wait] = Got 10,400 Air!!",
    "status": "done"
   },
   {
@@ -8014,7 +8014,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１０エア[wait]　×２９７０枚[n][wait][color:3]　＝　２９７００エア　ＧＥＴ！！",
-   "en": "10 Air[wait] x 2970 photos[wait] = Got 29700 Air!!",
+   "en": "10 Air[wait] x 2970 photos[wait] = Got 29,700 Air!!",
    "status": "done"
   },
   {
@@ -8023,7 +8023,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]５０エア[wait]　×　６４０枚[n][wait][color:3]　　＝　６４００エア　ＧＥＴ！！",
-   "en": "50 Air[wait] x 640 photos[wait] = Got 6400 Air!!",
+   "en": "50 Air[wait] x 640 photos[wait] = Got 6,400 Air!!",
    "status": "done"
   },
   {
@@ -8032,7 +8032,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]５０エア[wait]　×　１０４枚[n][wait][color:3]　　＝　１０４０エア　ＧＥＴ！！",
-   "en": "50 Air[wait] x 104 photos[wait] = Got 1040 Air!!",
+   "en": "50 Air[wait] x 104 photos[wait] = Got 1,040 Air!!",
    "status": "done"
   },
   {

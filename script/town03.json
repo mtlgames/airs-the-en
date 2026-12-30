@@ -3356,7 +3356,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]これは、バラバラに行動して、[n]別の場所で不正な手続きができないようにする為だな。[voice:5]",
-   "en": "That's to keep teams from splitting up and going through crooked procedures in different places.",
+   "en": "That's to keep teams from splitting up and cheating by checking in and out at different locations.",
    "status": "done"
   },
   {
@@ -4130,7 +4130,7 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]また～、マサ兄ちゃん[n]夢でも見たんじゃないの？[voice:3]",
-   "en": "Oh, not again, Masa. Are you sure you weren't dreaming?",
+   "en": "Oh, not again, Masa-niichan. Are you sure you weren't dreaming?",
    "status": "done"
   },
   {
@@ -4139,7 +4139,7 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[voice:0][color:6]マサ[n]うそだ！　確かに、この目で・・・ゲン兄ちゃん、取っただろ？[voice:3]",
-   "en": "No way! I saw it with me own eyes... Gen, you took it, didn't ya?",
+   "en": "No way! I saw it with my own eyes... Gen-niichan, you took it, didn't ya?",
    "status": "done"
   },
   {
@@ -4175,7 +4175,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さっきからチョロチョロと、[n]いろんなテーブルの料理を[n]食い散らかしていたのは彼等ね。[voice:5]",
-   "en": "So THEY'RE the ones who've been scurrying around, picking at the food on every table.",
+   "en": "So THEY'RE the ones who've been scurrying around, stuffing their faces and leaving a mess at every table!",
    "status": "done"
   },
   {
@@ -4229,7 +4229,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]今は、ドロゾフの大将に[n]可愛がってもろてる芸人や。[n][voice:2][wait][voice:0]ほな、挨拶代わりに、[n]タダで、いいこと教えたるわ。[voice:5]",
-   "en": "I'm an entertainer. These days the big boss, Dorozov, he's real sweet on me. [voice:2][wait][voice:0]So, by way of a howdy-do, I'm gonna tell ya somethin' good, free of charge.",
+   "en": "I'm an entertainer, see? These days I'm one of the big boss Dorozov's favorites. [voice:2][wait][voice:0]So here's a little tip by way of introduction, pal. Free of charge!",
    "status": "done"
   },
   {
@@ -4373,7 +4373,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]でもこれで満足しちゃいけないわ！ここまで来たんだもん、[n]絶対優勝して・・・[voice:5]",
-   "en": "But I can't let myself be satisfied with this! We've come this far, so we're absolutely going to win, and...",
+   "en": "But I can't settle for that! We've come this far, so we're gonna win this thing, and...",
    "status": "done"
   },
   {
@@ -4490,7 +4490,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "[color:6]イラつく男Ｂ[n]ああ、最近崩れ落ちかかってる[n]大陸が、いくつかあるらしいな・・",
-   "en": "Yeah, I hear there's a few continents lately that are close to crumbling and falling...",
+   "en": "Yeah, I hear a few continents are on the verge of falling apart...",
    "status": "done"
   },
   {
@@ -4697,7 +4697,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あ、ちょ・・・[n]ひ、ひどい、無視された。[voice:5]",
-   "en": "Ah, wai... H-How mean, he ignored me.",
+   "en": "Hey, wai... H-How rude! He just ignored me!",
    "status": "done"
   },
   {
@@ -4814,7 +4814,7 @@
    "box": "dialogue",
    "speaker": "0015",
    "jp": "[voice:0]しかも[color:1]ヤプンヤ[color:7]が誇る大企業、[n]『飛交易公司』の社長令嬢さ。[voice:5]",
-   "en": "And what's more, she's the president's daughter. You know, the 'Fei Trading Company', the pride of [color:1]Yapunya[color:7]'s big business.",
+   "en": "Mmm... And her dad's the president of the 'Fei Trading Company', one of the biggest companies in [color:1]Yapunya[color:7]. The pride of the town.",
    "status": "done"
   },
   {
@@ -4913,7 +4913,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ノミット[n]パーティーの後片付けで[n]忙しいんだ。[voice:5]",
-   "en": "I'm busy cleaning up after the party.",
+   "en": "Can't you see I'm busy cleaning up after the party?",
    "status": "done"
   },
   {
@@ -5075,7 +5075,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]受付[n]ちょっと、奥さん！！[n]いいかげんにしてくださいよ！[voice:3]",
-   "en": "Excuse me, Mrs.!! That is quite enough!",
+   "en": "All right, Mrs. Newlywed!! That's quite enough!",
    "status": "done"
   },
   {
@@ -5084,7 +5084,7 @@
    "box": "dialogue",
    "speaker": "0028",
    "jp": "[voice:0][color:6]プペプペ[n]キャー！！　「奥さん」だって！[n]たまらないわ、この響き・・・[voice:2]",
-   "en": "Eeeek!! He called me \"Mrs.\"! Oh, I just can't stand it, the sound of that...",
+   "en": "Eeeek!! He called me \"Mrs. Newlywed\"! Oh, I just LOVE the sound of that...",
    "status": "done"
   },
   {
@@ -5822,7 +5822,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0][color:6]ムハーダ[n]情報を、お金に換金できるのは、[n][color:1]ビアラ[color:7]独特のマーケットです。[voice:5]",
-   "en": "Being able to turn information into cash is something only [color:1]Biara[color:7]'s market does.",
+   "en": "Only in [color:1]Biara[color:7] can you sell information for caaash at the market.",
    "status": "done"
   },
   {
@@ -6065,7 +6065,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]アルバイトの女[n]いらっしゃい、坊やたち[n]ごめんね、今日は特別な日だから[n]あいにく満席なのよ。",
-   "en": "Welcome, boys. Sorry, today's a special day, so I'm afraid we're all full up.",
+   "en": "Welcome, kids. Sorry, today's a special day, so I'm afraid we're all full up.",
    "status": "done"
   },
   {
@@ -6083,7 +6083,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]アルバイト[n]いらっしゃい、坊やたち[n]ごめんね、今日は特別な日だから[n]あいにく満席な・・・あれ？",
-   "en": "Welcome, boys. Sorry, today's a special day, so I'm afraid we're all full... Huh?",
+   "en": "Welcome, kids. Sorry, today's a special day, so I'm afraid we're all full... Huh?",
    "status": "done"
   },
   {
@@ -6416,7 +6416,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "[color:6]イラつく男Ｂ[n]ああ、何度も聞いたけど、[n]最近崩れ落ちかかってる大陸が、[n]いくつかあるらしいな・・・",
-   "en": "Yeah, you keep telling me. There's a few continents lately that are close to crumbling and falling, right...",
+   "en": "Yeah, you've told me plenty of times. A few continents are on the verge of falling apart, right...?",
    "status": "done"
   },
   {
@@ -6731,7 +6731,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]正々堂々と勝負だ！　じゃあな！[voice:5]",
-   "en": "It's a contest, fair and square! See ya!",
+   "en": "We'll take you on fair and square! See ya!",
    "status": "done"
   },
   {
@@ -7046,7 +7046,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "[color:3]ロマンチック編[n][color:3]サウスアイランド近空で[n][color:3]見られる星空は超オススメ！[n][color:3]新婚旅行にピッタリです！",
-   "en": "Romance: The starry skies you can see near South Island come super recommended! Perfect for your honeymoon!",
+   "en": "Romance: Don't miss the spectacular starry skies near South Island! Perfect for your honeymoon!",
    "status": "done"
   },
   {
@@ -7100,7 +7100,7 @@
    "box": "dialogue",
    "speaker": "0081",
    "jp": "でも、女の子の人気Ｎｏ．１は[n]やっぱり、ここ[color:1]ラフラン[color:7]なのよね。",
-   "en": "But the No. 1 favorite with the girls is still right here in [color:1]Lafran[color:7], you know.",
+   "en": "But us girls still like [color:1]Lafran[color:7] best of all!",
    "status": "done"
   },
   {
@@ -7280,7 +7280,7 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0]本日は、特別に時間を延長し、[n][color:3]深夜ＡＭ４：００[color:7]までの営業と[n]なっております。[voice:5]",
-   "en": "Today only, we have specially extended our hours, and will be open until [color:3]AM 4:00, late at night[color:7].",
+   "en": "Today only, we've extended our hours and will be open until [color:3]AM 4:00[color:7].",
    "status": "done"
   },
   {
@@ -7757,7 +7757,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]世界中に設けられた[n]チェックポイントを順番に進み、[voice:5]",
-   "en": "You'll go through the checkpoints set up all over the world, one after another,",
+   "en": "You'll go through the checkpoints set up all over the world in order,",
    "status": "done"
   },
   {
@@ -7883,7 +7883,7 @@
    "box": "dialogue",
    "speaker": "0011",
    "jp": "[voice:0][color:6]カララキラ[n]よろしく[n]じゃあ、もしかして君たちも、[n]落ちこぼれかい？[voice:5]",
-   "en": "A pleasure. Then could it be that you are flunkies, too?",
+   "en": "A pleasure. Then could it be that you are flunkouts, too?",
    "status": "done"
   },
   {
@@ -7901,7 +7901,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]キャハハハハ、[n]あなたたちって、落ちこぼれなの？[voice:5]",
-   "en": "Ahahahaha! You two are flunkies?",
+   "en": "Ahahahaha! You two are flunkouts?",
    "status": "done"
   },
   {
@@ -7919,7 +7919,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]でもレースに優勝して、[n]学校のみんなをビックリさせるんだもんネ！[voice:5]",
-   "en": "But we're gonna win the race and knock everybody at school flat on their backs, so there!",
+   "en": "But we're gonna win the race and knock everybody's socks off back at school, so there!",
    "status": "done"
   },
   {
@@ -7973,7 +7973,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:10]・・・？[n][speed:02]なるほど、落ちこぼれる訳だ。[n]ありがとう、また今度見せてね！[voice:2]",
-   "en": "...? [speed:02]I see. No wonder you're flunkies. Thanks, show me again sometime!",
+   "en": "...? [speed:02]Now I see why you're flunkouts. Thanks! Show me again sometime!",
    "status": "done"
   },
   {
@@ -8180,7 +8180,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さっきからチョロチョロと、[n]いろんなテーブルの料理を[n]食い散らかしていたのは彼等ね[voice:5]",
-   "en": "So THEY'RE the ones who've been scurrying around, picking at the food on every table",
+   "en": "So THEY'RE the ones who've been scurrying around, gobbling up everything on every table!",
    "status": "done"
   },
   {
@@ -8450,7 +8450,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]あいつは、絶対大物のパイロットに[color:3]なるぞ！　ハハハ・・・我ながら、[color:3]親バカだなと最近よく思う。",
-   "en": "That boy's going to be a big-time pilot, I just know it! Hahaha... I've been thinking a lot lately what a doting dad I am, if I do say so myself.",
+   "en": "That boy's going to be a big-time pilot, I just know it! Hahaha... Listen to me. Lately I'm starting to think I'm turning into one of those dads who never stop bragging about their kids.",
    "status": "done"
   },
   {
@@ -8540,7 +8540,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3][name:A][name:B][name:C][name:D][name:E][name:F]は、このさだめに──[color:7]",
-   "en": "Will {hero}, too, with this destiny---",
+   "en": "And what will {hero} make of this fate---",
    "status": "done"
   },
   {
@@ -8612,7 +8612,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]たとえ行く手を阻もうとも[n][color:3]真正面から、勝負してやる！！[n][color:3]オレは、世界をまたにかける大・・[color:7]",
-   "en": "Let it try to block my way! I'll take it on head-on!! For I am the world-roaming, great...",
+   "en": "Let it try to block my way! I'll face it head-on!! For I am the great, globe-trotting...",
    "status": "done"
   },
   {
@@ -9665,7 +9665,7 @@
    "box": "dialogue",
    "speaker": "0001",
    "jp": "[color:3]一年中、雨が降り続ける熱帯雨林の大陸。　その気候と所在位置の為、あらゆる面での流動が鈍く、今なお発展途上の地。",
-   "en": "A continent of tropical rain forest, where it rains all year round. Its climate and location make the flow of everything sluggish, and it is still a developing land.",
+   "en": "A continent of tropical rain forests where it rains all year round. Its climate and location have slowed progress on every front, and the land is still developing.",
    "status": "done"
   },
   {
@@ -9737,7 +9737,7 @@
    "box": "dialogue",
    "speaker": "0001",
    "jp": "[color:3]今は反重鉄を含む一部分がプカプカと浮かぶ、エリアとして形成されている。",
-   "en": "What is left of it now, the parts that contain gravite, bobs about in the sky and forms an area.",
+   "en": "All that remains today is a cluster of gravite-rich fragments floating in the sky.",
    "status": "done"
   },
   {
@@ -10592,7 +10592,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "その間に、ネガは何とかしておく。報酬は５０００エアだすよ。",
-   "en": "I'll do something about the negatives in the meantime. And I'll pay you 5,000 Air.",
+   "en": "I'll take care of the negatives in the meantime. And I'll pay you 5,000 Air.",
    "status": "done"
   },
   {

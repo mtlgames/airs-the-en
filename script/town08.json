@@ -1824,7 +1824,7 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "そうそう、最後に一つだけ[n]ここから[color:2]南東[color:7]に行くと[n]なんとぉ、びっくりたまげる[n]でしゅるる・・・・",
-   "en": "Ah, yes, one lassst thing. If you go [color:2]southeast[color:7] from here, my, oh my, you are in for the sssurprise of your life...",
+   "en": "Ah, yes, one lassst thing. Go [color:2]southeast[color:7] from here and you'll be sssurprised, to sssay the leassst...",
    "status": "done"
   },
   {
@@ -2616,7 +2616,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]まったく、もうー！！[n]あの落ちこぼれどもめ・・・[n]どーしてくれようかッ！！[voice:3]",
-   "en": "Honestly, UGH!! Those lousy dropouts... What am I gonna DO with them!?",
+   "en": "Honestly, UGH!! Those lousy flunkouts... What am I gonna DO with them!?",
    "status": "done"
   },
   {
@@ -3129,7 +3129,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[voice:0]近々、立ち退きを命じておる、[n]あの魔法学校の落ちこぼれどもだ。[voice:3]",
-   "en": "Those dropouts from the Magic School. I'm having the place vacated soon.",
+   "en": "Those flunkouts from the Magic School. I'm having the place vacated soon.",
    "status": "done"
   },
   {
@@ -3525,7 +3525,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[color:6]アッサム[n][voice:0]いやいや、私はそんな[n]浅はかな男じゃないよ。[n][voice:5]",
-   "en": "No, no, I'm not as shallow a man as all that.",
+   "en": "No, no, I'm not that foolish.",
    "status": "done"
   },
   {
@@ -3660,7 +3660,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]３０００エア！？[voice:5]",
-   "en": "3000 Air!?",
+   "en": "3,000 Air!?",
    "status": "done"
   },
   {
@@ -3687,7 +3687,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『その話には応じません』[n]　『３０００エアで十分です』[n]　『もっと積んで欲しいなァ』",
-   "en": "'I won't go along with it.'[n]'3000 Air is plenty.'[n]'I'd like a bit more...'",
+   "en": "'I won't go along with it.'[n]'3,000 Air is plenty.'[n]'I'd like a bit more...'",
    "status": "done"
   },
   {
@@ -3714,7 +3714,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[color:3]３０００エアＧＥＴ！！[color:7]",
-   "en": "Got 3000 Air!!",
+   "en": "Got 3,000 Air!!",
    "status": "done"
   },
   {
@@ -3723,7 +3723,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[color:6]アッサム[n][voice:0]なんだってェ？[n]３０００エアではまだ不足か？[n]若いのに強欲なヤツだ。[voice:5]",
-   "en": "Whaaat? 3000 Air still isn't enough? So young, and so greedy already.",
+   "en": "Whaaat? 3,000 Air still isn't enough? So young, and so greedy already.",
    "status": "done"
   },
   {
@@ -3732,7 +3732,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[voice:0]ならば、５０００エアでどうだ？[voice:5]",
-   "en": "Then how about 5000 Air?",
+   "en": "Then how about 5,000 Air?",
    "status": "done"
   },
   {
@@ -3750,7 +3750,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:3]５０００エアＧＥＴ！！[color:7]",
-   "en": "Got 5000 Air!!",
+   "en": "Got 5,000 Air!!",
    "status": "done"
   },
   {
@@ -4236,7 +4236,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]ちくしょう、覚えてろ！[n]校長先生の前だから手出しはしないけど、あとできっと・・・[voice:3]",
-   "en": "Damn it, I won't forget this! I won't lay a hand on you in front of the headmaster, but just you wait till later...",
+   "en": "Damn it, you'll pay for this! I won't lay a hand on you in front of the headmaster, but just you wait till later...",
    "status": "done"
   },
   {
@@ -4344,7 +4344,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]ちくしょう、覚えてろ！[voice:3]",
-   "en": "Damn it, I won't forget this!",
+   "en": "Damn it, you'll pay for this!",
    "status": "done"
   },
   {
@@ -4857,7 +4857,7 @@
    "box": "dialogue",
    "speaker": "0066",
    "jp": "[color:6]魔法学校長[n]いいですか、では、気のため方から３・２・１、はい吸って！！",
-   "en": "Ready? Then, starting from gathering your energy: 3, 2, 1, and breathe in!!",
+   "en": "Ready? Let's start by gathering your energy. 3, 2, 1, and breathe in!!",
    "status": "done"
   },
   {
@@ -5028,7 +5028,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[color:3]大きな名誉と誇りを土産にし、あの[color:3]ウエルカンドにもうすぐ帰る。",
-   "en": "With great honor and pride to bring as my gifts, I will soon be home in Welcand.",
+   "en": "Soon I'll be home in Welcand, bringing back all the pride and honor of victory.",
    "status": "done"
   },
   {
@@ -5037,7 +5037,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[color:3][name:A][name:B][name:C][name:D][name:E][name:F]、お前はどんな顔をして、俺を迎えてくれるだろうか？[n][color:3]しばらくは、そばに居てやれる",
-   "en": "{hero}, what kind of face will you make when you welcome me home? I can stay by your side for a while now.",
+   "en": "{hero}, I wonder what look I'll see on your face when I come home. I'll be able to stay with you for a while.",
    "status": "done"
   },
   {
@@ -5181,7 +5181,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]レース中であるにもかかわらず、[n][color:3]困っている人を助けるなど、タイムロスをかえりみない行動をとり、[n][color:3]世間から感謝の声が後をたたない",
-   "en": "Even in the middle of the race, they help people in need with no thought for the time they lose, and there is no end to the public's thanks.",
+   "en": "have been helping people in need even in the middle of the race, regardless of how much time it costs them. Letters of thanks keep pouring in.",
    "status": "done"
   },
   {

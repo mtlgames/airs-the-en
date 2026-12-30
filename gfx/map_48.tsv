@@ -1,0 +1,5 @@
+x	y	w	h	jp	en	style
+22	82	40	12	中空層	Mid Sky	size=normal align=c ink=9 bg=8 shadow=11
+231	39	25	9	サウス	South	align=r ink=10 bg=91
+0	183	33	9	アイランド	Island	align=l dx=4 ink=10 bg=102
+168	73	23	9	ビアラ	Biara	align=c ink=10 bg=105

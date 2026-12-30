@@ -1,0 +1,5 @@
+x	y	w	h	jp	en	style
+22	82	40	12	中空層	Mid Sky	size=normal align=c ink=9 bg=8 shadow=12
+230	37	26	9	サウス	South	align=r ink=10 bg=105
+0	181	29	9	アイランド	Island	align=l dx=4 ink=10 bg=95
+60	48	28	9	ラフラン	Lafran	align=c ink=10 bg=81

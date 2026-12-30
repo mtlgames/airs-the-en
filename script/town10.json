@@ -4785,7 +4785,7 @@
    "box": "dialogue",
    "speaker": "0074",
    "jp": "[color:6]謎の女[n]ご主人様がいなくなって[n]もう、何年になるのかしら・・・",
-   "en": "How many years has it been now, I wonder, since my master passed away...?",
+   "en": "How many years has it been now, I wonder, since my master disappeared...?",
    "status": "done"
   },
   {
@@ -5100,7 +5100,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n][voice:0]大丈夫、アタイには心強い[n]民衆という味方が付いてんダワサ！[voice:5]",
-   "en": "Don't you worry. Yours truly has the people on her side, darling, and they're mighty allies!",
+   "en": "Don't you worry. I've got the people on my side, darling, and they're mighty allies!",
    "status": "done"
   },
   {
@@ -6063,7 +6063,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]５００００エアＧＥＴ！",
-   "en": "Leg prize: Got 50000 Air!",
+   "en": "Leg prize: Got 50,000 Air!",
    "status": "done"
   },
   {
@@ -6099,7 +6099,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]２５０００エアＧＥＴ！",
-   "en": "Leg prize: Got 25000 Air!",
+   "en": "Leg prize: Got 25,000 Air!",
    "status": "done"
   },
   {
@@ -6135,7 +6135,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]１２５００エアＧＥＴ！",
-   "en": "Leg prize: Got 12500 Air!",
+   "en": "Leg prize: Got 12,500 Air!",
    "status": "done"
   },
   {
@@ -6171,7 +6171,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]６２５０エアＧＥＴ！",
-   "en": "Leg prize: Got 6250 Air!",
+   "en": "Leg prize: Got 6,250 Air!",
    "status": "done"
   },
   {
@@ -6207,7 +6207,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]３１５０エアＧＥＴ！",
-   "en": "Leg prize: Got 3150 Air!",
+   "en": "Leg prize: Got 3,150 Air!",
    "status": "done"
   },
   {
@@ -6297,7 +6297,7 @@
    "box": "dialogue",
    "speaker": "1999",
    "jp": "[voice:0][speed:03]スタートタイムは、[n][speed:03][color:3]土の月１６日[color:7]の[n][speed:03][color:3]ＡＭ８：００以降[color:7]だな。[voice:5]",
-   "en": "your start time's [speed:03][color:3]any time after AM 8:00[color:7] on the [speed:03][color:3]16th of Earth Month[color:7].",
+   "en": "you can start on the [speed:03][color:3]16th of Earth Month[color:7] at [speed:03][color:3]AM 8:00 or later[color:7].",
    "status": "done"
   },
   {
@@ -7134,7 +7134,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×１４４０枚[n][wait][color:3]　＝１４４０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 1440 photos[wait] = Got 144000 Air!!",
+   "en": "100 Air[wait] x 1,440 photos[wait] = Got 144,000 Air!!",
    "status": "done"
   },
   {
@@ -7143,7 +7143,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　４９０枚[n][wait][color:3]　　＝４９０００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 490 photos[wait] = Got 49000 Air!!",
+   "en": "100 Air[wait] x 490 photos[wait] = Got 49,000 Air!!",
    "status": "done"
   },
   {
@@ -7152,7 +7152,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]１００エア[wait]　×　　８２枚[n][wait][color:3]　　＝　８２００エア　ＧＥＴ！！",
-   "en": "100 Air[wait] x 82 photos[wait] = Got 8200 Air!!",
+   "en": "100 Air[wait] x 82 photos[wait] = Got 8,200 Air!!",
    "status": "done"
   },
   {
@@ -7323,7 +7323,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:3]５０００エアＧＥＴ！！[color:7]",
-   "en": "Got 5000 Air!!",
+   "en": "Got 5,000 Air!!",
    "status": "done"
   },
   {
@@ -7341,7 +7341,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:3]１２０００エアＧＥＴ[color:7]",
-   "en": "Got 12000 Air",
+   "en": "Got 12,000 Air",
    "status": "done"
   },
   {
@@ -7476,7 +7476,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0]おかちいでちゅね。[n]リタイヤはしてないはずなのに、[n]どこにもいないんでちゅ。[voice:5]",
-   "en": "It ith thtrange. He hath not retired. But he ith nowhere.",
+   "en": "That ith odd. He thould thtill be in the race. But I can't find him anywhere.",
    "status": "done"
   },
   {
@@ -7935,7 +7935,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]小遣い稼ぎの為に、いく先々で[n]例の笛を売り歩いてるんやけど、[n]サッパリですわ。[voice:5]",
-   "en": "I been peddlin' those flutes everywhere I go, just to make a little pocket money, and I can't sell a single one.",
+   "en": "I been peddlin' those flutes everywhere I go, just to make a little pocket money, and they're hardly sellin' at all.",
    "status": "done"
   },
   {
@@ -7962,7 +7962,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:2][voice:0]ほんま？　おおきに！[n]ほな、１０００エア頂きまっさ。[voice:5]",
-   "en": "For real? Much obliged! That'll be 1000 Air, then, pal.",
+   "en": "For real? Much obliged! That'll be 1,000 Air, then, pal.",
    "status": "done"
   },
   {
@@ -8151,7 +8151,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:2][voice:0]ほんま？　おおきに！[n]ほな、５０００エア頂きまっさ。[voice:5]",
-   "en": "For real? Much obliged! That'll be 5000 Air, then, pal.",
+   "en": "For real? Much obliged! That'll be 5,000 Air, then, pal.",
    "status": "done"
   },
   {
@@ -14253,7 +14253,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:3]区間賞金[n][color:3]５００００エアＧＥＴ！",
-   "en": "Leg prize: Got 50000 Air!",
+   "en": "Leg prize: Got 50,000 Air!",
    "status": "done"
   },
   {

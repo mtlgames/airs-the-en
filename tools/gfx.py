@@ -8,7 +8,8 @@
 
 gfx/<name>.tsv: x, y, w, h (the box cleared and redrawn), jp, en, style. Only boxes change. en: [n] starts a line,
 "=" keeps the original, "-" only clears. style, space separated: size=small|normal|tall (capitals 7, 9, 11 px) bold
-align=l|c|r track=N lead=N dx=N dy=N zoom=N ink=N bg=N outline=N shadow=N (palette indices) from=X,Y (clean background)."""
+align=l|c|r track=N lead=N dx=N dy=N zoom=N ink=N bg=N outline=N shadow=N (palette indices) from=X,Y (clean background)
+warp=TOP>BOTTOM,.. (rebuild straight edges behind the box: their x in the row above it and in the row below it)."""
 import struct
 import sys
 
@@ -51,7 +52,7 @@ def textures(files):
         return [(img, screens + 0x80 + subs[n])]
 
     found = [
-        Texture("title", 320, 240, 8, screen(0), clut=0),
+        Texture("title", 320, 240, 8, screen(0), clut=320 * 240),
         Texture("status", 512, 256, 4, [at(1, 57)]),
         Texture("townmenu", 256, 256, 4, [at(1, 69)]),
         Texture("garage", 256, 136, 4, [(exe, 0x9CB78)]),
@@ -59,7 +60,7 @@ def textures(files):
         Texture("clock", 256, 256, 4, [(img, last_page(files, i)) for i in range(2, 33, 2)]),
         Texture("hud", 512, 256, 4, [at(i, 80) for i in range(34, 47, 2)]),
         Texture("keyconfig", 256, 248, 4, screen(5)),
-        Texture("museum", 320, 240, 8, screen(6), clut=0),
+        Texture("museum", 320, 240, 8, screen(6), clut=320 * 240),
     ]
     banners = {"welcand": [(2, 114), (30, 109), (32, 114)], "haiso": [(4, 111)], "shanchen": [(6, 108)],
                "lafran": [(8, 106)], "ashepka": [(10, 110)], "south": [(12, 107)], "biara": [(14, 109)],
@@ -108,10 +109,8 @@ def picture(texture, data):
     if texture.bpp == 4:
         pixels = bytes(v for b in data[:count // 2] for v in (b & 15, b >> 4))
         palette = [v for i in range(256) for v in [min(i, 15) * 17] * 3]
-    elif texture.clut:
-        pixels, palette = data[:count], rgb(data[texture.clut:texture.clut + 512])
     else:
-        pixels, palette = data[512:512 + count], rgb(data[:512])
+        pixels, palette = data[:count], rgb(data[texture.clut:texture.clut + 512])
     image = Image.frombytes("P", (texture.width, texture.height), pixels)
     image.putpalette(palette)
     return image
@@ -133,7 +132,8 @@ def rows(name):
     return out
 
 
-STYLES = {"size", "bold", "align", "track", "ink", "bg", "outline", "shadow", "from", "dx", "dy", "lead", "zoom"}
+STYLES = {"size", "bold", "align", "track", "ink", "bg", "outline", "shadow", "from", "dx", "dy", "lead", "zoom",
+          "warp"}
 
 
 def draw(image, box, text, style):
@@ -148,7 +148,16 @@ def draw(image, box, text, style):
     ink = int(style.get("ink", max(set(other), key=other.count)))
     if text == ["="]:
         return []
-    if "from" in style:  # clean background copied from another place of the sheet
+    if "warp" in style:  # edges of the art behind, drawn straight from the row above the box to the row below it
+        pairs = [tuple(float(v) for v in p.split(">")) for p in style["warp"].split(",")]
+        for j in range(y, y + h):
+            t = (j - y + 1) / (h + 1)
+            row, side = (y - 1, 0) if t < 0.5 else (y + h, 1)
+            now = [(a + (b - a) * t, (a, b)[side]) for a, b in pairs]
+            for i in range(x, x + w):
+                here, there = min(now, key=lambda p: abs(p[0] - i))
+                px[i, j] = px[min(max(round(i + there - here), 0), image.width - 1), row]
+    elif "from" in style:  # clean background copied from another place of the sheet
         fx, fy = (int(v) for v in style["from"].split(","))
         image.paste(image.crop((fx, fy, fx + w, fy + h)), (x, y))
     else:

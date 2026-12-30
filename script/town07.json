@@ -7297,7 +7297,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "朝は一番に起きて、部屋掃除[n]それから飯の仕度して、[n]洗濯をひととおり終わらせたら[n]その後ボスの浮空機みがき。",
-   "en": "I'm firsht up in the mornin' to clean the roomsh. Then I cook the mealsh, get all the laundry done, and after that I polish the bossh'sh skycraft.",
+   "en": "I'm firsht up in the mornin' to clean the roomsh. Then I cook, do the laundry, and polish the skycraft for the bossh.",
    "status": "done"
   },
   {
@@ -7765,7 +7765,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]子分５[n]てめえ！　ボスの顔をつぶす気か！",
-   "en": "Hey! You tryin' to make the bossh loosh fashe!?",
+   "en": "Hey! You tryin' to embarrassh the bossh!?",
    "status": "done"
   },
   {
@@ -7828,7 +7828,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]き、聞いてない・・・[n]",
-   "en": "Nobody told ME about this...",
+   "en": "H-Hey, is anybody listening to me...?",
    "status": "done"
   },
   {
@@ -8314,7 +8314,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:2][color:6]ローウェイ[n]まあ、堅いこと言うな[n]クイズの、続きや[n][voice:2]",
-   "en": "Aw, don't be so stiff. Call it the rest of the quiz.",
+   "en": "Aw, don't get hung up on the details. The quiz ain't over yet!",
    "status": "done"
   },
   {
@@ -8701,7 +8701,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:0][color:6]ローウェイ[n]その若さで、ええ度胸しとるわ[n]俺は、義理人情に厚いヤツが[n]大好きや！[voice:2]",
-   "en": "That young, and you got real guts. I love a guy with honor and a big heart!",
+   "en": "You got real guts for a kid your age. I love a guy with honor and a big heart!",
    "status": "done"
   },
   {
@@ -9061,7 +9061,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3]「アザトスのしゅき２」[n][color:3]────と感じている。[n][color:3]それは、マシュー家のライネスの[color:3]ことも含めてだ。",
-   "en": "\"Azathos's Memoir 2\" ---is how I feel. And that includes the matter of Raines, of the Matthew family.",
+   "en": "\"Azathos's Memoir 2\" ---is what I feel. And that includes the matter of Raines, of the Matthew family.",
    "status": "done"
   },
   {
@@ -9070,7 +9070,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3]高空層に存在する、あの孤島に今で[color:3]も彼女は生活している・・はずだ。[color:3]いずれ、[name:A][name:B][name:C][name:D][name:E][name:F]を連れて、[n][color:3]再び訪れる必要があるかもしれぬ",
-   "en": "Even now, she should be living on that lonely isle in the High Sky. One day, I may need to take {hero} and visit it again.",
+   "en": "She still lives on that lonely isle in the High Sky... or she should. Someday I may need to go back there, and take {hero} with me.",
    "status": "done"
   },
   {
@@ -9079,7 +9079,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3]だが、それまでは、あえて接触する[color:3]事は避けておこう。　お互いに、[n][color:3]背負わされた（あえてこう記そう）[color:3]使命というものがある以上",
-   "en": "Until then, however, I shall choose not to contact her. For each of us bears a mission (I choose to write it so) that was laid upon our shoulders.",
+   "en": "But until then, I'll make a point of not contacting her. As long as each of us has a mission we've been saddled with (I'll go ahead and put it that way),",
    "status": "done"
   },
   {
@@ -9088,7 +9088,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3]ただ、それをまっとうするのみだ。[color:3]それ以外の感情を持ち込むのは、[n][color:3]お互いの為にも、良くない事だと[n][color:3]思う・・・",
-   "en": "We can only see it through. To bring any other feelings into it would, I think, do neither of us any good...",
+   "en": "all we can do is see it through. Bringing any other feelings into it would be no good, for her sake or mine...",
    "status": "done"
   },
   {
@@ -9097,7 +9097,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3]しかし、血族とは一体なんなのだ。[color:3]生まれてくる時に、子供は親を選べ[color:3]ない。　いまさらだが、その因果な[color:3]身の上を、少しうらめしく思う。",
-   "en": "And yet, what is a bloodline, after all? When they are born, children cannot choose their parents. It is far too late to say so, but I do somewhat resent the lot I was dealt.",
+   "en": "But what is a bloodline, anyway? No child gets to choose the parents it's born to. It's late in the day to say so, but I do feel a little bitter about the fate I was handed.",
    "status": "done"
   },
   {
@@ -9106,7 +9106,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3][name:A][name:B][name:C][name:D][name:E][name:F]は、このさだめに───[color:7]",
-   "en": "As for {hero}, this fate will---",
+   "en": "Will {hero}, faced with this fate---",
    "status": "done"
   },
   {
@@ -9178,7 +9178,7 @@
    "box": "dialogue",
    "speaker": "0073",
    "jp": "そうだねぇ・・・[n]いつか見にいった見世物小屋の[n]ステージにかかっていたハシゴの段数と一緒だよ。",
-   "en": "Well, let's see... I went to a show tent once, and there was a ladder up on the stage. It's the same as the number of rungs on that ladder.",
+   "en": "Well, let's see... I went to a show tent once. The number's the same as the number of rungs on the ladder leading up to the stage.",
    "status": "done"
   },
   {
@@ -9268,7 +9268,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]子分５[n]俺の子分になったら[n]なんでも教えてやるじぇ[n]",
-   "en": "Be my underling, and I'll teach you everything I know!",
+   "en": "Join up as one of my guysh and I'll tell ya anything you wanna know!",
    "status": "done"
   },
   {
@@ -9286,7 +9286,7 @@
    "box": "dialogue",
    "speaker": "0098",
    "jp": "[color:6]店員[n]いらっしゃいませニャン[color:4]♥[n]今日はいい材料が入ってるニャ[n]お客さん、食べなきゃ損ニャン",
-   "en": "Welcome, meow[color:4]♥[color:7] We've got fine ingredients in today, meow. You'd be missing out not to eat, sir, meow!",
+   "en": "Welcome, meow[color:4]♥[color:7] We've got some great ingredients in today, meow. You'd be missing out if you didn't try a bite, meow!",
    "status": "done"
   },
   {
@@ -9295,7 +9295,7 @@
    "box": "dialogue",
    "speaker": "0098",
    "jp": "[color:6]店員[n]いらっしゃいませニャン[color:4]♥[n]今夜は、いいお酒あるニャ[n]お客さん、飲まなきゃ損ニャ",
-   "en": "Welcome, meow[color:4]♥[color:7] We've got fine liquor in tonight, meow. You'd be missing out not to drink, sir, meow!",
+   "en": "Welcome, meow[color:4]♥[color:7] We've got some fine liquor tonight, meow. You'd be missing out if you didn't try a sip, meow!",
    "status": "done"
   },
   {
@@ -9367,7 +9367,7 @@
    "box": "dialogue",
    "speaker": "0086",
    "jp": "お前らも、[n]ああいう大人にだけは[n]なるんじゃないぞ[n][wait]・・・って、僕もだけど",
-   "en": "Whatever you do, you kids, don't grow up to be like those guys. [wait]...Not that I'm any older.",
+   "en": "Whatever you do, you kids, don't grow up to be like those guys. [wait]...Guess that goes for me, too.",
    "status": "done"
   },
   {
@@ -9565,7 +9565,7 @@
    "box": "dialogue",
    "speaker": "0073",
    "jp": "お前みたいな偽善者には、[n]アタイ達の本当の悲しみなんか[n]分かりゃしないのさ！！",
-   "en": "You goody-goody phonies could never understand the real sorrow a girl like me carries around!!",
+   "en": "A phony like you could never understand what we really go through!!",
    "status": "done"
   },
   {
@@ -10150,7 +10150,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]今は、いないみたいね・・・[voice:5]",
-   "en": "Looks like he's not here now...",
+   "en": "Looks like they're not here right now...",
    "status": "done"
   },
   {
@@ -11986,7 +11986,7 @@
    "box": "dialogue",
    "speaker": "0044",
    "jp": "[color:6]社長[n][voice:0]君たち、頼む！[n]一生のお願いだ！[n]娘を・・カレンを助けてくれ！[voice:5]",
-   "en": "You two, I implore you! It is the one great favor of my life! Save my daughter... Save my Karen!",
+   "en": "You two, I implore you! I'll never ask you for another thing! Save my daughter... Save my Karen!",
    "status": "done"
   },
   {
@@ -12148,7 +12148,7 @@
    "box": "dialogue",
    "speaker": "0044",
    "jp": "[voice:0]そこで、嘘のお見合を強制し、[n]それを断る条件として──[voice:5]",
-   "en": "So I ordered her to meet a suitor I had made up. And as the condition for turning him down---",
+   "en": "So I arranged a phony matchmaking meeting and insisted she attend. And as the condition for getting out of it---",
    "status": "done"
   },
   {
@@ -12256,7 +12256,7 @@
    "box": "dialogue",
    "speaker": "0058",
    "jp": "[voice:0]その辺りで、待機していて下さい[n]あとは、犯人の指示に従って[n]この１０万エアを・・・[voice:5]",
-   "en": "Please wait around there. After that, follow the kidnapper's instructions, and this 100,000 Air...",
+   "en": "Please wait in that area. Then follow the kidnapper's instructions on what to do with this 100,000 Air...",
    "status": "done"
   },
   {
@@ -12400,7 +12400,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あらら、行っちゃった。[n]しょうがないわよね・・・[n]私たちにだって事情ってもんが。[voice:5]",
-   "en": "Oh, dear, there they go. But what can we do...? I mean, we've got our own situation to think about.",
+   "en": "Oops, there they go. Well, what could we do...? We've got problems of our own, too.",
    "status": "done"
   },
   {
@@ -12499,7 +12499,7 @@
    "box": "dialogue",
    "speaker": "0044",
    "jp": "[voice:0]ただ、いろいろと、いじくりまわしたから、かなりガタがきてるかも。そのときは、うちの店で、いろいろメンテナンス商品を買ってくれ。[voice:5]",
-   "en": "Mind you, we tinkered with it a great deal, so it may be rather rickety. If it gives you trouble, do buy all sorts of maintenance goods at our stores.",
+   "en": "Mind you, we tinkered with it quite a bit, so it may be rather rickety. If it gives you trouble, do stock up on maintenance supplies at our stores.",
    "status": "done"
   },
   {
@@ -13921,7 +13921,7 @@
    "box": "dialogue",
    "speaker": "0014",
    "jp": "[color:6]カレン[n][voice:0]いや、ちょっと・・・[n]スソを引っ張らないで！[voice:3]",
-   "en": "No, wait, hey... Don't you pull me by my hem!",
+   "en": "No, wait a minute... Let go of my hem!",
    "status": "done"
   },
   {
@@ -14038,7 +14038,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]でぇたぁ～！　かんにんしてぇ～！[voice:4]",
-   "en": "Eeek, there it iiis! Have mercy on us, pardner!",
+   "en": "Here we gooo! Go easy on us, will ya, boss?",
    "status": "done"
   },
   {
@@ -14713,7 +14713,7 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "[color:6]チンピラ[n]うるせぇ！　ネズミの３兄弟を[n]捜してるんだ、協力しろっ！",
-   "en": "Shaddap! We're lookin' for three mouse brothers, so cooperate!",
+   "en": "Shaddap! We're lookin' for the Three Mouse Brothers, so cooperate!",
    "status": "done"
   },
   {
@@ -15334,7 +15334,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]子分５[n]うひえ・・ま、まだですじぇ。",
-   "en": "Eep... N-Not yet, ma'am.",
+   "en": "Eep... Sh-Shorry, ma'am, not yet.",
    "status": "done"
   },
   {
@@ -15595,7 +15595,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "・・うちのかーちゃんが・・２人目[sound:0023][speed:30]　[speed:01]",
-   "en": "...My old lady's... with our 2nd...",
+   "en": "...My old lady's... expecting our second...",
    "status": "done"
   },
   {
@@ -16360,7 +16360,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:6]仕切屋[n]さすがキャノンボーラー、スピードが違うな。",
-   "en": "That's a Cannonballer for you. You're in a whole other class of fast.",
+   "en": "That's a Cannonballer for you. You two sure can fly!",
    "status": "done"
   },
   {
@@ -17260,8 +17260,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『買う』[n]　『買わない』",
-   "en": "",
-   "status": "todo"
+   "en": "'I'll take it.'[n]'No, thanks.'",
+   "status": "done"
   },
   {
    "id": "town07_266_052E",

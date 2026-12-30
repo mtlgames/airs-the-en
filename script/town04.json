@@ -1577,7 +1577,7 @@
    "box": "dialogue",
    "speaker": "0047",
    "jp": "[color:6]軍人Ａ[n]ふん、先客がおったか・・・[n]おい、坊主ども、悪いが[n]おとなしくしてもらおう。[sound:0140]",
-   "en": "Hmph, someone has beaten us here... You there, boys. Sorry, but you will kindly keep still.",
+   "en": "Hmph. Someone has beaten us here... You there, children. Sorry, but you will kindly keep still.",
    "status": "done"
   },
   {
@@ -2846,7 +2846,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0][color:6]ドロゾフ[n]これは、これは、立派になられて[n]甘ったれの正義の味方さん？[voice:2][speed:10]　[speed:01][sound:0140]",
-   "en": "Well, well, haven't we grown up fine and proud, you spoiled little heroes of justice?",
+   "en": "Well, well! Look who's all grown up! Our spoiled little do-gooders!",
    "status": "done"
   },
   {
@@ -2873,7 +2873,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0][color:6]ドロゾフ[n]悪いが、女王様は・・・[n]私たちが、いただく！！[voice:2]",
-   "en": "Sorry to say, but the queen... is coming with ME!!",
+   "en": "Sorry, but the queen... is coming with US!!",
    "status": "done"
   },
   {
@@ -3359,7 +3359,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・もしかして[n]彼らが、グウヤ人じゃないの！[voice:5]",
-   "en": "...Wait, could these be the Guuya!",
+   "en": "...Wait, could these be the Guuya!?",
    "status": "done"
   },
   {
@@ -3782,7 +3782,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・なんか複雑ね。[n]せっかく、[color:5]エンジェルサスラ[color:7]を[n]見つけても、[n][voice:4]",
-   "en": "...I've got kind of mixed feelings about this. Even if we go and find [color:5]Angel Sasra[color:7],",
+   "en": "...I don't know how to feel about that. Even if we finally find [color:5]Angel Sasra[color:7],",
    "status": "done"
   },
   {
@@ -4844,7 +4844,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L]んもう、疑り深いなぁ！[n]あのね、わた・・・[voice:5][sound:0010]",
-   "en": "[color:6]{girl}:[color:7] Geez, you're so suspicious! Look, w...",
+   "en": "[color:6]{girl}:[color:7] Geez, don't you trust anybody? Look, we...",
    "status": "done"
   },
   {
@@ -4862,7 +4862,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:1]スターシア[color:7]よりクェーサーが[n][color:5]エンジェルサスラ[color:7]を持って、[n]ゴールへ向かった模様です！！",
-   "en": "It appears that Quasar has left [color:1]Starsia[color:7] with [color:5]Angel Sasra[color:7], and is headed for the finish line!!",
+   "en": "it appears that Quasar has left [color:1]Starsia[color:7] with [color:5]Angel Sasra[color:7] and is headed for the finish line!!",
    "status": "done"
   },
   {
@@ -5006,7 +5006,7 @@
    "box": "dialogue",
    "speaker": "0083",
    "jp": "たしか、その昔、[n]片目のザップとかいう盗賊がいて[n]一度、扉を開けたことがあったと聞いたことがあるのだが・・・",
-   "en": "If I recall, I once heard there was a thief long ago, One-Eyed Zap or some such, who got that door open one time...",
+   "en": "If I recall correctly, a thief called One-Eyed Zap or some such once managed to open that door...",
    "status": "done"
   },
   {
@@ -5150,7 +5150,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さてと・・・[n]じゃあ、私たちも出ましょうか。[voice:2]",
-   "en": "Okay, then... Shall we get out of here, too?",
+   "en": "Okay, then... Let's get going, too!",
    "status": "done"
   },
   {

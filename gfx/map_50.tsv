@@ -1,0 +1,5 @@
+x	y	w	h	jp	en	style
+22	82	40	12	高空層	High Sky	size=normal align=c ink=7 bg=8 shadow=9
+220	47	36	10	ロッパンド	Roppand	align=c ink=13 bg=141
+0	191	2	10	(plate edge)	-	align=l ink=13 bg=141
+103	73	36	10	ヤプンヤ	Yapunya	align=c ink=13 bg=141

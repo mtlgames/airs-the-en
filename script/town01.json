@@ -7381,7 +7381,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0]さぁて、お立ち会い！[n]世にも奇妙な　ヘビ使いの[n]はじまりやで～！[voice:2]",
-   "en": "Step right up, folks, step right up! The strangest snake charmer in all the world is about to begin!",
+   "en": "Step right up, folks, step right up! The world's strangest snake-charmin' act is about to begin!",
    "status": "done"
   },
   {
@@ -7399,7 +7399,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]ホラホラ、不思議なことに、[n]私の可愛いヘビちゃんたちも[n]♪幸せすぎて　幸せすぎて～[n]クネクネと踊りはじめたで！[voice:5]",
-   "en": "Lookit that! By some miracle, even my darlin' little snakes are wigglin' and dancin'! ♪So happy, so happy, I can't sit still~",
+   "en": "Lookit that! By some miracle, even my darlin' little snakes are ♪so happy, so happyyy~ they've started wigglin' and dancin'!",
    "status": "done"
   },
   {
@@ -7444,7 +7444,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]さぁ、今日のお客様は運がええ[n]本日限りの特別提供価格！[n]この笛１本３００エアでどうや、[n]おにいちゃん、買わへんかい？[voice:2]",
-   "en": "Folks, today's your lucky day! A special price, today only! 300 Air for this one flute! Whaddaya say, pal, you buyin'?",
+   "en": "Folks, today's your lucky day! A special price, today only! These flutes are just 300 Air apiece! Whaddaya say, pal, you buyin'?",
    "status": "done"
   },
   {
@@ -7588,7 +7588,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0]さぁ、今日のお客様は運がええ[n]本日限りの特別提供価格！[n]この笛１本８００エアでどうや？[voice:2]",
-   "en": "Folks, today's your lucky day! A special price, today only! 800 Air for this one flute! Whaddaya say?",
+   "en": "Folks, today's your lucky day! A special price, today only! Just 800 Air a flute! Whaddaya say?",
    "status": "done"
   },
   {
@@ -7930,7 +7930,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "えっ？　[color:1]ビアラ[color:7]は、ココの[n]いっこ上の層にある情報文化の[n]盛んなところだよ。",
-   "en": "Huh? [color:1]Biara[color:7]? It's one layer up from here, and info culture is really thriving there.",
+   "en": "Huh? [color:1]Biara[color:7]? It's one layer up from here. Information's big business there!",
    "status": "done"
   },
   {
@@ -8200,7 +8200,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]とにかく、私たちも空へ[n]逃げ出しましょう、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:3]",
-   "en": "Anyway, let's get away into the sky, too, {hero}!",
+   "en": "Anyway, let's get airborne and get out of here too, {hero}!",
    "status": "done"
   },
   {
@@ -8326,7 +8326,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ロミット[n]いらっしゃ・・あっ！[n]おめでとうございます！[n][name:S][name:T][name:U][name:V][name:W][name:X]号のみなさん！[voice:5]",
-   "en": "Welc... Oh! Congratulations, crew of the {ship}!",
+   "en": "Welc... Why, congratulations to y'all aboard the {ship}!",
    "status": "done"
   },
   {
@@ -8335,7 +8335,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]今日は特別に優勝記念セール中です[voice:5]",
-   "en": "We're holding a special victory sale, today only.",
+   "en": "We're havin' a special victory sale today only!",
    "status": "done"
   },
   {
@@ -8434,7 +8434,7 @@
    "box": "dialogue",
    "speaker": "0031",
    "jp": "[voice:0]あの[name:A][name:B][name:C][name:D][name:E][name:F]選手の浮空機は[n]オレんとこのパーツを使ってんだゾって言ってさ！[voice:2]",
-   "en": "I told her, \"You know that {hero}'s skycraft? It uses parts from MY shop!\"",
+   "en": "I told her, \"You know {hero}, the racer? His skycraft uses parts from MY shop!\"",
    "status": "done"
   },
   {
@@ -8632,7 +8632,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]・・・とのお便りを頂きました、[n][color:3]ラフラン在住・２１才ＯＬの方。[n][color:3]単にノロケられてしまっただけの[n][color:3]内容でした。　次回もお楽しみに",
-   "en": "...So writes a 21-year-old office lady living in Lafran. And so all we got was an earful about her love life. Look forward to our next installment.",
+   "en": "...So writes a 21-year-old office worker from Lafran. Turns out she just wanted to brag about her boyfriend. See you next time!",
    "status": "done"
   },
   {
@@ -8731,7 +8731,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]その後、彼が調査していった結果、[color:3]パンサーカンパニーによく出入りし[color:3]ていた、ウエルカンドの少年たちが[color:3]裏工作をしていたらしい事が判明",
-   "en": "His own investigation later revealed that some boys from Welcand, who were often seen at the Panther Company, had apparently been pulling strings behind the scenes.",
+   "en": "His own investigation later revealed that some kids from Welcand who were often seen at the Panther Company had apparently been pulling strings behind the scenes.",
    "status": "done"
   },
   {
@@ -9163,7 +9163,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:6]ロミット[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]様、[n]そろそろ、支度が整いますので[n]どうぞ、イベントホ・・・ん？[voice:5]",
-   "en": "{hero}-sama, the preparations are nearly complete, so please make your way to the event ha... Hm?",
+   "en": "{hero}-sama, we're just about ready, so if y'all would kindly head over to the event ha... Hm?",
    "status": "done"
   },
   {
@@ -9190,7 +9190,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]ロミット[n][voice:0][speed:01]おかしいぞ、ここは人工島だから[n][speed:01]一連の大陸崩壊とは無縁のはず！[voice:5][speed:30]　[speed:01]",
-   "en": "This can't be right! This is an artificial island! [speed:01]All those continents collapsing shouldn't affect us at all!",
+   "en": "This ain't right! This is an artificial island! [speed:01]Those continents fallin' apart shouldn't affect us one bit!",
    "status": "done"
   },
   {
@@ -9199,7 +9199,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[screen:6][voice:0]・・・とにかく、逃げなくては！[voice:4]",
-   "en": "...Anyway, I've got to get out of here!",
+   "en": "...Reckon I'd better get outta here!",
    "status": "done"
   },
   {
@@ -9595,7 +9595,7 @@
    "box": "dialogue",
    "speaker": "2100",
    "jp": "[screen:1][color:4]ＧＯＡＬ　ＩＮ！！[color:7][screen:0][screen:1][screen:0][screen:1]",
-   "en": "GOAL IN!!",
+   "en": "ACROSS THE FINISH LINE!!",
    "status": "done"
   },
   {
@@ -9874,7 +9874,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]ビアラでは、この状況に対処すべく情報の管理を登録制にし、ランク付けすることにより、解消の方向へと導く方針。",
-   "en": "To deal with the situation, Biara plans to require the registration of all information and assign it ranks, and so steer things toward a solution.",
+   "en": "To tackle the problem, Biara plans to require all information to be registered and ranked.",
    "status": "done"
   },
   {
@@ -9892,7 +9892,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]過去、世界最速と云われる浮空機が[color:3]飛交易公司の出資開発により試作第[color:3]１号機を完成された。浮空実験中に[color:3]故障し、ヤプンヤ付近に墜落。",
-   "en": "Some time ago, the first prototype of what was said to be the world's fastest skycraft was completed with funding from the Fei Trading Company. It broke down during a test flight and crashed near Yapunya.",
+   "en": "Some time ago, the Fei Trading Company financed and built the first prototype of what was said to be the world's fastest skycraft. It broke down during a test flight and crashed near Yapunya.",
    "status": "done"
   },
   {
@@ -10081,7 +10081,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]華やかなスポットの当る、そのステージには、魅惑の歌声を持つ、一人の少女。　その歌声に魅了され私もすっかり少女のとりことなった。",
-   "en": "On that stage, in the dazzling spotlight, stood a girl with an enchanting voice. Captivated by her singing, I too became completely her prisoner.",
+   "en": "There in the dazzling spotlight stood a girl with an enchanting voice. One song and I was under her spell, too.",
    "status": "done"
   },
   {
@@ -10351,7 +10351,7 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n][voice:0]まあ、それにゴウ以外は[n]みんなキケンしてるわけだしな！[voice:4]",
-   "en": "Well, and besides, everybody but Gou dropped outta the race, kiki!",
+   "en": "Besides, the rest of us all dropped outta the race except for Gou, kiki!",
    "status": "done"
   },
   {
@@ -10603,7 +10603,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]これでもう、あの[n]お姉さんマスターに怒鳴られなくて済むわね。[voice:2]",
-   "en": "Now you won't have to get yelled at by that lady master anymore, huh?",
+   "en": "Now you won't have that lady who ran the Milk House yelling at you anymore, huh?",
    "status": "done"
   },
   {
@@ -11071,7 +11071,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0]な～に、バカな事、言ってるんだ。その気持ちだけで十分さ。[voice:2]",
-   "en": "Whaaat? Don't talk stupid. The thought's plenty.",
+   "en": "Aw, don't be silly. Just offering means enough to me.",
    "status": "done"
   },
   {
@@ -11323,7 +11323,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0]よう、[name:A][name:B][name:C][name:D][name:E][name:F]はん！[n]おめでとう！！[voice:2]",
-   "en": "Hey there, {hero}-san! Congratulations, pal!!",
+   "en": "Hey there, {hero}-han! Congratulations, pal!!",
    "status": "done"
   },
   {
@@ -11422,7 +11422,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んもう、ムハーダまで一緒になって何やってんの！？[voice:5]",
-   "en": "Oh, come ON, Muhada, what are you doing hanging around with him, too!?",
+   "en": "Oh, come ON, Muhada! What are YOU doing getting in on his act, too!?",
    "status": "done"
   },
   {
@@ -11629,7 +11629,7 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]清掃のお兄さん[n]そういえば君たちは[n]キャノンボールの選手なんだって？お互い目標に向かって頑張ろう！",
-   "en": "Say, I hear you two are racing in the Cannonball? Let's both work hard for our goals!",
+   "en": "Say, I hear you two are racing in the Cannonball? Let's all give it our best shot!",
    "status": "done"
   },
   {
@@ -11854,7 +11854,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:2]お兄さん・・・",
-   "en": "Oh, you...",
+   "en": "Oh, mister...",
    "status": "done"
   },
   {
@@ -12799,7 +12799,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[screen:1][color:4]ＧＯＡＬ　ＩＮ！！[color:7][screen:0][screen:1][screen:0][screen:1]",
-   "en": "GOAL IN!!",
+   "en": "ACROSS THE FINISH LINE!!",
    "status": "done"
   },
   {
@@ -14032,7 +14032,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]はい、はーい！！　残念ですが、[n]チェックインタイムを[n]オーバーしてしまいました！！[voice:5]",
-   "en": "Okay, okaaay!! I'm sorry to say that you have gone over the check-in time!!",
+   "en": "Okay, okaaay!! I'm sorry to say you've missed the check-in deadline!!",
    "status": "done"
   },
   {

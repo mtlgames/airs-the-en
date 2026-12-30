@@ -1419,7 +1419,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]エントリーに[n]間に合わなくなっちゃうから、[n]早く行きましょう！[voice:5]",
-   "en": "We won't make it in time for the entry, so come ON, let's go!",
+   "en": "We're gonna miss the entry deadline! Come ON, let's go!",
    "status": "done"
   },
   {
@@ -1617,7 +1617,7 @@
    "box": "dialogue",
    "speaker": "0086",
    "jp": "なんでもフェイっていう[n]浮空学校の優等生らしいんだけど[n]笹マンが大好物らしいよ。",
-   "en": "Apparently he's this star pupil from the flying school called Fei. I hear he's crazy about bamboo buns.",
+   "en": "I hear his name's Fei and he's a star pupil at flight school. Apparently he's crazy about bamboo buns.",
    "status": "done"
   },
   {
@@ -1878,7 +1878,7 @@
    "box": "dialogue",
    "speaker": "0050",
    "jp": "いや～、あの子にはまいったよ！！おんぶ、だっこは当たり前。[n]しまいには、私に馬乗りになって[n]走れー！　だもの・・・",
-   "en": "My, my, that child wore me out!! Piggyback, carry me, that was just the start. In the end she got on me like a horse and yelled \"Giddyup!\"...",
+   "en": "My, my, that child wore me out!! \"Piggyback!\" \"Pick me up!\" And that was just the start. Next thing I knew, she was riding me like a horse and yelling \"Giddyup!\"...",
    "status": "done"
   },
   {
@@ -1941,7 +1941,7 @@
    "box": "dialogue",
    "speaker": "0050",
    "jp": "はて、そんな子供は、[n]この村では、見かけないなァ",
-   "en": "Let me see... No, sonny, I haven't seen any child like that in this village.",
+   "en": "Let me see... No, dearie, I haven't seen any child like that in this village.",
    "status": "done"
   },
   {
@@ -2049,7 +2049,7 @@
    "box": "dialogue",
    "speaker": "0050",
    "jp": "おんぶ、だっこは当たり前。[n]しまいには、私に馬乗りになって[n]走れー！　だもの・・・",
-   "en": "Piggyback, carry me, that was just the start. In the end she got on me like a horse and yelled \"Giddyup!\"...",
+   "en": "\"Piggyback!\" \"Pick me up!\" And that was just the start. Next thing I knew, she was riding me like a horse and yelling \"Giddyup!\"...",
    "status": "done"
   },
   {
@@ -2778,7 +2778,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]シャンチェンのみなさん[n][color:3]最近の竹林は、やたらとゴミが増え[color:3]美観がそこなわれつつあります。",
-   "en": "To everyone in Shanchen: Of late, garbage in the bamboo grove has increased badly, and its beauty is being spoiled.",
+   "en": "To everyone in Shanchen, the growing piles of garbage in our bamboo grove are spoiling its beauty.",
    "status": "done"
   },
   {
@@ -3147,7 +3147,7 @@
    "box": "dialogue",
    "speaker": "0014",
    "jp": "[color:6]カレン[n][voice:0]やだ！？[n]どうしてココがわかったの？[n]宿舎で待っててと言ったのに！[voice:3]",
-   "en": "What!? How did you know I was here? I TOLD you to wait at the inn!",
+   "en": "What!? How did you know I was here? I TOLD you to wait at the racers' lodgings!",
    "status": "done"
   },
   {
@@ -4110,7 +4110,7 @@
    "box": "dialogue",
    "speaker": "0084",
    "jp": "[color:6]やつれた男[n]カッカッカッ・・・冗談じゃよ。[n]気にするな、気にするな。",
-   "en": "Kah kah kah... Just a joke, sonny. Pay it no mind, pay it no mind.",
+   "en": "Kah kah kah... Just a joke, lass. Pay it no mind, pay it no mind.",
    "status": "done"
   },
   {
@@ -4308,7 +4308,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]あんまり長くなっても、[n]困るんだけど・・・[voice:5]",
-   "en": "What should we do, {hero}? It'll be a problem if this takes too long...",
+   "en": "What should we do, {hero}? I hope he doesn't go on forever...",
    "status": "done"
   },
   {

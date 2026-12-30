@@ -8,6 +8,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Credits: English.
 - Register / flavour: American spelling and idiom, voices per `docs/style-reference.md`.
 - Sound effects: natural English ("Bzzzt!", "Crash!", "Gulp"), {pet}'s cries as in the style reference.
+- {hero}, {girl} and the other children are 13 or younger: remarks on their bodies and groping gags are toned down on purpose. Never restore them.
 - Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules

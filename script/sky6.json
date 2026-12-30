@@ -2374,7 +2374,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]・・・ん？　向こうから飛んでくる[speed:01]あの浮空機って！？[voice:5]",
-   "en": "...Hm? That skycraft flying toward us [speed:01]over there, isn't that!?",
+   "en": "...Hm? That skycraft coming our way... [speed:01]Isn't that...!?",
    "status": "done"
   },
   {
@@ -2977,7 +2977,7 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "せめて、この子だけでも・・・[n]この子だけでも・・・",
-   "en": "If only this child, at least... At least this child...",
+   "en": "Please, just let my little one be safe... Just my little one...",
    "status": "done"
   },
   {
@@ -3103,7 +3103,7 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "残ったみんなと力を合わせて・・・とも思ったけどこの子が[n]まだ小さいから少しでも安全な[n]ところに非難させたくて。",
-   "en": "I did think of joining hands with everyone who stayed... But this child is still so small, I wanted to get somewhere even a little safer.",
+   "en": "I thought about staying and helping everyone else... But my little one's still so young. I wanted to get us somewhere even a little safer.",
    "status": "done"
   },
   {
@@ -3301,7 +3301,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]だめよ、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]ちょっと、変な道にさそわないでよ[voice:3]",
-   "en": "Don't you dare, {hero}! Hey, quit trying to lead him down some weird path!",
+   "en": "Don't you dare, {hero}! Hey, quit trying to lead him astray!",
    "status": "done"
   },
   {
@@ -3580,7 +3580,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]クェーサーには歯が立たないが[n]お前らなら、何とか足止めぐらいは出来そうだ！！[voice:5]",
-   "en": "I'm no match for Quasar, but you two, I figure I can at least slow down somehow!!",
+   "en": "I'm no match for Quasar, but I reckon I can at least slow you two down!!",
    "status": "done"
   },
   {
@@ -3652,7 +3652,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]ヤミット[n][voice:0]随分と我々に[n]たてついてるらしいな。[n]あんたらには悪いが[n]ここでリタイヤしてもらおう・・・[voice:5]",
-   "en": "I hear you've been giving us quite a bit of trouble. Sorry for you, but this is where you drop out...",
+   "en": "I hear you've been giving us quite a bit of trouble. Sorry to break it to you, but this is where you drop out...",
    "status": "done"
   },
   {
@@ -4057,7 +4057,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]知ってるも知らないも[n]私たちは[color:1]スターシア[color:7]に[n]向かってるんだから。[voice:5]",
-   "en": "Aware or not, we're on our way to [color:1]Starsia[color:7], so...",
+   "en": "What do you mean, are we aware? We're headed straight for [color:1]Starsia[color:7]!",
    "status": "done"
   },
   {
@@ -4156,7 +4156,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]最初から、そのつもりだったのね。誰かに渡してくれだなんて[n]ウソついて、[n]要は、あの爆弾が軍の内部に・・[voice:3]",
-   "en": "So that was your plan all along. \"Give this to somebody for me,\" you said, but that was a lie. You just wanted that bomb inside the army...",
+   "en": "So that was your plan all along. \"Give this to somebody for me,\" you said, but that was a lie. You just wanted to get that bomb inside the army's...",
    "status": "done"
   },
   {
@@ -4210,7 +4210,7 @@
    "box": "dialogue",
    "speaker": "0108",
    "jp": "[color:6]ミーシャ[n]何度も言ってるでしょう。[n]僕はただの[n]プリティな小熊ですヨ。",
-   "en": "How many times must I tell you? I'm just a pretty little bear cub, tee-hee!",
+   "en": "How many times do I have to tell you? Misha's just a pretty little bear cub!",
    "status": "done"
   },
   {
@@ -4273,7 +4273,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・あたしは、大切な友達を[n]いや、あのボルツだって本当は・・[voice:4]",
-   "en": "...My precious friends, I... No, even that Boltz was really...",
+   "en": "...I could've lost my best friends... And even Boltz... Deep down, he...",
    "status": "done"
   },
   {
@@ -4300,7 +4300,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]まったく、大変だったようお。[voice:5]",
-   "en": "Och, that was a right sore time we had, aye.",
+   "en": "Aye, we had a rough time of it, all right.",
    "status": "done"
   },
   {
@@ -4516,7 +4516,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[color:6]クェーサー[n][voice:0]悪いが、こいつは頂いていくぜ、[n]あばよ！[voice:5]",
-   "en": "Sorry, but I will be taking this. So long.",
+   "en": "Sorry. I'm taking this. So long.",
    "status": "done"
   },
   {
@@ -4957,7 +4957,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[voice:0]惜しかったですね～[n]また１０年後、[n]あなたのリターンマッチを[n]期待してますよ。[voice:5][sound:0010][speed:30]　[speed:01]",
-   "en": "Ohhh, so close! We'll be looking forward to your return match, ten years from now!",
+   "en": "Ohhh, so close! We'll be looking forward to your comeback in ten years!",
    "status": "done"
   },
   {

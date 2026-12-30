@@ -5427,7 +5427,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あんた、聞いたわよ。[n]見世物小屋で踊ってたんだって？[n]まったく、いい度胸してるわね。[voice:5]",
-   "en": "I heard about you, darling. Dancing in the show tent, were you? I must say, you've got some nerve.",
+   "en": "I heard about you, darling. Dancing in the show tent, were you? I must say, that took guts!",
    "status": "done"
   },
   {
@@ -5589,7 +5589,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0]だいぶ、新しい浮空機にも[n]慣れてきまちた。[voice:5]",
-   "en": "I am motht-ly uthed to my new thkycraft now.",
+   "en": "I am mothtly uthed to my new thkycraft now.",
    "status": "done"
   },
   {
@@ -5661,7 +5661,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]はん！[n]",
-   "en": "{hero}, pal!",
+   "en": "{hero}-han!",
    "status": "done"
   },
   {
@@ -5670,7 +5670,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "今一度、気を引き締めるんやで。[voice:5]",
-   "en": "Now's the time to tighten yer belt one more notch, I'm tellin' ya.",
+   "en": "Time to buckle down again, I'm tellin' ya!",
    "status": "done"
   },
   {
@@ -6102,7 +6102,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[voice:0]いろんな意味で、言動や行動に[n]力を持つことが出来るでしょうが。[voice:5]",
-   "en": "Then what you say and what you do has power, in all sorts of ways.",
+   "en": "Then your words and actions carry real weight, darling.",
    "status": "done"
   },
   {
@@ -6120,7 +6120,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n][voice:0]あんたたちも、優勝すれば、[n]きっと世界が変るはずよ！！[voice:3]",
-   "en": "If you two win, I'm sure your world will change, too!!",
+   "en": "If you two win, I'm sure you can change the world, too!!",
    "status": "done"
   },
   {
@@ -6264,7 +6264,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:1]サウスアイランド[color:7]みたいな田舎に[n]住んでると、なかなか料理の[n]レパートリーが増えなくてね",
-   "en": "When you live way out in the sticks, on a place like [color:1]South Island[color:7], it's pretty hard to expand your repertoire.",
+   "en": "When you live way out in the sticks somewhere like [color:1]South Island[color:7], it's hard to learn new dishes.",
    "status": "done"
   },
   {
@@ -6525,7 +6525,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "ＹＡＨ！　ＹＡＨ！[n]ワタシハコレカラ[color:1]ビアラ[color:7]ノ[n]ジョウホウヤニイクトコロデ～ス[n]",
-   "en": "YAH! YAH! I am going now to info shop in [color:1]Biaraaa[color:7].",
+   "en": "YAH! YAH! I am going now to info shop in [color:1]Biara[color:7], yeees!",
    "status": "done"
   },
   {
@@ -6534,7 +6534,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "アナタイッタコトアリマ～スカ？",
-   "en": "You are ever going there, yeees?",
+   "en": "You have been there before, yeees?",
    "status": "done"
   },
   {
@@ -7146,7 +7146,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]変な顔して、変な事いうのね。[voice:5]",
-   "en": "You make funny faces AND you say funny things, huh?",
+   "en": "You've got a funny face, and you say funny things, too.",
    "status": "done"
   },
   {
@@ -7299,7 +7299,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]ダトミット[n][voice:0]ケケッ！　大量のゴミを捨てるなら[color:1]サウスアイランド[color:7]の[color:2]北方[color:7]が[n]おすすめダト。[voice:5]",
-   "en": "Heh heh! If you've got a load of trash to dump, I recommend the [color:2]north[color:7] of [color:1]South Island[color:7], dato.",
+   "en": "Heh heh! If you've got a load of trash to dump, try [color:2]north[color:7] of [color:1]South Island[color:7], dato.",
    "status": "done"
   },
   {
@@ -7407,7 +7407,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]あれはちょうど[color:1]ラフラン[color:7]の[n]真下あたりになるのかなァ・・・[n]他の者の迷惑を考えろってんだ！[voice:3]",
-   "en": "I guess that'd be right about directly below [color:1]Lafran[color:7]... Think about the trouble you're causing other people, I say!",
+   "en": "Must've been right under [color:1]Lafran[color:7]... How about thinkin' of the rest of us for once!?",
    "status": "done"
   },
   {
@@ -7560,7 +7560,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "お前らも、捨てるんなら[n]ちょうど[color:1]ラフラン[color:7]の[n]真下あたりがオススメだぜ。",
-   "en": "If you two are gonna dump something, I recommend right around directly below [color:1]Lafran[color:7].",
+   "en": "If you two are gonna dump something, right under [color:1]Lafran[color:7] is the place to do it.",
    "status": "done"
   },
   {
@@ -8118,7 +8118,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:6]ヤセたい女[n]ヒッフ、ヘッフ・・こ、これで[n]ハァ・・消費カロリーは・・フゥ[n]やっと・・ヒカラ麦パン１個分。",
-   "en": "Hff, puff... Th-That makes... hahh... the calories I've burned... phew, finally... one loaf of hikara wheat bread.",
+   "en": "Hff, puff... Th-There... hahh... I've finally burned off... phew... one loaf of hikara wheat bread.",
    "status": "done"
   },
   {
@@ -8694,7 +8694,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]たったの１０００エア～？[n]もう一声、はずんで[n]もらえないかしら？[voice:5]",
-   "en": "Only 1000 Aaair? Couldn't you be a teensy bit more generous?",
+   "en": "Only 1,000 Air? Couldn't you be a teensy bit more generous?",
    "status": "done"
   },
   {
@@ -9666,7 +9666,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[sound:0009][color:6]アルフレッドの実況[n][speed:01]第３チェックポイントを制したのはカララキラ＆ロンパルタン選手！！[speed:45]　[speed:01]",
-   "en": "The masters of the third checkpoint are Kararakira and Rompaltan!!",
+   "en": "And the first to reach the third checkpoint are Kararakira and Rompaltan!!",
    "status": "done"
   },
   {
@@ -9891,7 +9891,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "もとはといえば、[color:2]高空層[color:7]に[n]位置してたはずなのに[n]おかげで、氷も解けだしていく[n]ありさまだ・・・",
-   "en": "By rights, this place should be up in the [color:2]High Sky[color:7]... And now that it isn't, even the ice has started melting on us...",
+   "en": "This place used to be up in the [color:2]High Sky[color:7]... Now even the ice is starting to melt on us...",
    "status": "done"
   },
   {
@@ -10386,7 +10386,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "きっと伝えてあげて[n]そうすれば、あの母親も救われる[n]もしかしたら、[n]センちゃんだって・・・",
-   "en": "Please be sure to tell her. If you do, it'll be a salvation for that mother. And maybe even for Sen-chan...",
+   "en": "Please make sure she hears it, dear. It'd give her mother some peace. And maybe Sen-chan, too...",
    "status": "done"
   },
   {
@@ -10512,7 +10512,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]優しい目をした女[n]うん？確か[speed:05]・・・センちゃん[n][speed:02]とかいう名前だったかな？",
-   "en": "Hm? If I remember right[speed:05]... [speed:02]Sen-chan, was it? Some name like that.",
+   "en": "Hm? If I remember right[speed:05]... Sen-chan[speed:02], was it? Something like that.",
    "status": "done"
   },
   {
@@ -11034,7 +11034,7 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "あげます、あげますから・・",
-   "en": "Ya can have it, I said ya can have it...",
+   "en": "I'll give it to ya! I'll give it to ya, please...",
    "status": "done"
   },
   {
@@ -11169,7 +11169,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ、そうだ[name:A][name:B][name:C][name:D][name:E][name:F]。[n]例の話・・・センに教えようか？[voice:5]",
-   "en": "Oh, hey, {hero}. That matter we heard about... Should we tell Sen?",
+   "en": "Oh, hey, {hero}. Remember what we heard...? Should we tell Sen?",
    "status": "done"
   },
   {
@@ -11250,7 +11250,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]「決して許されることじゃないけど本当に謝りたい・・」って。[n]",
-   "en": "That \"it's something that can never be forgiven, but I truly want to apologize...\"",
+   "en": "\"What I did was unforgivable, but I want her to know how sorry I am...\"",
    "status": "done"
   },
   {
@@ -11259,7 +11259,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "「身勝手な親だけど、今でもセンのことを大切に思ってる・・」って。[voice:5]",
-   "en": "That \"I'm a selfish parent, but even now, Sen is precious to me...\"",
+   "en": "\"I know I've been a selfish mother, but Sen still means the world to me...\"",
    "status": "done"
   },
   {
@@ -11331,7 +11331,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[screen:0][color:6]ゴウ[n][voice:0]いいかげんにしろ、セン！！[n]俺達に気をつかってるなら！！[n]冗談じゃねえぞ！！[voice:3]",
-   "en": "Cut it out already, Sen!! If yer doin' this 'cause yer worried about us, that ain't funny!!",
+   "en": "Knock it off, Sen!! If yer holdin' back on account of us, then cut it out, ya hear me!!",
    "status": "done"
   },
   {
@@ -11493,7 +11493,7 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n][voice:0]好きなだけ、イチャついてな。[n]アタイらは、そんなヒマないのさ！[voice:2]",
-   "en": "Go on, flirt all you want. We lot don't have time for that!",
+   "en": "Go on, flirt all you want. We've got better things to do!",
    "status": "done"
   },
   {

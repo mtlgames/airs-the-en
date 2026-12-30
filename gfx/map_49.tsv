@@ -1,0 +1,5 @@
+x	y	w	h	jp	en	style
+22	66	40	12	高空層	High Sky	size=normal align=c ink=10 bg=9 shadow=11
+22	98	40	12	中空層	Mid Sky	size=normal align=c ink=10 bg=9 shadow=11
+101	58	36	10	ヤプンヤ	Yapunya	align=c ink=17 bg=126
+217	90	23	9	ビアラ	Biara	align=c ink=17 bg=21
