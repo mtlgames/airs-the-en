@@ -67,7 +67,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     story chapters; every Critical and Important is applied and each chapter has a current `ok`. All 29 textures
     are drawn in English (`gfx/*.tsv`, `tools/gfx.py`). The phase-1 survey missed Japanese text burned into six movies: replaced
     by `tools/movies.py` from `tbl/movies.tsv` (`docs/re/movies.md`), opening and prologue watched in the emulator.
+    After the harness review: default craft name `Tapler Jr` / `Tigaro Jr` in six slots (`tools/names.py`, `docs/re/font.md`), stray
+    speaker labels handled in `tools/form.py`, opening captions no longer overlap, repeats with their own wording are reviewed too.
 - **Next:** phase 7.
+  - Call the patches of `tools/names.py` from `tools/build.py` (`tools/gfx.py` draws its letter pairs on the status sheet).
   - Build the 566-byte LZSS dictionary preset first: English is 5-11% over the banks without it, and the preset took the pilot
     from 1.10x to 0.93x of the original size (tested, not built). Each script has 10,240 bytes and each bank a hard limit.
   - Put script, tables, textures (`tools/gfx.py`) and movies (`movies.install(OUT)` after `disc.repack`, about 40 s) into
@@ -85,5 +88,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, the
   movies S3, S4, S6_1 and S6_2 with English subtitles in the emulator (only decoded with ffmpeg so far).
 - **Waiting on the user** (not blocking, defaults in use):
+  - D12 (exception to D5): one flashing word of the opening (`LOOP` frames 722-734, two tumbling white kanji) can't be read and has no
+    English caption. Can you read it, or may it stay?
+  - D12 (exception to D5): the small `エアーズ` inside the moving logo of the prologue and opening stays Japanese. OK, or redraw?
   - D11: the opening movie's Japanese title art stays, with English captions under it. Redraw the art instead?
   - D10: remarks on the 13-year-olds' bodies and the groping gags are toned down. Keep it so?

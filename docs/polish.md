@@ -133,7 +133,7 @@
 - [ ] town06_170_0918 | Redundant hearsay weakens the reveal | The Lovects are one of the "Trinity" that has supported Floatia from the shadows since ancient times... Or so I have heard.
 - [ ] town06_179_07B8 | Uncertain fifth-place cheer loses its question | Yippee, yippeee!? We did it, {hero}!!
 - [ ] sky3_152_07B2 | Angry shriek sounds frightened | Grrrr!! He always has to have the last word!! Is my temper really that bad?
-- [ ] sky3_161_0728 | Obvious second insult spoils the delayed reaction | Such a generous waistline, such lovely posture. Simply splendid, la.
+- [x] sky3_161_0728 | Obvious second insult spoils the delayed reaction | Such a generous waistline, such lovely posture. Simply splendid, la.
 - [ ] sky3_169_0790 | Alfred's self-reproach sounds unfinished | Aah, how could I fall for that!? Listen, you two... This is hush money...
 - [ ] sky3_193_0158 | Awkward shift from Trula to the area | But lately this area's started sinking... Beats me what's going on.
 - [ ] sky3_196_00F0 | Revival sounds like resurrection despite Trula sleeping | [color:2]Trula[color:7]'s awake! It's the change in temperature from the area sinking so fast!
@@ -260,7 +260,7 @@
 - [ ] C462800_4EFC | Repeats the misleading accident wording | Ten years ago, the children fell when he wasn't watching. So began that butler's years of torment. And to think those children were none other than Juu and Sui!
 - [ ] E09BB2C_01A4 | Japanese also contradicts Scrap 3's unknown authorship | Memoir Scrap 3. The author's identity is unknown.
 - [ ] E09FBC8_0100 | Inconsistent Starsian demonym | Starsian Soldier
-- [ ] E0979FC_0012 | Drops the default craft's Jr designation | Tapler Jr
+- [x] E0979FC_0012 | Drops the default craft's Jr designation | Tapler Jr
 - [ ] E0B2324_0138 | Loses the hometown reference | Welcand
 - [ ] E09B424_05E8 | Formal warning breaks the chatty save voice | Don't pull out the MEMORY CARD[n]while I'm saving!
 - [ ] E09B424_06C0 | Same shift into formal system language | Don't swap the MEMORY CARD[n]while I'm saving!
@@ -278,7 +278,7 @@
 - [ ] town00_257_05A0 | Sounds parental during a vulnerable confession | Sorry if that bugs you. But I really do believe in you, {hero}.
 - [ ] sky3_152_030C | Insult weakens Cantar's comeback about being ladylike | Grr... Hmph, fine! Be that way! Some lady YOU are!!
 - [ ] sky3_152_07B2 | Frightened squeal instead of angry shriek | Aaargh!! He always has to have the last word!! Is my personality really that bad?
-- [ ] sky3_161_0728 | Obvious insult spoils the delayed double take | Such a generous waistline, such lovely posture. Simply splendid, la.
+- [x] sky3_161_0728 | Obvious insult spoils the delayed double take | Such a generous waistline, such lovely posture. Simply splendid, la.
 - [ ] sky3_166_0112 | Juu loses his Scots voice | Waaah!! It's {hero} an' the rest o' them!!
 - [ ] sky3_213_00DE | A startled twitch becomes a spoken squeak | Twitch!
 - [ ] sky3_217_038C | Identifies the child as a boy earlier than the Japanese | They had a little one, just three years old, and Azathos took a real shine to the child.
@@ -302,5 +302,42 @@
 - [ ] museum_245_0010 | Raines's ancestral ship deserves more formality | What do you think of this ship,[n]passed down through generations of my family? One night, he and I were alone aboard her... Our first and last...
 - [ ] sky3_152_03C2 | Awkward question tag | Goodness me, what hysterics. She runs you ragged, doesn't she, darling?
 - [ ] sky3_152_07B2 | Weakened temper callback | Eeeek!! He always has to have the last word!! Is my temper really that bad?
-- [ ] sky3_161_0728 | Obvious insult spoils delayed reaction | Such a generous waistline, such lovely posture. Simply splendid, la.
+- [x] sky3_161_0728 | Obvious insult spoils delayed reaction | Such a generous waistline, such lovely posture. Simply splendid, la.
 - [ ] sky3_168_0376 | Stilted job inquiry | Haaah... Have you got any [color:4]info[color:7] on job openings?
+- [ ] E0A16A4_0488 | Incorrect adjective form (67 px, the label holds 64: widen it in phase 7, D4) | Long-Faced Man
+- [ ] E0A16A4_02C8 | はなせる is "easy to deal with" (65 px, the label holds 64) | Reasonable Man
+- [ ] town15_101_0052 | Awkward phrasing dulls urgency | Listen, {hero}. First things first, we've gotta get ourselves a skycraft.
+- [ ] town15_116_02D6 | Stilted phrasing for Edge | Man, what a relief! Now I can get back to tuning up your skycraft!
+- [ ] town15_121_0104 | Unwarranted implication of repeated rough flying | You sure gave her one heck of a rough ride, huh?
+- [ ] town15_132_0180 | "Big sis" suggests a family relationship | I've gotta say, I'm a little disappointed in you two.
+- [ ] town15_142_0548 | "Whoopsie" sounds too childish for {girl} | Oh, I almost forgooot!
+- [ ] town06_128_03B6 | Oil Seller sounds too literary | I hear he took one look at all that money and went running straight to the Panther Company.
+- [ ] town06_156_1214 | Reversed color emphasis on info and market | And right above this island, people buy and sell [color:4]info[color:7] from all over the world at the [color:4]Info Market[color:7]. I hear it's quite a bustling place, mon amour.
+- [ ] town10_100_0466 | Unclear when the holiday begins | Until tomorrow, one and all, you shall work, and work hard!!
+- [ ] town10_105_0178 | Awkward repetition of servant and served | Rumor has it she was one of the last servants to stay with the Leela nobles, all those years ago...
+- [ ] town10_126_014E | Cantar's theatrical flourish sounds awkward | What a divine performance, darlings! That ought to quiet Muchas and his lot down a bit...
+- [ ] town10_128_0E28 | Missing thousands separator | Aw, fine, I'll knock it down to 4,000. Ya won't find another man this good... no, a PARROT this good, I'm tellin' ya!
+- [ ] town10_128_10D4 | Missing thousands separator | Aw, fine, I'll knock it down to 3,000. Boy, are you two ever broke! Get out there and hustle, pal!
+- [ ] town10_128_1380 | Missing thousands separator | ...I'll knock it down to 2,000. And that's as low as I go, I'm tellin' ya! I'm already cuttin' my own throat here, pal.
+- [ ] town14_107_0072 | Check-in specified during check-out | Phew. That's the last of the paperwork done.
+- [ ] town14_127_0A90 | Sturdy sounds physically strong | But I am sure he will get back on his feet. Gou is a resilient boy, after all.
+- [ ] town14_155_0242 | Awkward departure phrasing | Wake up, {hero}. Today's the big day! Come on, let's give it everything we've got!
+- [ ] town14_157_0202 | Unnatural explanation of floating balance | It's about the delicate balance that keeps our world afloat, and how it all works.
+- [ ] C462800_2A6C | Makes Sasra sound like a species | The ancient sky fish Trula sleeps in Whyclot's ice pillar. Some say its kind once guarded the legendary queen, Angel Sasra. With Sasra gone, is its duty over?
+- [ ] sky0_123_0134 | Awkward romantic image | I wish I could scoop up the whole sky and give it to you.
+- [ ] town15_113_076E | Father's affectionate self-mockery sounds stiff | That boy's going to be a real big-shot pilot someday! Ha ha ha... Lately I've been catching myself bragging about him all the time. But he'll come to nothing if all I do is spoil him.
+- [ ] town06_169_032A | Butler sounds responsible for deliberately dropping them | No, no, I'd never let that happen again...
+- [ ] town10_117_02A4 | “You two” unnecessarily identifies Cantar's addressees | Y-You...
+- [ ] town04_100_01C6 | Overly formal transition for {girl} | Anyway, {hero}! What are we even doing out here?
+- [ ] town04_113_1178 | Pleading turns into seeking agreement | Pleeease, {hero}!!
+- [ ] town04_113_0D88 | Stray comma absent from parallel broadcast | it appears that Quasar has left [color:1]Starsia[color:7] with [color:5]Angel Sasra[color:7] and is headed for the finish line!!
+- [ ] town14_111_009E | Urgency sounds overly formal | I've gotta make sure everyone's safe, right now. You'll come with me, won't you?
+- [ ] town14_157_1238 | Suggests accepted parts will be confiscated | Once word gets out, they won't be ours to give away. It's now or never, m'boy.
+- [ ] C462800_1FE0 | Repetition dulls Malbert's sales pitch | Star photos for sale! For a limited time only, get the exclusive "Top 10 Mighty Cannonballers" set for just 800 Air! Malbert
+- [ ] C462800_4308 | Sleep joke needs a snappier rhythm | First, sleep. Second, sleep. Skip three and four. Fifth? More sleep! If that still doesn't work, we'll give you medicine. Flying Hospital, Director
+- [ ] town15_103_0848 | Frustration sounds unfinished | Oh, come ON, {hero}...
+- [ ] town15_123_0050 | Interrupted boast loses some punch | Okay, so it's that skycraft there, right? Just leave it to good old Edge! I'll have it done in one sec[speed:05]..[speed:02] Wait a sec!
+- [ ] town06_164_06EA | Stiff phrasing for a worried girl | Huh...? Maybe the old man's not here today.
+- [ ] town06_164_0D36 | Unnatural bargain between friends | Let's go look for him after all. But you two have to wait right here!!
+- [ ] town10_114_019C | Stiff phrasing blunts the woman's anguish | No, there must've been something we could've done! It didn't have to end like this...
+- [ ] town10_126_0330 | Awkward phrasing weakens Cantar's resolve | I want to stay here with my people, after all. Yours truly is bowing out of the race, darlings.

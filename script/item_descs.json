@@ -291,7 +291,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "近視を回復する効果があるリーフ。　　　　　　　　　　　　　　　　　　　",
-   "en": "Leaf that cures being nearsighted.",
+   "en": "Leaf that cures nearsighted eyes.",
    "status": "done"
   },
   {
@@ -714,7 +714,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "スタンダード最高クラスのＦパーツ。　　　　　　　　　　　　　　　　　　",
-   "en": "Front part of the top standard class.",
+   "en": "Top-class standard front part.",
    "status": "done"
   },
   {

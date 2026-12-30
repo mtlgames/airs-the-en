@@ -19,6 +19,9 @@ PLAIN = 7  # colour 7 is the box's own white. [n] goes back to it.
 STAGE = r"\[(?:voice|speed|screen|sound|wait)[^\]]*\]"
 HEADER = re.compile(rf"^(?P<prefix>(?:{STAGE}|　)*)(?:\[color:6\])+(?P<name>(?:\[name:[ABC]\]|[^\[\]！：…]){{1,24}}?)"
                     rf"(?:\[color:7\])?\[n\]")
+# Four lines lack the break after the label (or have a colon before it). The speech goes under the label like everywhere
+# else. The Guuya's stays in the label's colour up to its own [n], as in the original.
+STRAY = re.compile(rf"^(?P<prefix>(?:{STAGE}|　)*)(?:\[color:6\])+(?P<name>\{{[a-z]+\}}|グウヤ人(?=ギャウグ))(?:：\[n\])?")
 LEAD = re.compile(rf"^(?:{STAGE}|\[n\]|\[color:\d\]|　)+")
 TAIL = re.compile(rf"(?:{STAGE}|\[n\]|\[color:\d\]|　)+$")
 
@@ -47,6 +50,9 @@ def parts(jp):
     prefix = header = lead = tail = ""
     if m := HEADER.match(jp):
         prefix, header, jp = m["prefix"], m["name"], jp[m.end():]
+    elif m := STRAY.match(jp):
+        prefix, header = m["prefix"], m["name"]
+        jp = ("" if header in NAMES else "[color:6]") + jp[m.end():]
     if m := LEAD.match(jp):
         lead, jp = m[0], jp[m.end():]
     if m := TAIL.search(jp):

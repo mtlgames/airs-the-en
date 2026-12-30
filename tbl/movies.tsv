@@ -146,13 +146,13 @@ s6_2	2084	2085	2146	2150	1	+	・・・お前こそ、	...You are one to talk.
 s6_2	2090	2092	2146	2150	2	40	やはり家は島の上に建てておくべきだったな・・	You should have built your house on an island...
 s6_2	2152	2152	2174	2178	1	26	？・・・	?...
 s6_2	2189	2189	2275	2275	1	fit	ア―――！！！	AAAAH!!!
-loop	20	24	46	58	1	c	天高く、浮かぶ島々…	Islands floating high in the sky...
-loop	56	60	80	90	1	c	フローティア	Floatia.
-loop	88	92	108	120	1	c	この世界で	In this world,
-loop	118	122	140	152	1	c	もうすぐ開幕する	a race is about to begin.
-loop	150	154	180	192	1	c	「天空キャノンボール」で	In the "Sky Cannonball,"
-loop	190	194	212	224	1	c	世界一の	the greatest
-loop	222	226	250	260	1	c	「浮空機乗り」が	"skycraft pilot" in the world
+loop	20	24	46	55	1	c	天高く、浮かぶ島々…	Islands floating high in the sky...
+loop	56	60	80	87	1	c	フローティア	Floatia.
+loop	88	92	108	117	1	c	この世界で	In this world,
+loop	118	122	140	149	1	c	もうすぐ開幕する	a race is about to begin.
+loop	150	154	180	189	1	c	「天空キャノンボール」で	In the "Sky Cannonball,"
+loop	190	194	212	221	1	c	世界一の	the greatest
+loop	222	226	250	259	1	c	「浮空機乗り」が	"skycraft pilot" in the world
 loop	260	264	282	294	1	c	誕生する	will be born.
 loop	607	612	625	628	1	c	浮空	Skycraft
 loop	629	631	638	641	1	c	反重鉄	Gravite

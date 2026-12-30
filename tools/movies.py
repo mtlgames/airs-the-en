@@ -201,7 +201,12 @@ def layout(rows):
         end, before = at + wide, en
         if at < 8 and x != "fit" or end > 312:
             raise ValueError(f"does not fit the screen ({at}-{end}): {en}")
-        out.append((first, full, last, gone, "fit" if x == "fit" else line, at, en))
+        line = "fit" if x == "fit" else line
+        for other, stop, text in ((r, r[5] + pixelfont.width(r[6], track=2), r[6]) for r in out):
+            if (first <= other[3] and other[0] <= gone  # both on screen, in the same row (the scream can be anywhere)
+                    and ("fit" in (line, other[4]) or line == other[4] and at < stop + 2 and other[5] < end + 2)):
+                raise ValueError(f"drawn over each other in frames {max(first, other[0])}-{min(gone, other[3])}: {text} / {en}")
+        out.append((first, full, last, gone, line, at, en))
     return out
 
 

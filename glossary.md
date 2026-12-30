@@ -36,6 +36,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サワラン | Sawaran |  | f |  |
 | ラウル | Raoul |  | m | Raul |
 | エッジ | Edge |  | m |  |
+| アザトスおじさん | Uncle Azathos |  | how {girl} speaks of him, no blood relation | Mr. Azathos |
+| アムルおばさん | Amur-obasan |  | Sawaran's and the neighbours' form of address | Amur-san |
 | アムル | Amur |  | f, orphanage director | Amul |
 | カンロ | Kanro |  | f, toddler |  |
 | ドリポリー | Dripolly |  | f, teacher | Dripoly |
@@ -198,6 +200,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | Ｂｅｆ１ | Bef-1 |  | bullfight, K-1 parody | Beef-1 |
 | グラビア | cover photo / photo spread |  | never pin-up: the girl is 13 |  |
 | タプラー | Tapler |  | craft make |  |
+| タプラーＪｒ | Tapler Jr |  | {ship} until it is registered; then the game offers the hero's name + Jr (Tigaro Jr) |  |
 | 御受者 | Receiver |  | みじゅしゃ |  |
 | 大会施設 | race center |  |  |  |
 | ゴミ処理組合 | Waste Disposal Union |  | its companies: waste haulers |  |

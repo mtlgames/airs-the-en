@@ -4565,7 +4565,7 @@
    "box": "dialogue",
    "speaker": "0054",
    "jp": "[color:6]グウヤ人ギャウグ！　ゴウゴウ！[n]バギギ、クゥワァ！！",
-   "en": "[color:6]Guuya Tribesman:[color:7] Gyaugu! Gou, gou! Bagigi, kuwaaa!!",
+   "en": "[color:6]Gyaugu! Goh-goh![color:7] Bagigi, kuwaaa!!",
    "status": "done"
   },
   {
@@ -4808,7 +4808,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L]そのようね。[voice:5]",
-   "en": "{girl}: Sure looks that way.",
+   "en": "Sure looks that way.",
    "status": "done"
   },
   {
@@ -4844,7 +4844,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L]んもう、疑り深いなぁ！[n]あのね、わた・・・[voice:5][sound:0010]",
-   "en": "[color:6]{girl}:[color:7] Geez, don't you trust anybody? Look, we...",
+   "en": "Geez, don't you trust anybody? Look, we...",
    "status": "done"
   },
   {

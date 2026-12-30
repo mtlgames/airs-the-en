@@ -10486,8 +10486,8 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "奴なんか、金に目がくらんで[n]パンサーカンパニーの所に[n]転がり込んだらしいじゃん。",
-   "en": "",
-   "status": "todo"
+   "en": "I hear he took one look at all that money and went running straight to the Panther Company.",
+   "status": "done"
   },
   {
    "id": "town06_128_0B04",
@@ -15193,7 +15193,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]ボートピープルのおばさんの所に[n]行ったら、ちょうどお母さんがいて・・感動のご対面だ・・ムニャ。[voice:5]",
-   "en": "We went to see the Boat People lady, and Sen's mom was right there... It was such a touching reunion... mmnya.",
+   "en": "We went to see the Boat People lady, and Sen's mom was right there... It was such a touching reunion... Mmm...",
    "status": "done"
   },
   {
@@ -15958,8 +15958,8 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]シキちゃんとちがって[n]僕たち情報収集がヘタだから。あんまり、よくわからないだび。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Shiki-chan's good at digging up info, but we're not. We haven't found out very buch.",
+   "status": "done"
   },
   {
    "id": "town06_160_0C70",
@@ -17065,7 +17065,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]なんだか、また眠くなってき・・ムニャムニャ・・・[voice:4]",
-   "en": "I'm getting kinda sleepy again... Mmnya, mmnya...",
+   "en": "I'm getting kinda sleepy again... Mmm... Zzz...",
    "status": "done"
   },
   {
@@ -18370,7 +18370,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]ほらぁ、じいや！！[n]早く早くぅ！！[voice:5]",
-   "en": "Come on, Gramps!! Hurry, hurry!!",
+   "en": "Come on, Mr. Butler!! Hurry, hurry!!",
    "status": "done"
   },
   {

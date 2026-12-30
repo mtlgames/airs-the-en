@@ -58,8 +58,15 @@ where columns `256..319` wrap into the bottom-left strips):
 ### Redraws (phase 6)
 
 All 29 are redrawn: one table per sheet in `gfx/<name>.tsv`, drawn by `tools/gfx.py render` with `tools/pixelfont.py`. The
-two 320x240 screens (G1, G9) keep their 512 B CLUT after the pixels, not before. Still Japanese on purpose: two 8x12 glyphs on
-the status sheet at 72,128 and 104,128 (unread; no captured screen draws them).
+two 320x240 screens (G1, G9) keep their 512 B CLUT after the pixels, not before. The two status cells left
+unread at first are 次 "next" at 72,128 (now `>>`, the only thing that fits 8 px; no captured screen draws it) and a
+multiplication sign at 104,128, which is no text and stays.
+
+`python -X utf8 tools/gfx.py render` also runs the skill's `rectcover.py` rule: strokes that leave a box must land in another
+redrawn box. The two places listed in `NEIGHBOURS` run into art that stays (the `LV` beside 次の, the frame beside 分).
+
+The status sheet also holds the menu font. Six marks the English never uses are redrawn as letter pairs for the default
+names (`tools/names.py`, `font.md`).
 
 Abbreviated because the game's cut-out rectangle is too narrow; per D4 phase 7 looks at widening these first: status sheet
 Hard, Luk, F.Under, `R L U`, `d h m`, `mo.`, the month cells W E A L, tiles S G Sh; garage Qty; race No., CPs. Boxes without a

@@ -37,6 +37,7 @@ from pathlib import Path
 
 import corpus
 import fit as fit_box
+import names as slot_names
 import narrow
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -129,8 +130,11 @@ def name_problems(jp, en):
 def width_problems(entry, en):
     """Over the box's real limit. Dialogue wraps and pages by itself (fit.py), so only its choices are limited."""
     out, box = name_problems(entry.get("jp", ""), en), entry.get("box")
-    if box in NAME_BOXES and len(en) > 6:
-        out.append(f"{len(en)} letters, a name slot holds 6")
+    if box in NAME_BOXES:
+        try:
+            slot_names.encode(en)
+        except ValueError as e:
+            out.append(str(e))
     if box in narrow.CELLS:
         if (got := width(lines(en)[0], entry)) > narrow.limit(box) or len(lines(en)) > 1:
             out.append(f"{got} px, over the {narrow.limit(box)} px limit")
@@ -157,7 +161,7 @@ STORY_PART = 330  # lines per chapter file, so one reviewer reads it in one go
 
 def story(synopsis):
     """[(chapter, [entries])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs under script/),
-    split at script boundaries into parts. Repeats are left out: their first occurrence is read."""
+    split at script boundaries into parts. Repeats are left out, unless worded differently: their first occurrence is read."""
     out, heading, all_ = [], None, {p: (d, es) for p, d, es in docs()}
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
@@ -166,7 +170,7 @@ def story(synopsis):
             rows = []
             for g in line.split(":", 1)[1].split():
                 for path in sorted(p for p in all_ if p.match(g)):
-                    rows += [e for e in all_[path][1] if "_same" not in e and corpus.translatable(e)]
+                    rows += [e for e in all_[path][1] if ("_same" not in e or "_override" in e) and corpus.translatable(e)]
             parts, last = [[]], None
             for e in rows:
                 where = e["id"].rsplit("_", 1)[0]

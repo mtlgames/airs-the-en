@@ -71,6 +71,8 @@ def load(names=None):
                 e["_same"] = leader["id"]
                 if not e["en"] and leader["en"]:
                     e["en"] = e["_inherited"] = leader["en"]
+                elif e["en"] != leader["en"]:
+                    e["_override"] = True  # words of its own, so a reviewer must read it too
     return docs
 
 

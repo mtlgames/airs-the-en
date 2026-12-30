@@ -2734,7 +2734,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]あまり、民間機を刺激するなと、[n]レオポルドさんに言われてたのに。[voice:5]",
-   "en": "And Leopold-san told me not to spook the civilian pilots, too.",
+   "en": "And after Leopold-san specifically told me not to spook the civilian pilots...",
    "status": "done"
   },
   {
@@ -3823,7 +3823,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]へェ～、さすがアザトスおじさん。超有名人じゃない！[voice:2]",
-   "en": "Wooow, that's Mr. Azathos for you. He's super-famous!",
+   "en": "Wooow, that's Uncle Azathos for you. He's super-famous!",
    "status": "done"
   },
   {

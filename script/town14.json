@@ -4288,7 +4288,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]アムルおばさんも心配してたから、早く行ってあげなさい。[voice:5]",
-   "en": "Amur-san's been worried too, so hurry along and see her.",
+   "en": "Amur-obasan's been worried too, so hurry along and see her.",
    "status": "done"
   },
   {
@@ -4531,7 +4531,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ねえ、おばさん？[n]昔は、おじさんにも、こうして[n]ケーキとか焼いてあげたの？[voice:5]",
-   "en": "Hey, ma'am? In the old days, did you bake cakes and stuff like this for your husband, too?",
+   "en": "Hey, ma'am? Did you use to bake cakes and stuff like this for Uncle Azathos, too?",
    "status": "done"
   },
   {

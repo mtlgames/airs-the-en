@@ -1,7 +1,7 @@
 """Narrow proportional pixel font drawn for this project (MIT, docs/fonts.md): redrawn labels and menu name strips.
 
 Each glyph is 9 design rows (7 of capital height, 2 below the line), one hex digit pair per row, bit 7 = left column.
-Three sizes come from the same rows: "small" 7+2 px, "normal" 9+2 px and "tall" 11+3 px, by repeating rows whose shape is a stem."""
+ª is a narrower a, for two letters in one 8 px cell. Three sizes come from the same rows: "small" 7+2 px, "normal" 9+2 px and "tall" 11+3 px, by repeating rows whose shape is a stem."""
 
 # char: ink width, rows top to bottom (hex, left column = highest bit of the ink width)
 _SOURCE = """
@@ -32,6 +32,7 @@ X 4 9 9 9 6 9 9 9 0 0
 Y 3 5 5 5 2 2 2 2 0 0
 Z 4 F 1 2 4 8 8 F 0 0
 a 4 0 0 6 1 7 9 7 0 0
+ª 3 0 0 6 1 7 5 7 0 0
 b 4 8 8 E 9 9 9 E 0 0
 c 4 0 0 6 9 8 9 6 0 0
 d 4 1 1 7 9 9 9 7 0 0

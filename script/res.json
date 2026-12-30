@@ -1319,7 +1319,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L]：[n][voice:0][speed:08]・[speed:07]・[speed:06]・[speed:05]・[speed:03]よし[speed:02]っ[speed:03]と[speed:01]・・・　　　",
-   "en": "[color:6]{girl}: [color:7][voice:0][speed:08].[speed:07].[speed:06].[speed:05].[speed:03]All[speed:02] [speed:03]set[speed:01]...",
+   "en": "[speed:07].[speed:06].[speed:05].[speed:03]All[speed:02] [speed:03]set[speed:01]...",
    "status": "done"
   },
   {

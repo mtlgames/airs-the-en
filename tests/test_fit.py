@@ -40,6 +40,14 @@ class TestFit(unittest.TestCase):
         p = form.parts(f"[voice:0][color:6]ゴウ[n]よう、{HERO}！[voice:5]")
         self.assertEqual((p.prefix, p.header, p.core, p.tail), ("[voice:0]", "ゴウ", "よう、{hero}！", "[voice:5]"))
 
+    def test_label_without_its_line_break_is_no_speech(self):
+        girl = "".join(f"[name:{c}]" for c in "GHIJKL")
+        for text in (f"[voice:0][color:6]{girl}そのようね。[voice:5]", f"[color:6]{girl}：[n]そのようね。"):
+            p = form.parts(text)
+            self.assertEqual((p.header, p.colour, p.core), ("{girl}", form.PLAIN, "そのようね。"))
+        p = form.parts("[color:6]グウヤ人ギャウグ！[n]バギギ")
+        self.assertEqual((p.header, p.core), ("グウヤ人", "[color:6]ギャウグ！[color:7][n]バギギ"))
+
     def test_every_page_fits_the_box(self):
         english = "It is a long story, {hero}, and nobody knows how it began. " * 8
         pages = rows(lay(f"[color:6]ゴウ[n]よう、{HERO}！", english.strip(), names={"ゴウ": "Gou"}))

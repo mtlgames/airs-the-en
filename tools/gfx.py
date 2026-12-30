@@ -190,6 +190,29 @@ def draw(image, box, text, style):
     return [f"{line!r} does not fit {w}x{h} at {x},{y} ({pixelfont.width(line, bold, track) * zoom} px wide)" for line in dict.fromkeys(bad)]
 
 
+# Boxes whose lettering touches art that stays, looked at one by one.
+NEIGHBOURS = {("garage", (0, 32, 16, 16)): "次の runs into the LV beside it",
+              ("status", (352, 160, 8, 8)): "分 touches the next cell's edge; nothing is left beside the m"}
+
+
+def strays(name, image, table):
+    """Boxes too small for the Japanese in them: a stroke leaves the box and doesn't land in another redrawn one."""
+    from skill import SKILL
+    sys.path.append(f"{SKILL}/scripts")
+    import rectcover
+    px, wide = list(image.getdata()), image.width
+    grid = [px[i:i + wide] for i in range(0, len(px), wide)]
+    redrawn = {(i, j) for (x, y, w, h), text, _ in table if text != ["="] for i in range(x, x + w) for j in range(y, y + h)}
+    bad = []
+    for box, text, _ in table:
+        x, y, w, h = box
+        left, right, top, bottom, art = rectcover.spill(grid, box)
+        if text != ["="] and not art and (name, box) not in NEIGHBOURS and any(
+                (i, j) not in redrawn for i in range(x - left, x + w + right) for j in range(y - top, y + h + bottom)):
+            bad.append(f"box {box}: the Japanese runs past it: left {left}, right {right}, top {top}, bottom {bottom}")
+    return bad
+
+
 def render(name):
     """Draw gfx/<name>.tsv over the original; returns the problems."""
     image = Image.open(JP / f"{name}.png")
@@ -206,9 +229,32 @@ def render(name):
         bad += draw(image, box, text, style)
         if text != ["="] and image.crop((x, y, x + w, y + h)).tobytes() == before.crop((x, y, x + w, y + h)).tobytes():
             bad.append(f"box {box} is unchanged")
+    bad += strays(name, before, table)
     OUT.mkdir(parents=True, exist_ok=True)
     image.save(OUT / f"{name}.png")
     return bad
+
+
+def install(files, names=None):
+    """Write the redrawn sheets (gfx/out) into every copy on the unpacked disc. A packed sheet gets the room of the
+    original stream and the zeros behind it, up to the end of its sector."""
+    for texture in textures(files):
+        if names is not None and texture.name not in names:
+            continue
+        data = bytearray(raw(files, texture))
+        pixels = Image.open(OUT / f"{texture.name}.png").tobytes()
+        if texture.bpp == 4:
+            pixels = bytes(a | b << 4 for a, b in zip(pixels[::2], pixels[1::2]))
+        data[:len(pixels)] = pixels
+        payload = lzss.compress(bytes(data)) if texture.packed else bytes(data)
+        for file, offset in texture.places:
+            end = offset + (lzss.decompress(files[file], offset)[1] if texture.packed else len(data))
+            limit = end
+            while file == disc.CDIMG and limit % disc.DATA and not files[file][limit]:
+                limit += 1
+            if len(payload) > limit - offset:
+                raise ValueError(f"{texture.name}: {len(payload)} bytes, room for {limit - offset}")
+            files[file][offset:max(end, offset + len(payload))] = payload.ljust(end - offset, b"\0")
 
 
 def view(name, x, y, w, h, zoom, out, folder):

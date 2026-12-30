@@ -115,3 +115,15 @@ each 16×16 4bpp tile into `0x1F800300`, we have an ideal, low-risk hook point:
   need to check glyph spacing/widths (each cell is 8 px wide, so 10-byte fixed item/part names give 10 chars by default
   — verify in Phase 5 whether we should widen the 10-char sprite slot count or add a narrower/2-char or scrolling option
   for longer English item/part names so we avoid abbreviations per D4).
+
+### Default names (phase 6, `tools/names.py`)
+
+- `0x800A71FC`: 4 names × 6 one-byte glyphs (hero, girl, pet, craft). The name entry copies them to `0x800E2560` (halfword
+  `0xF000 + glyph` per letter) and their words from the glyph table to `0x800E06F8`, which the dialogue and the save use.
+- `Tapler Jr` needs 9 letters in 6 slots, so six marks the game never uses (`、 。 ‥ 「 」 ＋`) are redrawn on the status sheet as
+  the pairs `Jr Ti Ta pl ga ro`; their glyph words are two-letter BIOS cells.
+- The craft's entry never offers `タプラーＪｒ`: `0x80043CD8` builds hero's first four letters + `Ｊｒ`. `tools/asm/names.asm` (code at
+  `0x800BB700`) makes that the hero's whole name + `Jr`: `Tigaro Jr`, `Gran Jr`, and `MaxinJr` for a six-letter hero.
+- **Verified** in PCSX-Redux on `build/airs_names.cue` with `tools/debug/shipname.lua`: default, 4-letter and 6-letter hero, and
+  the name in dialogue. With all six slots full the cursor hides the sixth on the entry screen; the original does the same.
+- **Phase 7:** `build.py` must call `tools/names.py`'s patch too.

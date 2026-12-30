@@ -4566,7 +4566,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[color:6]サワラン[n][voice:0]いらっしゃい、アムルおばさん[n]さあどうぞ・・・[voice:2]",
-   "en": "Welcome, Amur-san. Come in, come in...",
+   "en": "Welcome, Amur-obasan. Come in, come in...",
    "status": "done"
   },
   {
@@ -4971,7 +4971,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[color:6]サワラン[n][voice:0]あら、よかった！[n]これでアムルおばさんも、安心ね。[voice:2]",
-   "en": "Oh, that's wonderful! Now Amur-san can rest easy, too.",
+   "en": "Oh, that's wonderful! Now Amur-obasan can rest easy, too.",
    "status": "done"
   },
   {
@@ -5052,7 +5052,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]さっき、アムルおばさんから[n]ご心配おかけしましたって連絡が[n]あったのよ・・・よかったわね。[voice:2]",
-   "en": "Amur-san got in touch a little while ago to say she was sorry for all the worry... What a relief.",
+   "en": "Amur-obasan got in touch a little while ago to say she was sorry for all the worry... What a relief.",
    "status": "done"
   },
   {
@@ -5979,7 +5979,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]・・・フフフ、そうか。[n]やっぱり親子、おまえたちにも[n]同じ血が流れてんだなァ",
-   "en": "...Heh heh heh, is that so? Like parents, like kids, eh? Flyin's in yer blood, both of ya.",
+   "en": "...Heh heh heh, is that so? Like parents, like kids, eh? You two sure take after yer folks. It's in the blood.",
    "status": "done"
   },
   {
@@ -7176,7 +7176,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あらら・・そうなんだ。[voice:5]",
-   "en": "Aww.. You mean I only get one?",
+   "en": "Aww... I see.",
    "status": "done"
   },
   {

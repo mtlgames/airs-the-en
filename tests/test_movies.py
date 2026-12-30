@@ -61,6 +61,13 @@ class TestMovies(unittest.TestCase):
                         seen.add(f.read(disc.DATA))
                     self.assertEqual(len(seen), 1, (movie, at))
 
+    def test_captions_may_not_collide(self):
+        row = (10, 12, 20, 24, "1", "c", "In this world,")
+        for later in ((24, 28, 40, 44, "1", "c", "a race"), (10, 12, 20, 24, "1", "150", "a race")):
+            with self.assertRaises(ValueError):
+                movies.layout([row, later])
+        movies.layout([row, (25, 28, 40, 44, "1", "c", "a race"), (10, 12, 20, 24, "2", "c", "a race")])
+
     def test_table(self):
         for movie, rows in movies.cues().items():
             for first, full, last, gone, *_ in movies.layout(rows):

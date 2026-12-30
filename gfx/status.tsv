@@ -93,3 +93,10 @@ x	y	w	h	jp	en	style
 322	186	12	12	発	S	size=normal bold bg=14 ink=1 align=c
 338	186	12	12	着	G	size=normal bold bg=14 ink=1 align=c
 354	186	12	12	店	Sh	size=small bg=14 ink=1 align=c
+200	32	8	16	‥	Ta	size=tall track=0 bg=0 ink=15 shadow=14
+240	32	8	16	「	pl	size=tall bg=0 ink=15 shadow=14
+152	32	8	16	、	Jr	size=tall bg=0 ink=15 shadow=14
+160	32	8	16	。	Ti	size=tall bg=0 ink=15 shadow=14
+152	80	8	16	」	gª	size=tall bg=0 ink=15 shadow=14
+208	80	8	16	＋	ro	size=tall bg=0 ink=15 shadow=14
+72	128	8	16	次	>>	size=normal align=c bg=0 ink=15 shadow=14
