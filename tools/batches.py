@@ -120,7 +120,10 @@ def wrapped(entry, en):
 def name_problems(jp, en):
     """A name slot in the Japanese may be repeated or replaced by a pronoun once, never lost or invented."""
     want, have = set(re.findall(VARIABLE, jp)), set(re.findall(VARIABLE, en))
-    return [f"name slots differ: JP {sorted(want)} EN {sorted(have)}"] if want != have else []
+    out = [f"name slots differ: JP {sorted(want)} EN {sorted(have)}"] if want != have else []
+    if glued := re.findall(r"\{\w+\}(?:\[[^]]*\])*[a-z]+", en):  # "{hero}aaan" only works for one typed name
+        out.append(f"letters joined to a typed name: {glued}")
+    return out
 
 
 def width_problems(entry, en):
@@ -176,7 +179,7 @@ def story(synopsis):
 
 
 def encodable(char):
-    return " " <= char <= "~" or char in "♥♪"
+    return " " <= char <= "~" or char in "♥♪←"
 # ---- end of ADAPTER ----
 
 
@@ -276,7 +279,7 @@ def problems(entry, en, terms):
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if jp_form in jp_plain and any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")

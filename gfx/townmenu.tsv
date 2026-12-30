@@ -1,0 +1,24 @@
+x	y	w	h	jp	en	style
+0	0	24	16	売る	Sell	size=normal
+24	0	24	16	買う	Buy	size=normal
+48	0	24	16	浮空	Fly	size=normal
+80	0	24	16	改造	Mod	size=normal
+112	0	24	16	話す	Talk	size=normal
+136	0	24	16	出る	Exit	size=normal
+160	0	24	16	寝る	Sleep	size=normal
+184	0	24	16	戻る	Back	size=normal
+0	16	24	16	新聞	News	size=normal
+64	16	32	16	チューン	Tune	size=normal
+112	16	32	16	パーツ	Parts	size=normal
+144	16	32	16	スロット	Slots	size=normal
+176	16	24	16	交換	Trade	size=normal
+200	16	24	16	景品	Prize	size=normal
+224	16	30	16	セーブ	Save	size=normal
+0	32	32	16	土屋	Earth	size=normal
+32	32	48	16	からだ屋	Body	size=normal
+80	32	36	16	暗黒屋	Dark	size=normal
+116	32	44	16	掲示板	Board	size=normal
+0	48	56	16	レース速報	Race News	size=normal
+56	48	56	16	天空日記	Sky Diary	size=normal
+112	48	56	16	浮空戦記	Battle Log	size=normal
+168	48	48	16	情報一覧	Info List	size=normal

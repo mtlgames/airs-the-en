@@ -1,0 +1,5 @@
+x	y	w	h	jp	en	style
+0	0	64	16	ドック	Dock	size=normal align=c bg=0
+64	0	64	16	ボロボロの神殿	Shabby Temple	size=normal align=c bg=0
+128	0	64	16	怪しげな建物	Eerie Building	size=normal align=c bg=0
+192	0	63	16	朽ちた宮殿	Ruined Palace	size=normal align=c bg=0

@@ -812,7 +812,7 @@
    "box": "npc",
    "max": 8,
    "jp": "はなせるオトコ ",
-   "en": "Talkative Man",
+   "en": "Obliging Man",
    "status": "done"
   },
   {
@@ -1982,7 +1982,7 @@
    "box": "npc",
    "max": 8,
    "jp": "かわぐつのオトコ",
-   "en": "Leather Shoes",
+   "en": "Man in Loafers",
    "status": "done"
   },
   {

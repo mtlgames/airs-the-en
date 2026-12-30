@@ -15,7 +15,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Only ASCII plus ♥ ♪. Straight quotes. No typographic dashes.
 - Times and dates as on the game's clock: ＰＭ５：００ -> PM 5:00, ＡＭ０：００ -> AM 0:00. 水の月５日 -> the 5th of Water Month.
 - The clock runs 0-11: PM 0:00 is noon and AM 0:00 is midnight. Say "noon" or "midnight" only where the JP uses a word.
-- The money is Air: ５００エア -> 500 Air.
+- The money is Air: ５００エア -> 500 Air, １００００エア -> 10,000 Air (comma from 1,000 up).
 - Choices: one short line per option, in '...' where the JP has 『』, 28 columns at most, same number of lines.
 - System lines: Ｘ　ＧＥＴ！ -> Got X! / 経験値　Ｎ　ＵＰ！ -> EXP +N! / Ｎエア　ＧＥＴ！ -> Got N Air! / 「X」が情報としてプールされました
   (also しました) -> "X" was added to your info. Copy the number of exclamation marks.
@@ -197,7 +197,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | グラビア | cover photo / photo spread |  | never pin-up: the girl is 13 |  |
 | タプラー | Tapler |  | craft make |  |
 | 御受者 | Receiver |  | みじゅしゃ |  |
+| 大会施設 | race center |  |  |  |
+| ゴミ処理組合 | Waste Disposal Union |  | its companies: waste haulers |  |
+| 仕切り屋 / 仕切り屋さん | Foreman |  |  |  |
+| 朽ちた宮殿 | Ruined Palace |  |  |  |
+| 落ちこぼれ / 落ちこぼれさん | flunkout / flunk-out / loser |  | Magic School kids | flunkies |
+| 天空日誌 | Sky Journal |  |  |  |
+| 選手宿舎 | racers' lodgings |  |  |  |
 | からだ屋さん | Body Shop |  | shop name, no honorific |  |
+| 情報屋さん | info shop / Info Shop |  | the shop, no honorific |  |
+| 飛交易公司さん | Fei Trading Company |  | the company, no honorific |  |
 | 裏情報 | hot tips / hot tip |  |  |  |
 | 公正取引委員会 | Fair Trade Commission |  |  |  |
 | 北西産業 | Northwest Industries / Northwest |  |  |  |

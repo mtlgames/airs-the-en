@@ -92,7 +92,7 @@
    "box": "categories",
    "max": 8,
    "jp": "フロントアンダー",
-   "en": "Front Under",
+   "en": "Lower Front",
    "status": "done"
   },
   {
@@ -101,7 +101,7 @@
    "box": "categories",
    "max": 8,
    "jp": "リヤバック   ",
-   "en": "Rear Back",
+   "en": "Rear",
    "status": "done"
   },
   {

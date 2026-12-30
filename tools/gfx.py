@@ -1,19 +1,24 @@
 """Textures with Japanese lettering (docs/re/graphics.md): read them from the original disc and redraw them in English.
 
     python -X utf8 tools/gfx.py extract         work/gfx/jp/<name>.png for every texture (palette index in 4bpp, shown as grey)
-    python -X utf8 tools/gfx.py render [name..] gfx/<name>.tsv drawn over the original -> gfx/out/<name>.png
-    python -X utf8 tools/gfx.py check [name..]  nothing changed outside the rows' boxes, and every box is redrawn
+    python -X utf8 tools/gfx.py render [name..] gfx/<name>.tsv drawn over the original -> gfx/out/<name>.png; fails on text
+                                                over its box, overlapping boxes and, with no name, sheets without rows
+    python -X utf8 tools/gfx.py view NAME X Y W H ZOOM OUT.png [--en]   enlarged part with a ruler (--en: the redrawn one)
+    python -X utf8 tools/gfx.py pixels NAME X Y W H                     its palette indices, in hex
 
-gfx/<name>.tsv: x, y, w, h (the box cleared and redrawn), jp, en, style (key of STYLES, optional overrides k=v)."""
+gfx/<name>.tsv: x, y, w, h (the box cleared and redrawn), jp, en, style. Only boxes change. en: [n] starts a line,
+"=" keeps the original, "-" only clears. style, space separated: size=small|normal|tall (capitals 7, 9, 11 px) bold
+align=l|c|r track=N lead=N dx=N dy=N zoom=N ink=N bg=N outline=N shadow=N (palette indices) from=X,Y (clean background)."""
 import struct
 import sys
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 import build
 import check_rom
 import disc
 import lzss
+import pixelfont
 
 ROOT = check_rom.ROOT
 JP, OUT, ROWS = ROOT / "work/gfx/jp", ROOT / "gfx/out", ROOT / "gfx"
@@ -112,7 +117,129 @@ def picture(texture, data):
     return image
 
 
+def rows(name):
+    """[(box, English lines, style dict)] of gfx/<name>.tsv. English "=" keeps the original pixels, "-" only clears."""
+    out = []
+    for n, line in enumerate((ROWS / f"{name}.tsv").read_text(encoding="utf-8").splitlines(), 1):
+        if not line or line.startswith(("#", "x\t")):
+            continue
+        cells = line.split("\t") + [""]
+        if len(cells) < 7:
+            raise ValueError(f"{name}.tsv:{n}: want x y w h jp en [style]")
+        style = dict(s.split("=", 1) if "=" in s else (s, "1") for s in cells[6].split())
+        if unknown := set(style) - STYLES:
+            raise ValueError(f"{name}.tsv:{n}: unknown style {sorted(unknown)}")
+        out.append((tuple(int(c) for c in cells[:4]), cells[5].split("[n]"), style))
+    return out
+
+
+STYLES = {"size", "bold", "align", "track", "ink", "bg", "outline", "shadow", "from", "dx", "dy", "lead", "zoom"}
+
+
+def draw(image, box, text, style):
+    """One row: clear the box, then set the text in it, centred top to bottom. Colours are palette indices; by default
+    the background is the commonest index on the box's edge and the ink the commonest other one inside."""
+    x, y, w, h = box
+    px = image.load()
+    inside = [px[i, j] for j in range(y, y + h) for i in range(x, x + w)]
+    edge = [px[i, j] for j in range(y, y + h) for i in range(x, x + w) if i in (x, x + w - 1) or j in (y, y + h - 1)]
+    bg = int(style.get("bg", max(set(edge), key=edge.count)))
+    other = [v for v in inside if v != bg] or [bg]
+    ink = int(style.get("ink", max(set(other), key=other.count)))
+    if text == ["="]:
+        return []
+    if "from" in style:  # clean background copied from another place of the sheet
+        fx, fy = (int(v) for v in style["from"].split(","))
+        image.paste(image.crop((fx, fy, fx + w, fy + h)), (x, y))
+    else:
+        image.paste(bg, (x, y, x + w, y + h))
+    if text == ["-"]:
+        return []
+    size, bold, track = style.get("size", "small"), "bold" in style, int(style.get("track", 1))
+    zoom = int(style.get("zoom", 1))
+    cap = {"small": 7, "normal": 9, "tall": 11}[size] * zoom
+    lead = int(style.get("lead", cap + 2))
+    rim = "outline" in style or "shadow" in style
+    top = y + (h - cap - lead * (len(text) - 1)) // 2 + int(style.get("dy", 0))
+    bad = []
+    for n, line in enumerate(text):
+        wide = pixelfont.width(line, bold, track) * zoom
+        left = {"l": x + ("outline" in style), "c": x + (w - wide) // 2, "r": x + w - wide - rim}[style.get("align", "l")]
+        left += int(style.get("dx", 0))
+        ink_at = {(left + i * zoom + a, top + n * lead + j * zoom + b) for i, j in pixelfont.pixels(line, size, bold, track)
+                  for a in range(zoom) for b in range(zoom)}
+        under = {}
+        if "shadow" in style:
+            under |= {(i + 1, j + 1): int(style["shadow"]) for i, j in ink_at}
+        if "outline" in style:
+            under |= {(i + a, j + b): int(style["outline"]) for i, j in ink_at for a in (-1, 0, 1) for b in (-1, 0, 1)}
+        for (i, j), colour in [*under.items(), *((p, ink) for p in ink_at)]:
+            if x <= i < x + w and y <= j < y + h:
+                px[i, j] = colour
+            elif colour == ink and (i, j) in ink_at:
+                bad.append(line)
+    return [f"{line!r} does not fit {w}x{h} at {x},{y} ({pixelfont.width(line, bold, track) * zoom} px wide)" for line in dict.fromkeys(bad)]
+
+
+def render(name):
+    """Draw gfx/<name>.tsv over the original; returns the problems."""
+    image = Image.open(JP / f"{name}.png")
+    before, table = image.copy(), rows(name)
+    bad = []
+    for n, (box, text, style) in enumerate(table):
+        x, y, w, h = box
+        if x < 0 or y < 0 or x + w > image.width or y + h > image.height:
+            bad.append(f"box {box} leaves the sheet")
+            continue
+        for other, _, _ in table[:n]:
+            if x < other[0] + other[2] and other[0] < x + w and y < other[1] + other[3] and other[1] < y + h:
+                bad.append(f"box {box} overlaps {other}")
+        bad += draw(image, box, text, style)
+        if text != ["="] and image.crop((x, y, x + w, y + h)).tobytes() == before.crop((x, y, x + w, y + h)).tobytes():
+            bad.append(f"box {box} is unchanged")
+    OUT.mkdir(parents=True, exist_ok=True)
+    image.save(OUT / f"{name}.png")
+    return bad
+
+
+def view(name, x, y, w, h, zoom, out, folder):
+    """Enlarged part of a sheet with a line every 8 px, for reading boxes off it."""
+    image = Image.open(folder / f"{name}.png").convert("RGB").crop((x, y, x + w, y + h))
+    sheet = Image.new("RGB", (w * zoom + 24, h * zoom + 14), (40, 0, 60))
+    sheet.paste(image.resize((w * zoom, h * zoom), 0), (24, 14))
+    pen = ImageDraw.Draw(sheet)
+    for i in range(0, w + 1, 8):
+        pen.line([(24 + i * zoom, 14), (24 + i * zoom, 14 + h * zoom)], fill=(0, 90, 200) if i % 16 else (200, 60, 0))
+        if i % 16 == 0:
+            pen.text((25 + i * zoom, 1), str(x + i), fill=(255, 255, 0))
+    for i in range(0, h + 1, 8):
+        pen.line([(24, 14 + i * zoom), (24 + w * zoom, 14 + i * zoom)], fill=(0, 90, 200) if (y + i) % 16 else (200, 60, 0))
+        pen.text((1, 14 + i * zoom), str(y + i), fill=(255, 255, 0))
+    sheet.save(out)
+
+
 def main(argv):
+    if argv[:1] == ["view"] and len(argv) >= 8:
+        view(argv[1], *(int(v) for v in argv[2:7]), argv[7], OUT if "--en" in argv else JP)
+        return 0
+    if argv[:1] == ["pixels"] and len(argv) == 6:  # palette indices of a box
+        x, y, w, h = (int(v) for v in argv[2:])
+        px = Image.open(JP / f"{argv[1]}.png").load()
+        for j in range(y, y + h):
+            print(j, " ".join(f"{px[i, j]:x}" for i in range(x, x + w)))
+        return 0
+    if argv[:1] == ["render"]:
+        names = argv[1:] or [p.stem for p in sorted(ROWS.glob("*.tsv"))]
+        failed = 0
+        for name in names:
+            bad = render(name)
+            failed += bool(bad)
+            print(name, *(bad or ["OK"]), sep="\n  " if bad else " ")
+        if not argv[1:]:  # the whole survey: every lettered sheet needs its rows
+            for missing in sorted({p.stem for p in JP.glob("*.png")} - set(names)):
+                print(f"{missing}: no gfx/{missing}.tsv")
+                failed += 1
+        return 1 if failed else 0
     files = disc.unpack(build.ROM)
     if argv[:1] == ["extract"]:
         JP.mkdir(parents=True, exist_ok=True)

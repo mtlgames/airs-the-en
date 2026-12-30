@@ -12392,8 +12392,8 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "お母さんは、きっとクビを長くして待ってるに違いないんだから。",
-   "en": "",
-   "status": "todo"
+   "en": "Your mother must be waiting anxiously for you to come home.",
+   "status": "done"
   },
   {
    "id": "town00_173_01CC",
@@ -12401,8 +12401,8 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "それに、こうやって誰かと話をするたびに、最低[color:3]５分[color:7]は時間がたっていくのよ。",
-   "en": "",
-   "status": "todo"
+   "en": "And besides, every time you talk to somebody like this, at least [color:3]5 minutes[color:7] go by.",
+   "status": "done"
   },
   {
    "id": "town00_173_0228",
@@ -12410,8 +12410,8 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]浮かれた女[n]あら、でも知ってた？[n]メニュー画面を開いている時は、[n]時間は流れていないみたいよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, but did you know? While you've got the menu screen open, time doesn't seem to pass at all!",
+   "status": "done"
   },
   {
    "id": "town00_174_0000",
@@ -12419,8 +12419,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "０１７４ダミー",
-   "en": "",
-   "status": "todo"
+   "en": "0174 Dummy",
+   "status": "done"
   },
   {
    "id": "town00_175_0000",
@@ -12428,8 +12428,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "０１７５ダミー",
-   "en": "",
-   "status": "todo"
+   "en": "0175 Dummy",
+   "status": "done"
   },
   {
    "id": "town00_176_0000",
@@ -12446,8 +12446,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n]ああーっ！　又すっちまったよッ、浮空レースのカカトルチョ！[n]このままじゃ止められない！",
-   "en": "",
-   "status": "todo"
+   "en": "Aaargh! Lost my shirt again! That darn flying race Cacatorcio! I can't quit while I'm down like this!",
+   "status": "done"
   },
   {
    "id": "town00_177_0072",
@@ -12455,8 +12455,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "なあ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]明日のレースの予想をしてくれ。",
-   "en": "",
-   "status": "todo"
+   "en": "Say, {hero}. Pick me a winner for tomorrow's race.",
+   "status": "done"
   },
   {
    "id": "town00_177_00B4",
@@ -12464,8 +12464,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "１位はクェーサーが絶対として、[n]お前なら、２位は誰に賭ける？",
-   "en": "",
-   "status": "todo"
+   "en": "Quasar's a dead cert for 1st place. So who would you bet on for 2nd?",
+   "status": "done"
   },
   {
    "id": "town00_177_0122",
@@ -12473,8 +12473,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『ビーダズー（不明）』[n]　『ボルツ（大本命）』[n]　『イゾラ（大穴狙い）』",
-   "en": "",
-   "status": "todo"
+   "en": "'Beedazoo (unknown)'[n]'Boltz (big favorite)'[n]'Isola (wild longshot)'",
+   "status": "done"
   },
   {
    "id": "town00_177_0196",
@@ -12482,8 +12482,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『ハヤテ（一考あり）』[n]　『[name:A][name:B][name:C]リーノ（不明）』[n]　『Ｄｒ・ＫＣ（大穴狙い）』",
-   "en": "",
-   "status": "todo"
+   "en": "'Hayate (worth a thought)'[n]'Lino (unknown)'[n]'Dr. KC (wild longshot)'",
+   "status": "done"
   },
   {
    "id": "town00_177_0246",
@@ -12491,8 +12491,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n]なるほどな[speed:05]・・・[n][speed:02]よしっ、それでいこう！！",
-   "en": "",
-   "status": "todo"
+   "en": "I see, I see[speed:05]... [speed:02]All right, let's go with that!!",
+   "status": "done"
   },
   {
    "id": "town00_177_0294",
@@ -12500,8 +12500,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "じゃ、早速クジを買ってこよう。[n]うまくいったら、お礼するよ。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll run and buy a ticket right now. If it pays off, I'll make it worth your while.",
+   "status": "done"
   },
   {
    "id": "town00_177_02D4",
@@ -12509,8 +12509,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "さあて・・・[n]明日の新聞が楽しみだぞ！",
-   "en": "",
-   "status": "todo"
+   "en": "Well, now... I can't wait for tomorrow's newspaper!",
+   "status": "done"
   },
   {
    "id": "town00_178_000A",
@@ -12518,8 +12518,8 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]浮かれた女[n][color:1]ホワイクロット[color:7]にある巨大アイスロックで、かき氷が何杯作れるかしら？",
-   "en": "",
-   "status": "todo"
+   "en": "You know that gigantic ice rock in [color:1]Whyclot[color:7]? How many bowls of shaved ice do you think it would make?",
+   "status": "done"
   },
   {
    "id": "town00_179_006A",
@@ -12527,8 +12527,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n]これで、次のレースは、[n]好きなだけ賭けまくれるゾ！！[n]サンキュー！",
-   "en": "",
-   "status": "todo"
+   "en": "Now I can bet as much as I like on the next race!! Thank you!",
+   "status": "done"
   },
   {
    "id": "town00_179_00D4",
@@ -12536,8 +12536,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n][name:A][name:B][name:C][name:D][name:E][name:F]！　やったぞー！[n]生まれて初めて当たったよ。[n]さすがアザトスの息子だな。",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! I did it! First time in my whole life I've ever won! That's Azathos's son for you.",
+   "status": "done"
   },
   {
    "id": "town00_179_0146",
@@ -12545,8 +12545,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "ホラッ！[n]約束どおり、お前の取り分だ！",
-   "en": "",
-   "status": "todo"
+   "en": "Here! Your cut, just like I promised!",
+   "status": "done"
   },
   {
    "id": "town00_179_016E",
@@ -12554,8 +12554,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[sound:1033][color:3]５００エアＧＥＴ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Got 500 Air!!",
+   "status": "done"
   },
   {
    "id": "town00_179_01AA",
@@ -12563,8 +12563,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[sound:1033][color:4]経験値　７ＵＰ！！",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +7!!",
+   "status": "done"
   },
   {
    "id": "town00_179_01E0",
@@ -12581,8 +12581,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n]いくら、お前がアザトスの息子だといっても、それとこれとは話が別だわな。",
-   "en": "",
-   "status": "todo"
+   "en": "You may be Azathos's son, but I guess that's got nothing to do with picking winners.",
+   "status": "done"
   },
   {
    "id": "town00_179_02C0",
@@ -12590,8 +12590,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n][name:A][name:B][name:C][name:D][name:E][name:F]！　バカヤロー！[n]かすりもしなかったぜ、タコ！",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! You dope! It wasn't even close, you numbskull!",
+   "status": "done"
   },
   {
    "id": "town00_179_031E",
@@ -12599,8 +12599,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[speed:07]・・あ、[speed:02]ごめん興奮しちゃって。[n]ドシロウトのお前に聞いた、[n]この俺がバカだったんだよな。",
-   "en": "",
-   "status": "todo"
+   "en": "..Ah, [speed:02]sorry, I got carried away. Asking a rank amateur like you... I'm the one who's the dope, huh.",
+   "status": "done"
   },
   {
    "id": "town00_179_03B4",
@@ -12608,8 +12608,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n]ああーっ！　又すっちまったよ。[n]浮空レースのカカトルチョ！[n]もう止めよう！",
-   "en": "",
-   "status": "todo"
+   "en": "Aaargh! Lost my shirt again! That darn flying race Cacatorcio! That's it, I quit!",
+   "status": "done"
   },
   {
    "id": "town00_180_000A",
@@ -12617,8 +12617,8 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]浮かれた女[n]あら、もうこんな時間だわ。[n]彼ったら、いったいどこ行ったのかしら？",
-   "en": "",
-   "status": "todo"
+   "en": "Oh my, look at the time. Where in the world did that man of mine go?",
+   "status": "done"
   },
   {
    "id": "town00_181_000A",
@@ -12626,8 +12626,8 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]浮かれた女[n]な[speed:05]、[speed:02]なによ！[n]ませガキッ[speed:05]、[speed:02]あっちに行ってよ！",
-   "en": "",
-   "status": "todo"
+   "en": "Wh[speed:05]-[speed:02]what do you want!? You think you're so grown-up[speed:05]! [speed:02]Go on, shoo!",
+   "status": "done"
   },
   {
    "id": "town00_182_000A",
@@ -12635,8 +12635,8 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]マヌケな男[n]ハハハハッ！　あのカップルには、近づかない方がいいぞ！[n]早く帰って寝な。",
-   "en": "",
-   "status": "todo"
+   "en": "Hahahaha! You'd better not go near that couple! Hurry home and go to bed.",
+   "status": "done"
   },
   {
    "id": "town00_183_000A",
@@ -12644,8 +12644,8 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "[color:6]ふらちな男[n]こ、[speed:05]こら、[speed:01]ぼうず！[n]今は大人の時間だぞッ、ウロチョロするな！",
-   "en": "",
-   "status": "todo"
+   "en": "H-[speed:05]hey, [speed:01]kid! This is grown-up time! Quit hanging around here!",
+   "status": "done"
   },
   {
    "id": "town00_184_000A",
@@ -12653,8 +12653,8 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]元気なジイさん[n]おお、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]もしかしておぬし、朝帰りかッ！",
-   "en": "",
-   "status": "todo"
+   "en": "Ohh, {hero}. Don't tell me you're only just gettin' home from last night, eh!?",
+   "status": "done"
   },
   {
    "id": "town00_185_000A",
@@ -12662,8 +12662,8 @@
    "box": "dialogue",
    "speaker": "0077",
    "jp": "[color:6]明るいバアさん[n]あら、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]早起きねぇ。",
-   "en": "",
-   "status": "todo"
+   "en": "Why, {hero}. Up bright and early, aren't you, dear?",
+   "status": "done"
   },
   {
    "id": "town00_186_000A",
@@ -12671,8 +12671,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]ミーハーな女[n]えっ、あたしが朝帰り？[n]・・・今から出勤よッ！",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Me, just getting home from last night? ...I'm on my way to WORK!",
+   "status": "done"
   },
   {
    "id": "town00_187_000A",
@@ -12680,8 +12680,8 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "[color:6]ノッポの女[n]１３才の誕生日にパスポートを取ったけど・・・",
-   "en": "",
-   "status": "todo"
+   "en": "I got my passport on my 13th birthday, but...",
+   "status": "done"
   },
   {
    "id": "town00_187_0048",
@@ -12689,8 +12689,8 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "今は、ペーパーパイロットよ。",
-   "en": "",
-   "status": "todo"
+   "en": "these days, the only thing I fly is a desk.",
+   "status": "done"
   },
   {
    "id": "town00_187_008A",
@@ -12698,8 +12698,8 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "それにしても、時のたつのは、本当に早いものね。",
-   "en": "",
-   "status": "todo"
+   "en": "Still, time really does fly, doesn't it?",
+   "status": "done"
   },
   {
    "id": "town00_187_00BA",
@@ -12707,8 +12707,8 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "こうやって誰かと話をするたびに、最低[color:3]５分[color:7]は時間がたっていくしね。",
-   "en": "",
-   "status": "todo"
+   "en": "I mean, every time you talk to somebody like this, at least [color:3]5 minutes[color:7] go by.",
+   "status": "done"
   },
   {
    "id": "town00_187_010E",
@@ -12716,8 +12716,8 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:6]おだやかな男[n]あれ、でも知ってるかい？[n]メニュー画面を開いている時は、[n]時間は流れていないんだよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, but did you know? While you have the menu screen open, time doesn't pass at all.",
+   "status": "done"
   },
   {
    "id": "town00_188_0000",
@@ -12725,8 +12725,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "０１８８ダミー",
-   "en": "",
-   "status": "todo"
+   "en": "0188 Dummy",
+   "status": "done"
   },
   {
    "id": "town00_189_002E",
@@ -12752,8 +12752,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]これ[speed:05]・・・[speed:01]プレゼント。[speed:05]　[n][speed:01][color:3]目覚し時計[color:7]なんだけど、きっと役に立つと思うわ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Here[speed:05]... [speed:01]A present. [speed:05][speed:01]It's just an [color:3]alarm clock[color:7], but I think you'll find it really useful.",
+   "status": "done"
   },
   {
    "id": "town00_189_011A",
@@ -12770,8 +12770,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もう、誰にも。[n]寝ぼすけ[name:A][name:B][name:C][name:D][name:E][name:F]なんて、[n]言わせないんだからッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "I won't let anybody call you sleepyhead {hero} anymore!",
+   "status": "done"
   },
   {
    "id": "town00_189_01C2",
@@ -12806,8 +12806,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0][color:6]ショップ店員[n]いらっしゃいませ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome!",
+   "status": "done"
   },
   {
    "id": "town00_190_01A4",
@@ -12824,8 +12824,8 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "[color:6]アムル[n]あら、おはよう[name:A][name:B][name:C][name:D][name:E][name:F]。[n][voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, good morning, {hero}.",
+   "status": "done"
   },
   {
    "id": "town00_190_035E",
@@ -12833,8 +12833,8 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "[color:6]アムル[n]さてと・・・[n]それじゃ帰りましょうかね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, then... I suppose we should be getting home.",
+   "status": "done"
   },
   {
    "id": "town00_190_03E0",
@@ -12842,8 +12842,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0][color:6]ショップ店員[n]いらっしゃいませ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome.",
+   "status": "done"
   },
   {
    "id": "town00_190_043C",
@@ -12851,8 +12851,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0]当ショッピングモールは、[n][color:3]ＡＭ９：００～ＰＭ５：００[color:7]までの営業となっております。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This shopping mall is open for business from [color:3]AM 9:00 to PM 5:00[color:7].",
+   "status": "done"
   },
   {
    "id": "town00_190_049E",
@@ -12860,8 +12860,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0]どうぞ、お時間の許すかぎり、[n]ごゆっくりと、お過ごしください。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Please take your time and enjoy your stay for as long as you wish.",
+   "status": "done"
   },
   {
    "id": "town00_191_0024",
@@ -12869,8 +12869,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0][color:6]ショップ店員[n]ごめんね、今日はもう閉店なのよ。また明日ね、坊や。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, we're already closed for today. Come back tomorrow, okay, sonny?",
+   "status": "done"
   },
   {
    "id": "town00_192_0050",
@@ -12878,8 +12878,8 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:5][voice:2][voice:3][sound:0030][voice:5][color:6]カンロ[n]きゃっ！　[speed:05]お、[speed:03]おにいちゃま・・・わたし・・・[n][speed:05]な、[speed:02]なーんにもちてましぇんよ！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Eek! [speed:05]B-[speed:03]Big Bwother... I... [speed:05]I d-[speed:02]didn't do anything at aaall!",
+   "status": "done"
   },
   {
    "id": "town00_193_0050",
@@ -12887,8 +12887,8 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:5][voice:2][voice:3][sound:0030][voice:5][color:6]カンロ[n]きゃっ！　[speed:05]お、[speed:03]おにいちゃま・・・わたし・・・[n][speed:01]なーんにもとってましぇんよ！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Eek! [speed:05]B-[speed:03]Big Bwother... I... [speed:01]I didn't take anything at aaall!",
+   "status": "done"
   },
   {
    "id": "town00_194_0050",
@@ -12896,8 +12896,8 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:5][voice:2][voice:3][sound:0030][voice:5][color:6]カンロ[n]きゃっ！　[speed:05]お、[speed:03]おにいちゃま・・・わたし・・・[speed:05]タ、[speed:02]タプラーなんか、いじってましぇんよ！！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Eek! [speed:05]B-[speed:03]Big Bwother... I... [speed:05]I w-[speed:02]wasn't fiddling with any Tapler!!",
+   "status": "done"
   },
   {
    "id": "town00_195_003C",
@@ -12905,8 +12905,8 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0][color:6]ショップ店員[n]あら、まだこんなところに、[n]お客さんがいらしたんですね。[n]そろそろ閉店ですので・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, my, there's still a customer in here? We'll be closing shortly, so...",
+   "status": "done"
   },
   {
    "id": "town00_195_00F6",
@@ -12914,8 +12914,8 @@
    "box": "dialogue",
    "speaker": "0042",
    "jp": "[voice:0][color:6]おじさん[n]ん？　なんだい？[n]悪いが、まだ改装中なんだ。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm? What is it? Sorry, but we're still remodeling.",
+   "status": "done"
   },
   {
    "id": "town00_195_013C",
@@ -12923,8 +12923,8 @@
    "box": "dialogue",
    "speaker": "0042",
    "jp": "[voice:0]近日オープン予定だから[n]楽しみに待っててくれな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "We'll be opening real soon, so look forward to it, okay?",
+   "status": "done"
   },
   {
    "id": "town00_196_003C",
@@ -12941,8 +12941,8 @@
    "box": "dialogue",
    "speaker": "0031",
    "jp": "[voice:0][color:6]おじさん[n]やれやれ、一服するかな。[n]・・・ふうぅ～[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whew, time for a smoke break. ...Phewww...",
+   "status": "done"
   },
   {
    "id": "town00_196_0136",
@@ -12950,8 +12950,8 @@
    "box": "dialogue",
    "speaker": "0031",
    "jp": "[voice:0]・・・おお、坊やも買いに来てくれよな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh, hey, you come and buy something too, okay, kid?",
+   "status": "done"
   },
   {
    "id": "town00_196_0166",
@@ -12959,8 +12959,8 @@
    "box": "dialogue",
    "speaker": "0031",
    "jp": "[voice:0]この工事が終われば新装開店だ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Once this work's done, it's our grand reopening.",
+   "status": "done"
   },
   {
    "id": "town00_196_018E",
@@ -12968,8 +12968,8 @@
    "box": "dialogue",
    "speaker": "0031",
    "jp": "[voice:0]さて、もうひと仕事するか。[n]ここのレイアウトはこれで・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, back to work. Now, the layout here goes like this...",
+   "status": "done"
   },
   {
    "id": "town00_197_003C",
@@ -12986,8 +12986,8 @@
    "box": "dialogue",
    "speaker": "0043",
    "jp": "[voice:0][color:6]おじさん[n]これは、ここでよしっと。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This goes here, and that's that.",
+   "status": "done"
   },
   {
    "id": "town00_197_0128",
@@ -12995,8 +12995,8 @@
    "box": "dialogue",
    "speaker": "0043",
    "jp": "[voice:0]ああっ、いそがねば！[n]新装開店まで、あと、数日しかないんじゃ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Aah, gotta hurry! Only a few days left till the grand reopening...",
+   "status": "done"
   },
   {
    "id": "town00_198_000A",
@@ -13004,8 +13004,8 @@
    "box": "dialogue",
    "speaker": "0090",
    "jp": "[color:6]マニアな男[n]この店は、大した物が置いてないな品揃えは[color:1]ロッパンド[color:7]が一番だ。",
-   "en": "",
-   "status": "todo"
+   "en": "This shop doesn't stock anything much. For sheer selection, [color:1]Roppand[color:7] is number one, you know.",
+   "status": "done"
   },
   {
    "id": "town00_199_000A",
@@ -13013,8 +13013,8 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "[color:6]ふらちな男[n]武器は、買っといた方がいいぞ。[n]使うか使わないかは、あんたの自由だがな・・・",
-   "en": "",
-   "status": "todo"
+   "en": "You'd better buy yourself some weapons. Whether you use 'em or not is up to you, but...",
+   "status": "done"
   },
   {
    "id": "town00_199_0068",
@@ -13022,8 +13022,8 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "俺も、まだ使った事は無いけど、[n]何でも形から入るもんだ。",
-   "en": "",
-   "status": "todo"
+   "en": "I haven't used mine yet, either. But hey, whatever you do, you gotta look the part first.",
+   "status": "done"
   },
   {
    "id": "town00_200_0022",
@@ -13031,8 +13031,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]買い物オバさん[n]ちょっと聞いた？[n]とうとう、ここのショップにも、[n]浮空機の専門店ができるのよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Did you hear? This mall is finally getting its very own skycraft shop!",
+   "status": "done"
   },
   {
    "id": "town00_200_0086",
@@ -13040,8 +13040,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "あら、あたしだって！[n]これでも軽タプラーで、ちょっとはならした女なのよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Why, so do I! I may only fly a compact Tapler, but I'll have you know I was quite famous in my day.",
+   "status": "done"
   },
   {
    "id": "town00_200_00D0",
@@ -13049,8 +13049,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "専門店ができたら、さっそく、私の浮空機もパワーアップよ！",
-   "en": "",
-   "status": "todo"
+   "en": "Once that shop opens, I'm going straight in to power up my skycraft!",
+   "status": "done"
   },
   {
    "id": "town00_200_0120",
@@ -13058,8 +13058,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]買い物オバさん[n]お母さんに、おこづかいをもらってるの？",
-   "en": "",
-   "status": "todo"
+   "en": "Does your mother give you an allowance?",
+   "status": "done"
   },
   {
    "id": "town00_200_015C",
@@ -13067,8 +13067,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "計画的に買い物しなさいよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Be sure to plan your shopping carefully.",
+   "status": "done"
   },
   {
    "id": "town00_201_0022",
@@ -13076,8 +13076,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]イキのいい男[n]聞いたぞ、聞いたぞ！[n]キャノンボールだって？",
-   "en": "",
-   "status": "todo"
+   "en": "I heard, I heard! You're going in for the Cannonball?",
+   "status": "done"
   },
   {
    "id": "town00_201_0062",
@@ -13085,8 +13085,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "まあ、申し込むのだけなら、誰でも出来るからなァ。",
-   "en": "",
-   "status": "todo"
+   "en": "Well, anybody can APPLY, I guess.",
+   "status": "done"
   },
   {
    "id": "town00_201_00AA",
@@ -13094,8 +13094,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]イキのいい男[n][color:3]しゅうりざい[color:7]は、浮空機乗りの基本でしょう。",
-   "en": "",
-   "status": "todo"
+   "en": "A [color:3]Repair Kit[color:7] is the most basic thing any skycraft flyer needs, right?",
+   "status": "done"
   },
   {
    "id": "town00_201_00F0",
@@ -13103,8 +13103,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "新装開店したら、一番に買おう！",
-   "en": "",
-   "status": "todo"
+   "en": "That's the first thing I'm gonna buy when they reopen!",
+   "status": "done"
   },
   {
    "id": "town00_202_000A",
@@ -13112,8 +13112,8 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "[color:6]同級生の男の子[n]あーあ、退屈だよな。[n]休みになったら、なったで、[n]結構もてあましちゃうね。",
-   "en": "",
-   "status": "todo"
+   "en": "Aaah, I'm so bored. You finally get your vacation, and then you don't know what to do with it.",
+   "status": "done"
   },
   {
    "id": "town00_202_006A",
@@ -13121,8 +13121,8 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "こういう時は、寝るに限るね。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Times like this, there's nothing like sleeping.",
+   "status": "done"
   },
   {
    "id": "town00_202_008A",
@@ -13130,8 +13130,8 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "時間なんてものはさ、寝ちゃえば、アッという間に過ぎていくものさ。",
-   "en": "",
-   "status": "todo"
+   "en": "Time's a funny thing, you know. Go to sleep, and it's gone in a flash.",
+   "status": "done"
   },
   {
    "id": "town00_202_00CC",
@@ -13139,8 +13139,8 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "ただ、問題は・・・[n]自分が起きたいときに、うまく起きられるかってことさ。",
-   "en": "",
-   "status": "todo"
+   "en": "The only problem is... whether you can wake up when you actually want to.",
+   "status": "done"
   },
   {
    "id": "town00_203_00FC",
@@ -13148,8 +13148,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[speed:02][color:6]マスター[n]いらっしゃい！[n]うちのお茶は、おいしいよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome! Our tea's mighty tasty, you know.",
+   "status": "done"
   },
   {
    "id": "town00_203_01DA",
@@ -13157,8 +13157,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリッコ、ピキリッコ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikirikko, pikirikko!!",
+   "status": "done"
   },
   {
    "id": "town00_203_0226",
@@ -13166,8 +13166,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:6]マスター[n]えっ、なんだい？[n]サワランに頼まれて買い物かい？",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, what's that? You're here on an errand for Sawaran?",
+   "status": "done"
   },
   {
    "id": "town00_203_0266",
@@ -13175,8 +13175,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "ハイよ、小麦粉が欲しいんだね。[n]５００エアちょうどだよ・・・[n]毎度ありぃ！[sound:0004]",
-   "en": "",
-   "status": "todo"
+   "en": "Right you are, some flour it is. That's 500 Air exactly... Thank you kindly!",
+   "status": "done"
   },
   {
    "id": "town00_203_02BC",
@@ -13184,8 +13184,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[sound:1033][color:3]小麦粉ＧＥＴ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "Got the flour!",
+   "status": "done"
   },
   {
    "id": "town00_203_02F2",
@@ -13193,8 +13193,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n]おや、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]サワランのお手伝い？感心だねぇ。",
-   "en": "",
-   "status": "todo"
+   "en": "Well, well, {hero}. Helping Sawaran out? Aren't you a good boy.",
+   "status": "done"
   },
   {
    "id": "town00_203_03BA",
@@ -13202,8 +13202,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "うちの営業時間は[color:3]ＡＭ１１：００～深夜ＡＭ２：００[color:7]までだ。[n]どうぞ、ごゆっくり。",
-   "en": "",
-   "status": "todo"
+   "en": "We're open from [color:3]AM 11:00 until AM 2:00[color:7], late at night. Please, make yourself at home.",
+   "status": "done"
   },
   {
    "id": "town00_203_0412",
@@ -13211,8 +13211,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:3]ＰＭ８：００[color:7]からは、バータイムになるから、子供はあんまり出入りしちゃだめだぞ。",
-   "en": "",
-   "status": "todo"
+   "en": "After [color:3]PM 8:00[color:7], this place turns into a bar, so kids shouldn't be hanging around here.",
+   "status": "done"
   },
   {
    "id": "town00_204_0070",
@@ -13265,8 +13265,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]どうしても今日渡したかったから。・・・じゃあね！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I just had to give it to you today, no matter what. ...Okay, see you!!",
+   "status": "done"
   },
   {
    "id": "town00_204_02C6",
@@ -13283,8 +13283,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:6]マスター[n][speed:04]やるなァ、この色男！！",
-   "en": "",
-   "status": "todo"
+   "en": "Smooth work, you little ladykiller!!",
+   "status": "done"
   },
   {
    "id": "town00_204_033C",
@@ -13292,8 +13292,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[sound:1033][color:3]目覚し時計　ＧＥＴ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Got the alarm clock!!",
+   "status": "done"
   },
   {
    "id": "town00_204_03D2",
@@ -13301,8 +13301,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:6]マスター[n]いらっしゃい！[n]子供は、酒飲んじゃいけないよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome! No booze for kids, now.",
+   "status": "done"
   },
   {
    "id": "town00_204_0474",
@@ -13346,8 +13346,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n]おや、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]サワランのお手伝い？　感心だねぇ",
-   "en": "",
-   "status": "todo"
+   "en": "Well, well, {hero}. Helping Sawaran out? Aren't you a good boy.",
+   "status": "done"
   },
   {
    "id": "town00_204_060A",
@@ -13355,8 +13355,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー[n]あら、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]どうしたの、こんな時間に？",
-   "en": "",
-   "status": "todo"
+   "en": "Why, {hero}. What brings you here at this hour?",
+   "status": "done"
   },
   {
    "id": "town00_205_0010",
@@ -13364,8 +13364,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:6]マスター[n][name:A][name:B][name:C][name:D][name:E][name:F]。[n]悪いな、今夜はも～う看板だよ。[n]どうも～、お休み～。",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}. Sorry, we're allll closed up for tonight. Thanks for coming, and good niiight.",
+   "status": "done"
   },
   {
    "id": "town00_207_0022",
@@ -13373,8 +13373,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]おしゃれな男[n][name:A][name:B][name:C][name:D][name:E][name:F]！[n]親父の名に恥じない生き方をしろよ",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! Live a life that does your old man's name proud, you hear?",
+   "status": "done"
   },
   {
    "id": "town00_207_0088",
@@ -13382,8 +13382,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]おしゃれな男[n]新婚旅行に行くなら、[color:1]ラフラン[color:7]がいいって、女は必ず言うんだよね。",
-   "en": "",
-   "status": "todo"
+   "en": "When it comes to honeymoons, women always, always say they want to go to [color:1]Lafran[color:7].",
+   "status": "done"
   },
   {
    "id": "town00_208_0022",
@@ -13391,8 +13391,8 @@
    "box": "dialogue",
    "speaker": "0066",
    "jp": "[color:6]物知りジイさん[n]オオーッ！！　ワシには感じる！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohhh!! I can feel it!",
+   "status": "done"
   },
   {
    "id": "town00_208_0058",
@@ -13400,8 +13400,8 @@
    "box": "dialogue",
    "speaker": "0066",
    "jp": "伝説の、伝説の天空魚がッ！！[n]ついによみがえったのじゃーッ！",
-   "en": "",
-   "status": "todo"
+   "en": "The legendary, the LEGENDARY sky fish!! At long last, it has come back to life!",
+   "status": "done"
   },
   {
    "id": "town00_208_00A0",
@@ -13409,8 +13409,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]ミーハーな女[n]あーあ、また始まったわ。[n]ヒヒじいさんの妄想グセが・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, brother, here we go again. That old geezer and his delusions...",
+   "status": "done"
   },
   {
    "id": "town00_208_0102",
@@ -13418,8 +13418,8 @@
    "box": "dialogue",
    "speaker": "0066",
    "jp": "[color:6]物知りジイさん[n]最近の空は、なんだか様子が！[n]変だ変だ変だッ！！[n]これは、何かの予兆に違いないッ！",
-   "en": "",
-   "status": "todo"
+   "en": "The sky's been acting peculiar lately! It's strange, strange, STRANGE!! It must be an omen of something, mark my words!",
+   "status": "done"
   },
   {
    "id": "town00_209_0028",
@@ -13427,8 +13427,8 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]のんきなオジさん[n]お前の親父は凄かったなぁ・・・[n][speed:07]・・・[speed:04]親父はな。",
-   "en": "",
-   "status": "todo"
+   "en": "Your old man was really something... [speed:07]...[speed:04]Your old man, that is.",
+   "status": "done"
   },
   {
    "id": "town00_209_0098",
@@ -13436,8 +13436,8 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]のんきなオジさん[n][color:1]ウエルカンド[color:7]は、のんびりとしてて住みやすいから、大好きだよ。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:1]Welcand[color:7]'s so laid-back and easy to live in. I just love it here.",
+   "status": "done"
   },
   {
    "id": "town00_210_0022",
@@ -13445,8 +13445,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]ミーハーな女[n]ねぇ、キャノンボールに出るって、ホントにホントなの？[n]いい度胸してるわね！！",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, is it really, truly true that you're entering the Cannonball? You've got some nerve!!",
+   "status": "done"
   },
   {
    "id": "town00_210_0098",
@@ -13454,8 +13454,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]ミーハーな女[n][color:1]ビアラ[color:7]の情報屋にッ！[n]一度行ってみたーい！！",
-   "en": "",
-   "status": "todo"
+   "en": "The info shop in [color:1]Biara[color:7]! I wanna go there, just once!!",
+   "status": "done"
   },
   {
    "id": "town00_211_0022",
@@ -13463,8 +13463,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n]それにしても・・・[n][name:G][name:H][name:I][name:J][name:K][name:L]ったらッ、[n]何を考えてるのかしら・・・",
-   "en": "",
-   "status": "todo"
+   "en": "But really... That {girl}! What can she be thinking...?",
+   "status": "done"
   },
   {
    "id": "town00_211_00AC",
@@ -13472,8 +13472,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n]あ、そういえば、聞いたわよ。[n]キャノンボールに出るんだって？",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that reminds me, I heard the news. You're entering the Cannonball?",
+   "status": "done"
   },
   {
    "id": "town00_211_010C",
@@ -13481,8 +13481,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『・・・・・・！？』[n]　『えっ、何それ？』",
-   "en": "",
-   "status": "todo"
+   "en": "'......!?'[n]'Huh, what's that about?'",
+   "status": "done"
   },
   {
    "id": "town00_211_0162",
@@ -13490,8 +13490,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n]えっ、知らないの？[n][name:G][name:H][name:I][name:J][name:K][name:L]がそう言ってたわよ。",
-   "en": "",
-   "status": "todo"
+   "en": "What, you didn't know? {girl} is the one who said so.",
+   "status": "done"
   },
   {
    "id": "town00_211_01EC",
@@ -13499,8 +13499,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]おしゃれな男[n]キャノンボール[speed:05]！？[n][speed:01]え～、ほんとかよ？[n][name:A][name:B][name:C][name:D][name:E][name:F]には、まだ早いぞ。",
-   "en": "",
-   "status": "todo"
+   "en": "The Cannonball[speed:05]!? [speed:01]Whaaat, for real? You're not ready for that yet, {hero}.",
+   "status": "done"
   },
   {
    "id": "town00_211_0290",
@@ -13508,8 +13508,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]ミーハーな女[n]キャノンボールだなんて、おとなをからかうものじゃないわ。",
-   "en": "",
-   "status": "todo"
+   "en": "The Cannonball? You shouldn't tease grown-ups like that.",
+   "status": "done"
   },
   {
    "id": "town00_211_02E6",
@@ -13517,8 +13517,8 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]おしゃれな男[n]・・・マジ！？",
-   "en": "",
-   "status": "todo"
+   "en": "...Seriously!?",
+   "status": "done"
   },
   {
    "id": "town00_211_0312",
@@ -13526,8 +13526,8 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]きれいな女[n]申し込むのは自由だけど。[n]参加できるかどうかは、主催側の審査によって決まるのよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Anyone can apply, of course. Then the organizers review your application and decide whether you can race.",
+   "status": "done"
   },
   {
    "id": "town00_211_037E",
@@ -13535,8 +13535,8 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]のんきなオジさん[n][speed:01]・・・プッ、[speed:05]　[speed:01]あははははッ！[sound:0023]",
-   "en": "",
-   "status": "todo"
+   "en": "...Pfft, [speed:05][speed:01]ahahahaha!",
+   "status": "done"
   },
   {
    "id": "town00_211_03D8",
@@ -13544,8 +13544,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:6]マスター[n][name:A][name:B][name:C][name:D][name:E][name:F]。[n]お前の親父は、凄かったけど。[n][wait]・・・お前はお前だぞ。",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}. Your old man was really something, but... [wait]...you're you.",
+   "status": "done"
   },
   {
    "id": "town00_211_0462",
@@ -13553,8 +13553,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n][name:G][name:H][name:I][name:J][name:K][name:L]ったら・・・[n]何を考えてるのかしら・・・",
-   "en": "",
-   "status": "todo"
+   "en": "That {girl}... What can she be thinking...?",
+   "status": "done"
   },
   {
    "id": "town00_211_04BA",
@@ -13562,8 +13562,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "アムル孤児院に行って、直接本人に聞いてみるのが一番ね。",
-   "en": "",
-   "status": "todo"
+   "en": "The best thing would be to go to Amur's orphanage and ask her yourself.",
+   "status": "done"
   },
   {
    "id": "town00_211_0506",
@@ -13580,8 +13580,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n]知らないのかいッ？[n][name:G][name:H][name:I][name:J][name:K][name:L]が、[n]言いふらしてたわよ。",
-   "en": "",
-   "status": "todo"
+   "en": "You didn't know!? {girl}'s been telling everybody.",
+   "status": "done"
   },
   {
    "id": "town00_211_05E4",
@@ -13589,8 +13589,8 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "[color:6]ガラ悪い男[n]何言ってんだ、おまえッ！",
-   "en": "",
-   "status": "todo"
+   "en": "What are ya talkin' about, kid!",
+   "status": "done"
   },
   {
    "id": "town00_211_0636",
@@ -13598,8 +13598,8 @@
    "box": "dialogue",
    "speaker": "2101",
    "jp": "キャノンボールといったら、プロの選手だって、簡単には出られないんだぞ。",
-   "en": "",
-   "status": "todo"
+   "en": "The Cannonball's a race where even the pros can't get in that easy.",
+   "status": "done"
   },
   {
    "id": "town00_211_067E",
@@ -13607,8 +13607,8 @@
    "box": "dialogue",
    "speaker": "2101",
    "jp": "お前が出られる訳ないだろ！",
-   "en": "",
-   "status": "todo"
+   "en": "No way YOU'RE gonna get in!",
+   "status": "done"
   },
   {
    "id": "town00_211_06A4",
@@ -13616,8 +13616,8 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]きれいな女[n]分かってないわねぇ・・・[n]キャノンボールってものを。[n]この世界で、最高峰のレースよ？",
-   "en": "",
-   "status": "todo"
+   "en": "You just don't get it, do you... What the Cannonball really is. It's the greatest race in this whole world, you know?",
+   "status": "done"
   },
   {
    "id": "town00_211_0714",
@@ -13625,8 +13625,8 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]のんきなオジさん[n]アザトスの顔に泥をぬるつもりか？止めとけ止めとけッ。",
-   "en": "",
-   "status": "todo"
+   "en": "Are you trying to drag Azathos's name through the mud? Forget it, forget it!",
+   "status": "done"
   },
   {
    "id": "town00_211_076A",
@@ -13634,8 +13634,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]ミーハーな女[n]申し込むのは自由だけど。[n]参加できるかどうかは、主催側の審査によって決まるのよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Sure, anyone can APPLY. It's the organizers who decide whether you're good enough to race.",
+   "status": "done"
   },
   {
    "id": "town00_211_07D8",
@@ -13643,8 +13643,8 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:6]マスター[n]知らなかったんだよな？[n][name:G][name:H][name:I][name:J][name:K][name:L]が、[n]勝手に申し込んだんだろ？",
-   "en": "",
-   "status": "todo"
+   "en": "You didn't know, did you? {girl} went and applied without asking, right?",
+   "status": "done"
   },
   {
    "id": "town00_211_085E",
@@ -13652,8 +13652,8 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]うるさいオバさん[n][name:G][name:H][name:I][name:J][name:K][name:L]ったら、[n]何を考えてるのかしら・・・",
-   "en": "",
-   "status": "todo"
+   "en": "That {girl}! What can she be thinking...?",
+   "status": "done"
   },
   {
    "id": "town00_211_08B2",
@@ -13679,8 +13679,8 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "[color:6]きれいな女[n][name:A][name:B][name:C][name:D][name:E][name:F]のお父さんも、[n]凄かったらしいけど。[n]クェーサーも凄いよね？",
-   "en": "",
-   "status": "todo"
+   "en": "I hear your dad was amazing, too, {hero}. But isn't Quasar amazing?",
+   "status": "done"
   },
   {
    "id": "town00_213_000A",
@@ -13688,8 +13688,8 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "[color:6]ガラ悪い男[n]一夜にして大金持ちも夢じゃねぇ！誰もが大きな夢を抱いて憧れる！[n]それがハイソヒルズドリーム！",
-   "en": "",
-   "status": "todo"
+   "en": "Gettin' stinkin' rich overnight ain't just a dream! Everybody wants a shot at the big time! That's the Haiso Hills Dream!",
+   "status": "done"
   },
   {
    "id": "town00_213_0078",
@@ -13697,8 +13697,8 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "歓楽と魅惑のリゾートアイランド！あ[speed:07]～[speed:02][color:1]ハイソヒルズ[color:7]行きてェ～！",
-   "en": "",
-   "status": "todo"
+   "en": "The resort island of pleasure and temptation! Ahhh[speed:07]...[speed:02] I wanna go to [color:1]Haiso Hills[color:7] so baaad!",
+   "status": "done"
   },
   {
    "id": "town00_214_0074",
@@ -13724,8 +13724,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]これ[speed:05]・・・[speed:02]プレゼント。[speed:05]　[n][color:3]目覚し時計[color:7]なんだけど、きっと役に立つと思うわ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Here[speed:05]... [speed:02]A present. [speed:05]It's just an [color:3]alarm clock[color:7], but I think you'll find it really useful.",
+   "status": "done"
   },
   {
    "id": "town00_214_0164",
@@ -13742,8 +13742,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]寝ぼすけ[name:A][name:B][name:C][name:D][name:E][name:F]なんて！[n]誰にも言わせないんだからッ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Sleepyhead {hero}? I won't let anybody call you that!!",
+   "status": "done"
   },
   {
    "id": "town00_214_0204",
@@ -13751,8 +13751,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]突然、押しかけてゴメンね。[n]だって、[name:A][name:B][name:C][name:D][name:E][name:F]ったら、[n]全然会いに来てくれないんだもん。[speed:04]・・・・・・[speed:02]バカ。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry for barging in on you like this. But, {hero}, you never, ever come to see me. [speed:04]......[speed:02]Dummy.",
+   "status": "done"
   },
   {
    "id": "town00_214_02B0",
@@ -13778,8 +13778,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]どうしても今日渡したかったから。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I just had to give it to you today, no matter what.",
+   "status": "done"
   },
   {
    "id": "town00_214_0398",
@@ -13787,8 +13787,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あっ・・・それから、パスポートの方はどう？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh... and also, what about your passport?",
+   "status": "done"
   },
   {
    "id": "town00_214_03CC",
@@ -13796,8 +13796,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]ヤッター！　取れたのね！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Yahooo! You finally got it!",
+   "status": "done"
   },
   {
    "id": "town00_214_03EE",
@@ -13805,8 +13805,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]タプラーも、ラウルたちがやってくれるの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to do the Tapler for us, too?",
+   "status": "done"
   },
   {
    "id": "town00_214_043E",
@@ -13814,8 +13814,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]いよいよ、初めての浮空旅行ねッ！[voice:5][wait][voice:0]うふっ[speed:05]、[speed:02]場所はもう決めてあるの。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "It's finally time for our very first flying trip! [voice:5][wait][voice:0]Eheh[speed:05], [speed:02]I've already picked the place.",
+   "status": "done"
   },
   {
    "id": "town00_214_049E",
@@ -13823,8 +13823,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:1033][voice:0][speed:04]世界一の大リゾートアイランド！[n][speed:02][color:1]ハイソヒルズ[color:7]よ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "The greatest resort island in the whole world! [speed:02][color:1]Haiso Hills[color:7]!!",
+   "status": "done"
   },
   {
    "id": "town00_214_04F8",
@@ -13841,8 +13841,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]寝坊して遅れちゃダメだよ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Don't you oversleep and be late!!",
+   "status": "done"
   },
   {
    "id": "town00_215_004A",
@@ -13850,8 +13850,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]それでは、念願の浮空旅行。[n][color:1]ハイソヒルズ[color:7]に向けて！[n]しゅ[speed:05]っ[speed:01]ぱーつ！！[voice:2][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "And now, for the flying trip we've been dreaming of! Next stop, [color:1]Haiso Hills[color:7]! Take[speed:05]... [speed:01]offff!!",
+   "status": "done"
   },
   {
    "id": "town00_215_00F0",
@@ -13868,8 +13868,8 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]のんきなオジさん[n]ウィ[speed:04]～、オジさんはな～[n][speed:02]自慢じゃないけど、一番上の層まで行った事があんだ～[speed:05]ヒック！",
-   "en": "",
-   "status": "todo"
+   "en": "Wheee[speed:04]... lemme tell ya somethin', kid... [speed:02]Not to brag, but I've been allll the way up to the very top layer[speed:05]... hic!",
+   "status": "done"
   },
   {
    "id": "town00_216_0086",
@@ -13877,8 +13877,8 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[speed:02]今いる、ここが[color:3]低空層[color:7]だろ？[n]その上が[color:6]中空層[color:7]・・・[speed:04]ウィ～[n][speed:02]それで、一番上が[color:2]高空層[color:7]だ！！[n][speed:05]すごいだろォ・・[speed:01]ゲフッ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Now, we're in the [color:3]Low Sky[color:7] here, right? Next one up's the [color:6]Mid Sky[color:7]... [speed:04]Wheee... [speed:02]An' the very top's the [color:2]High Sky[color:7]!! [speed:05]'Mazing, ain't it.. [speed:01]Burp!!",
+   "status": "done"
   },
   {
    "id": "town00_217_000A",
@@ -13886,8 +13886,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]ミーハーな女[n]あなた知ってる？[n]人気アナウンサーのアルフレッド。",
-   "en": "",
-   "status": "todo"
+   "en": "You know Alfred, the popular announcer?",
+   "status": "done"
   },
   {
    "id": "town00_217_0050",
@@ -13895,8 +13895,8 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "私、毎晩彼のラジオを聞くのが、楽しみなの！",
-   "en": "",
-   "status": "todo"
+   "en": "I look forward to listening to his radio show every single night!",
+   "status": "done"
   },
   {
    "id": "town00_218_0000",
@@ -13904,8 +13904,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "０２１８ダミー",
-   "en": "",
-   "status": "todo"
+   "en": "0218 Dummy",
+   "status": "done"
   },
   {
    "id": "town00_219_0052",
@@ -13922,8 +13922,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "パスポートを確認します。[n][speed:05]・・・[speed:02]どうぞ、お気をつけて。",
-   "en": "",
-   "status": "todo"
+   "en": "Let me check your passports. [speed:05]...[speed:02]Go right ahead, and take care out there.",
+   "status": "done"
   },
   {
    "id": "town00_219_00CE",
@@ -13931,8 +13931,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "あっ、あんた初フライトだね？[n]何か聞きたい事があったら、言ってくれ！",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, hey, it's your first flight, isn't it? If there's anything you want to ask, just say so!",
+   "status": "done"
   },
   {
    "id": "town00_219_0134",
@@ -13940,8 +13940,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]クルーサポート[n]パスポートを持たないものは、ここから飛び立つことはできません。",
-   "en": "",
-   "status": "todo"
+   "en": "Nobody takes off from here without a passport.",
+   "status": "done"
   },
   {
    "id": "town00_219_019E",
@@ -13949,8 +13949,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]クルーサポート[n]パスポートはいいけれど、浮空機もなしに、どうやって飛ぶんだい？[n][speed:05]・・・ま、[speed:01]まさか、あんた！",
-   "en": "",
-   "status": "todo"
+   "en": "Your passport's fine, but how are you going to fly without a skycraft? [speed:05]...D-[speed:01]don't tell me you're going to...!",
+   "status": "done"
   },
   {
    "id": "town00_219_0230",
@@ -13958,8 +13958,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]クルーサポート[n]すいません、只今ドック内をメンテナンス中でして[speed:05]・・・[n][speed:01]しばらく離陸不可能なんです。",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sorry, we're doing maintenance inside the dock right now[speed:05]... [speed:01]There'll be no takeoffs for a while.",
+   "status": "done"
   },
   {
    "id": "town00_219_02B0",
@@ -13967,8 +13967,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "なんですか？[n]他にも、何か聞きたいですか？",
-   "en": "",
-   "status": "todo"
+   "en": "What is it? Was there something else you wanted to ask?",
+   "status": "done"
   },
   {
    "id": "town00_219_02F4",
@@ -13976,8 +13976,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『気象状況』[n]　『大陸ナビゲーション』[n]　『その他』",
-   "en": "",
-   "status": "todo"
+   "en": "'Weather conditions'[n]'Continent navigation'[n]'Something else'",
+   "status": "done"
   },
   {
    "id": "town00_219_0352",
@@ -13985,8 +13985,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]クルーサポート[n]現在の天候は良好です！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "The weather is currently fine!",
+   "status": "done"
   },
   {
    "id": "town00_219_0380",
@@ -13994,8 +13994,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "ただし、遮断風（しゃだんふう）の影響で、[color:3]低空層[color:7]より上には行けないので注意してください。",
-   "en": "",
-   "status": "todo"
+   "en": "However, because of the Barrier Wind, you can't go any higher than the [color:3]Low Sky[color:7], so please be careful.",
+   "status": "done"
   },
   {
    "id": "town00_219_0404",
@@ -14003,8 +14003,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[sound:1033][color:4]「遮断風しゃだんふう」が、[n][color:4]情報としてプールされました。[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Barrier Wind\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town00_219_048C",
@@ -14012,8 +14012,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]クルーサポート[n][color:3]低空層[color:7]の大陸は全部で４つある。",
-   "en": "",
-   "status": "todo"
+   "en": "There are 4 continents in the [color:3]Low Sky[color:7] in all.",
+   "status": "done"
   },
   {
    "id": "town00_219_04C8",
@@ -14021,8 +14021,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "ここ[color:1]ウエルカンド[color:7]を中心に、[n][color:2]南東[color:7]側には[color:1]ハイソヒルズ[color:7]、[n][color:2]北側[color:7]には[color:1]シャンチェン[color:7]、[n][color:2]南西側[color:7]には[color:1]アシェップカ[color:7]がある。",
-   "en": "",
-   "status": "todo"
+   "en": "With [color:1]Welcand[color:7] here at the center, there's [color:1]Haiso Hills[color:7] to the [color:2]southeast[color:7], [color:1]Shanchen[color:7] to the [color:2]north[color:7], and [color:1]Ashepka[color:7] to the [color:2]southwest[color:7].",
+   "status": "done"
   },
   {
    "id": "town00_219_0592",
@@ -14030,8 +14030,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[sound:1033][color:4]「大陸情報（低空層）」が、[n][color:4]情報としてプールされました[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Low Sky Continents\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town00_219_0618",
@@ -14039,8 +14039,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]クルーサポート[n]まだまだ空は、きちんとした管理ができていないから、みんな四方八方に好き勝手に浮空している。",
-   "en": "",
-   "status": "todo"
+   "en": "The skies still aren't properly regulated, so everybody flies every which way, just as they please.",
+   "status": "done"
   },
   {
    "id": "town00_219_0688",
@@ -14048,8 +14048,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "突然、進路をさまたげるように飛び出してくる浮空機も沢山いるだろうが、事故のないように。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Plenty of skycraft will come shooting out right across your path, so try not to have an accident.",
+   "status": "done"
   },
   {
    "id": "town00_219_06E2",
@@ -14057,8 +14057,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "お互いに、ゆずりあいの精神で浮空すること。",
-   "en": "",
-   "status": "todo"
+   "en": "When you fly, always be ready to give way to each other.",
+   "status": "done"
   },
   {
    "id": "town00_219_071A",
@@ -14066,8 +14066,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "あっ、それから、今のようにみんなから聞いた話は、[color:4]情報[color:7]としてプールされることがあります。",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, and one more thing. The things people tell you, like just now, sometimes get added to your [color:4]info[color:7].",
+   "status": "done"
   },
   {
    "id": "town00_219_077A",
@@ -14075,8 +14075,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "【[color:6]△[color:7]ボタン】を押せば、メニュー画面がでてきます。[n]【情報】コマンドを選べばいつでも見る事ができるんですよ。",
-   "en": "",
-   "status": "todo"
+   "en": "Press the <[color:6]Triangle[color:7] button> to bring up the menu screen. Choose the <Info> command, and you can look at it anytime.",
+   "status": "done"
   },
   {
    "id": "town00_220_000A",
@@ -14084,8 +14084,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]あー！！　ちょっと待って！！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Aaah!! Wait, wait, wait!!",
+   "status": "done"
   },
   {
    "id": "town00_220_0068",
@@ -14093,8 +14093,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピギッ！",
-   "en": "",
-   "status": "todo"
+   "en": "Pigi!",
+   "status": "done"
   },
   {
    "id": "town00_220_009E",
@@ -14102,8 +14102,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ごめんね、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]私、大事な事を忘れちゃった。[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, {hero}. I forgot something really important.",
+   "status": "done"
   },
   {
    "id": "town00_220_0106",
@@ -14111,8 +14111,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "待っててね、すぐ終わるから。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait for me, okay? It'll only take a second.",
+   "status": "done"
   },
   {
    "id": "town00_220_0134",
@@ -14120,8 +14120,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『何やってんの？』[n]　『ダメ、待てない！』[n]　『早くしてよ』",
-   "en": "",
-   "status": "todo"
+   "en": "'What are you doing?'[n]'No, I can't wait!'[n]'Make it quick.'",
+   "status": "done"
   },
   {
    "id": "town00_220_019A",
@@ -14129,8 +14129,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ゴメン、ゴメン。[n]これまでの二人の思い出を、記録しておきたいのよ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, sorry! I want to make a record of all the memories we've made together so far.",
+   "status": "done"
   },
   {
    "id": "town00_220_0204",
@@ -14138,8 +14138,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]やりかたは簡単！[n]【セーブ】っていうコマンドを選ぶと、出来るのよ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "It's easy! You just choose the <Save> command, and that does it!!",
+   "status": "done"
   },
   {
    "id": "town00_220_0266",
@@ -14156,8 +14156,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ドックにくれば、いつでも記録できちゃうのよ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "As long as you come to the dock, you can record them anytime!",
+   "status": "done"
   },
   {
    "id": "town00_220_02F2",
@@ -14165,8 +14165,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さっそく[name:A][name:B][name:C][name:D][name:E][name:F]に、[n]お願いしていいかな？[n]出発前に記録しておいてね！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "So, {hero}, can I ask you to do it right now? Make sure you record them before we leave!!",
+   "status": "done"
   },
   {
    "id": "town00_220_0354",
@@ -14174,8 +14174,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]今度こそ本当に、出発しましょう！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, let's get going, for real this time!",
+   "status": "done"
   },
   {
    "id": "town00_221_0014",
@@ -14183,8 +14183,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:3][voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょっと、どこいくつもり？[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, where do you think YOU'RE going?",
+   "status": "done"
   },
   {
    "id": "town00_221_005C",
@@ -14192,8 +14192,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さあ、早く出かけましょう！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, let's hurry up and go!!",
+   "status": "done"
   },
   {
    "id": "town00_222_0014",
@@ -14201,8 +14201,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どうしたの、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]行きたくないの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What's wrong, {hero}? Don't you want to go?",
+   "status": "done"
   },
   {
    "id": "town00_222_0088",
@@ -14219,8 +14219,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]じれったいわねもう、えいっ！！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, you're driving me CRAZY! Hi-yah!!",
+   "status": "done"
   },
   {
    "id": "town00_223_0048",
@@ -14237,8 +14237,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:1][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]なんで、約束守らないの！[n][voice:3][speed:10]・・・[voice:0][speed:01]まさか一人でいくつもりだったの？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Why can't you keep a promise!? [voice:3][speed:10]...[voice:0][speed:01]Don't tell me you were going to go all by yourself?",
+   "status": "done"
   },
   {
    "id": "town00_223_0142",
@@ -14255,8 +14255,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]もう、いいわ。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, never mind.",
+   "status": "done"
   },
   {
    "id": "town00_223_01B4",
@@ -14264,8 +14264,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]じゃあ行くわよ！[n][voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, let's go!",
+   "status": "done"
   },
   {
    "id": "town00_223_01D0",
@@ -14273,8 +14273,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:03]分かっていると思うけど、飛ぶときは、【浮空】っていうコマンドよ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I'm sure you know this already, but when you want to fly, it's the <Fly> command!",
+   "status": "done"
   },
   {
    "id": "town00_224_0026",
@@ -14282,8 +14282,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊今日の一面＊＊＊＊＊＊[color:3]　　　＜Ｓ．Ｉで土砂崩れ！＞",
-   "en": "",
-   "status": "todo"
+   "en": "***** Today's Front Page ***** <Landslide on S.I.!>",
+   "status": "done"
   },
   {
    "id": "town00_224_0070",
@@ -14291,8 +14291,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]サウスアイランドで、[n][color:3]又も土砂崩れが起こりました。",
-   "en": "",
-   "status": "todo"
+   "en": "Another landslide has struck South Island.",
+   "status": "done"
   },
   {
    "id": "town00_224_00AE",
@@ -14300,8 +14300,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]これで、今年に入って５回目となる[color:3]今回の被害状況は、畑で農作業を[n][color:3]していたロジャーさん（７２歳）が[color:3]軽傷を負っただけでしたが、",
-   "en": "",
-   "status": "todo"
+   "en": "It is the 5th since the start of this year. The only damage this time was a slight injury to Roger-san (72), who was working in his field.",
+   "status": "done"
   },
   {
    "id": "town00_224_013C",
@@ -14309,8 +14309,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]これは、かねてからの異常現象に[n][color:3]多くの住民たちが、すでに移住して[color:3]いたため、大惨事には至らなかった[color:3]という状況でした。",
-   "en": "",
-   "status": "todo"
+   "en": "A major disaster was avoided because many residents had already moved away, owing to the abnormal phenomena of recent times.",
+   "status": "done"
   },
   {
    "id": "town00_225_0026",
@@ -14318,8 +14318,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊レース速報＊＊＊＊＊＊[color:3]　　＜シリーズ、大詰め！＞",
-   "en": "",
-   "status": "todo"
+   "en": "***** Race Bulletin ***** <The Series Nears Its Climax!>",
+   "status": "done"
   },
   {
    "id": "town00_225_006E",
@@ -14327,8 +14327,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]今年のワールドシリーズも[n][color:3]いよいよ大詰めとなって来た。",
-   "en": "",
-   "status": "todo"
+   "en": "This year's World Series is at last entering its final stage.",
+   "status": "done"
   },
   {
    "id": "town00_225_00B0",
@@ -14336,8 +14336,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]今年、チャンピオンを取ると、[n][color:3]１０年連続となるクェーサーに[n][color:3]多くの期待がかかっている。",
-   "en": "",
-   "status": "todo"
+   "en": "All hopes are on Quasar, who will have been champion for 10 years running if he takes the title this year.",
+   "status": "done"
   },
   {
    "id": "town00_225_0116",
@@ -14345,8 +14345,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]しかし、そんな周囲のフィーバー[n][color:3]ぶりをよそに、本人はいたって[n][color:3]クールな様子で世間の評価などにはまるで興味がないといった感じ。",
-   "en": "",
-   "status": "todo"
+   "en": "Yet while fever grips everyone around him, the man himself stays perfectly cool, as if the world's opinion held no interest for him whatsoever.",
+   "status": "done"
   },
   {
    "id": "town00_225_01A2",
@@ -14354,8 +14354,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]マスコミ各紙のインタビューには[n][color:3]いっさい応じず、最近ではその[n][color:3]横柄な態度に、一部の関係者から[n][color:3]非難の声も上がっている。",
-   "en": "",
-   "status": "todo"
+   "en": "He refuses all interviews with the press, and of late some in the racing world have begun to criticize his arrogant attitude.",
+   "status": "done"
   },
   {
    "id": "town00_225_022C",
@@ -14363,8 +14363,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]キャップを目深にかぶり、[n][color:3]その奥で怪しげに光る眼は、[n][color:3]一体、何を見つめているのか・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Those eyes, glinting mysteriously beneath a cap pulled down low... What on earth are they gazing at?",
+   "status": "done"
   },
   {
    "id": "town00_226_0026",
@@ -14372,8 +14372,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊＊天空日誌＊＊＊＊＊＊[color:3]　　＜忘れられないあの人＞",
-   "en": "",
-   "status": "todo"
+   "en": "****** Sky Journal ****** <The One I Can't Forget>",
+   "status": "done"
   },
   {
    "id": "town00_226_006E",
@@ -14381,8 +14381,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]私たちの住む浮遊大陸群、[n][color:3]ここフローティアでは、[n][color:3]多くの者達が生活を営んでいます",
-   "en": "",
-   "status": "todo"
+   "en": "Here in Floatia, the cluster of floating continents we call home, a great many people live out their lives.",
+   "status": "done"
   },
   {
    "id": "town00_226_00CE",
@@ -14390,8 +14390,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]空には沢山の浮空機が、[n][color:3]あっちの大陸、こっちの大陸と[n][color:3]毎日のように、往来を繰り返す。",
-   "en": "",
-   "status": "todo"
+   "en": "Day after day, countless skycraft fill the sky, coming and going from this continent to that.",
+   "status": "done"
   },
   {
    "id": "town00_226_0132",
@@ -14399,8 +14399,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]そこには、いくつもの出会いがあり[color:3]いくつもの別れがあり、[n][color:3]そして、いくつものドラマが[n][color:3]生まれていることでしょう・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Up there, people meet, people part, and countless stories unfold...",
+   "status": "done"
   },
   {
    "id": "town00_226_01B8",
@@ -14408,8 +14408,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]このコーナーでは、数回にわたり、[color:3]そんな思い出のエピソードなどを、[color:3]「忘れられないあの人」と題して",
-   "en": "",
-   "status": "todo"
+   "en": "Over several installments, this column will present just such memorable episodes, under the title \"The One I Can't Forget.\"",
+   "status": "done"
   },
   {
    "id": "town00_226_0226",
@@ -14417,8 +14417,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]読者の方から寄せられたお話を[n][color:3]ご紹介していきたいと思います。[n][color:3]どうぞ、お楽しみに。",
-   "en": "",
-   "status": "todo"
+   "en": "All of the stories have been sent in by you, our readers. We hope you enjoy them.",
+   "status": "done"
   },
   {
    "id": "town00_227_0026",
@@ -14426,8 +14426,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊今日の一面＊＊＊＊＊＊[color:3]　　＜最近各地で異変続出！＞",
-   "en": "",
-   "status": "todo"
+   "en": "***** Today's Front Page ***** <Strange Events the World Over!>",
+   "status": "done"
   },
   {
    "id": "town00_227_0070",
@@ -14435,8 +14435,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]このほど発表された[n][color:3]ＦＷＲの調べによりますと、",
-   "en": "",
-   "status": "todo"
+   "en": "According to a newly released FWR study,",
+   "status": "done"
   },
   {
    "id": "town00_227_00AA",
@@ -14444,8 +14444,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]美しい巨大アイスロックで有名な、[color:3]あのホワイクロットエリアが[n][color:3]ここ近年、下降していることが[n][color:3]明らかにされました。",
-   "en": "",
-   "status": "todo"
+   "en": "the Whyclot Area, famous for its beautiful giant ice rocks, has been sinking in recent years.",
+   "status": "done"
   },
   {
    "id": "town00_227_012C",
@@ -14453,8 +14453,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]報告によりますと、[n][color:3]１年あたりに約１０ｋｍ程の[n][color:3]下降が確認されており、",
-   "en": "",
-   "status": "todo"
+   "en": "The report confirms a descent of about 10 km per year.",
+   "status": "done"
   },
   {
    "id": "town00_227_0182",
@@ -14462,8 +14462,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]このままでいくと、[n][color:3]８年後には一段下の層にまで下降し[color:3]その結果、世界の均衡を崩すことに[color:3]よる影響が懸念されております。",
-   "en": "",
-   "status": "todo"
+   "en": "At this rate, it will sink to the next layer down in 8 years. There are fears of what may follow once the balance of the world is upset.",
+   "status": "done"
   },
   {
    "id": "town00_227_0208",
@@ -14471,8 +14471,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]パンサーカンパニーのハイソヒルズ[color:3]のように人工的に浮遊動力を持たぬ[color:3]このホワイクロットエリアを、",
-   "en": "",
-   "status": "todo"
+   "en": "Unlike the Panther Company's Haiso Hills, the Whyclot Area has no artificial power to keep it afloat.",
+   "status": "done"
   },
   {
    "id": "town00_227_0274",
@@ -14480,8 +14480,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]私たちは、黙って見届けることしか[color:3]できないのでしょうか・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Is there nothing we can do but look on in silence...?",
+   "status": "done"
   },
   {
    "id": "town00_228_004A",
@@ -14489,8 +14489,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊レース速報＊＊＊＊＊＊[color:3]　　＜無敵の男！その名は＞",
-   "en": "",
-   "status": "todo"
+   "en": "***** Race Bulletin ***** <The Invincible Man! His Name Is...>",
+   "status": "done"
   },
   {
    "id": "town00_228_0092",
@@ -14498,8 +14498,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]今週、中空層エリアで行われた[n][color:3]「ヤプンヤＧＰ」の最終戦は、",
-   "en": "",
-   "status": "todo"
+   "en": "This week, the final race of the \"Yapunya GP,\" held in the Mid Sky area,",
+   "status": "done"
   },
   {
    "id": "town00_228_00D8",
@@ -14507,8 +14507,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]圧倒的な強さを誇るクェーサーの[n][color:3]勝利で幕を閉じました。",
-   "en": "",
-   "status": "todo"
+   "en": "came to a close with a victory for the overwhelmingly powerful Quasar.",
+   "status": "done"
   },
   {
    "id": "town00_228_011A",
@@ -14516,8 +14516,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]２位のボルツとの差は１分１８秒で[color:3]スタート直後から、ほとんど独走[n][color:3]状態でした。",
-   "en": "",
-   "status": "todo"
+   "en": "He finished 1 minute 18 seconds ahead of Boltz in 2nd place, and had the race practically to himself from right after the start.",
+   "status": "done"
   },
   {
    "id": "town00_228_0200",
@@ -14534,8 +14534,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]今週、高空層エリアで行われた[n][color:3]「ロッパンド・カップ」の最終戦は",
-   "en": "",
-   "status": "todo"
+   "en": "This week, the final race of the \"Roppand Cup,\" held in the High Sky area,",
+   "status": "done"
   },
   {
    "id": "town00_228_0292",
@@ -14552,8 +14552,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]２位のハヤテとの差は２分２８秒で[color:3]スタート直後から、ほとんど独走[n][color:3]状態でした。",
-   "en": "",
-   "status": "todo"
+   "en": "He finished 2 minutes 28 seconds ahead of Hayate in 2nd place, and had the race practically to himself from right after the start.",
+   "status": "done"
   },
   {
    "id": "town00_229_0026",
@@ -14561,8 +14561,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊＊天空日誌＊＊＊＊＊＊[color:3]　　＜プロペラが取り持つ恋＞",
-   "en": "",
-   "status": "todo"
+   "en": "****** Sky Journal ****** <Love on a Propeller>",
+   "status": "done"
   },
   {
    "id": "town00_229_0070",
@@ -14570,8 +14570,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]私の「忘れられないあの人」は[n][color:3]ちょうど、今から２年前の夜に[n][color:3]出会った、初恋の相手です。",
-   "en": "",
-   "status": "todo"
+   "en": "The one I can't forget is my first love, whom I met one night exactly 2 years ago.",
+   "status": "done"
   },
   {
    "id": "town00_229_00D6",
@@ -14579,8 +14579,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]当時、パスポートを取りたての私は[color:3]父に買ってもらった浮空機で、[n][color:3]前々から憧れていたナイトフライト[color:3]に出たのでした。",
-   "en": "",
-   "status": "todo"
+   "en": "I had only just gotten my passport, and I set out in the skycraft my father had bought me on the night flight I had always dreamed of.",
+   "status": "done"
   },
   {
    "id": "town00_229_0158",
@@ -14588,8 +14588,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]最初は、カチカチだったものの、[n][color:3]素敵な星空に包まれて、それはもう[color:3]最高な気分でした・・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "I was a bundle of nerves at first, but wrapped in that gorgeous starry sky, I felt simply on top of the world...",
+   "status": "done"
   },
   {
    "id": "town00_229_01C0",
@@ -14597,8 +14597,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]調子に乗った私は、往来の少ないの[color:3]をいいことに、スロットルオン。[n][color:3]いつしか気が付くと、かなり遠い所[color:3]まで来てしまった様でした。",
-   "en": "",
-   "status": "todo"
+   "en": "I got carried away, and with so little traffic about, I opened up the throttle. Before I knew it, I seemed to have come an awfully long way.",
+   "status": "done"
   },
   {
    "id": "town00_229_024E",
@@ -14606,8 +14606,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]どうやら、かなり層の低い所の様で[color:3]星どころか、大陸さえも周りには[n][color:3]見当たりません。",
-   "en": "",
-   "status": "todo"
+   "en": "I was apparently down in a rather low layer. There were no stars to be seen, and not even a continent anywhere around.",
+   "status": "done"
   },
   {
    "id": "town00_229_02AE",
@@ -14615,8 +14615,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]突然、バシバシと高い音がしたかと[color:3]思うと、機体が激しく揺れ始め、[n][color:3]新品のプロペラが、無残にも[n][color:3]砕け散って行くではありませんか。",
-   "en": "",
-   "status": "todo"
+   "en": "Suddenly I heard a series of sharp cracks. My craft began to shake violently, and my brand-new propeller shattered before my eyes!",
+   "status": "done"
   },
   {
    "id": "town00_229_033E",
@@ -14624,8 +14624,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]その時、たまたま通りかかって、[n][color:3]ピンチを救ってくれたのが、彼。[n][color:3]取り乱している私を、落ち着かせ[n][color:3]スペアのプロペラで応急処置を。",
-   "en": "",
-   "status": "todo"
+   "en": "The one who happened to pass by just then and rescue me was him. He calmed me down, frantic as I was, and patched up my craft with a spare propeller.",
+   "status": "done"
   },
   {
    "id": "town00_229_03D0",
@@ -14633,8 +14633,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]事件も落ち着いた数日後、[n][color:3]私がお詫びにとプレゼントした[n][color:3]ハート型のプロペラがもとで[n][color:3]交際が始まったのでした。",
-   "en": "",
-   "status": "todo"
+   "en": "A few days later, when things had settled down, I gave him a heart-shaped propeller by way of apology. That was how we started dating.",
+   "status": "done"
   },
   {
    "id": "town00_229_0450",
@@ -14642,8 +14642,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]彼は、旅行代理店に勤務する[n][color:3]バリバリの営業マン。[n][color:3]そして私は、現在、その彼との[n][color:3]結婚式を控え、幸せ一杯でーす♥",
-   "en": "",
-   "status": "todo"
+   "en": "He's a hotshot salesman at a travel agency. And right now, with our wedding just around the corner, I'm as happy as can be! ♥",
+   "status": "done"
   },
   {
    "id": "town00_229_04D2",
@@ -14651,8 +14651,8 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]・・・とのお便りを頂きました[n][color:3]ラフラン在住・２１才ＯＬの方。[n][color:3]単にノロケられてしまっただけの[n][color:3]内容でした。　次回もお楽しみに",
-   "en": "",
-   "status": "todo"
+   "en": "...So writes a 21-year-old office worker living in Lafran. In short, all she did was gush to us about her sweetheart. Look forward to our next installment.",
+   "status": "done"
   },
   {
    "id": "town00_230_0042",
@@ -14660,8 +14660,8 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:3][voice:0][color:6]サワラン[n]あっ、[name:A][name:B][name:C][name:D][name:E][name:F]！！[n]こんなところに居たッ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, {hero}!! So THIS is where you were!!",
+   "status": "done"
   },
   {
    "id": "town00_230_00C4",
@@ -14669,8 +14669,8 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]こんな遅くまで、何やってるの？[n]さあ、家に帰りますよ！[voice:3][sound:1034]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you doing out so late? Come along, we're going home!",
+   "status": "done"
   },
   {
    "id": "town00_230_0122",
@@ -14687,8 +14687,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あんた、こんな時間まで！[n]何やってるの！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Just look at the time, young man! What have you been doing!!",
+   "status": "done"
   },
   {
    "id": "town00_230_01CA",
@@ -14696,8 +14696,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]もう、しょうがないわね。[n]ちゃんと小麦粉買ってきてくれた？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, what am I going to do with you? Did you at least buy the flour?",
+   "status": "done"
   },
   {
    "id": "town00_230_020E",
@@ -14705,8 +14705,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]・・・ありがとう、[name:A][name:B][name:C][name:D][name:E][name:F]。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Thank you, {hero}.",
+   "status": "done"
   },
   {
    "id": "town00_230_0244",
@@ -14714,8 +14714,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]さあ、家に帰りますよ！[voice:3][sound:1034]",
-   "en": "",
-   "status": "todo"
+   "en": "Come along, we're going home!",
+   "status": "done"
   },
   {
    "id": "town00_231_0048",
@@ -14732,8 +14732,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:1][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]なんで、約束守らないの！[n][voice:3][speed:10]・・・[voice:0][speed:01]さあ、行くわよ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Why can't you keep a promise!? [voice:3][speed:10]...[voice:0][speed:01]Come on, let's go!",
+   "status": "done"
   },
   {
    "id": "town00_231_013C",
@@ -14750,8 +14750,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]なあに、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]何かの相談ですか？[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, {hero}, what is it? Is there something you'd like to talk over?",
+   "status": "done"
   },
   {
    "id": "town00_233_0090",
@@ -14759,8 +14759,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『アザトスのこと』[n]　『サワランのこと』[n]　『先生は独身？』[n]　『その他』",
-   "en": "",
-   "status": "todo"
+   "en": "'About Azathos'[n]'About Sawaran'[n]'Sensei, are you single?'[n]'Something else'",
+   "status": "done"
   },
   {
    "id": "town00_233_0108",
@@ -14768,8 +14768,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]悲しいできごとでしたね・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "That was a very sad thing, wasn't it...",
+   "status": "done"
   },
   {
    "id": "town00_233_0142",
@@ -14777,8 +14777,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]彼を超えるパイロットは、いまだに見たことがありません。[n]内面的にも強く、そして心優しい、真のエースパイロットだったわ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "To this day, I have never seen a pilot who could surpass him. Strong within as well, and kindhearted... He was a true ace pilot.",
+   "status": "done"
   },
   {
    "id": "town00_233_01C2",
@@ -14786,8 +14786,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]あなたには、良くも悪くも、[n]その息子としての、プレッシャーがあるでしょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "For better or worse, you must feel the pressure of being his son.",
+   "status": "done"
   },
   {
    "id": "town00_233_0216",
@@ -14795,8 +14795,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]でもね、[name:A][name:B][name:C][name:D][name:E][name:F][speed:05]・・・[n]あなたは、あなた。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "But you know, {hero}[speed:05]... You are you.",
+   "status": "done"
   },
   {
    "id": "town00_233_0262",
@@ -14804,8 +14804,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[speed:02]自分というものをしっかり持って、前向きにね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Hold on firmly to who you are, and always look ahead.",
+   "status": "done"
   },
   {
    "id": "town00_233_02BA",
@@ -14813,8 +14813,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:2][voice:0][color:6]ドリポリー先生[n]お母さんは、元気？[n]あまり心配ばかりかけちゃダメよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Is your mother well? You mustn't go worrying her too much, now.",
+   "status": "done"
   },
   {
    "id": "town00_233_0310",
@@ -14822,8 +14822,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]若作りしてても、もう、結構年なんだから。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "She may do herself up to look young, but she IS getting on in years, you know.",
+   "status": "done"
   },
   {
    "id": "town00_233_0342",
@@ -14831,8 +14831,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][speed:03]フフフ・・[speed:02]昔は良く一緒におてんばしたものよ。[n][voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Hee hee hee.. [speed:02]We used to get into all sorts of mischief together, once upon a time.",
+   "status": "done"
   },
   {
    "id": "town00_233_0386",
@@ -14840,8 +14840,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]あら[speed:03]、[speed:02]知らなかった？[n]私たち同級生なのよ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh[speed:03], [speed:02]didn't you know? Your mother and I were classmates.",
+   "status": "done"
   },
   {
    "id": "town00_233_03E6",
@@ -14849,8 +14849,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:3][voice:0][color:6]ドリポリー先生[n][name:A][name:B][name:C][name:D][name:E][name:F]！[n]バカなことを聞いてないで、帰って勉強しなさい！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! Stop asking such silly questions, and go home and study!!",
+   "status": "done"
   },
   {
    "id": "town00_233_0474",
@@ -14858,8 +14858,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]あら、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]お休みなのに、どうしたの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Why, {hero}. It's vacation time. What brings you here?",
+   "status": "done"
   },
   {
    "id": "town00_233_04F0",
@@ -14867,8 +14867,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『タプラーのしくみ』[n]　『浮空機のしくみ』[n]　『ハイソヒルズって？』[n]　『やめとく』",
-   "en": "",
-   "status": "todo"
+   "en": "'How do Taplers work?'[n]'How do skycraft work?'[n]'What's Haiso Hills?'[n]'Never mind.'",
+   "status": "done"
   },
   {
    "id": "town00_233_0572",
@@ -14876,8 +14876,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]ああっ、あなたが学校の行き帰りに乗って来てる、小型浮空機のことでしょ？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, you mean that small skycraft you ride to school and back, don't you?",
+   "status": "done"
   },
   {
    "id": "town00_233_05D6",
@@ -14885,8 +14885,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]タプラーは、陸上の移動を目的として作られた機体で、地上から２～３メートルほどまで上昇することが、可能なのよね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "A Tapler is a craft built for getting about over land. It is able to rise to about 2 or 3 meters above the ground.",
+   "status": "done"
   },
   {
    "id": "town00_233_064E",
@@ -14894,8 +14894,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]動力は水冷４気筒、１２馬力ほどの軽量小型エンジンで、連続長時間の浮空は不可能。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is powered by a small, lightweight engine, water-cooled, with 4 cylinders and about 12 horsepower. It cannot fly for long periods at a stretch.",
+   "status": "done"
   },
   {
    "id": "town00_233_06A6",
@@ -14903,8 +14903,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]だから、大陸間の移動には使えませんよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And so, one simply cannot use it to travel between continents.",
+   "status": "done"
   },
   {
    "id": "town00_233_06EC",
@@ -14912,8 +14912,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]浮空機は何故、浮く事が出来るのか不思議だっていう質問かしら？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Are you asking because you find it a wonder that skycraft are able to float at all?",
+   "status": "done"
   },
   {
    "id": "town00_233_0746",
@@ -14921,8 +14921,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]それは、機体の素材に反重鉄を使用しているからなのよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "That is because gravite is used in the material of the craft.",
+   "status": "done"
   },
   {
    "id": "town00_233_0784",
@@ -14930,8 +14930,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]反重鉄によって、浮遊状態になった機体は、推進力を与えられて、浮空するのね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The gravite makes the craft float, and once it is given a push forward, it flies. You see?",
+   "status": "done"
   },
   {
    "id": "town00_233_07D8",
@@ -14939,8 +14939,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]どう、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]先生も結構くわしいでしょ？[n]その昔、憧れの殿方がパイロットでその影響で一生懸命勉強したの。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, {hero}? Your teacher knows quite a lot, doesn't she? Long ago, the gentleman I admired was a pilot, and because of him I studied ever so hard.",
+   "status": "done"
   },
   {
    "id": "town00_233_0874",
@@ -14948,8 +14948,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ああ、あの[color:2]南東エリア[color:7]にある、[n]いかがわしい大陸のことですね？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, you mean that disreputable continent over in the [color:2]southeast area[color:7]?",
+   "status": "done"
   },
   {
    "id": "town00_233_08D6",
@@ -14957,8 +14957,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]フローティアきっての巨大企業、[n]パンサーカンパニーが運営する、[n]人工リゾート大陸だけど、先生は、まるで興味がありませんね。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "It is a man-made resort continent run by the Panther Company, the most gigantic corporation in all Floatia. I, for one, have no interest in it whatsoever.",
+   "status": "done"
   },
   {
    "id": "town00_233_095A",
@@ -14966,8 +14966,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]パンサーカンパニーは、[n]マッキンタイア家の同族企業でね、先代が早くに亡くなったものだから現会長はまだまだ若い・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The Panther Company is the McIntyre family's own firm, you see. The previous head passed away early, so the current chairman is still quite young..",
+   "status": "done"
   },
   {
    "id": "town00_233_09D4",
@@ -14975,8 +14975,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]というか、青い！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Or rather, quite GREEN!",
+   "status": "done"
   },
   {
    "id": "town00_233_09EE",
@@ -14984,8 +14984,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]今年のキャノンボールもそうだけど先祖代々、あの連中がすべて仕切っているのよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This year's Cannonball is no exception. That lot have been running the whole show for generations.",
+   "status": "done"
   },
   {
    "id": "town00_234_0112",
@@ -14993,8 +14993,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]～[n]ねぇ、まだ帰らないの？[n]もう、[color:3]１時間[color:7]たったわよ。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Heeey, {hero}! Aren't you going home yet? It's already been [color:3]1 hour[color:7], you know.",
+   "status": "done"
   },
   {
    "id": "town00_234_018E",
@@ -15002,8 +15002,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]みんなと話して行くのは自由だけど時間は戻らないんだからね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You're free to go around talking to everybody, but you won't get that time back, okay?",
+   "status": "done"
   },
   {
    "id": "town00_234_01D2",
@@ -15011,8 +15011,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]私は、そろそろ孤児院に帰って、[n]手伝いをしなくちゃいけないのよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I have to get back to the orphanage soon and help out.",
+   "status": "done"
   },
   {
    "id": "town00_234_021C",
@@ -15020,8 +15020,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ごめん、先に帰るわね。[n]じゃあね、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry, I'm going on ahead. See you, {hero}!",
+   "status": "done"
   },
   {
    "id": "town00_234_0322",
@@ -15029,8 +15029,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]～。[n]ねぇ、まだ帰らないの？[n]もう、[color:3]１時間[color:7]たったわよ。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Heeey, {hero}... Aren't you going home yet? It's already been [color:3]1 hour[color:7], you know.",
+   "status": "done"
   },
   {
    "id": "town00_234_03A0",
@@ -15065,8 +15065,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:2][color:6]ゴウ[n]さて、俺たちもズラかるか！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Right, time we cleared outta here, too!",
+   "status": "done"
   },
   {
    "id": "town00_234_04FE",
@@ -15074,8 +15074,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[screen:1]ウォー！",
-   "en": "",
-   "status": "todo"
+   "en": "Woooah!",
+   "status": "done"
   },
   {
    "id": "town00_234_05A4",
@@ -15083,8 +15083,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]～。[n]私は、そろそろ帰るわよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Heeey, {hero}... I'm heading home soon, okay?",
+   "status": "done"
   },
   {
    "id": "town00_234_0602",
@@ -15137,8 +15137,8 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]さて、オレはもう寝るぞ。[n][name:A][name:B][name:C][name:D][name:E][name:F]も早く帰れ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I'm off to bed. You get on home too, {hero}, and be quick about it.",
+   "status": "done"
   },
   {
    "id": "town00_235_00C0",
@@ -15146,8 +15146,8 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0]じゃあな、おやすみ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "G'night, m'boy.",
+   "status": "done"
   },
   {
    "id": "town00_235_015A",
@@ -15155,8 +15155,8 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:3][voice:0][color:6]サワラン[n]あっ、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]こんなところに居たッ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, {hero}! So THIS is where you were!!",
+   "status": "done"
   },
   {
    "id": "town00_235_01D4",
@@ -15164,8 +15164,8 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]こんな遅くまで、何やってるの？[n]さあ、おうちに帰りますよ！[voice:3][sound:1034]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you doing out so late? Come along, we're going home!",
+   "status": "done"
   },
   {
    "id": "town00_235_0236",
@@ -15182,8 +15182,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あんた！[n]こんな時間まで何やってるの！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Young man! What have you been doing until this hour!!",
+   "status": "done"
   },
   {
    "id": "town00_235_02DC",
@@ -15200,8 +15200,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]・・ありがとう、[name:A][name:B][name:C][name:D][name:E][name:F]。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "..Thank you, {hero}.",
+   "status": "done"
   },
   {
    "id": "town00_235_0356",
@@ -15209,8 +15209,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]さあ、おうちに帰りますよ！[voice:3][sound:1034]",
-   "en": "",
-   "status": "todo"
+   "en": "Come along, we're going home!",
+   "status": "done"
   },
   {
    "id": "town00_237_00A8",
@@ -15353,8 +15353,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『[name:A][name:B][name:C][name:D][name:E][name:F]宛ての手紙』[n]　『キャラクターテーマ曲』",
-   "en": "",
-   "status": "todo"
+   "en": "'The letter to {hero}'[n]'Character theme music'",
+   "status": "done"
   },
   {
    "id": "town00_240_0090",
@@ -15362,8 +15362,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[speed:02][name:A][name:B][name:C][name:D][name:E][name:F]へ",
-   "en": "",
-   "status": "todo"
+   "en": "To {hero}",
+   "status": "done"
   },
   {
    "id": "town00_240_00B4",
@@ -15371,8 +15371,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]誕生日おめでとう。[n][color:3]ついに、お前も浮空機に乗って[n][color:3]大空に飛び立てる歳になったんだな",
-   "en": "",
-   "status": "todo"
+   "en": "Happy birthday. So at last you are old enough to climb into a skycraft and take off into the open sky.",
+   "status": "done"
   },
   {
    "id": "town00_240_0116",
@@ -15380,8 +15380,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]しかし、これをお前が読んでいるということは、父さんのイヤな予感が当たってしまったという事になる。非常に残念でならない・・・",
-   "en": "",
-   "status": "todo"
+   "en": "But if you are reading this, it means that the bad feeling I had has come true. I regret that more than I can say...",
+   "status": "done"
   },
   {
    "id": "town00_240_0198",
@@ -15389,8 +15389,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]代々、ラヴクト家の翼を持つ男達の念願である「天空キャノンボール」での優勝さえも、また果たせずに、終わってしまったというわけだ。",
-   "en": "",
-   "status": "todo"
+   "en": "It means that victory in the \"Sky Cannonball\", the dearest wish of the winged men of the Lovect family for generations, has slipped away from us once again.",
+   "status": "done"
   },
   {
    "id": "town00_240_021E",
@@ -15398,8 +15398,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]次の開催は、ちょうどお前が１３才の年に当たるハズだ。優勝はもちろんの事だが、レースに必ず参加できるように、腕をみがいて欲しい。",
-   "en": "",
-   "status": "todo"
+   "en": "The next race should fall in the very year you turn 13. I want you to win, of course, but above all, hone your skills so that you are sure to take part.",
+   "status": "done"
   },
   {
    "id": "town00_240_02A4",
@@ -15407,8 +15407,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]世界中からの強豪が集まるこの大会に参加し、お前自身が成長する事にとても大きな意味があるからだ。",
-   "en": "",
-   "status": "todo"
+   "en": "The best pilots in the world come together for this race. What matters most is how much you'll grow by racing against them.",
+   "status": "done"
   },
   {
    "id": "town00_240_030A",
@@ -15416,8 +15416,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]もし、なにか困ったことがあれば、ハイソヒルズで大企業を経営する、マッキンタイア家を訪ねるといい。",
-   "en": "",
-   "status": "todo"
+   "en": "If you are ever in trouble, go and see the McIntyre family, who run a great company in Haiso Hills.",
+   "status": "done"
   },
   {
    "id": "town00_240_0372",
@@ -15425,8 +15425,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]マッキンタイア家の１１２代目当主グラン・Ｐ・マッキンタイア氏なら色々と相談にのってくれるはずだ。",
-   "en": "",
-   "status": "todo"
+   "en": "Mr. Grand P. McIntyre, the 112th head of the McIntyre family, should be willing to advise you on many things.",
+   "status": "done"
   },
   {
    "id": "town00_240_03DA",
@@ -15434,8 +15434,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]いま、おまえに言える事は、[n][color:3]「すべてに優しくあれ」ということ",
-   "en": "",
-   "status": "todo"
+   "en": "What I can tell you now is this: \"Be kind to everything.\"",
+   "status": "done"
   },
   {
    "id": "town00_240_0422",
@@ -15443,8 +15443,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]人にだけではない、草や木や風や[n][color:3]自然の中に生きるすべてに平等に[n][color:3]あれということだ。",
-   "en": "",
-   "status": "todo"
+   "en": "Not only to people. Treat the grass, the trees, the wind, and everything that lives in nature as equals.",
+   "status": "done"
   },
   {
    "id": "town00_240_0484",
@@ -15452,8 +15452,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]心の強さとは、[n][color:3]優しさの中に存在するのだから。",
-   "en": "",
-   "status": "todo"
+   "en": "For true strength of heart is found within kindness.",
+   "status": "done"
   },
   {
    "id": "town00_240_04BE",
@@ -15461,8 +15461,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]強く、たくましく成長していく[n][color:3]お前の姿を、信じている。[n][n][color:3]　　　　　　　　アザトスより",
-   "en": "",
-   "status": "todo"
+   "en": "I believe in you, and in the strong, sturdy man you are growing up to be. From Azathos",
+   "status": "done"
   },
   {
    "id": "town00_241_000A",
@@ -15497,8 +15497,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]こんな時間まで、何やってるの！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What have you been doing until this hour!!",
+   "status": "done"
   },
   {
    "id": "town00_241_0180",
@@ -15533,8 +15533,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]おっ、もうこんな時間か。[n]さてと、準備するか・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that late already? Right, better get ready...",
+   "status": "done"
   },
   {
    "id": "town00_242_0126",
@@ -15542,8 +15542,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n]おう、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]何やってんだ、こんな所で？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oi, {hero}! What're ya doin' in a place like this?",
+   "status": "done"
   },
   {
    "id": "town00_242_0194",
@@ -15551,8 +15551,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0]えっ？　[speed:05]お、俺は・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? [speed:05]M-me, I'm just...",
+   "status": "done"
   },
   {
    "id": "town00_242_01C4",
@@ -15578,8 +15578,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:4][color:6]ゴウ[n][speed:05]あのォ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Uhh, 'scuse me...",
+   "status": "done"
   },
   {
    "id": "town00_242_0256",
@@ -15587,8 +15587,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]役所の男[n][speed:02]あっ、またお前か・・・[n]これで、無くしたの何回目だ？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, it's you again... How many times have you lost it now?",
+   "status": "done"
   },
   {
    "id": "town00_242_02A2",
@@ -15596,8 +15596,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "注意が足りないぞ、坊や。",
-   "en": "",
-   "status": "todo"
+   "en": "You need to be more careful, sonny.",
+   "status": "done"
   },
   {
    "id": "town00_242_02C6",
@@ -15605,8 +15605,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:3][color:6]ゴウ[n][speed:05]わ、[speed:02]わかってらァ！[n]いいから早く、再発行してくれよ！",
-   "en": "",
-   "status": "todo"
+   "en": "I kn-[speed:02]know that already! Just hurry up and gimme a new one!",
+   "status": "done"
   },
   {
    "id": "town00_242_0320",
@@ -15614,8 +15614,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]役所の男[n]しょうがないな・・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I suppose it can't be helped...",
+   "status": "done"
   },
   {
    "id": "town00_242_0346",
@@ -15623,8 +15623,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "はい、他にはいませんか？",
-   "en": "",
-   "status": "todo"
+   "en": "All right, is there anybody else?",
+   "status": "done"
   },
   {
    "id": "town00_242_0374",
@@ -15641,8 +15641,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]役所の男[n]おおっ！[n]１３才になったばかりのホヤホヤさんだね？",
-   "en": "",
-   "status": "todo"
+   "en": "Ohh! A brand-new 13-year-old, fresh out of the oven, are we?",
+   "status": "done"
   },
   {
    "id": "town00_242_03F2",
@@ -15650,8 +15650,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[speed:07]はい、では[speed:01]パスポートをどうぞ。",
-   "en": "",
-   "status": "todo"
+   "en": "Very well, [speed:01]here is your passport.",
+   "status": "done"
   },
   {
    "id": "town00_242_0424",
@@ -15659,8 +15659,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "これからは一人前の男として、責任ある行動を心がけてくださいね。",
-   "en": "",
-   "status": "todo"
+   "en": "From now on, please conduct yourself responsibly, as a full-fledged man.",
+   "status": "done"
   },
   {
    "id": "town00_242_0464",
@@ -15668,8 +15668,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[sound:1033][color:3]パスポートＧＥＴ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Got the passport!!",
+   "status": "done"
   },
   {
    "id": "town00_242_04A6",
@@ -15695,8 +15695,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0]でも！中身もちゃんと成長しないとな。[n]キャハハハ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "But listen! Ya gotta grow up on the inside, too! Kyahahaha!",
+   "status": "done"
   },
   {
    "id": "town00_242_0568",
@@ -15713,8 +15713,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "・・・でもまあ、確かに・・・[n]これから坊やが、どれだけ[color:1]成長[color:7]できるかは、すべて[color:3]経験[color:7]にかかってるんだよ。",
-   "en": "",
-   "status": "todo"
+   "en": "...But, well, he does have a point... How much you can [color:1]grow[color:7] from here on, sonny, all depends on [color:3]experience[color:7].",
+   "status": "done"
   },
   {
    "id": "town00_242_064A",
@@ -15722,8 +15722,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "今後坊やが、新しい体験をしたり、何かを成し遂げた時に、それが[color:3]経験[color:7]として積み重なっていくんですよ。",
-   "en": "",
-   "status": "todo"
+   "en": "From now on, whenever you try something new or accomplish something, sonny, it will build up as [color:3]experience[color:7].",
+   "status": "done"
   },
   {
    "id": "town00_242_06BA",
@@ -15731,8 +15731,8 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[sound:1033][color:4]経験値　１０ＵＰ！",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +10!",
+   "status": "done"
   },
   {
    "id": "town00_243_0088",
@@ -15740,8 +15740,8 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0]あは、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Haha, {hero}!",
+   "status": "done"
   },
   {
    "id": "town00_243_00BE",
@@ -15749,8 +15749,8 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0]さっそく来たナ、完成してるゾ！[n]早く飛んでみろ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You came right away, huh! It's all finished, man! Go on, hurry up and fly it!!",
+   "status": "done"
   },
   {
    "id": "town00_243_0126",
@@ -15758,8 +15758,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やったァ、すごいじゃない！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Yahooo, that's amazing!!",
+   "status": "done"
   },
   {
    "id": "town00_243_0174",
@@ -15767,8 +15767,8 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0][speed:04]えへへ・・・[n][speed:02]オレも、ちびっと手伝ったんだ！！これで、多少の遠出は大丈夫だ。[voice:2][sound:1033]",
-   "en": "",
-   "status": "todo"
+   "en": "Heh heh heh... [speed:02]I helped out a teeny bit, too!! Now you'll be fine flying a good ways out, man.",
+   "status": "done"
   },
   {
    "id": "town00_243_0216",
@@ -15785,8 +15785,8 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0]がんばれよ！[n]オレも、まだまだ未熟者だけど、[n]負けずに頑張るんだから！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Go for it, man! I've still got tons to learn, too, but I'm gonna work just as hard as you!",
+   "status": "done"
   },
   {
    "id": "town00_245_004E",
@@ -15794,8 +15794,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]なあに、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]何か先生に聞きたいことでも？[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, {hero}, what is it? Is there something you'd like to ask your teacher?",
+   "status": "done"
   },
   {
    "id": "town00_245_00BA",
@@ -15803,8 +15803,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『アザトスのこと』[n]　『サワランのこと』[n]　『なんでこんな所に？』[n]　『やめとく』",
-   "en": "",
-   "status": "todo"
+   "en": "'About Azathos'[n]'About Sawaran'[n]'Why are you HERE?'[n]'Never mind.'",
+   "status": "done"
   },
   {
    "id": "town00_245_013A",
@@ -15821,8 +15821,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]彼を超えるパイロットを、未だに見たことがありません。[n]内面的にも強く、そして心優しい、真のエースパイロットだったわ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "To this day, I have never seen a pilot who could surpass him. Strong within as well, and kindhearted... He was a true ace pilot.",
+   "status": "done"
   },
   {
    "id": "town00_245_01F2",
@@ -15830,8 +15830,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]あなたには、良くも悪くもその息子としてのプレッシャーがあるでしょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "For better or worse, you must feel the pressure of being his son.",
+   "status": "done"
   },
   {
    "id": "town00_245_0240",
@@ -15875,8 +15875,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][speed:03]フフフ・・・[speed:02]昔はよく一緒に[n]おてんばしたものよ。[n][voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Hee hee hee... [speed:02]We used to get into all sorts of mischief together, once upon a time.",
+   "status": "done"
   },
   {
    "id": "town00_245_03B4",
@@ -15893,8 +15893,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]あら！[n]先生がこんな時間に、こういう所にいるとおかしい？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "My! Is it so very strange for your teacher to be in a place like this at such an hour?",
+   "status": "done"
   },
   {
    "id": "town00_245_046A",
@@ -15902,8 +15902,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]私だって、夜には夜の生活、というものがあるんですよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Even your teacher has a life after dark, you know.",
+   "status": "done"
   },
   {
    "id": "town00_245_04A8",
@@ -15911,8 +15911,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]子供たちから解放されて、長いお休みに入ったことだし。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "After all, I'm finally free of you children, and a nice long vacation has begun.",
+   "status": "done"
   },
   {
    "id": "town00_245_04E6",
@@ -15920,8 +15920,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]・・ひとつ私も冒険しちゃおうかな[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "..Perhaps I'll have a little adventure of my own.",
+   "status": "done"
   },
   {
    "id": "town00_245_0524",
@@ -15929,8 +15929,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピゲェ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Pigeh...",
+   "status": "done"
   },
   {
    "id": "town00_245_0574",
@@ -15947,8 +15947,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『世界の歴史について』[n]　『キャノンボールのこと』[n]　『どうしてこんな夜に？』[n]　『やめとく』",
-   "en": "",
-   "status": "todo"
+   "en": "'About world history'[n]'About the Cannonball'[n]'Why out so late?'[n]'Never mind.'",
+   "status": "done"
   },
   {
    "id": "town00_245_066C",
@@ -15956,8 +15956,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]遠い昔、このフローティアの空には常識をはるかに越える高度な文明を持つ民族が存在していました。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Long, long ago, there lived in the skies of Floatia a people with an advanced civilization, far beyond anything we would think possible.",
+   "status": "done"
   },
   {
    "id": "town00_245_06E6",
@@ -15965,8 +15965,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]その民族は、科学と魔法を駆使して一大国家を築き上げましたが、繁栄は長く続かず滅びの一途をたどったのでした。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Commanding both science and magic, that people built up one great nation. But its prosperity did not last long, and it went steadily to its ruin.",
+   "status": "done"
   },
   {
    "id": "town00_245_075A",
@@ -15974,8 +15974,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]その形跡は、今も各地の遺跡などでかいまみる事が出来るでしょうね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Even today, one may catch a glimpse of its traces in ruins here and there around the world.",
+   "status": "done"
   },
   {
    "id": "town00_245_07A4",
@@ -15983,8 +15983,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]って、これは、この前の授業でやったばかりでしょう！？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, just a moment. We covered this in class only the other day!",
+   "status": "done"
   },
   {
    "id": "town00_245_07E2",
@@ -15992,8 +15992,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]また、[name:A][name:B][name:C][name:D][name:E][name:F]は、[n]居眠りしてたんですねっ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}, you were dozing off again, weren't you!!",
+   "status": "done"
   },
   {
    "id": "town00_245_0840",
@@ -16001,8 +16001,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]あ[speed:05]～、[speed:02]もうそんな時期なのね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohhh[speed:05]... [speed:02]Is it that time already?",
+   "status": "done"
   },
   {
    "id": "town00_245_0886",
@@ -16010,8 +16010,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]・・・ん？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hm?",
+   "status": "done"
   },
   {
    "id": "town00_245_0898",
@@ -16019,8 +16019,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "まさか、出場しようなんて、思ってないわよね？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Surely you're not thinking of taking part, are you?",
+   "status": "done"
   },
   {
    "id": "town00_245_08E0",
@@ -16028,8 +16028,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]もう、しつこいですね。[n]先生がこんな時間に、こういう所にいるとおかしい？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Honestly, you are persistent. Is it so very strange for your teacher to be in a place like this at such an hour?",
+   "status": "done"
   },
   {
    "id": "town00_245_094C",
@@ -16037,8 +16037,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]私だって[speed:04]・・・[speed:02]私だって[speed:04]・・・[n]一人が寂しい夜もあるんです。[n][speed:02]うぅぅ、うぅぅ・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Even I[speed:04]... [speed:02]Even I[speed:04]... have nights when it's lonely being all alone. [speed:02]Sniff, boo hoo hoo...",
+   "status": "done"
   },
   {
    "id": "town00_245_09C4",
@@ -16046,8 +16046,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]よし、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]今夜は先生に付き合いなさいっ！[n]先生を泣かせたバツですよ。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Very well, {hero}! Tonight you shall keep your teacher company! That is your punishment for making her cry.",
+   "status": "done"
   },
   {
    "id": "town00_245_0A3E",
@@ -16055,8 +16055,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピギャア・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Pigyaaa...",
+   "status": "done"
   },
   {
    "id": "town00_246_0022",
@@ -16100,8 +16100,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]お前のお子様タプラーはどうした？あんなんじゃ、浮空レースどころか空に出ることもできねえだろ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "What happened to that kiddie Tapler o' yers? Forget flyin' races, ya can't even get out into the sky in that thing.",
+   "status": "done"
   },
   {
    "id": "town00_246_01D6",
@@ -16109,8 +16109,8 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0]まあ、俺たちには優秀なメカニックのスイがいるからな、ハハハ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Us, we got Sui, and he's one ace mechanic! Hah hah hah!",
+   "status": "done"
   },
   {
    "id": "town00_247_007C",
@@ -16118,8 +16118,8 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n][voice:0]さて、そろそろ行くわよ。[n][color:1]ハイソヒルズ[color:7]の発表まで、[n]もうひと頑張りだよ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Right, time we got going. One last push before the announcement in [color:1]Haiso Hills[color:7]!",
+   "status": "done"
   },
   {
    "id": "town00_247_00EA",
@@ -16127,8 +16127,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n][voice:0]あいよー！！[n]じゃあな、[name:A][name:B][name:C][name:D][name:E][name:F]。[voice:2][sound:0001]",
-   "en": "",
-   "status": "todo"
+   "en": "You got it!! See ya, {hero}.",
+   "status": "done"
   },
   {
    "id": "town00_247_01F6",
@@ -16136,8 +16136,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n][voice:0]なんだ、[name:A][name:B][name:C][name:D][name:E][name:F]じゃないか。[voice:5][speed:10]　[sound:0140]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, if it ain't {hero}.",
+   "status": "done"
   },
   {
    "id": "town00_247_0258",
@@ -16145,8 +16145,8 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n][voice:0]こんな所で何してんだよ？[n]アタイが、遊んであげようか？[n]うふふ・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "What're you doing in a place like this? Want me to play with you, little boy? Heh heh heh...",
+   "status": "done"
   },
   {
    "id": "town00_248_0022",
@@ -16154,8 +16154,8 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n][voice:0]ガキの相手してるヒマなんか、[n]ないって言っただろ？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Didn't I tell you I've got no time to waste on little kids?",
+   "status": "done"
   },
   {
    "id": "town00_248_008A",
@@ -16163,8 +16163,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n][voice:0][color:4]情報[color:7]は足で集めるもの。[n]努力せずに、情報収集はできない！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Ya gotta use your legs to gather [color:4]info[color:7]. No pain, no info!",
+   "status": "done"
   },
   {
    "id": "town00_248_00DE",
@@ -16172,8 +16172,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[voice:0]キキッ！　ミルクハウスの新聞でも読んで、ひとりでお勉強してな！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Kiki! Go read the newspaper at the Milk House and study up all by yourself!",
+   "status": "done"
   },
   {
    "id": "town00_248_0146",
@@ -16181,8 +16181,8 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n][voice:0]ふん、冗談に決まってるだろ！[n]ガキの相手してるヒマなんか、[n]ないの。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hah, I was kidding, obviously! I've got no time to waste on little kids.",
+   "status": "done"
   },
   {
    "id": "town00_248_01A8",
@@ -16190,8 +16190,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n][voice:0]おい、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]お前にいいこと教えてやるよ。[n]そらよっ！！　キキッ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, {hero}. Lemme let ya in on somethin' good. Here ya go!! Kiki!!",
+   "status": "done"
   },
   {
    "id": "town00_248_0214",
@@ -16199,8 +16199,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[sound:1033][color:4]「街いちばんの情報家」を[n][color:4]情報としてプールしました[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"The Town Know-It-All\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town00_248_0268",
@@ -16208,8 +16208,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[voice:0]こうやって、みんなから聞いた話は[color:4]情報[color:7]としてプールされることがあるのさっ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "See, the things folks tell ya, like just now, sometimes get added to your [color:4]info[color:7]!!",
+   "status": "done"
   },
   {
    "id": "town00_248_02C4",
@@ -16217,8 +16217,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[voice:0]【[color:6]△[color:7]ボタン】を押せば[n]メニュー画面がでてくるから[n]【情報】コマンドでいつでも見る事ができるのさっ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Press the <[color:6]Triangle[color:7] button> to bring up the menu screen, and ya can look at it anytime with the <Info> command!",
+   "status": "done"
   },
   {
    "id": "town00_248_0344",
@@ -16226,8 +16226,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[voice:0]こうやって、誰かと話をするたびに最低[color:3]５分[color:7]は、時間がたつんだ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Every time you talk to somebody like this, at least [color:3]5 minutes[color:7] go by.",
+   "status": "done"
   },
   {
    "id": "town00_248_0392",
@@ -16235,8 +16235,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[voice:0]アタイの貴重な[color:3]時間[color:7]を、無駄にツブされたくないからね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "And I'm not having you waste my precious [color:3]time[color:7], got it?",
+   "status": "done"
   },
   {
    "id": "town00_248_03E2",
@@ -16244,8 +16244,8 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n]ハハ、でも知ってるか？[n]メニュー画面を開いている時は、[n]時間は流れていないんだぜ。",
-   "en": "",
-   "status": "todo"
+   "en": "Haha, but did ya know? While ya got the menu screen open, time doesn't pass at all.",
+   "status": "done"
   },
   {
    "id": "town00_249_0022",
@@ -16253,8 +16253,8 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]みんな、まだかなあ・・・[n]今夜中には出発するぞうぉ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Where's everybody got to, eh...? We're settin' off afore the night's out, ye ken.",
+   "status": "done"
   },
   {
    "id": "town00_249_0076",
@@ -16262,8 +16262,8 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]・・・[color:1]ハイソヒルズ[color:7]まで突撃だ！[n]・・ムニャムニャ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Charge, all the way to [color:1]Haiso Hills[color:7]! ..Mumble, mumble...",
+   "status": "done"
   },
   {
    "id": "town00_249_00DE",
@@ -16271,8 +16271,8 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]そぉういえばぁ、[name:G][name:H][name:I][name:J][name:K][name:L]がお前さんのこと捜してたぞぅお。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Och, that minds me, {girl} was lookin' for ye, lad.",
+   "status": "done"
   },
   {
    "id": "town00_249_0146",
@@ -16280,8 +16280,8 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]・・・浮空機もないのに・・・[n]ムニャムニャ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...But we haven't even got a skycraft... Mumble, mumble...",
+   "status": "done"
   },
   {
    "id": "town00_250_00AE",
@@ -16361,8 +16361,8 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]おお、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]珍しい所で会うなあ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh aye, {hero}! Fancy meetin' ye in a place like this...",
+   "status": "done"
   },
   {
    "id": "town00_250_03F0",
@@ -16379,8 +16379,8 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]ああっ、しまったあ・・・[n]忘れ物しちまったよぅお。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ach, blast it... I've gone an' forgotten somethin'.",
+   "status": "done"
   },
   {
    "id": "town00_250_04F6",
@@ -16388,8 +16388,8 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]急いで、取りに行くだびな・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "We'd bedder hurry back add get it, thed...",
+   "status": "done"
   },
   {
    "id": "town00_251_000A",
@@ -16397,8 +16397,8 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "[color:6]アムル園長[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]も、[n]朝から、お買い物？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You're out shopping this early in the morning too, {hero}?",
+   "status": "done"
   },
   {
    "id": "town00_251_0054",
@@ -16406,8 +16406,8 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "[voice:0]ああ、そういえば、サワランはどうしてる？",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, that reminds me. How is Sawaran getting along?",
+   "status": "done"
   },
   {
    "id": "town00_251_0082",
@@ -16415,8 +16415,8 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "近いうちにおじゃまするから、[n]よろしく伝えておいておくれ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll be paying her a visit before long, so please do give her my regards.",
+   "status": "done"
   },
   {
    "id": "town00_252_007A",
@@ -16424,8 +16424,8 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[color:6]サワラン[n][voice:0]あっ、そうそう、洗い物をすませておかないと・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, that's right, I still have the dishes to wash...",
+   "status": "done"
   },
   {
    "id": "town00_252_0110",
@@ -16442,8 +16442,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねえ、ねえ！！[n]そういえば、どうなった？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hey!! Come to think of it, how did it go?",
+   "status": "done"
   },
   {
    "id": "town00_252_0218",
@@ -16451,8 +16451,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]タプラーの事よ、どうしよっか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The Tapler, I mean! What are we going to do about it?",
+   "status": "done"
   },
   {
    "id": "town00_252_0240",
@@ -16460,8 +16460,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]ラウルたちがやってくれるの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to do it for us?",
+   "status": "done"
   },
   {
    "id": "town00_252_0290",
@@ -16487,8 +16487,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]タプラーのチューンも、ラウルたちがやってくれるの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to tune up the Tapler for us, too?",
+   "status": "done"
   },
   {
    "id": "town00_252_0362",
@@ -16505,8 +16505,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あっ、そうか・・・[n]まだ交付時間じゃないもんね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, right... They're not handing them out yet, are they?",
+   "status": "done"
   },
   {
    "id": "town00_252_03C2",
@@ -16514,8 +16514,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]取れたらすぐに教えてね。[n]じゃあ、また後で！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me the second you've got it, okay? See you later!",
+   "status": "done"
   },
   {
    "id": "town00_252_0416",
@@ -16541,8 +16541,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]この時間ならもう、中央広場で取れるはずよ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You should be able to get it in Central Plaza by now!!",
+   "status": "done"
   },
   {
    "id": "town00_252_04CE",
@@ -16550,8 +16550,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]取れたらすぐに教えてね！[n]じゃあ、また後で！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Tell me the second you've got it, okay! See you later!",
+   "status": "done"
   },
   {
    "id": "town00_252_0522",
@@ -16586,8 +16586,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]そんなことだろうと思ってね、[n]ちゃんと代わりに取っておいたわよはい、パスポート！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I had a feeling that would happen, so I went and got it for you. Here you go, your passport!",
+   "status": "done"
   },
   {
    "id": "town00_252_0602",
@@ -16604,8 +16604,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]タプラーのチューンを、ラウルたちがやってくれるの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to tune up the Tapler for us?",
+   "status": "done"
   },
   {
    "id": "town00_252_06BA",
@@ -16631,8 +16631,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あ、それから、ラウルたちがね。[n][name:A][name:B][name:C][name:D][name:E][name:F]のタプラーを、[n]長距離浮空用にチューンしてくれるんだって！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, and guess what! Raoul and Edge are going to tune up your Tapler for long-distance flying, {hero}!!",
+   "status": "done"
   },
   {
    "id": "town00_252_0782",
@@ -16667,8 +16667,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あっ、そうか・・・[n]まだ交付時間じゃないもんね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, right... They're not handing them out yet, are they?",
+   "status": "done"
   },
   {
    "id": "town00_252_087A",
@@ -16910,8 +16910,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]タプラーも、ラウルたちがやってくれるの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to do the Tapler for us, too?",
+   "status": "done"
   },
   {
    "id": "town00_254_0268",
@@ -16928,8 +16928,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あっ、そうか。[n]まだ交付時間じゃないもんね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, right. They're not handing them out yet, are they?",
+   "status": "done"
   },
   {
    "id": "town00_254_02C4",
@@ -16964,8 +16964,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]この時間なら、中央広場で取れるはずよ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You should be able to get it in Central Plaza by now!!",
+   "status": "done"
   },
   {
    "id": "town00_254_03F6",
@@ -17009,8 +17009,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]そんなことだろうと思ってね。[n]ちゃんと代わりに取っておいたわよはい、パスポート！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I had a feeling that would happen, so I went and got it for you. Here you go, your passport!",
+   "status": "done"
   },
   {
    "id": "town00_254_054E",
@@ -17027,8 +17027,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]タプラーの改造、ラウルたちがやってくれるの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to soup up the Tapler for us?",
+   "status": "done"
   },
   {
    "id": "town00_254_0602",
@@ -17090,8 +17090,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あっ、そうか、まだ交付時間じゃないもんね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, right, they're not handing them out yet, are they?",
+   "status": "done"
   },
   {
    "id": "town00_254_07C6",
@@ -17126,8 +17126,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]もう、この時間なら[n]中央広場で取れるはずよ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You should be able to get it in Central Plaza by now!!",
+   "status": "done"
   },
   {
    "id": "town00_254_08FE",
@@ -17243,8 +17243,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0][speed:05]寝坊して遅れちゃ[speed:01]ダメだよ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Don't you oversleep [speed:01]and be late!!",
+   "status": "done"
   },
   {
    "id": "town00_255_00B4",
@@ -17369,8 +17369,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]この時間ならもう、中央広場で取れるはずよ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You should be able to get it in Central Plaza by now!!",
+   "status": "done"
   },
   {
    "id": "town00_255_04F2",
@@ -17459,8 +17459,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あ、それから、ラウルたちがね、[n][name:A][name:B][name:C][name:D][name:E][name:F]のタプラーを、[n]長距離浮空用にチューンしてくれるんだって！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, and guess what! Raoul and Edge are going to tune up your Tapler for long-distance flying, {hero}!!",
+   "status": "done"
   },
   {
    "id": "town00_255_07CC",
@@ -17594,8 +17594,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あ、それから、ラウルたちがね[n][name:A][name:B][name:C][name:D][name:E][name:F]のタプラーを[n]長距離浮空用にチューンしてくれるんだって！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, and guess what! Raoul and Edge are going to tune up your Tapler for long-distance flying, {hero}!!",
+   "status": "done"
   },
   {
    "id": "town00_255_0C3A",
@@ -17657,8 +17657,8 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][color:6]エッジ[n]あー、そうだね。[n]空に出るときは、そうやって思い出を記録しておくといいよ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohh, yeah, that's right. When you're heading out into the sky, man, it's a good idea to record your memories like that.",
+   "status": "done"
   },
   {
    "id": "town00_256_006A",
@@ -17666,8 +17666,8 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0]ドックにくれば、いつでも記録できちゃうからな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Come to the dock and you can record 'em anytime.",
+   "status": "done"
   },
   {
    "id": "town00_256_00B6",
@@ -17675,8 +17675,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:3][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピギャー！",
-   "en": "",
-   "status": "todo"
+   "en": "Pigyaaa!",
+   "status": "done"
   },
   {
    "id": "town00_256_00EE",
@@ -17684,8 +17684,8 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][color:6]エッジ[n]あっ、ごめん邪魔しちゃったね。[n]じゃあ、改めてもう一度どうぞ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, sorry, man, I got in your way, huh. Okay, take it again from the top.",
+   "status": "done"
   },
   {
    "id": "town00_257_0000",
@@ -17693,8 +17693,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[voice:0]あっ、さっきの[color:3]目覚し時計[color:7]貸して！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, lend me that [color:3]alarm clock[color:7] from before!",
+   "status": "done"
   },
   {
    "id": "town00_257_0056",
@@ -17702,8 +17702,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[voice:0]使い方を教えとくわね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll show you how to use it.",
+   "status": "done"
   },
   {
    "id": "town00_257_0076",
@@ -17711,8 +17711,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[voice:0]これはね[speed:04]、[speed:02]寝る時に、[n][speed:03]起きたい時間をセットすると、[n][speed:03]その時間にベルが鳴って、[n][speed:03]起こしてくれるの。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "See[speed:04], [speed:02]when you go to bed, [speed:03]you set the time you want to get up, [speed:03]and at that time the bell rings [speed:03]and wakes you up.",
+   "status": "done"
   },
   {
    "id": "town00_257_00FE",
@@ -17720,8 +17720,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[voice:0]いつでも好きなときに好きな分だけ寝られるから。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "So you can sleep whenever you like, for as long as you like.",
+   "status": "done"
   },
   {
    "id": "town00_257_0136",
@@ -17729,8 +17729,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]も安心でしょ？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "That's a load off your mind, right, {hero}?",
+   "status": "done"
   },
   {
    "id": "town00_257_017C",
@@ -17738,8 +17738,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[voice:0]そうだ、寝坊をしないように、私がちゃんとセットしてあげる。[n]何時がいい、[name:A][name:B][name:C][name:D][name:E][name:F]？",
-   "en": "",
-   "status": "todo"
+   "en": "I know! I'll set it for you myself, so you don't oversleep. What time do you want, {hero}?",
+   "status": "done"
   },
   {
    "id": "town00_257_021A",
@@ -17747,8 +17747,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『ＡＭ　８：００』[n]　『ＡＭ　９：００』[n]　『ＡＭ１０：００』",
-   "en": "",
-   "status": "todo"
+   "en": "'AM 8:00'[n]'AM 9:00'[n]'AM 10:00'",
+   "status": "done"
   },
   {
    "id": "town00_257_028C",
@@ -17756,8 +17756,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ＯＫ！！　じゃあ[color:3]ＡＭ８：００[color:7]に、針を合わせてっと・・・[n]これでいいわね？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "OK!! So we turn the hands to [color:3]AM 8:00[color:7], and... There, is that all right?",
+   "status": "done"
   },
   {
    "id": "town00_257_0324",
@@ -17765,8 +17765,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ＯＫ！！　じゃあ[color:3]ＡＭ９：００[color:7]に、針を合わせてっと・・・[n]これでいいわね？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "OK!! So we turn the hands to [color:3]AM 9:00[color:7], and... There, is that all right?",
+   "status": "done"
   },
   {
    "id": "town00_257_03BC",
@@ -17774,8 +17774,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ＯＫ！！　じゃあ[color:3]ＡＭ１０：００[color:7]に針を合わせてっと・・・[n]これでいいわね？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "OK!! So we turn the hands to [color:3]AM 10:00[color:7], and... There, is that all right?",
+   "status": "done"
   },
   {
    "id": "town00_257_044C",
@@ -17783,8 +17783,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『いいよ』[n]　『別の時間にする』",
-   "en": "",
-   "status": "todo"
+   "en": "'Sure.'[n]'Pick another time.'",
+   "status": "done"
   },
   {
    "id": "town00_257_0492",
@@ -17792,8 +17792,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あらら・・・そう？[n]じゃあ、何時がいいの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, dear... Really? Then what time DO you want?",
+   "status": "done"
   },
   {
    "id": "town00_257_04FA",
@@ -17801,8 +17801,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]おせっかいな女だと、思ってるんでしょう？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I bet you think I'm such a busybody, don't you?",
+   "status": "done"
   },
   {
    "id": "town00_257_054A",
@@ -17810,8 +17810,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]なんか、[name:A][name:B][name:C][name:D][name:E][name:F]見てると、[n]余計な世話まで焼きたくなるのよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It's just, when I look at you, {hero}, I can't help wanting to fuss over you, even when I don't need to.",
+   "status": "done"
   },
   {
    "id": "town00_257_05A0",
@@ -17819,8 +17819,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]気にさわったらごめんね。[n]でも[name:A][name:B][name:C][name:D][name:E][name:F]には、[n]私なりに期待してるのよ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Sorry if that bugs you. But I do expect great things from you, {hero}, in my own way.",
+   "status": "done"
   },
   {
    "id": "town00_257_0624",
@@ -17828,8 +17828,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]もっと、頑張って欲しいっていうかなんていうか・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It's like, I want you to try harder, or, how do I put it...",
+   "status": "done"
   },
   {
    "id": "town00_257_066C",
@@ -17837,8 +17837,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『そんなに頼りない？』[n]　『大きなお世話だ！』[n]　『わかってる、ありがとう』",
-   "en": "",
-   "status": "todo"
+   "en": "'Am I that hopeless?'[n]'Mind your own business!'[n]'I know. Thanks.'",
+   "status": "done"
   },
   {
    "id": "town00_257_06E2",
@@ -17846,8 +17846,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]う～ん・・・[n]頼りないとまでは、言わないけど。ちょっぴり不安かな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm... I wouldn't go as far as hopeless. But I guess I do worry, just a teensy bit.",
+   "status": "done"
   },
   {
    "id": "town00_257_072E",
@@ -17855,8 +17855,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]でも大丈夫よ。[n]きっと、今にたくましい男になって私をグイグイひっぱってくれるって信じてるから・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "But it's okay. I know you'll grow into a strong, dependable man someday soon, and then you'll be the one taking the lead...",
+   "status": "done"
   },
   {
    "id": "town00_257_079A",
@@ -17864,8 +17864,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]そしたら私だって・・・[n]ただニッコリと笑って、あなたに、だまってついていくわ。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "And when you do, then even I'll... I'll just smile, and follow you without a word.",
+   "status": "done"
   },
   {
    "id": "town00_257_0812",
@@ -17873,8 +17873,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4]・・・そんな言い方しなくたって。",
-   "en": "",
-   "status": "todo"
+   "en": "...You didn't have to say it like THAT.",
+   "status": "done"
   },
   {
    "id": "town00_257_0838",
@@ -17882,8 +17882,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]そりゃあ、私だってさ・・・[n]きっと、今にたくましい男になって私をグイグイひっぱってくれるって信じてるわよ・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I mean, even I... I know you'll grow into a strong, dependable man someday soon, and then you'll be the one taking the lead...",
+   "status": "done"
   },
   {
    "id": "town00_257_08B0",
@@ -17891,8 +17891,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]私だって、本当はさ・・・[n]ただニッコリと笑って、あなたに、だまってついていく女になってみたいもの・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "And the truth is, even I... I'd like to try being the kind of girl who just smiles, and follows you without a word...",
+   "status": "done"
   },
   {
    "id": "town00_257_0940",
@@ -17900,8 +17900,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]い、いやだ・・・[n]そんなに素直に言われちゃうと、[n]照れるじゃない。[n]えへへ・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, s-stop it... When you come right out and say it like that, you make me blush. Eheheh...",
+   "status": "done"
   },
   {
    "id": "town00_257_099A",
@@ -17918,8 +17918,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]そしたら私だって・・・[n]ただニッコリと笑って、あなたに、だまってついていく女にきっとなれるから・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "And when you do, then even I... I'm sure I can be the kind of girl who just smiles, and follows you without a word...",
+   "status": "done"
   },
   {
    "id": "town00_257_0A9E",
@@ -17927,8 +17927,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さて、また孤児院に戻らなくちゃ。じゃあね、バイバイ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I have to get back to the orphanage. See you, bye-bye!",
+   "status": "done"
   },
   {
    "id": "town00_257_0B0E",
@@ -17945,8 +17945,8 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]何やってんだ、ひとの家で！[n]騒々しいな・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What're you two up to in somebody else's house! Such a racket...",
+   "status": "done"
   },
   {
    "id": "town00_257_0BEC",
@@ -17954,8 +17954,8 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0]さて、また孤児院に戻らなくちゃ。じゃあね、バイバイ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I have to get back to the orphanage. See you, bye-bye!",
+   "status": "done"
   },
   {
    "id": "town00_257_0C52",
@@ -17972,8 +17972,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]さて、また孤児院に戻らなくちゃ。じゃあね、バイバイ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I have to get back to the orphanage. See you, bye-bye!",
+   "status": "done"
   },
   {
    "id": "town00_257_0D38",
@@ -18026,8 +18026,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー[n]あら、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]どうしたの、こんな時間に？",
-   "en": "",
-   "status": "todo"
+   "en": "Why, {hero}! What brings you here at this hour?",
+   "status": "done"
   },
   {
    "id": "town00_257_0FB4",
@@ -18035,8 +18035,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]今、出ていったのは・・・[n][name:G][name:H][name:I][name:J][name:K][name:L]かしら？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The person who just left... Would that have been {girl}?",
+   "status": "done"
   },
   {
    "id": "town00_257_1026",
@@ -18044,8 +18044,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]さて、また孤児院に戻らなくちゃ。じゃあね、バイバイ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, I have to get back to the orphanage. See you, bye-bye!",
+   "status": "done"
   },
   {
    "id": "town00_257_1096",
@@ -18062,8 +18062,8 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0][color:6]サワラン[n]あら？[n]今、誰か来てなかった？[voice:5][speed:30]　[speed:01][sound:0140]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh? Wasn't somebody here just now?",
+   "status": "done"
   },
   {
    "id": "town00_258_001A",
@@ -18080,8 +18080,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『経験値をあげるには？』[n]　『お金を増やすには？』",
-   "en": "",
-   "status": "todo"
+   "en": "'How do I raise my EXP?'[n]'How do I make more money?'",
+   "status": "done"
   },
   {
    "id": "town00_259_007C",
@@ -18089,8 +18089,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]もう、おしまいよ。[n]あとは、自分の力で頑張りなさい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "That's all from me. Now you must do your best under your own power.",
+   "status": "done"
   },
   {
    "id": "town00_259_00E4",
@@ -18098,8 +18098,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]・・・経験値？[n]どこで、そんな言葉、覚えたの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...EXP? Now, where did you pick up a word like that?",
+   "status": "done"
   },
   {
    "id": "town00_259_0130",
@@ -18107,8 +18107,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]まあ、いいでしょう。[n]じゃあ、これから簡単なテストを[n]しますから、答えられたら経験値をあげてあげましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, very well. I shall now give you a simple test, and if you can answer the questions, I'll raise your EXP for you.",
+   "status": "done"
   },
   {
    "id": "town00_259_01AA",
@@ -18116,8 +18116,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "＜問題１＞[n]次のカッコをうめなさい。",
-   "en": "",
-   "status": "todo"
+   "en": "<Question 1> Fill in the blank below.",
+   "status": "done"
   },
   {
    "id": "town00_259_01D0",
@@ -18125,8 +18125,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "中空層の東に位置する、サウスアイランドで採れる（　　　　　）は、ヒカラ麦と並ぶ、フローティアの[n]２大穀物のひとつである。",
-   "en": "",
-   "status": "todo"
+   "en": "Harvested on South Island, in the east of the Mid Sky, (          ) is one of the two great grains of Floatia, alongside hikara wheat.",
+   "status": "done"
   },
   {
    "id": "town00_259_024C",
@@ -18134,8 +18134,8 @@
    "box": "choice",
    "speaker": "0037",
    "jp": "解答[n]　『フェルル』[n]　『ハイコーン』[n]　『タコス』",
-   "en": "",
-   "status": "todo"
+   "en": "Answer[n]'Ferulu'[n]'High corn'[n]'Tacos'",
+   "status": "done"
   },
   {
    "id": "town00_259_029C",
@@ -18143,8 +18143,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "＜問題２＞[n]高空層に浮かぶ大陸の組み合わせで正しいものをひとつ選びなさい。",
-   "en": "",
-   "status": "todo"
+   "en": "<Question 2> Choose the one correct pair of continents floating in the High Sky.",
+   "status": "done"
   },
   {
    "id": "town00_259_02EA",
@@ -18152,8 +18152,8 @@
    "box": "choice",
    "speaker": "0037",
    "jp": "　『ヤプンヤ・ビアラ』[n]　『スターシア・ロッパンド』[n]　『アンナセンド・アシェップカ』　『要塞島・ハリアンナ』[n]",
-   "en": "",
-   "status": "todo"
+   "en": "'Yapunya & Biara'[n]'Starsia & Roppand'[n]'Annasend & Ashepka'[n]'Fortress Island & Harianna'",
+   "status": "done"
   },
   {
    "id": "town00_259_037C",
@@ -18161,8 +18161,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "＜問題２＞[n]中空層に浮かぶ大陸の組み合わせで正しいものをひとつ選びなさい。",
-   "en": "",
-   "status": "todo"
+   "en": "<Question 2> Choose the one correct pair of continents floating in the Mid Sky.",
+   "status": "done"
   },
   {
    "id": "town00_259_03CA",
@@ -18170,8 +18170,8 @@
    "box": "choice",
    "speaker": "0037",
    "jp": "　『ヤプンヤ・ビアラ』[n]　『ラフラン・サウスアイランド』　『アンナセンド・アシェップカ』　『要塞島・ハリアンナ』[n]",
-   "en": "",
-   "status": "todo"
+   "en": "'Yapunya & Biara'[n]'Lafran & South Island'[n]'Annasend & Ashepka'[n]'Fortress Island & Harianna'",
+   "status": "done"
   },
   {
    "id": "town00_259_0468",
@@ -18179,8 +18179,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]は～い、そこまで！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Aaand pencils down!",
+   "status": "done"
   },
   {
    "id": "town00_259_0498",
@@ -18188,8 +18188,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]・・・え～と、おしいわね。[n]１問正解だから、経験値は１００！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Let me see. Ah, so close. You got 1 question right, so that's 100 EXP!",
+   "status": "done"
   },
   {
    "id": "town00_259_04DE",
@@ -18197,8 +18197,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]あとは、自分の力で頑張りなさい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Now you must do your best under your own power.",
+   "status": "done"
   },
   {
    "id": "town00_259_050E",
@@ -18206,8 +18206,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:3]経験値　１００ＵＰ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +100!",
+   "status": "done"
   },
   {
    "id": "town00_259_0560",
@@ -18224,8 +18224,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]よくできました。[n]全問正解だから、経験値は２００！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Very well done. You got every question right, so that's 200 EXP!",
+   "status": "done"
   },
   {
    "id": "town00_259_05CC",
@@ -18242,8 +18242,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:3]経験値　２００ＵＰ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +200!",
+   "status": "done"
   },
   {
    "id": "town00_259_064E",
@@ -18260,8 +18260,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]・・・う～ん、残念でした。[n]全問不正解だから、経験値はナシ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hmmm, what a pity. You got every question wrong, so no EXP for you!",
+   "status": "done"
   },
   {
    "id": "town00_259_06C4",
@@ -18269,8 +18269,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]・・・というのも、なんなので[n]これもひとつの経験ということで、少しだけあげましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...But that does seem a bit harsh. This was an experience too, in its way, so I'll give you just a little.",
+   "status": "done"
   },
   {
    "id": "town00_259_0728",
@@ -18278,8 +18278,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:3]経験値　５０ＵＰ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +50!",
+   "status": "done"
   },
   {
    "id": "town00_259_0790",
@@ -18296,8 +18296,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][color:6]ドリポリー先生[n]まあ！　子供のうちから、お金儲けのことばかり考えてるのですか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Good heavens! Still a child, and already you think of nothing but making money?",
+   "status": "done"
   },
   {
    "id": "town00_259_0854",
@@ -18305,8 +18305,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]・・・いいでしょう。[n]じゃあ、これから先生と１回だけ[n]ゲームをして、私に勝てたら賞金をあげましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Very well. You may play one game against your teacher, just once, and if you can beat me, I shall give you prize money.",
+   "status": "done"
   },
   {
    "id": "town00_259_08C2",
@@ -18314,8 +18314,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0][screen:1]その名も・・・[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And its name is...",
+   "status": "done"
   },
   {
    "id": "town00_259_08E0",
@@ -18323,8 +18323,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:0144][sound:1039][voice:0]『フローティアン２０』対決！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "a 'Floatian 20' showdown!",
+   "status": "done"
   },
   {
    "id": "town00_260_000A",
@@ -18332,8 +18332,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]じゃあルール説明しましょうか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, shall I explain the rules?",
+   "status": "done"
   },
   {
    "id": "town00_260_0052",
@@ -18341,8 +18341,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『お願いします』[n]　『もうわかってる』",
-   "en": "",
-   "status": "todo"
+   "en": "'Yes, please.'[n]'I already know them.'",
+   "status": "done"
   },
   {
    "id": "town00_260_009E",
@@ -18350,8 +18350,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]うむ、このゲームは、交互に数字を数えていって、[color:3]「２０」[color:7]を数えた方が負けなのよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahem. In this game, we take turns counting up, and whoever has to count [color:3]\"20\"[color:7] loses.",
+   "status": "done"
   },
   {
    "id": "town00_260_0112",
@@ -18359,8 +18359,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]数えられるのは、１回に３つまで！例えば、私が「１・２・３」と数えたら、お前は「４・５・６」までは数えることができます。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You may count up to 3 numbers at a time! For example, if I count \"1, 2, 3,\" then you may count as far as \"4, 5, 6.\"",
+   "status": "done"
   },
   {
    "id": "town00_260_0192",
@@ -18368,8 +18368,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]もちろん「４」だけでも「４・５」と２つだけ数えてもかまわないわ。そして最後に「２０」を数えた方が負けなのよ！[voice:5][wait][voice:0]　わかった？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course, you may also count just \"4,\" or only the two numbers \"4, 5.\" And whoever counts \"20\" at the end loses! [voice:5][wait][voice:0]Is that clear?",
+   "status": "done"
   },
   {
    "id": "town00_260_022A",
@@ -18377,8 +18377,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『もう１回説明して』[n]　『わかったよ、始めよう』",
-   "en": "",
-   "status": "todo"
+   "en": "'Explain it once more.'[n]'Got it. Let's start.'",
+   "status": "done"
   },
   {
    "id": "town00_260_0280",
@@ -18386,8 +18386,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]それじゃ、[name:A][name:B][name:C][name:D][name:E][name:F]から、[n]数えていいわよ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Then you may start counting, {hero}.",
+   "status": "done"
   },
   {
    "id": "town00_260_02E4",
@@ -18395,8 +18395,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１』[n]　『１・２』[n]　『１・２・３』",
-   "en": "",
-   "status": "todo"
+   "en": "'1'[n]'1, 2'[n]'1, 2, 3'",
+   "status": "done"
   },
   {
    "id": "town00_260_0334",
@@ -18404,8 +18404,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ふ～ん、そうくるのね・・・[n][voice:5][wait][voice:0]じゃ、私は『２・３・４』！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm, so that's your move, is it... [voice:5][wait][voice:0]Then I say '2, 3, 4'!",
+   "status": "done"
   },
   {
    "id": "town00_260_039E",
@@ -18413,8 +18413,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『５』[n]　『５・６』[n]　『５・６・７』",
-   "en": "",
-   "status": "todo"
+   "en": "'5'[n]'5, 6'[n]'5, 6, 7'",
+   "status": "done"
   },
   {
    "id": "town00_260_03EE",
@@ -18422,8 +18422,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ふ～ん、そうくるのね・・・[n][voice:5][wait][voice:0]じゃ、私は『３・４・５』！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm, so that's your move, is it... [voice:5][wait][voice:0]Then I say '3, 4, 5'!",
+   "status": "done"
   },
   {
    "id": "town00_260_0458",
@@ -18431,8 +18431,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『６』[n]　『６・７』[n]　『６・７・８』",
-   "en": "",
-   "status": "todo"
+   "en": "'6'[n]'6, 7'[n]'6, 7, 8'",
+   "status": "done"
   },
   {
    "id": "town00_260_04A8",
@@ -18440,8 +18440,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ふ～ん、そうくるのね・・・[n][voice:5][wait][voice:0]じゃ、私は『４・５』！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm, so that's your move, is it... [voice:5][wait][voice:0]Then I say '4, 5'!",
+   "status": "done"
   },
   {
    "id": "town00_260_050E",
@@ -18458,8 +18458,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]へ～、なるほどね・・・[n][voice:5][wait][voice:0]じゃ、私は『６・７』！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "My, my, I see... [voice:5][wait][voice:0]Then I say '6, 7'!",
+   "status": "done"
   },
   {
    "id": "town00_260_05C0",
@@ -18467,8 +18467,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『８』[n]　『８・９』[n]　『８・９・１０』",
-   "en": "",
-   "status": "todo"
+   "en": "'8'[n]'8, 9'[n]'8, 9, 10'",
+   "status": "done"
   },
   {
    "id": "town00_260_0612",
@@ -18476,8 +18476,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]へ～、なるほどね・・・[n][voice:5][wait][voice:0]じゃ、私は『７』！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "My, my, I see... [voice:5][wait][voice:0]Then I say '7'!",
+   "status": "done"
   },
   {
    "id": "town00_260_0670",
@@ -18494,8 +18494,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]あらっ、これはどうにも・・・[n][voice:4][wait][voice:0]それじゃ、私は『８・９・１０』！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, dear, now this is quite... [voice:4][wait][voice:0]Well, then, I say '8, 9, 10'!",
+   "status": "done"
   },
   {
    "id": "town00_260_0734",
@@ -18503,8 +18503,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１１』[n]　『１１・１２』[n]　『１１・１２・１３』",
-   "en": "",
-   "status": "todo"
+   "en": "'11'[n]'11, 12'[n]'11, 12, 13'",
+   "status": "done"
   },
   {
    "id": "town00_260_0790",
@@ -18512,8 +18512,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ほほっ、なんとまあ・・・[n][voice:2][wait][voice:0]じゃ、私は『９・１０・１１』！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ho ho, well, I never... [voice:2][wait][voice:0]Then I say '9, 10, 11'!",
+   "status": "done"
   },
   {
    "id": "town00_260_07FC",
@@ -18521,8 +18521,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１２』[n]　『１２・１３』[n]　『１２・１３・１４』",
-   "en": "",
-   "status": "todo"
+   "en": "'12'[n]'12, 13'[n]'12, 13, 14'",
+   "status": "done"
   },
   {
    "id": "town00_260_0858",
@@ -18530,8 +18530,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ほほっ、なんとまあ・・・[n][voice:2][wait][voice:0]じゃ、私は『１０・１１』！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ho ho, well, I never... [voice:2][wait][voice:0]Then I say '10, 11'!",
+   "status": "done"
   },
   {
    "id": "town00_260_08C0",
@@ -18548,8 +18548,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ほほっ、なんとまあ・・・[n][voice:2][wait][voice:0]じゃ、私は『１１』よ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ho ho, well, I never... [voice:2][wait][voice:0]Then '11' it is!",
+   "status": "done"
   },
   {
    "id": "town00_260_0980",
@@ -18566,8 +18566,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]や、やばいのかしら・・・[n][voice:4][wait][voice:0]じゃ、私は『１２』！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, d-dear, could I be in trouble...? [voice:4][wait][voice:0]Then I say '12'!",
+   "status": "done"
   },
   {
    "id": "town00_260_0A3E",
@@ -18575,8 +18575,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１３』[n]　『１３・１４』[n]　『１３・１４・１５』",
-   "en": "",
-   "status": "todo"
+   "en": "'13'[n]'13, 14'[n]'13, 14, 15'",
+   "status": "done"
   },
   {
    "id": "town00_260_0A9A",
@@ -18584,8 +18584,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]や、やばいのかしら・・・[n][voice:4][wait][voice:0]じゃ、私は『１３』！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, d-dear, could I be in trouble...? [voice:4][wait][voice:0]Then I say '13'!",
+   "status": "done"
   },
   {
    "id": "town00_260_0AFC",
@@ -18593,8 +18593,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１４』[n]　『１４・１５』[n]　『１４・１５・１６』",
-   "en": "",
-   "status": "todo"
+   "en": "'14'[n]'14, 15'[n]'14, 15, 16'",
+   "status": "done"
   },
   {
    "id": "town00_260_0B58",
@@ -18602,8 +18602,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:2]♪ふんふふ～ん・・・[n][wait][voice:0]じゃ、私は『１４・１５』ね！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "♪Hm hm hmmm... [wait][voice:0]Then I'll have '14, 15,' thank you!",
+   "status": "done"
   },
   {
    "id": "town00_260_0BBA",
@@ -18611,8 +18611,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１６』[n]　『１６・１７』[n]　『１６・１７・１８』",
-   "en": "",
-   "status": "todo"
+   "en": "'16'[n]'16, 17'[n]'16, 17, 18'",
+   "status": "done"
   },
   {
    "id": "town00_260_0C16",
@@ -18620,8 +18620,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:2]♪ふんふふ～ん・・・[n][wait][voice:0]じゃ、私は『１５』ですよ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "♪Hm hm hmmm... [wait][voice:0]Then it's '15' for me!",
+   "status": "done"
   },
   {
    "id": "town00_260_0C76",
@@ -18638,8 +18638,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:4]うそっ・・・[n][wait][voice:0]ううう、『１６』にするわ・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no... [wait][voice:0]Ohhh, I'll go with '16'...",
+   "status": "done"
   },
   {
    "id": "town00_260_0D2E",
@@ -18647,8 +18647,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１７』[n]　『１７・１８』[n]　『１７・１８・１９』",
-   "en": "",
-   "status": "todo"
+   "en": "'17'[n]'17, 18'[n]'17, 18, 19'",
+   "status": "done"
   },
   {
    "id": "town00_260_0D8A",
@@ -18656,8 +18656,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ほっほっほ！！[n]未熟者っ！！[n][voice:2][wait][voice:0]『１７・１８・１９』で決まり！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ho ho ho!! You have much to learn!! [voice:2][wait][voice:0]'17, 18, 19,' and that settles it!",
+   "status": "done"
   },
   {
    "id": "town00_260_0DFA",
@@ -18665,8 +18665,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『２０』[n]　『まいりました』",
-   "en": "",
-   "status": "todo"
+   "en": "'20'[n]'I give up.'",
+   "status": "done"
   },
   {
    "id": "town00_260_0E3C",
@@ -18674,8 +18674,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ほっほっほ！！[n]未熟者っ！！[n][voice:2][wait][voice:0]『１８・１９』で決まり！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ho ho ho!! You have much to learn!! [voice:2][wait][voice:0]'18, 19,' and that settles it!",
+   "status": "done"
   },
   {
    "id": "town00_260_0EA6",
@@ -18692,8 +18692,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]ほっほっほ！！[n]未熟者っ！！[n][voice:2][wait][voice:0]『１９』で決まりよ～ん！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ho ho ho!! You have much to learn!! [voice:2][wait][voice:0]'19,' and that settles iiit!",
+   "status": "done"
   },
   {
    "id": "town00_260_0F52",
@@ -18710,8 +18710,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:4]・・・・・・・・[wait]「２０」[n]",
-   "en": "",
-   "status": "todo"
+   "en": "........[wait]\"20\"",
+   "status": "done"
   },
   {
    "id": "town00_260_0FCA",
@@ -18719,8 +18719,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]やるじゃない、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]じゃ、約束の賞金をあげましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Not bad at all, {hero}. Now, here is the prize money I promised.",
+   "status": "done"
   },
   {
    "id": "town00_260_101E",
@@ -18728,8 +18728,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:3]５０００エア　ＧＥＴ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "Got 5000 Air!",
+   "status": "done"
   },
   {
    "id": "town00_260_1080",
@@ -18737,8 +18737,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[color:6]ドリポリー先生[n][voice:0]おっほっほ！　残念でしたね。[n]でも、よく頑張ったので残念賞をあげましょう。",
-   "en": "",
-   "status": "todo"
+   "en": "Oh ho ho! What a pity. But you did try very hard, so I'll give you a consolation prize.",
+   "status": "done"
   },
   {
    "id": "town00_260_10E4",
@@ -18746,8 +18746,8 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:3]１０００エア　ＧＥＴ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "Got 1000 Air!",
+   "status": "done"
   },
   {
    "id": "town00_261_0020",
@@ -18755,8 +18755,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『ラヴクトのテーマ』[n]　『マッキンタイアのテーマ』[n]　『その他』[n]　『やめる』",
-   "en": "",
-   "status": "todo"
+   "en": "'Lovect Theme'[n]'McIntyre Theme'[n]'More'[n]'Quit'",
+   "status": "done"
   },
   {
    "id": "town00_261_00E6",
@@ -18764,8 +18764,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『グウヤのテーマ』[n]　『クェーサーのテーマ』[n]　『その他』[n]　『やめる』",
-   "en": "",
-   "status": "todo"
+   "en": "'Guuya Theme'[n]'Quasar Theme'[n]'More'[n]'Quit'",
+   "status": "done"
   },
   {
    "id": "town00_261_019C",
@@ -18773,8 +18773,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『ライネスのテーマ』[n]　『戦闘のテーマ１』[n]　『戦闘のテーマ２』[n]　『やめる』",
-   "en": "",
-   "status": "todo"
+   "en": "'Raines Theme'[n]'Battle Theme 1'[n]'Battle Theme 2'[n]'Quit'",
+   "status": "done"
   },
   {
    "id": "town00_261_0286",
@@ -18782,8 +18782,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『他も聞きたい』[n]　『やめる』",
-   "en": "",
-   "status": "todo"
+   "en": "'Hear another one'[n]'Quit'",
+   "status": "done"
   }
  ]
 }

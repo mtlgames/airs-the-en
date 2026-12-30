@@ -1,0 +1,5 @@
+x	y	w	h	jp	en	style
+0	0	64	16	ドック	Dock	size=normal align=c bg=0
+64	0	64	16	迷いの林	Lost Grove	size=normal align=c bg=0
+128	0	64	16	ミルクハウス	Milk House	size=normal align=c bg=0
+192	0	63	16	長老の家	Elder's House	size=normal align=c bg=0

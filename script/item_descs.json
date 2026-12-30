@@ -156,7 +156,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "テツの使っていた７つ道具。　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "The seven tools Tetsu used.",
+   "en": "The Seven Tools Tetsu used.",
    "status": "done"
   },
   {
@@ -696,7 +696,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "その名の通り大気を切り裂く雷のような、汎用クラス３Ｆパーツ。　　　　　",
-   "en": "Class 3 all-purpose front part. Tears air like thunder.",
+   "en": "Class 3 all-purpose front part. Flies like lightning.",
    "status": "done"
   },
   {
@@ -876,7 +876,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "トップクラスの美しさを持つ。高機動・クラス３Ｆパーツ。　　　　　　　　",
-   "en": "Class 3 high-mobility front part of top-class beauty.",
+   "en": "Class 3 high-mobility front part. A real looker.",
    "status": "done"
   },
   {
@@ -1236,7 +1236,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "汎用・クラス１のエンジン。まさにスタンダードといえる。　　　　　　　　",
-   "en": "Class 1 all-purpose engine. The very standard.",
+   "en": "Class 1 all-purpose engine. As standard as they come.",
    "status": "done"
   },
   {
@@ -1794,7 +1794,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "ガス属性クラス１の武器。紫のガスが敵機体を包みダメージを与える。　　　",
-   "en": "Class 1 gas weapon. Damages the enemy craft in purple gas.",
+   "en": "Class 1 gas weapon. Purple gas engulfs and damages enemy craft.",
    "status": "done"
   },
   {
@@ -1974,7 +1974,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "常識を無視した理論で実現不可能といわれた武器。威力は未確認である。　　",
-   "en": "Its theory defies sense. Called impossible. Power unknown.",
+   "en": "A weapon that defies logic. Once thought impossible. Power unknown.",
    "status": "done"
   },
   {

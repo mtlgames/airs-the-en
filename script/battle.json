@@ -603,7 +603,7 @@
    "box": "inventory_full",
    "max": 8,
    "jp": "これ   アイテ",
-   "en": "No   ite",
+   "en": "No   roo",
    "status": "done"
   },
   {
@@ -612,7 +612,7 @@
    "box": "inventory_full",
    "max": 8,
    "jp": "ムをもてないので",
-   "en": "ms fit:",
+   "en": "m left!",
    "status": "done"
   },
   {
@@ -621,7 +621,7 @@
    "box": "inventory_full",
    "max": 6,
    "jp": "をあきらめた",
-   "en": " none.",
+   "en": " lost.",
    "status": "done"
   },
   {

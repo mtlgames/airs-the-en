@@ -1,0 +1,7 @@
+x	y	w	h	jp	en	style
+0	0	64	16	ドック	Dock	size=normal align=c bg=0
+64	0	64	16	マーケット	Market	size=normal align=c bg=0
+128	0	64	16	ライネスの部屋	Raines's Room	size=normal align=c bg=0
+192	0	63	16	土屋	Earth Shop	size=normal align=c bg=0
+0	16	64	16	占い屋	Fortune-Teller	size=normal align=c bg=0
+64	16	64	16	占い屋	Fortune-Teller	size=normal align=c bg=0

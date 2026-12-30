@@ -5141,8 +5141,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]チェックインするためには、[n][color:5]天空魚[color:7]を、必ず持ってくることが、ルールとなっておりまーす！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The rules state that in order to check in, you must bring a [color:5]sky fish[color:7] with youuu!!",
+   "status": "done"
   },
   {
    "id": "town05_100_0192",
@@ -5150,8 +5150,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]しまった、そうだった！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh no, that's right!!",
+   "status": "done"
   },
   {
    "id": "town05_100_01EA",
@@ -5168,8 +5168,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]もちろん、[n]ショップで取り引きできる、ふつうの[color:3]空魚[color:7]も無効でーす！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And of course, the ordinary [color:3]air fish[color:7] you can trade at the shops do not count, eitherrr!",
+   "status": "done"
   },
   {
    "id": "town05_100_0296",
@@ -5177,8 +5177,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]えー、そうなのォ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat? They don't...?",
+   "status": "done"
   },
   {
    "id": "town05_100_02DE",
@@ -5186,8 +5186,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]さあ、時間はまだあります。[n]早く[color:5]天空魚[color:7]を、手に入れて来てください！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Now then, there is still time. Please hurry and go get yourselves a [color:5]sky fish[color:7]!",
+   "status": "done"
   },
   {
    "id": "town05_100_0356",
@@ -5204,8 +5204,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]しょうがないわねぇ・・・[n][name:A][name:B][name:C][name:D][name:E][name:F]行きましょう！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, well, no way around it... Let's go, {hero}!",
+   "status": "done"
   },
   {
    "id": "town05_100_0434",
@@ -5213,8 +5213,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]チーム！[n][name:S][name:T][name:U][name:V][name:W][name:X]号！[n]ただいまチェックインです！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Team {hero}! The {ship}! Now checking in!",
+   "status": "done"
   },
   {
    "id": "town05_100_04A8",
@@ -5222,8 +5222,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]これは、[name:A][name:B][name:C][name:D][name:E][name:F]さん、[n]おつかれさまでした！[n]では、[color:5]天空魚[color:7]を頂きます！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Why, it's {hero}-san! You must be tired after your journey! Now, I will take your [color:5]sky fish[color:7]!",
+   "status": "done"
   },
   {
    "id": "town05_100_05BE",
@@ -5231,8 +5231,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]はーい、ダメ、ダメ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh-uh! Nope, nope!!",
+   "status": "done"
   },
   {
    "id": "town05_100_05EE",
@@ -5240,8 +5240,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]チェックインするためには、[color:5]天空魚[color:7]を、必ず持ってくることがルールなんだよ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The rules say if you lot want to check in, you've gotta bring a [color:5]sky fish[color:7] with you!!",
+   "status": "done"
   },
   {
    "id": "town05_100_0654",
@@ -5267,8 +5267,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]もちろん！[n]ショップで取り引きできる、ふつうの[color:3]空魚[color:7]も無効だ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And of course, the ordinary [color:3]air fish[color:7] you can trade at the shops don't count, either!",
+   "status": "done"
   },
   {
    "id": "town05_100_0754",
@@ -5285,8 +5285,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]ほれ、時間はまだあるんだから、[n]早く[color:5]天空魚[color:7]を手に入れて来い！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Go on, there's still time, so hurry up and get yourselves a [color:5]sky fish[color:7]!",
+   "status": "done"
   },
   {
    "id": "town05_100_080E",
@@ -5321,8 +5321,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]なんだ、おまえらか・・・[n][voice:5][wait]さあ、[color:5]天空魚[color:7]を出してもらうよ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, it's you lot... [voice:5][wait]Come on, hand over the [color:5]sky fish[color:7]!",
+   "status": "done"
   },
   {
    "id": "town05_101_0130",
@@ -5339,8 +5339,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]チェックインするためには、[color:5]天空魚[color:7]を必ず持ってくることが、ルールとなっておりまーす！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The rules state that in order to check in, you must bring a [color:5]sky fish[color:7] with youuu!!",
+   "status": "done"
   },
   {
    "id": "town05_101_01D0",
@@ -5366,8 +5366,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]もちろん！[n]ショップで取り引きできる、ふつうの[color:3]空魚[color:7]も無効でーす！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And of course, the ordinary [color:3]air fish[color:7] you can trade at the shops do not count, eitherrr!",
+   "status": "done"
   },
   {
    "id": "town05_101_02D0",
@@ -5384,8 +5384,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]まずいですね・・・[n]時間があまりないですよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh dear, this is not good... There is not much time left.",
+   "status": "done"
   },
   {
    "id": "town05_101_0368",
@@ -5393,8 +5393,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]あー万事休す。[n]私たちもここまでか・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Ahh, it's all over. I guess this is as far as we go...",
+   "status": "done"
   },
   {
    "id": "town05_101_03C6",
@@ -5402,8 +5402,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]・・[name:A][name:B][name:C][name:D][name:E][name:F]さん・・・[n]ですよね？[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...You are {hero}-san... are you not?",
+   "status": "done"
   },
   {
    "id": "town05_101_0414",
@@ -5411,8 +5411,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]この[color:5]天空魚[color:7]を使ってください。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Please use this [color:5]sky fish[color:7].",
+   "status": "done"
   },
   {
    "id": "town05_101_0456",
@@ -5429,8 +5429,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]さ、誰かに見られないうちに！[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Quickly now, before somebody sees!",
+   "status": "done"
   },
   {
    "id": "town05_101_04C2",
@@ -5438,8 +5438,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうしよう、[name:A][name:B][name:C][name:D][name:E][name:F]？",
-   "en": "",
-   "status": "todo"
+   "en": "What should we do, {hero}?",
+   "status": "done"
   },
   {
    "id": "town05_101_0518",
@@ -5447,8 +5447,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『もらっちゃえ』[n]　『そんなのダメだッ！』",
-   "en": "",
-   "status": "todo"
+   "en": "'Let's just take it.'[n]'No way! That's not right!'",
+   "status": "done"
   },
   {
    "id": "town05_101_057C",
@@ -5456,8 +5456,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]チーム！[n][name:S][name:T][name:U][name:V][name:W][name:X]号！[n]ぎりぎりセーフでチェックイン！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Team {hero}! The {ship}! Checking in, safe by a hair!",
+   "status": "done"
   },
   {
    "id": "town05_101_05F4",
@@ -5465,8 +5465,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:5]天空魚[color:7]を頂きまーす！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I will take your [color:5]sky fish[color:7], thank youuu!!",
+   "status": "done"
   },
   {
    "id": "town05_101_0660",
@@ -5474,8 +5474,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]あらあら・・・[n]後で後悔しても知りませんよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Dear, dear... Don't blame me if you regret it later.",
+   "status": "done"
   },
   {
    "id": "town05_101_06A6",
@@ -5483,8 +5483,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]もう時間はあまりないけど、今から[color:5]天空魚[color:7]を取って来るんですね？[n]がんばってください！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "There is not much time left, but you are going to go and catch a [color:5]sky fish[color:7] now? Best of luck to you!!",
+   "status": "done"
   },
   {
    "id": "town05_101_070C",
@@ -5492,8 +5492,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:3]ケッ！[n]素直に受けとりゃ、いいものを。",
-   "en": "",
-   "status": "todo"
+   "en": "Tch! Should've just shut up and taken it.",
+   "status": "done"
   },
   {
    "id": "town05_101_0738",
@@ -5501,8 +5501,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:4]経験値　１０ＵＰ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +10!",
+   "status": "done"
   },
   {
    "id": "town05_101_0792",
@@ -5519,8 +5519,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]これは、[name:A][name:B][name:C][name:D][name:E][name:F]さん。[n]おつかれさまでした！[n]では、[color:5]天空魚[color:7]を頂きます！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Why, it's {hero}-san. You must be tired after your journey! Now, I will take your [color:5]sky fish[color:7]!",
+   "status": "done"
   },
   {
    "id": "town05_101_08D6",
@@ -5537,8 +5537,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]チーム！[n][name:S][name:T][name:U][name:V][name:W][name:X]号！[n]失格となりまーす！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Team {hero}! The {ship}! You are disqualifiiied!!",
+   "status": "done"
   },
   {
    "id": "town05_101_09A6",
@@ -5573,8 +5573,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]チェックインするためには、[color:5]天空魚[color:7]を必ず持ってくることが、ルールなんだよ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The rules say if you lot want to check in, you've gotta bring a [color:5]sky fish[color:7] with you!!",
+   "status": "done"
   },
   {
    "id": "town05_101_0BF0",
@@ -5618,8 +5618,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:2][voice:0]はっはっはっ・・・[n]時間があまりないぞ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hah hah hah... You're running out of time.",
+   "status": "done"
   },
   {
    "id": "town05_101_0D88",
@@ -5645,8 +5645,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]なんだ、おまえらか・・・[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, it's you lot...",
+   "status": "done"
   },
   {
    "id": "town05_101_0EDA",
@@ -5654,8 +5654,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "さあ、[color:5]天空魚[color:7]を出してくれ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, let's have the [color:5]sky fish[color:7]!",
+   "status": "done"
   },
   {
    "id": "town05_101_0F84",
@@ -5663,8 +5663,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[sound:1033][color:4]経験値　８０ＵＰ！",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +80!",
+   "status": "done"
   },
   {
    "id": "town05_102_0050",
@@ -5672,8 +5672,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]まったく、すばしっこい奴らだ！[n]よく、あれだけのハイコーンを抱えて走り回れるもんだ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Man, those guys are quick! How do they run around like that with their arms full of all that high corn?",
+   "status": "done"
   },
   {
    "id": "town05_102_00BE",
@@ -5681,8 +5681,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]よっぽど、食い意地が張ってんだなあのネズ公ども・・・[n]１本でも取ろうもんなら、恐ろしい顔して、かみついて来やがる。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Those little rats must be real gluttons... Try and take even one ear, and they make a scary face and bite you.",
+   "status": "done"
   },
   {
    "id": "town05_102_013A",
@@ -5690,8 +5690,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:4]お～、痛てて・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Owww, that smarts...",
+   "status": "done"
   },
   {
    "id": "town05_102_0260",
@@ -5699,8 +5699,8 @@
    "box": "dialogue",
    "speaker": "0011",
    "jp": "[color:6]カララキラ[n][voice:0]やあ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]君たちも、そろそろ出発か？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Greetings, {hero}. Are you about to set off, too?",
+   "status": "done"
   },
   {
    "id": "town05_102_02C0",
@@ -5708,8 +5708,8 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n][voice:0]そういえば、知ってるか？[n]ワイルドボウイのこと。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, didja hear? About Wild Boy.",
+   "status": "done"
   },
   {
    "id": "town05_102_030C",
@@ -5717,8 +5717,8 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0]なんでも、妹が行方不明でスタートできないらしい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "They say his little sister's gone missing, so he can't start.",
+   "status": "done"
   },
   {
    "id": "town05_102_0350",
@@ -5735,8 +5735,8 @@
    "box": "dialogue",
    "speaker": "0011",
    "jp": "[color:6]カララキラ[n][voice:0]あんなに、高順位だったのにね。[n]まあ、あいつ速いから、今のうちにリードしとかないと。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And he was ranked so high, too. Well, he is fast, so we had better build up a lead while we can.",
+   "status": "done"
   },
   {
    "id": "town05_102_0410",
@@ -5744,8 +5744,8 @@
    "box": "dialogue",
    "speaker": "0011",
    "jp": "[voice:0]でも、ひどいよな。[n]本当か知らないけど、ドロゾフたちの仕業らしいよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Still, it's an awful thing. I don't know if it's true, but they say it was the work of Dorozov and his lot.",
+   "status": "done"
   },
   {
    "id": "town05_102_0468",
@@ -5753,8 +5753,8 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n][voice:0]オレたち、実は、見ちゃったんだ。パンサーカンパニーの連中が、[n]ここから[color:2]東[color:7]の方に飛んでいくの。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Actually, we saw it. The Panther Company guys, flying off to the [color:2]east[color:7] of here.",
+   "status": "done"
   },
   {
    "id": "town05_102_04F2",
@@ -5762,8 +5762,8 @@
    "box": "dialogue",
    "speaker": "0011",
    "jp": "[color:6]カララキラ[n][voice:0]あの時、浮空機にムリヤリ乗せられていたのが、彼女なのかも・・・[n][voice:5][wait][voice:0]オレたちも気をつけないとな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The one they were forcing into a skycraft back then may have been her... [voice:5][wait][voice:0]We had better watch ourselves, too.",
+   "status": "done"
   },
   {
    "id": "town05_102_057C",
@@ -5771,8 +5771,8 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n][voice:0]さあ、準備しなくっちゃ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, we gotta go get ready, so there!",
+   "status": "done"
   },
   {
    "id": "town05_102_05BA",
@@ -5780,8 +5780,8 @@
    "box": "dialogue",
    "speaker": "0011",
    "jp": "[color:6]カララキラ[n][voice:0]またね！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Until next time!",
+   "status": "done"
   },
   {
    "id": "town05_102_0610",
@@ -5789,8 +5789,8 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]はーい！　[color:3]ＡＭ１１：００[color:7]の時点でチェックアウトタイムが過ぎたよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Okaaay! It's gone [color:3]AM 11:00[color:7], so check-out time has passed.",
+   "status": "done"
   },
   {
    "id": "town05_102_0688",
@@ -5798,8 +5798,8 @@
    "box": "dialogue",
    "speaker": "1058",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]チーム！[n][name:S][name:T][name:U][name:V][name:W][name:X]号！[n][name:A][name:B][name:C][name:D][name:E][name:F]、[name:G][name:H][name:I][name:J][name:K][name:L]、[n][name:M][name:N][name:O][name:P][name:Q][name:R]・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Team {hero}! The {ship}! {hero}, {girl}, {pet}...",
+   "status": "done"
   },
   {
    "id": "town05_102_0726",
@@ -5807,8 +5807,8 @@
    "box": "dialogue",
    "speaker": "1058",
    "jp": "[voice:0]登録選手全員確認ＯＫ！[n]チェックアウト手続き完了！！[n]第２ＣＰ目指して！[n]頑張ってください！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "All registered members present and accounted for! Check-out complete!! On to Checkpoint 2! Best of luck!",
+   "status": "done"
   },
   {
    "id": "town05_102_07B2",

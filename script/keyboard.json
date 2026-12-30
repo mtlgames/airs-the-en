@@ -222,7 +222,7 @@
    "box": "tabs_left",
    "max": 7,
    "jp": "←Ｌ１カタカナ",
-   "en": " L1 Katakana",
+   "en": "←L1 Katakana",
    "status": "done"
   },
   {
@@ -330,7 +330,7 @@
    "box": "tabs_left",
    "max": 7,
    "jp": "←Ｌ１ひらがな",
-   "en": " L1 Hiragana",
+   "en": "←L1 Hiragana",
    "status": "done"
   },
   {

@@ -1,0 +1,8 @@
+x	y	w	h	jp	en	style
+0	0	64	16	ドック	Dock	size=normal align=c bg=0
+64	0	64	16	ショッピングモール	Shopping Mall	size=normal align=c bg=0
+128	0	64	16	ミルクハウス	Milk House	size=normal align=c bg=0
+192	0	63	16	土屋	Earth Shop	size=normal align=c bg=0
+0	16	64	16	空軍本部	Air Force HQ	size=normal align=c bg=0
+64	16	64	16	国営監獄	National Prison	size=normal align=c bg=0
+128	16	64	16	茶の広場	Tea Plaza	size=normal align=c bg=0

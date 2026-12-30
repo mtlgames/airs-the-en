@@ -1,0 +1,4 @@
+x	y	w	h	jp	en	style
+0	0	64	16	ドック	Dock	size=normal align=c bg=0
+64	0	64	16	ツタのはえた家	Ivy House	size=normal align=c bg=0
+128	0	64	16	楽園の池	Paradise Pond	size=normal align=c bg=0

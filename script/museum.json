@@ -1952,7 +1952,7 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "これが前回の[color:3]天空キャノンボール[color:7]で優勝したときの機体だ。軽いボディにシンプルな１枚翼、そして４発のレシプロ。今でも十分に現役だ。",
-   "en": "This craft won me the last [color:3]Sky Cannonball[color:7]. Light body, simple single wing, four-cylinder engine. Still fit to fly.",
+   "en": "This won me the last [color:3]Sky Cannonball[color:7]. Light body, simple single wing, four piston engines. Still up to the job.",
    "status": "done"
   },
   {
@@ -1988,7 +1988,7 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "さすがに、みな速くなってきて、[n]馬力不足が深刻になってきた。[n]そこでエンジンを６気筒に増やし、３枚ペラに改良したのがこれだ。[n]",
-   "en": "They're all getting faster. I ran badly short of power. So I went to six cylinders and a three-blade prop.",
+   "en": "The others got faster and I was badly short on horsepower. So: six cylinders and a three-blade prop.",
    "status": "done"
   },
   {
@@ -2006,7 +2006,7 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "大馬力のエンジンを１基乗せるより２基で同等のパワーを得たほうが　はるかにバランスがいいことがわかった。[color:6]ラウル[color:7]の受け売りだがな。",
-   "en": "Two engines sharing the load balance far better than one big one. ...Not my idea. I got it from [color:6]Raoul[color:7].",
+   "en": "Two engines beat one big one. Same power, far better balance. Though I got that from [color:6]Raoul[color:7].",
    "status": "done"
   },
   {
@@ -2060,7 +2060,7 @@
    "box": "museum",
    "speaker": "0023",
    "jp": "新型エンジンの試作ができあがったので、両翼と垂直尾翼のプロペラに装着してみた。こりゃ、速い！！[n]さすがパンサーカンパニーだ！[n]",
-   "en": "The new prototype engine's ready, so I put props on both wings and the tail. Ooh, fast!! That's Panther Company for ya!",
+   "en": "The prototype's ready! I hooked it up to the props on both wings and the tail. Now THAT'S fast!! Go Panther Company!",
    "status": "done"
   },
   {
@@ -2258,7 +2258,7 @@
    "box": "museum",
    "speaker": "0027",
    "jp": "[color:4]ハート[color:7]のパーツが有名になっちゃって、行く先々でいろんな人がパーツをくれるんだ！　全部つけたんだけど、[color:4]ラブラブ[color:7]さは伝わるかい？",
-   "en": "Our [color:4]heart[color:7] parts got famous, so people give us more wherever we go! We put them all on. Feel the [color:4]lovey-dovey[color:7]?",
+   "en": "Our [color:4]heart[color:7] parts got famous, so people give us more wherever we go! We put them all on. Can you tell how [color:4]lovey-dovey[color:7] we are?",
    "status": "done"
   },
   {
@@ -2978,7 +2978,7 @@
    "box": "museum",
    "speaker": "0013",
    "jp": "知っての通り俺は悪役レスラーだ。最近、一部で「いい人」みたいな噂が流れていて迷惑している。そこでこのギロチンウイングを装着した。",
-   "en": "I'm a villain wrestler, as you know. Lately some say I'm a \"nice guy.\" Damn nuisance. Hence this guillotine wing.",
+   "en": "I play the bad guy in the ring. Lately there's a rumor I'm a \"nice guy.\" Damn nuisance. So I fitted this guillotine wing.",
    "status": "done"
   },
   {
@@ -3104,7 +3104,7 @@
    "box": "museum",
    "speaker": "0026",
    "jp": "我がカンパニーで、最大を誇る戦艦だ。装備する武器は・・言い切れないから省略する。・・でもさ、みんな古いから老朽化が激しくて・・・",
-   "en": "Our company's biggest warship. Its weapons... too many to list. ...But y'know, they're all so old, they're falling apart...",
+   "en": "Our biggest warship. Weapons? Too many to list. ...But y'know, these ships are so old they're falling apart...",
    "status": "done"
   },
   {
@@ -3230,7 +3230,7 @@
    "box": "museum",
    "speaker": "0063",
    "jp": "父上、あなたの背中、忘れません。母上、おにぎりおいしゅうございました。弟よ妹よ、あとは頼んだぞ。欲しがりません、勝つまでは・・・",
-   "en": "Father, I still see your back. Mother, the rice balls were good. Brother, sister, carry on. I want nothing till we win...",
+   "en": "Father, I'll remember your back. Mother, great rice balls. Brother, sister, take over. I'll want nothing till we win...",
    "status": "done"
   },
   {
@@ -3248,7 +3248,7 @@
    "box": "museum",
    "speaker": "0035",
    "jp": "どうだ？　代々受け継がれてきた[n]この船の印象は？　この大きな船にあの方と２人きりで乗った夜もあった・・そして、最初で最後の・・・",
-   "en": "What do you think of this ship, handed down to me? One night I rode this great ship alone with him... The first and last...",
+   "en": "What do you think of this old family ship? One night, he and I were alone aboard... For the first and last time...",
    "status": "done"
   },
   {
@@ -3374,7 +3374,7 @@
    "box": "museum",
    "speaker": "0005",
    "jp": "やりたくはなかったが、複葉だ。[n]別にアザトスに憧れていたわけではないからな。ただ単に高速安定性を得るためにこうしただけだ。[n]",
-   "en": "I didn't want to, but it's a biplane. Not that I ever admired Azathos. I did it for high-speed stability. That's all.",
+   "en": "A biplane. Not that I wanted one. And no, I never looked up to Azathos. It's for stability at speed. Nothing more.",
    "status": "done"
   },
   {
