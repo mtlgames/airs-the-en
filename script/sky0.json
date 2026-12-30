@@ -2500,7 +2500,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]いいな～、ほし～な～、[n][name:A][name:B][name:C][name:D][name:E][name:F]～。[voice:5]",
-   "en": "I'm so jealous... I want some... {hero}...",
+   "en": "Awww, I want one toooo... Pleeease, {hero}?",
    "status": "done"
   },
   {
@@ -4210,7 +4210,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ポインタが消えたら、高度があったということだから、あとはグルーッと周りを見れば必ず見つかるハズ！[voice:2]",
-   "en": "Once the pointer disappears, we're at the right altitude. Then we just look aaaall the way around, and we're bound to spot it!",
+   "en": "Once the marker disappears, we're at the right altitude. Then we just look aaaall the way around, and we're bound to spot it!",
    "status": "done"
   },
   {
@@ -5569,7 +5569,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]う～ん・・・いまいち。[voice:5]",
-   "en": "Hmmm... Not your best.",
+   "en": "Hmmm... Kinda dull.",
    "status": "done"
   },
   {
@@ -6154,7 +6154,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もう、大丈夫よ。[n]今、助けてあげるからね。[voice:5]",
-   "en": "It's all right now. We're going to rescue you.",
+   "en": "It's all right now.[n]We'll get you out of there.",
    "status": "done"
   },
   {
@@ -6199,7 +6199,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "天空キャノンボールが始まれば、[n]なおさらだろう。",
-   "en": "Once the Sky Cannonball starts, it'll be even worse, I bet.",
+   "en": "Once the Sky Cannonball starts, it'll be even busier, I bet.",
    "status": "done"
   },
   {
@@ -6451,7 +6451,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]機体の性能のせいなのか・・・[n]それにしても、本当にこの上には、何もないのかしら・・・[voice:5]",
-   "en": "Or maybe it's just what our craft can do... Still, I wonder if there's really nothing up above here...",
+   "en": "Or maybe that's as high as our craft can go...[n]Still, I wonder if there's really nothing up there...",
    "status": "done"
   }
  ]

@@ -78,10 +78,7 @@ captured rectangle (race labels, the 32x32 battle words, `OFFICIAL REPAIR DONE!!
 - **`entry[49]` `+0/+13`**: battle/effect character sprites — no text (**verified** visually).
 - **`*.STR` FMVs**: `ALLMOV.STR`, `LOOP.STR`, `ROLE.STR`, `S1.STR`, `S3.STR`, `S4.STR`, `S6_1.STR`, `S6_2.STR`
   (`S777.STR` = `S6_1.STR`). All are 320×240 15 fps MDEC + 37.8 kHz stereo XA audio.
-  - `ROLE.STR` (staff roll): 10 evenly spaced frames scanned with `ocr_jp.py` (`0 flagged`; English `"CG-MOVIE SECTION"`,
-    etc.).
-  - `LOOP.STR` (opening): sampled frame shows English `"development NEXECE"`.
-  - **Follow-up in Phase 2/6:** check audio tracks of `ALLMOV.STR`, `S1`, `S3`, `S4`, `S6_1`, `S6_2` and full
-    `ROLE.STR` scroll to confirm whether any FMV contains spoken Japanese dialogue (needing subtitles) or Japanese
-    credit text; also verify whether `e1_s74` (`12,180 B` boot VRAM upload) or `e2_s105`/`e2_s115` contain any small
+  - **Wrong in phase 1:** `S1`, `S3`, `S4`, `S6_1`, `S6_2` and `LOOP` do carry Japanese text. Found and replaced in phase 6:
+    `movies.md`. `ROLE.STR` is English. No movie has speech.
+  - **Follow-up:** verify whether `e1_s74` (`12,180 B` boot VRAM upload) or `e2_s105`/`e2_s115` contain any small
     unflagged labels during the Phase 5 marker tour.

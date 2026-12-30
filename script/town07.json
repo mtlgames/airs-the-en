@@ -7342,7 +7342,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]子分５[n]ネズミたちの家には行ったか？[n]このアジトの裏に、[n]奴等の家があるんだじぇ",
-   "en": "You been to the mishe'sh housh yet? It'sh right behind thish hideout!",
+   "en": "You been to the mice's place yet? It'sh right behind thish hideout!",
    "status": "done"
   },
   {
@@ -7540,7 +7540,7 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]ちきしょう・・・！[n]やい、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]おぼえてろ！[voice:3]",
-   "en": "Blimey, you rotten...! Oi, {hero}! I won't forget this!",
+   "en": "Damn it...! Oi, {hero}! You'll pay for this, mate!",
    "status": "done"
   },
   {
@@ -7900,7 +7900,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:0][color:6]ローウェイ[n]今から、子分たちが言う[n]文章を覚えて、問題に答えろ！[voice:5]",
-   "en": "My boys here are gonna tell you a story. Memorize it, then answer my question!",
+   "en": "My crew here's gonna tell ya a story. Memorize it, then answer my question!",
    "status": "done"
   },
   {
@@ -8080,7 +8080,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[color:6]ローウェイ[n][voice:0]だーっはっはっはっはっ！[n]ひっかかったなぁ！！[voice:2]",
-   "en": "Gwah hah hah hah hah! You fell for it!!",
+   "en": "Daaa ha ha ha ha! Ya fell for it!!",
    "status": "done"
   },
   {
@@ -8323,7 +8323,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:0]オレの子分たちが言うことを[n]ヒントにして、[n]世界のどこかに隠されている、[n]３桁の数字を見つけて来いや！[voice:5]",
-   "en": "My boys are gonna give you some hints. Use 'em to track down a 3-digit number that's hidden somewhere out in the world!",
+   "en": "My crew's gonna give you some hints. Use 'em to track down a 3-digit number that's hidden somewhere out in the world!",
    "status": "done"
   },
   {
@@ -8854,7 +8854,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:0]さあ、行かんかい！！[n]いちびっとったらアカンで！[n][speed:05]しっかりな・・・[voice:2]",
-   "en": "Now get goin'!! No clownin' around out there! [speed:05]Do it right, kid...",
+   "en": "Now get goin'!! No clownin' around out there! [speed:05]Hang in there, kid...",
    "status": "done"
   },
   {
@@ -9565,7 +9565,7 @@
    "box": "dialogue",
    "speaker": "0073",
    "jp": "お前みたいな偽善者には、[n]アタイ達の本当の悲しみなんか[n]分かりゃしないのさ！！",
-   "en": "A phony like you could never understand what we really go through!!",
+   "en": "A phony like you could never understand how much we're hurting!!",
    "status": "done"
   },
   {
@@ -10024,7 +10024,7 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0]それに次のチェックポイントへの[n]特別な近道も教えますから！！[n]なんとかお願いします！！[n]あ、おっきい声出しちゃった！[voice:5]",
-   "en": "And we'll tell you a special shortcut to the next checkpoint, too!! Please, we're begging you!! Oh, no, I got loud!",
+   "en": "And we'll tell you a special shortcut to the next checkpoint, too!! Please, we're begging you!! Oh, dear, I was shouting!",
    "status": "done"
   },
   {
@@ -11509,7 +11509,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]もう、嫁入り前の体を[n]傷物にしてぇ～！[n]絶対、慰謝料ふんだくってやる！[voice:3]",
-   "en": "Ohhh, she went and banged me up, and I'm not even married yet! I'm going to squeeze some compensation out of them if it's the last thing I do!",
+   "en": "Ohhh, she went and banged me up! Who's gonna marry me now!? I'm going to squeeze some compensation out of them if it's the last thing I do!",
    "status": "done"
   },
   {
@@ -11581,7 +11581,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さてと・・・あの失礼な女は[n]どこかしら？[n]高額な慰謝料を請求してやるわ！[n]なんたって、嫁入り前の・・・[voice:5]",
-   "en": "Now, then... Where's that rude woman? I'm going to demand a whole lot of compensation! After all, I'm not even married y...",
+   "en": "Now, then... Where's that rude woman? I'm going to demand a fortune in compensation! Why, I'm a young lady of marriageable age and...",
    "status": "done"
   },
   {
@@ -11698,7 +11698,7 @@
    "box": "dialogue",
    "speaker": "0044",
    "jp": "[color:6]社長[n][voice:0]空！？　空だと！！[n]もしも空中戦にもつれ込んで[n]金だけ奪われたりしたら・・・[voice:5]",
-   "en": "The sky!? In the SKY!? What if it turns into a dogfight, and they make off with the money and nothing else...?",
+   "en": "The sky!? In the SKY!? What if it turns into a dogfight and they take the money without giving Karen back...?",
    "status": "done"
   },
   {
@@ -12121,7 +12121,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どんな風に？[voice:5]",
-   "en": "Set it how?",
+   "en": "How'd you do that?",
    "status": "done"
   },
   {
@@ -14038,7 +14038,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]でぇたぁ～！　かんにんしてぇ～！[voice:4]",
-   "en": "Here we gooo! Go easy on us, will ya, boss?",
+   "en": "Aw, here we gooo! Give us a break, boss! We ain't done nothin'!",
    "status": "done"
   },
   {
@@ -14578,7 +14578,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]誰のおかげで[color:5]天空魚[color:7]が・・・[n]いや、世界が繁栄（はんえい）していると思っているんだ！！[voice:3]",
-   "en": "Who do they think they've got to thank for all the [color:5]sky fish[color:7]... I mean, for the world doing so well!!",
+   "en": "Who do they think they've got to thank for the [color:5]sky fish[color:7] thriving... I mean, for the whole WORLD thriving!?",
    "status": "done"
   },
   {
@@ -15505,7 +15505,7 @@
    "box": "dialogue",
    "speaker": "0073",
    "jp": "[color:6]子分２[n]バカね、あんたは、お留守番！",
-   "en": "Don't be silly. YOU are minding the house!",
+   "en": "Dream on, stupid! YOU'RE staying here to guard the place!",
    "status": "done"
   },
   {
@@ -16405,7 +16405,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:2][speed:02]そんな・・・[n][wait][speed:02]サインなんて考えてないわ。[n][speed:01]　",
-   "en": "Oh, stop... [wait][speed:02]I haven't even thought about signing autographs.",
+   "en": "Oh, stop... [wait][speed:02]I haven't even practiced my autograph yet!",
    "status": "done"
   },
   {
@@ -16441,7 +16441,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]うるさい！！",
-   "en": "Oh, hush!!",
+   "en": "Oh, shut UP!!",
    "status": "done"
   },
   {
@@ -16585,7 +16585,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]子分５[n]てめぇ！[n]ボスの好意を、踏みにじる気か！？",
-   "en": "Hey! You gonna shtomp all over the bossh'sh kindnessh!?",
+   "en": "Hey! The bossh makesh you an offer and you shpit in hish face!?",
    "status": "done"
   },
   {
@@ -16783,7 +16783,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]アザトスの手記は見たいし、[n]でも、クイズが解けないで[n]レースにリタイアするのは嫌だし[n]・・・どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
-   "en": "I want to see Azathos's memoir, but I'd hate to drop out of the race because we couldn't solve a quiz... What do we do, {hero}?",
+   "en": "I want to see Azathos's memoir, but I don't wanna drop out of the race just because we flunked a quiz... What do we do, {hero}?",
    "status": "done"
   },
   {

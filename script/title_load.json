@@ -83,7 +83,7 @@
    "box": "title_load",
    "max": 72,
    "jp": "ロード中にメモリーカードを　　　　　　　　　　　　抜いちゃだめよ！！　　",
-   "en": "Do not remove the MEMORY CARD[n]while loading!!",
+   "en": "Don't pull out the MEMORY CARD[n]while I'm loading!!",
    "status": "done"
   },
   {

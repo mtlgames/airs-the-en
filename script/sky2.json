@@ -3613,7 +3613,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なにが気配り屋さんよ。[n]ただ、[name:M][name:N][name:O][name:P][name:Q][name:R]の鳴き声に、[n]反応しただけじゃない。[voice:5]",
-   "en": "Thoughtful, my foot. All she did was react to {pet} squeaking.",
+   "en": "Thoughtful, my foot! She only noticed because {pet} squeaked!",
    "status": "done"
   },
   {
@@ -6673,7 +6673,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]しかし、戦闘やエンジントラブルに見舞われ、かなりのロスタイムを[n]要する選手も見うけられます！[speed:45]　[speed:01]",
-   "en": "However! Hit by battles and engine trouble, some of the racers appear to be losing quite a lot of time!",
+   "en": "But battles and engine trouble are costing some racers precious time!",
    "status": "done"
   },
   {
@@ -6907,7 +6907,7 @@
    "box": "dialogue",
    "speaker": "0102",
    "jp": "お兄ちゃん、もう何年も前に、[n][color:1]サウスアイランド[color:7]を出ていったきりだったんですよ。",
-   "en": "My brother left [color:1]South Island[color:7] years and years ago, and we hadn't seen him since.",
+   "en": "My brother left [color:1]South Island[color:7] years and years ago, and I haven't seen him since.",
    "status": "done"
   },
   {
@@ -7762,7 +7762,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "おれさ、ひどい方向オンチでさ。[n]目的の場所にたどり着くのに、[n]ひどいときで丸１日かかっちゃう。",
-   "en": "See, I've got this terrible sense of direction. On a bad day, it takes me one whole day to get where I'm going.",
+   "en": "See, I've got this terrible sense of direction. Sometimes it takes me a whole day to get where I'm going.",
    "status": "done"
   },
   {
@@ -10084,7 +10084,7 @@
    "box": "dialogue",
    "speaker": "0014",
    "jp": "[voice:0]これは、私とあなたの将来・・・[n]い、いや、何でもない。[voice:4]",
-   "en": "This is for our future, yours and mi... N-No, it's nothing.",
+   "en": "This is about our future together... I-I mean, never mind!",
    "status": "done"
   },
   {
@@ -12100,7 +12100,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なっ・・なんて女！[n][voice:3]",
-   "en": "Wh-What a nerve!",
+   "en": "Th-The nerve of that woman!",
    "status": "done"
   },
   {
@@ -12343,7 +12343,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ピ、ピッキー！？[voice:4]",
-   "en": "P-Poor little thing!?",
+   "en": "L-Little buddy!?",
    "status": "done"
   },
   {
@@ -12640,7 +12640,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[speed:01]よし、なんとかお願いして、[n][speed:01]もう一度だけ配達させてもらおう。[speed:01]なんとか汚名返上しなくっちゃ！[speed:30]　[speed:01]",
-   "en": "Okay! We'll beg and plead [speed:01]until they let us make just one more delivery. [speed:01]We've gotta clear our good name!",
+   "en": "Okay! We'll beg and plead [speed:01]until they let us make just one more delivery. [speed:01]We've gotta redeem ourselves!",
    "status": "done"
   },
   {
@@ -12775,7 +12775,7 @@
    "box": "dialogue",
    "speaker": "0074",
    "jp": "今やフローティアの磁場は、完全にバランスを失い、各地でその被害が相次いでいる。[n]中でも、[color:2]ホワイクロット[color:7]は・・・",
-   "en": "Floatia's magnetic field is now completely out of balance. One place after another is suffering for it. And worst of all, [color:2]Whyclot[color:7] is...",
+   "en": "Floatia's magnetic field is now completely out of balance. One place after another is suffering for it. And [color:2]Whyclot[color:7] in particular...",
    "status": "done"
   },
   {
@@ -12910,7 +12910,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『おすましポーズで』[n]　『セクシーポーズで』[n]　『どうでもいいよ』",
-   "en": "'Something prim.'[n]'Something sexy.'[n]'Whatever.'",
+   "en": "'Something prim.'[n]'Something flirty.'[n]'Whatever.'",
    "status": "done"
   },
   {
@@ -13405,7 +13405,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]セミット[n][voice:0]むむ、[name:A][name:B][name:C][name:D][name:E][name:F]チーム発見！！[voice:5]",
-   "en": "Aha, Team {hero}, spotted!!",
+   "en": "Aha! Team {hero} spotted!!",
    "status": "done"
   },
   {
@@ -13585,7 +13585,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『売ってください』[n]　『あきらめます』",
-   "en": "'I'll take it, please.'[n]'I'll pass.'",
+   "en": "'Please sell it to me.'[n]'I'll pass.'",
    "status": "done"
   },
   {

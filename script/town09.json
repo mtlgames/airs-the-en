@@ -1807,7 +1807,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]１０年前、[n][color:3]カダスゲート[color:7]、飛び込んで死んだ。[n][color:4]エンジェルサスラ[color:7]、守られた。[voice:5]",
-   "en": "10 years ago, he flew into the [color:3]Kadath Gate[color:7], and died. [color:4]Angel Sasra[color:7] was protected.",
+   "en": "Ten years ago, he flew into the [color:3]Kadath Gate[color:7]. Died. [color:4]Angel Sasra[color:7] was saved.",
    "status": "done"
   },
   {
@@ -1816,7 +1816,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]予測もしないアクシデント。[n]飛び込んだのは、自らの意志。[n]使命を果たす、強い意志。[voice:5]",
-   "en": "An accident no one foresaw. He chose to fly in. He was determined to fulfill his mission.",
+   "en": "An accident no one foresaw. But he chose to fly in. Chose to see his duty through.",
    "status": "done"
   },
   {
@@ -3454,7 +3454,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:3]ピキキモノ！",
-   "en": "Pikifuuu!",
+   "en": "Piki-fuuul!",
    "status": "done"
   },
   {

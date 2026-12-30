@@ -3554,7 +3554,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[voice:0][color:6]フェイ[n]ちがいまちゅ！　ちがいまちゅ！[n]私の物、ちがいまちゅ！[n]アナタの物、ちがいまちゅ！[voice:3]",
-   "en": "No! No! It ith not a mine! It ith not a yourth!",
+   "en": "No! No![n]It ith not mine![n]It ith not yourth!",
    "status": "done"
   },
   {
@@ -4337,7 +4337,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[color:6]クェーサー[n][voice:0]気持ちを引き締めて、[n]心してやりな・・・坊や。[voice:5]",
-   "en": "Pull yourself together, and brace yourself for what's ahead... kid.",
+   "en": "Stay sharp.[n]Be ready for anything... kid.",
    "status": "done"
   },
   {
@@ -5201,7 +5201,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]何なのよ、あの意味深な笑い方・・気になるじゃないねぇ[voice:5]",
-   "en": "What was with that creepy, knowing laugh? Now it's going to bug me",
+   "en": "What was with that creepy, knowing laugh? Now it's going to bug me.",
    "status": "done"
   },
   {
@@ -6713,7 +6713,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]いくら、俺たちが[n]魔法学校の落ちこぼれだって[n]そこまでは、腐ってないもんね。[voice:3]",
-   "en": "We may have flunked out of Magic School, but at least we're not THAT rotten, so there!",
+   "en": "We may be the flunkouts at Magic School, but at least we're not THAT rotten, so there!",
    "status": "done"
   },
   {
@@ -7991,7 +7991,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]あちゃ・・・[n]オイラも同じことしようと[n]思ったんだもんネ。[voice:4]",
-   "en": "Oh, man... I was trying to do the same thing, so there.",
+   "en": "Aw, man... That's what I was trying to do, too...",
    "status": "done"
   },
   {
@@ -8477,7 +8477,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]オヤジが言うには、いつか見た幽霊[color:3]船が再び現れやがったせいだとさ。[color:3]気の利かない冗談をはき、無理して[color:3]笑うオヤジの背中・・・",
-   "en": "The way he tells it, it's because a ghost ship he'd once seen went and showed up again. My old man's back, as he cracked his clumsy jokes and forced himself to laugh...",
+   "en": "The way he tells it, that ghost ship he'd seen once before went and showed up again. I can still see my old man with his back to me, cracking those lame jokes and forcing himself to laugh...",
    "status": "done"
   },
   {
@@ -8603,7 +8603,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]かなり激しい乱気流があると聞くが[color:3]なあに、このオレ様に、怖いものは[color:3]何もないのだ！",
-   "en": "I hear the turbulence there is pretty fierce. Bah! The great me fears nothing at all!",
+   "en": "I hear the turbulence there is pretty fierce. Bah! As if anything could scare a man like me!",
    "status": "done"
   },
   {
@@ -9755,7 +9755,7 @@
    "box": "dialogue",
    "speaker": "0001",
    "jp": "[color:3]今も、わずかだが下降し続けているので、ツアー添乗員は、その都度、エリアの位置を確認する事。　現在中空層北エリア（水の月１日）",
-   "en": "Even now it keeps sinking, if only slightly, so tour guides should check the area's position every time. Currently in the north area of the Mid Sky (1st of Water Month)",
+   "en": "The area is still sinking little by little, so tour guides should check its position before each trip. Currently in the north area of the Mid Sky (1st of Water Month)",
    "status": "done"
   },
   {
@@ -11240,7 +11240,7 @@
    "box": "dialogue",
    "speaker": "0098",
    "jp": "スーパーアイドルの私が、[n]なんでこわれた浮空機と一緒に写らなきゃならないのよ！",
-   "en": "I'm a super idol! Why should I have to have my picture taken with some broken-down skycraft!?",
+   "en": "I'm a super idol! Why should I pose next to some broken-down skycraft!?",
    "status": "done"
   },
   {
@@ -11321,7 +11321,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "ああ・・・[speed:15]　[speed:01]どうしよう・・・[n][wait]サンタミさんを怒らせちゃった。",
-   "en": "Aah... [speed:15][speed:01]What do I do now... [wait]You made Santami-san angry.",
+   "en": "Aah... [speed:15] [speed:01]What do I do now... [wait]Now Santami-san's mad...",
    "status": "done"
   },
   {
@@ -11528,7 +11528,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "先生のネガも使えないなぁ・・・",
-   "en": "And then we couldn't use the Sensei's negatives, either...",
+   "en": "And then we couldn't use Sensei's negatives, either...",
    "status": "done"
   },
   {

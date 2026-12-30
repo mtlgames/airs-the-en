@@ -4900,7 +4900,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:6]マサの声[n]エンジンから煙出てるよぉ。[speed:45]　[speed:01]",
-   "en": "There's smoke comin' out o' yer engine.",
+   "en": "Hey, there's smoke comin' out of your engine!",
    "status": "done"
   },
   {
@@ -4945,7 +4945,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:6]アルフレッドの声[n]く、くやしい～ッ！！[n]こんなことは、私のアナウンサー人生ではじめてです。[speed:45]　[speed:01]",
-   "en": "C-curse you!! Nothing like this has ever happened to me in all my life as an announcer!",
+   "en": "Oh, it's just not faaair!! This is a first in my whole career as an announcer!",
    "status": "done"
   },
   {
@@ -4990,7 +4990,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『ちょっとつきあって欲しい』[n]　『じつは、大切なものが・・』",
-   "en": "'Come with us for a bit.'[n]'You see, our treasure...'",
+   "en": "'Come with us for a bit.'[n]'Something precious to us...'",
    "status": "done"
   },
   {
@@ -5143,7 +5143,7 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[color:6]テツ[n][voice:0]くそ、あいつら・・・[voice:5]",
-   "en": "Darn them. They really...",
+   "en": "Damn it, those guys...",
    "status": "done"
   },
   {
@@ -5188,7 +5188,7 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[color:6]マサ[n][voice:0]そんなあ、[n]勝ち目なんかないよう！[voice:4]",
-   "en": "Aww, but we ain't got a chance o' winnin'!",
+   "en": "Awww, but there's no way we can win!",
    "status": "done"
   },
   {
@@ -6052,7 +6052,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]・・・フッ、[n]パンサーのザコ相手に要らぬ加勢、まあ、足手まといになるなよ。[voice:5]",
-   "en": "...Hmph. I need no help against Panther's small fry. Very well, but see that you do not slow me down.",
+   "en": "...Hmph. I need no help against Panther's foot soldiers. Very well, but see that you do not slow me down.",
    "status": "done"
   },
   {
@@ -6637,7 +6637,7 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[color:6]マサ[n][voice:0]レースに参加している、[n]他の浮空機が近くに見えますか？[voice:5]",
-   "en": "D'ya see any o' the other racers' skycraft round here?",
+   "en": "Do you see any of the other racers' skycraft around here?",
    "status": "done"
   },
   {
@@ -6817,7 +6817,7 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[color:6]マサ[n][voice:0]いったん怒ると、[n]氷のように冷たく、[n]極悪非道になっちゃう。[voice:4]",
-   "en": "Once she gets mad, she goes cold as ice, an' then she's a right fiend.",
+   "en": "Once she gets mad, she's cold as ice and just plain mean.",
    "status": "done"
   },
   {
@@ -9418,7 +9418,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]世間なんかの言う事に[n]振り回されたら、[n]ロクなことにならんぞ。[voice:5]",
-   "en": "Let what the world says jerk you around, and you'll never come to any good.",
+   "en": "Let the crowd push you around and you'll never get anywhere, brats!",
    "status": "done"
   },
   {
@@ -9976,7 +9976,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0]早く、あいつと宿命のバトルを[n]やりてぇんだ！[voice:5]",
-   "en": "I can't wait to fight that fated battle with him!",
+   "en": "Him and me, we're destined to fight! Can't happen soon enough!",
    "status": "done"
   },
   {
@@ -11938,7 +11938,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あんたたちの代わりに！[n]ローウェイに捕まってんのよ！！[voice:3]",
-   "en": "Caught, that's what! Lowei's got our friend locked up in place of you guys!!",
+   "en": "In YOUR place! Lowei's holding our friend hostage because of you guys!!",
    "status": "done"
   },
   {

@@ -4627,7 +4627,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "若旦那なんてもんじゃない、[n]どうしようもない、バカ旦那さ[n]先代までは、もうちょっとマシ[n]だったんだけどなァ・・・",
-   "en": "Young master, my foot. He's a hopeless young DISASTER. Up to the one before him, they were a little better than that, but...",
+   "en": "Young master, my foot. He's a hopeless young DISASTER. At least the chairmen before him were a little better...",
    "status": "done"
   },
   {
@@ -4942,7 +4942,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:3][voice:0]なーんか、感じ悪い人たち。[n]特に、何？　あの会長[voice:3]・・・[n][voice:0]絶対、やなヤツだよアイツ！[voice:3]",
-   "en": "Those people kinda give me the creeps. Especially that, what, that chairman[voice:3]... [voice:0]He's a total jerk, I just know it!",
+   "en": "Those people kinda give me the creeps. And what's WITH that chairman[voice:3]... [voice:0]He's a total jerk, I just know it!",
    "status": "done"
   },
   {
@@ -5140,7 +5140,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]ダメだ、[name:A][name:B][name:C][name:D][name:E][name:F][n]悲しいけど、これが現実なのね・・日頃の行いが悪かったのかしら。[voice:4]",
-   "en": "It's no use, {hero}. It's sad, but this is reality, isn't it.. Maybe it's because we don't behave ourselves.",
+   "en": "It's no use, {hero}. I hate to admit it, but we didn't make it.. Maybe we haven't been good enough lately.",
    "status": "done"
   },
   {
@@ -6004,7 +6004,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:6]クールな男[n]ここのリゾートは最高だね！[n]ギブミー・サムドリンク・[n]プリーズ！",
-   "en": "This resort is the greatest! Giiive me some drink, pleeease!",
+   "en": "This resort is the greatest! Giiive me a drink, s'il vous plait!",
    "status": "done"
   },
   {
@@ -6346,7 +6346,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]マスター[n]その前に、あんたは相手のことを[n]愛してあげたのかい？[n]今よりももっと・・・",
-   "en": "Before that, did you ever love HIM like that? More than you do now...",
+   "en": "Well, have you tried loving HIM a little more first? More than you do now...",
    "status": "done"
   },
   {
@@ -7597,7 +7597,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "[color:6]めでたい男[n]オ、オレ、買っちゃおう！",
-   "en": "I-I'm gonna buy one!",
+   "en": "I-I'm sold!",
    "status": "done"
   },
   {
@@ -7939,7 +7939,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]怪しげなオヤジ[n]今のうちだけだぞォ[n]少年よ、大志を抱け[n]中年よ、妻子を抱けってな。",
-   "en": "Better enjoy it while it lasts, eh? Like they say: Boys, be ambitious! Husbands, be home by six!",
+   "en": "Better enjoy it while it lasts, eh? Like they say, boys, embrace your dreams! Men, embrace your wives and kids!",
    "status": "done"
   },
   {
@@ -8749,7 +8749,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]未成年の為、その疑惑の少年の名は[color:3]紙面では明かせないが、某有名パイ[color:3]ロットの息子で、その父親に対する[color:3]コンプレックスが、今回の事件を",
-   "en": "As he is a minor, we cannot print the name of the boy in question, but he is the son of a certain famous pilot. Could a complex about his father",
+   "en": "As he is a minor, we cannot print the boy's name, but he is the son of a certain famous pilot. Could living in his father's shadow",
    "status": "done"
   },
   {
@@ -8758,7 +8758,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]引き起こした要因として考える事も[color:3]出来るのではないだろうか。",
-   "en": "be considered one of the factors that brought about this incident?",
+   "en": "have driven him to do such a thing?",
    "status": "done"
   },
   {
@@ -10297,7 +10297,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]パーティーの時間になったら[n]俺たちも、顔を出すよ。[voice:5]",
-   "en": "When it's time for the party, we'll show our faces, too.",
+   "en": "We're gonna drop by for the party, too.",
    "status": "done"
   },
   {
@@ -10414,7 +10414,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ、まだゴールしてないの？[n][voice:4]",
-   "en": "No way, he hasn't reached the goal yet?",
+   "en": "Oh no... He still hasn't crossed the finish line?",
    "status": "done"
   },
   {
@@ -11071,7 +11071,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0]な～に、バカな事、言ってるんだ。その気持ちだけで十分さ。[voice:2]",
-   "en": "Aw, don't be silly. Just offering means enough to me.",
+   "en": "Aw, don't be silly. Just knowing you'd do that for me is enough.",
    "status": "done"
   },
   {
@@ -11278,7 +11278,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n][voice:0]とにかく、私たちも空へ[n]逃げ出しましょう！！[voice:4]",
-   "en": "A-Anyway, let's get away into the skyyy, too!!",
+   "en": "A-Anyway, we'd better take to the skyyy, too!!",
    "status": "done"
   },
   {
@@ -12808,7 +12808,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やったー！　ついにゴールだ！[voice:2]",
-   "en": "We did it! We finally made it to the goal!",
+   "en": "We did it! We finally crossed the finish line!",
    "status": "done"
   },
   {
@@ -14068,7 +14068,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]チェックインリミット、過ぎてるじゃない！[voice:3]",
-   "en": "Hey, we've gone past the check-in limit!",
+   "en": "Oh no! We've missed the check-in deadline!",
    "status": "done"
   },
   {

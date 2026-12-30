@@ -24,6 +24,7 @@ Return only the report as your final message.
 ### Issues
 #### Critical (continuity break, reveal given away, wrong speaker)
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
+Important means a player would misread the scene, or a voice, joke or emotion plainly breaks. A matter of taste is Minor.
 #### Minor (deferred to the polish pass; at most 8)
 Each on ONE line, exactly: `- id | problem in a few words | full corrected English line` (the corrected line keeps every control code).
 ### Assessment

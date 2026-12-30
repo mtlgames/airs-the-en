@@ -5046,7 +5046,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n][voice:3]キィー！！[n]あたしは、ここにいるダワサ！！[voice:5]",
-   "en": "Eeeek!! I'm right HERE, darlings!!",
+   "en": "Aaargh!! I'm right HERE, darlings!!",
    "status": "done"
   },
   {
@@ -5145,7 +5145,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[voice:0]みんなの前であんたらの化けの皮を引っぱがしたげるわさ！[voice:3]",
-   "en": "I'll tear off that mask of yours right in front of everyone, darling!",
+   "en": "I'll show everyone what you nobles are REALLY like, darlings!",
    "status": "done"
   },
   {
@@ -5280,7 +5280,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[voice:0][color:6]カンタール[n]・・お・え・・・ワサッ！・・・[voice:4]",
-   "en": "..He..p... dar..ng!! ...",
+   "en": "..I wo..'t... for..et th..!! ...",
    "status": "done"
   },
   {
@@ -5406,7 +5406,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "ウぅぅ・・・",
-   "en": "Uuugh...",
+   "en": "Boo hoo hoo...",
    "status": "done"
   },
   {
@@ -6675,7 +6675,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n][voice:0]あ、あんたたち・・・[voice:3]",
-   "en": "Oh, it's you two...",
+   "en": "Y-You two...",
    "status": "done"
   },
   {
@@ -7476,7 +7476,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0]おかちいでちゅね。[n]リタイヤはしてないはずなのに、[n]どこにもいないんでちゅ。[voice:5]",
-   "en": "That ith odd. He thould thtill be in the race. But I can't find him anywhere.",
+   "en": "That ith odd. He thould be in the race. But I can't find him anywhere.",
    "status": "done"
   },
   {
@@ -11922,7 +11922,7 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "その大儀を成し遂げるために、[n]日々の些事とて決して[n]疎かにしてはなりませぬ。",
-   "en": "If you are to accomplish that great cause, you must never neglect even the small matters of each day.",
+   "en": "To fulfill that great mission, you must never neglect even the smallest matters of daily life.",
    "status": "done"
   },
   {
@@ -12210,7 +12210,7 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "Ｂｉｎｇｂｏｗ・・・[n]ま、早い話、お金が足らんのよね。・・・出直してくるがよい。",
-   "en": "Bingbow... Well, long story short, you're short on cash. ...Begone, and return when thou hast more.",
+   "en": "Brrroooke... Well, long story short, you're short on cash. ...Begone, and return when thou hast more.",
    "status": "done"
   },
   {
@@ -12651,7 +12651,7 @@
    "box": "dialogue",
    "speaker": "0057",
    "jp": "[color:6]ムーチャス[n][voice:0]・・・実はな、そのＢｅｆ１で、[n]カンタールは、死ぬことになる。[n]それは、あの偽者も知らない。[voice:5]",
-   "en": "...The fact is, Cantar is going to die in that Bef-1. Even our fake does not know that.",
+   "en": "...The fact is, Cantar is going to die in the ring at this year's Bef-1. Even our fake does not know that.",
    "status": "done"
   },
   {
@@ -15729,7 +15729,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]確か、[color:3]朝８：００[color:7]って[n]言ってたわよね！[voice:3]",
-   "en": "I'm pretty sure they said [color:3]8:00 in the morning[color:7]!",
+   "en": "I'm pretty sure they said [color:3]AM 8:00[color:7]!",
    "status": "done"
   },
   {
@@ -16395,7 +16395,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]私たちに分からないように、[n]そんな事をしてるなんて[n]どういう事？[voice:3]",
-   "en": "What do you mean, they're doing it behind our backs? What's going on?",
+   "en": "Why would they go to all that trouble to keep us from finding out?",
    "status": "done"
   },
   {
@@ -16701,7 +16701,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]迷っている女[n]やっぱり聞いてくれる？[n]私の悩み・・・",
-   "en": "Won't you hear me out after all? This problem of mine...",
+   "en": "So you'll hear me out after all? About my problem...",
    "status": "done"
   },
   {
@@ -16728,7 +16728,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]迷っている女[n]聞いてくれる？[n]私の悩み・・・",
-   "en": "Will you hear me out? This problem of mine...",
+   "en": "Can I tell you what's been bothering me...?",
    "status": "done"
   },
   {
@@ -16899,7 +16899,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『勝手にして』[n]　『じゃあ、決めてあげる』",
-   "en": "'Do whatever you want'[n]'Then we'll decide for you'",
+   "en": "'Do whatever you want'[n]'Then I'll decide for you'",
    "status": "done"
   },
   {
@@ -17070,7 +17070,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どこいくの、[name:A][name:B][name:C][name:D][name:E][name:F]！？[n]早く、空へ！！[voice:3]",
-   "en": "Where are you going, {hero}!? Hurry, to the sky!!",
+   "en": "Where are you going, {hero}!? Get us airborne, quick!!",
    "status": "done"
   },
   {

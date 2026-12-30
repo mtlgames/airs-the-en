@@ -1308,7 +1308,7 @@
    "box": "news_articles",
    "max": 180,
    "jp": "浮空中、近くに大陸や浮遊物がある場合マップ上の自機が反応し点滅を始める。また、その対象物との高度差によって、上下３段階のマーカーが表示される。　　　　　　　　　　　　　ラウルより　",
-   "en": "When you fly near a continent or floating object, your craft blinks on the map. A marker with three levels, up and down, shows the altitude difference. From Raoul",
+   "en": "Fly near a continent or floating object and your craft will blink on the map, m'boy. The marker shows how far above or below you it is in three steps. From Raoul",
    "status": "done"
   },
   {
@@ -1371,7 +1371,7 @@
    "box": "news_articles",
    "max": 180,
    "jp": "愚者ゆえの、愚行により、滅びし母なるサスラ。　時を超え、この世に蘇りしははじまりのおわり・・・おわりのはじまり・・・さすれば十年ごとに高まる鼓動しずめる使命果たされし　　　　　　　",
-   "en": "By fools' folly fell Mother Sasra. Reborn beyond time... the end of the beginning, the beginning of the end... The ten-yearly pulse is stilled, the duty fulfilled.",
+   "en": "By fools' folly fell Mother Sasra. Reborn beyond time... the end of the beginning, the beginning of the end... Then the ten-yearly pulse is stilled, the duty done.",
    "status": "done"
   },
   {
@@ -1416,7 +1416,7 @@
    "box": "news_articles",
    "max": 180,
    "jp": "その名の通り、重力に反発する鉄であり浮遊文明にとって無くてはならない物。限りある資源だが、最近、某大企業が、これを乱獲しているという。　　　　　一連の異状現象は、その為なのかっ！？",
-   "en": "As its name says, it's iron that resists gravity, vital to our floating culture. It's limited, yet a certain big company overmines it. Is that behind the strange events!?",
+   "en": "Gravite is iron that defies gravity. Our floating civilization depends on it, yet a certain big company is mining it to exhaustion. Could that explain the strange events!?",
    "status": "done"
   },
   {
@@ -2127,7 +2127,7 @@
    "box": "news_articles",
    "max": 180,
    "jp": "イカサマの神と呼ばれたＳ．ゲーが、勝ちたい貴方のために究極のイカサマ法をそしてカジノの店員のために究極のイカサマ防衛策を伝授。場所はハイソヒルズ教授料は１回１０００エアで受け付け中",
-   "en": "Want to win? S. Lick, the god of cheating, teaches the ultimate tricks AND how casino staff can foil them! Lessons in Haiso Hills, 1,000 Air each. Sign up now!",
+   "en": "Want to win? S. Lick, god of cheating, teaches the ultimate cheats and shows casino staff how to beat them! Haiso Hills, 1,000 Air per lesson. Sign up now!",
    "status": "done"
   },
   {

@@ -4365,7 +4365,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]決して許されることじゃないけど、本当に謝りたい・・って。[voice:5]",
-   "en": "That it's something that can never be forgiven, but she truly wants to apologize..",
+   "en": "She knows you can never forgive her, but she wants you to know how sorry she is..",
    "status": "done"
   },
   {
@@ -4455,7 +4455,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]バ～カ。[n]・・・もっと素直に喜べ。[voice:2]",
-   "en": "Idiot. ...Just be happy, would ya?",
+   "en": "Aw, ya dummy. ...It's okay to show how happy ya are.",
    "status": "done"
   },
   {
@@ -4635,7 +4635,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、言いがかりは、[n]やめてちょうだい！！[voice:3]",
-   "en": "Hey, stop making false accusations, would you!!",
+   "en": "Hey, quit accusing us of stuff we didn't do!!",
    "status": "done"
   },
   {
@@ -4959,7 +4959,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "まったく、中小企業の痛みを、[n]知って欲しいですね！！",
-   "en": "Honestly, I wish they knew what us small business owners go through!!",
+   "en": "Honestly, I wish they knew what we small business owners go through!!",
    "status": "done"
   },
   {
@@ -5688,7 +5688,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ゾミット[n]きみは、[name:A][name:B][name:C][name:D][name:E][name:F]選手だろ！[n]あのアザトスの息子の！[voice:5]",
-   "en": "Hey, you're the racer {hero}! The son of that Azathos!",
+   "en": "Hey, you're the racer {hero}! Your dad's THE Azathos!",
    "status": "done"
   },
   {
@@ -7074,7 +7074,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]優しい目をした女[n]うん？　確か[speed:05]・・・センちゃん、[n][speed:02]とかいう名前だったかな？",
-   "en": "Hm? If I remember right[speed:05]... [speed:02]Sen-chan, was it? Some name like that.",
+   "en": "Hm? If I remember right[speed:05]... Sen-chan, [speed:02]was it? Some name like that.",
    "status": "done"
   },
   {
@@ -7083,7 +7083,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "お前に恨まれても構わない、[n]ただ元気な姿を一目みたい！[n]・・・って、いつも言ってたわよ。",
-   "en": "\"I don't care if you hate me, I just want one look at you, alive and well!\" ...That's what she was always saying.",
+   "en": "\"Even if you hate me, I just want to see you alive and well, just once!\" ...That's what she was always saying.",
    "status": "done"
   },
   {
@@ -7110,7 +7110,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "あら、ホント？[n]ちゃんと生きてたのね！",
-   "en": "Oh, really? So she really was alive!",
+   "en": "Oh, really? So she's alive! Thank goodness!",
    "status": "done"
   },
   {
@@ -7767,7 +7767,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "ぐやじい～！！[n]お～いおいおいおい・・・[n]お～いおいおいおい・・・",
-   "en": "It's not faaaair!! Waaah hah hah hah... Waaah hah hah hah...",
+   "en": "It's not faaaair!! Boo hoo hoo hoo... Boo hoo hoo hoo...",
    "status": "done"
   },
   {
@@ -8019,7 +8019,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]古株[n]失礼な！[n]ワシらは、ここで浮遊しながら生活しとるボートピープルじゃ！",
-   "en": "How rude! We're the Boat People! We live here, drifting on the air!",
+   "en": "Watch your mouth! We're the Boat People! We live here, drifting on the air!",
    "status": "done"
   },
   {
@@ -9828,7 +9828,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0]手に入れたもの、違いまちゅ。[n][color:5]天空魚[color:7]でちゅ・・・・[n]・・・アガ・アガガガガ・・[voice:3]",
-   "en": "It ith not a \"thomething we got\". It ith a [color:5]sky fish[color:7]... ...Aga, agagagaga...",
+   "en": "It ithn't a \"we got it.\" It ith a [color:5]sky fish[color:7]... ...Aga, agagagaga...",
    "status": "done"
   },
   {
@@ -10449,7 +10449,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ほんっとになんでもポイポイ捨てていく、最低の男ねっ！！[n]何様のつもりかしら！？[voice:5]",
-   "en": "He just tosses everything away, doesn't he? What a creep!! Who does he think he is!?",
+   "en": "He'll dump anything, won't he? What a creep!! Who does he think he is!?",
    "status": "done"
   },
   {
@@ -11196,7 +11196,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ああっ！　遅かった！[n]あなた達、いい大人なのに、恥ってものはないの？[voice:5]",
-   "en": "Aaah! Too late! You're grown-ups, aren't you!? Have you no shame at all?",
+   "en": "Aaah! Too late! You're grown-ups! Aren't you even a little ashamed of yourselves!?",
    "status": "done"
   },
   {
@@ -11457,7 +11457,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あ！　開き直った！[n]もう許せないわ！[voice:3]",
-   "en": "Ah! Now they're being shameless about it! That does it, I won't stand for this!",
+   "en": "Ah! Now he's BRAGGING about it! That's it, I've had enough!",
    "status": "done"
   },
   {
@@ -11673,7 +11673,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]３位以降の選手も、チェックインを[speed:01]目指して、[color:1]サウスアイランド[color:7]の[n][speed:01]近空に迫ってきております！！[speed:45]　[speed:01]",
-   "en": "The racers in 3rd place and below are aiming to check in [speed:01]as well, and closing in on the skies [speed:01]near [color:1]South Island[color:7]!!",
+   "en": "And the rest of the pack is racing to check in [speed:01]as they close in on [color:1]South Island[color:7][speed:01]!!",
    "status": "done"
   },
   {
@@ -11682,7 +11682,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]その中には、なんと最年少チームの[speed:01][name:A][name:B][name:C][name:D][name:E][name:F]選手たちの姿も[n][speed:01]見受けられ・・・[speed:20]　[speed:01]",
-   "en": "And among them, folks, why, we can even see [speed:01]our youngest team, {hero} and company, [speed:01]coming into vie--",
+   "en": "And look who's among them, folks! It's [speed:01]{hero} and company, our youngest team, [speed:01]coming into vie--",
    "status": "done"
   },
   {

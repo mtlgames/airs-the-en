@@ -6391,7 +6391,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]キーッ！　あの男、許せない！[n]いっきに幻滅したわ、最低よッ！！[voice:3]",
-   "en": "Grrr! I'll never forgive that man! There goes my crush, just like that. He's the WORST!!",
+   "en": "Grrr! I'll never forgive that guy! And I thought he was so great! He's the WORST!!",
    "status": "done"
   },
   {
@@ -7111,7 +7111,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]うそ？　[color:5]天空魚[color:7]！？[n]欲しい、絶対欲しい！！[voice:5]",
-   "en": "No way! A [color:5]sky fish[color:7]!? I want it, I want it, I've GOT to have it!!",
+   "en": "No way! A tip on [color:5]sky fish[color:7]!? I want it, I want it, I've GOT to have it!!",
    "status": "done"
   },
   {
@@ -7354,7 +7354,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "もう、あきらめた方がいいのかも[n]しれんのぉ・・・[n]私の執念も、もはやこれまで。",
-   "en": "Perhaps it's time I gave up at last... I've held on this long, but I fear this is the end of it.",
+   "en": "Perhaps it's time I gave up at last... Even an obsessed old man like me has to let go sometime.",
    "status": "done"
   },
   {
@@ -9082,7 +9082,7 @@
    "box": "dialogue",
    "speaker": "0096",
    "jp": "[color:6]マニアな男[n]ミャンチョリはいいよな[n]あのキュートなヒップに[n]もうクギづけだよ。",
-   "en": "Myanchori's the best! That cute little wiggle of hers has got my eyes glued!",
+   "en": "Myanchori's the best! That cute little wiggle of hers... I just can't look away!",
    "status": "done"
   },
   {
@@ -9604,7 +9604,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]変なオジサン[n]ほほう・・なかなか交渉上手な[n]坊やッスねぇ。じゃあ、１０００エアで・・・",
-   "en": "Oho... You're quite the good haggler, kiddo. All right, let's say 1,000 Air...",
+   "en": "Oho... You're a good haggler, kiddo. All right, let's say 1,000 Air...",
    "status": "done"
   },
   {
@@ -10333,7 +10333,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "そう、おじさん油売ってんの",
-   "en": "Yep, I'm on the job. Just oiling around... get it?",
+   "en": "Yep, I sell oil. What, you thought I was just idling?",
    "status": "done"
   },
   {
@@ -10603,7 +10603,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]そ、そんな、私なんて・・[voice:2]ハハハ[n][voice:0]皆さんにお見せできるようなものはなにも持ち合わせてないしぃ～[voice:2]",
-   "en": "I-I mean, little old me...? [voice:2]Ha ha ha! [voice:0]It's not like I've got anything worth showing to an audiennnce...",
+   "en": "I-I mean, little old me...? [voice:2]Ha ha ha! [voice:0]It's not like I've got anything worth showing off on staaage...",
    "status": "done"
   },
   {
@@ -11386,7 +11386,7 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "でも、歌もいいけど[n]おしゃべりの方がおもしろかったわそうそう、今日のステージは[n][color:3]ＰＭ８：００[color:7]からよ。",
-   "en": "Her songs are nice and all, but her chatter was way funnier. Oh, right, today's show starts at [color:3]PM 8:00[color:7].",
+   "en": "Her songs are nice and all, but she really had me laughing between songs! Oh, right, today's show starts at [color:3]PM 8:00[color:7].",
    "status": "done"
   },
   {
@@ -14437,7 +14437,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]親探しは、ちょっと休憩だびさ。[n]相変らず[color:4]情報[color:7]はないけれど・・・",
-   "en": "We're takig a break from lookig for our parents. Still dot a scrap of [color:4]info[color:7], though...",
+   "en": "We're taking a little break frob looking for our parents. Still not a scrap of [color:4]info[color:7], though...",
    "status": "done"
   },
   {
@@ -18460,7 +18460,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]なに言ってるんだぅあ！！[n]そういう、いいかげんな情報で[n]混乱させたのは、お前たちだろう！[voice:3]",
-   "en": "What are ye on about!? You lot are the ones who muddled everybody up wi' that sloppy info!",
+   "en": "What are ye on about!? You lot are the ones who got us all mixed up wi' that bogus info!",
    "status": "done"
   },
   {
@@ -18541,7 +18541,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]じいや[n]そうですか・・・[n]誠に、ご苦労様でございます。",
-   "en": "I see... You have my deepest gratitude for all that you do.",
+   "en": "I see... You have my deepest gratitude for your service, sir.",
    "status": "done"
   },
   {
@@ -18613,7 +18613,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]正式にはリタイアじゃなくて[n]チームから除名ってことだびな。[voice:5]",
-   "en": "Officially, we're dot retiring. We're being taken off the teab.",
+   "en": "Officially, we're not retiring. We're being dropped frob the team.",
    "status": "done"
   },
   {
@@ -19135,7 +19135,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]やりましたね、[name:A][name:B][name:C][name:D][name:E][name:F]さん[n]２位でチェックインですよ！！[voice:2]",
-   "en": "You did it, {hero}-san! You checked in in second place!!",
+   "en": "You did it, {hero}-san! You checked in second!!",
    "status": "done"
   },
   {
@@ -19576,7 +19576,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ふ～ん、あらそう[n]でもいいわよ、頑張ったもんね！[n][name:A][name:B][name:C][name:D][name:E][name:F]！！[voice:2]",
-   "en": "Hmph, is that so. Well, who cares? You did your best! {hero}!!",
+   "en": "Hmph, is that so? Well, who cares? You did your best, {hero}!!",
    "status": "done"
   },
   {
@@ -19864,7 +19864,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ふ～ん、あらそう[n]でもいいわよ、頑張ったもんね[n][name:A][name:B][name:C][name:D][name:E][name:F]！！[voice:2]",
-   "en": "Hmph, is that so. Well, who cares? You did your best, {hero}!!",
+   "en": "Hmm, really?[n]Well, that's okay! You did your best,[n]{hero}!!",
    "status": "done"
   },
   {
@@ -19963,7 +19963,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]ちっ、やるじゃないか[n]・・・トップでチェックインだよ。[voice:3]",
-   "en": "Tch, not half bad... You're checked in at the very top.",
+   "en": "Tch, not half bad...[n]You checked in first.",
    "status": "done"
   },
   {
@@ -19999,7 +19999,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]ちっ、なまいきな[n]・・・２位でチェックインだよ。[voice:3]",
-   "en": "Tch, you cheeky brats... You're checked in at 2nd place.",
+   "en": "Tch, you cheeky brats...[n]You checked in second.",
    "status": "done"
   },
   {
@@ -20035,7 +20035,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]フン、にくたらしい[n]・・・３位でチェックインだよ。[voice:3]",
-   "en": "Hmph, you little pests... You're checked in at 3rd place.",
+   "en": "Hmph, you little pests...[n]You checked in third.",
    "status": "done"
   },
   {

@@ -2987,7 +2987,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n]お前を見てると、[n]うらやましいと思う時がある。[n][voice:5]",
-   "en": "Sometimes I look at you and feel envious.",
+   "en": "Sometimes I look at you and get a little jealous.",
    "status": "done"
   },
   {
@@ -3905,7 +3905,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]その、宿命の対決を、[n]こんなやり方で決着付けて[n]いいわけ？[voice:5]",
-   "en": "And you're okay with settling your big destined showdown like THIS?",
+   "en": "And you're really gonna settle that showdown of yours like THIS?",
    "status": "done"
   },
   {
@@ -4004,7 +4004,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0]くそぅ、キキィーッ！！[voice:3]",
-   "en": "Dammit! Grrraaaah!!",
+   "en": "Dammit! Kiiieee!!",
    "status": "done"
   },
   {
@@ -4409,7 +4409,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0]オヤジの跡も継がず、体制にこびてどうしようもない親不孝者だった。[voice:5]",
-   "en": "I didn't take over my old man's trade. I sucked up to the system. As sons go, I was hopeless.",
+   "en": "I turned my back on my old man's trade and sucked up to the system. What a lousy son I was.",
    "status": "done"
   },
   {
@@ -4508,7 +4508,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0][color:6]ボルツ[n]や、やめろ、放せっ！！[n]いやだ、やっぱり死ぬのは怖い・・[voice:5]",
-   "en": "S-stop it, let go!! No! I'm scared to die after all...",
+   "en": "S-stop it, let go!! No! I'm scared... I don't wanna die...",
    "status": "done"
   },
   {
@@ -4688,7 +4688,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]科学の進歩に反比例するように、衰退の一途をたどる魔法。その魔法の力でアンナセンド大陸が上昇するという何とも不思議な事件が起きた",
-   "en": "As if in inverse proportion to the progress of science, magic has been in steady decline. Yet now, in a most mysterious incident, the power of that very magic made the Annasend continent rise.",
+   "en": "As science has advanced, magic has steadily declined. Yet in a most mysterious turn of events, that very magic has made the continent of Annasend rise.",
    "status": "done"
   },
   {

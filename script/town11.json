@@ -337,7 +337,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]こんなところでモタモタしてる場合じゃないでしょ。[voice:5]",
-   "en": "Hey, {hero}. This is no time to be dawdling around in a place like this.",
+   "en": "Hey, {hero}! We don't have time to hang around here!",
    "status": "done"
   },
   {
@@ -535,7 +535,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:02]あなたがそばに居てくれることが[n]どんなことよりも[n]今の私には、一番うれしいわ。[voice:2]",
-   "en": "Having you here beside me makes me happier than anything else could right now.",
+   "en": "Right now, having you here with me means more to me than anything.",
    "status": "done"
   },
   {
@@ -598,7 +598,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ごめん・・・私[n]もう、あそこには行きたくない。[voice:5]",
-   "en": "Sorry... I don't want to go there anymore.",
+   "en": "Sorry... I never want to go back there.",
    "status": "done"
   },
   {
@@ -868,7 +868,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]こんな所に住んでたら[n]性格も歪んじゃうわ。[voice:3]",
-   "en": "Anybody who lived in a place like this would end up with a twisted personality.",
+   "en": "Live here long enough and you'd turn out a little twisted, too.",
    "status": "done"
   },
   {
@@ -1129,7 +1129,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]こんな所に住んでたら[n]性格もゆがんじゃうわ。[voice:3]",
-   "en": "Anybody who lived in a place like this would end up with a twisted personality.",
+   "en": "Live here long enough and you'd turn out a little twisted, too.",
    "status": "done"
   },
   {

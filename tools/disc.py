@@ -60,6 +60,34 @@ def form1(header: bytes, payload: bytes) -> bytes:
     return header[:16] + src[4:] + p + q
 
 
+def form1_many(headers: list[bytes], payloads: list[bytes]) -> list[bytes]:
+    """form1 for many sectors at once, with numpy (the movies have about 100,000)."""
+    import numpy as np
+    if not headers:
+        return []
+    head = np.frombuffer(b"".join(headers), np.uint8).reshape(-1, 24)
+    data = np.frombuffer(b"".join(payloads), np.uint8).reshape(-1, DATA)
+    for h in headers:
+        if h[:12] != SYNC or h[15] != 2 or h[16:20] != h[20:24] or h[18] & 0x20:
+            raise ValueError("expected a Mode 2 Form 1 sector")
+    double, third, table = (np.frombuffer(t, np.uint8) for t in (DOUBLE, DIV_THREE, np.array(EDC, np.uint32).tobytes()))
+    table = table.view(np.uint32)
+    edc = np.zeros(len(data), np.uint32)
+    body = np.concatenate([head[:, 16:], data], 1)
+    for column in body.T:
+        edc = (edc >> 8) ^ table[(edc ^ column) & 255]
+    src = np.concatenate([np.zeros((len(data), 4), np.uint8), body, edc.astype("<u4").view(np.uint8).reshape(-1, 4)], 1)
+    for columns, rows, step, stride in ((86, 24, 2, 86), (52, 43, 86, 88)):
+        index = np.arange(columns) // 2 * step + np.arange(columns) % 2
+        a = b = np.zeros((len(data), columns), np.uint8)
+        for row in range(rows):
+            value = src[:, (index + row * stride) % src.shape[1]]
+            a, b = double[a ^ value], b ^ value
+        a = third[double[a] ^ b]
+        src = np.concatenate([src, a, a ^ b], 1)
+    return [h[:16] + s.tobytes() for h, s in zip(headers, src[:, 4:])]
+
+
 @dataclass(frozen=True)
 class Extent:
     name: str

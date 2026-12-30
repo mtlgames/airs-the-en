@@ -3424,7 +3424,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[voice:0]フェイ、おうちが近いから[n]もう帰りたいでちゅ！[voice:4]",
-   "en": "Fei'th houthe ith near. Fei want to go home now!",
+   "en": "Fei'th houthe ith near. I wanna go home now!",
    "status": "done"
   },
   {
@@ -3874,7 +3874,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]オフィシャル[n][voice:0]はーい！　[color:3]ＡＭ９：００[color:7]の時点で[n]チェックアウトタイムが過ぎましたレースが再開されまーす！！[voice:5]",
-   "en": "Aaall right! It's [color:3]AM 9:00[color:7], and check-out time is up. The race is back ooon!!",
+   "en": "Aaall right! It's [color:3]AM 9:00[color:7], and you can now check out. The race is back ooon!!",
    "status": "done"
   },
   {
@@ -4945,7 +4945,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0][color:6]サワラン[n]そう？[voice:5]",
-   "en": "Is it?",
+   "en": "Really?",
    "status": "done"
   },
   {
@@ -5593,7 +5593,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:0][color:6]カンロ[n][speed:04]どうちまちたか・・・[n][speed:02]あ、お兄ちゃまにお姉ちゃま！[voice:2]",
-   "en": "What's wong...? [speed:02]Oh, Big Bwother and Big Sister!",
+   "en": "What's wong...? [speed:02]Oh, Big Bwother and Big Sistew!",
    "status": "done"
   },
   {
@@ -6043,7 +6043,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0][color:6]ゴウ[n]おまえなら、少しは理解してくれると思ったのに・・・[voice:4]",
-   "en": "I thought you, at least, would understand a little...",
+   "en": "I thought at least you'd get how I feel...",
    "status": "done"
   },
   {
@@ -6250,7 +6250,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]やっぱり、男の子ね、[n]責任感がでてきたのかしら・・・[n]ちょっとした仕草なんか、[n]お父さんそっくりだわ。[voice:2]",
-   "en": "You are a boy, after all. Have we found a sense of responsibility, I wonder...? Those little gestures of yours are just like your father's.",
+   "en": "Why, you're growing into quite the young man. Are we learning to take responsibility, I wonder...? Those little gestures of yours are just like your father's.",
    "status": "done"
   },
   {
@@ -7150,7 +7150,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]でたっ！　[color:4]エンジェルサスラ！[color:7][voice:2]",
-   "en": "There it is! [color:4]Angel Sasra![color:7]",
+   "en": "There's that name again! [color:4]Angel Sasra![color:7]",
    "status": "done"
   },
   {
@@ -7375,7 +7375,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[screen:1]ラウル～！！　ラウル～！！",
-   "en": "Raoul!! Hey, Raoul!!",
+   "en": "Raoul!! Heeey, Raoul!!",
    "status": "done"
   },
   {
@@ -7483,7 +7483,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]何！？　それって、飛べるの？[voice:5]",
-   "en": "What!? You mean they can fly?",
+   "en": "What!? You mean we can fly with those?",
    "status": "done"
   },
   {
@@ -7492,7 +7492,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]なぜ、こんなものが[n]地中に埋もれていたかは、[n]よく分からん。[voice:5]",
-   "en": "Why a thing like that was buried in the ground, I couldn't tell ya.",
+   "en": "How a whole set like that ended up buried in the ground, I couldn't tell ya.",
    "status": "done"
   },
   {
@@ -7915,7 +7915,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]今一度、気をひきしめてな[voice:5]",
-   "en": "Now pull yerself together one more time, m'boy.",
+   "en": "Keep yer wits about ya out there, m'boy.",
    "status": "done"
   },
   {
@@ -9013,7 +9013,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[voice:0]今まで苦労ばかりを[n]背負い込ませてしまった妹への、[n]せめてもの罪ほろぼし・・・[voice:5]",
-   "en": "My little sister's carried nothing but hardship because of me. It's the least I can do to make up for it...",
+   "en": "All I've ever done is make life hard for my little sister. This is the least I can do to make it up to her...",
    "status": "done"
   },
   {
@@ -9661,7 +9661,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0][color:6]クェーサー[n]ケッ・・・[n]そんな奴らを相手に、[n]俺たちは戦ってた訳か[voice:4]",
-   "en": "Tch... So that's what we were up against.",
+   "en": "Tch... So that's who we were fighting.",
    "status": "done"
   },
   {
@@ -9958,7 +9958,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]それに、女手ひとつで・・・[voice:5]",
-   "en": "And on top of that, a woman all on her own...",
+   "en": "And for a woman all on her own...",
    "status": "done"
   },
   {
@@ -9967,7 +9967,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]特に[name:A][name:B][name:C][name:D][name:E][name:F]みたいな、[n]こんなに手のかかる子供を[n]育て上げて！　キャハハハ！[voice:2]",
-   "en": "You raised a kid, and one who's as much trouble as {hero}, too! Ahahaha!",
+   "en": "To raise a kid as much trouble as {hero}, of all people! Ahahaha!",
    "status": "done"
   },
   {
@@ -10714,7 +10714,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・馬鹿ねあんた[n]そんなこと教えないで[n]独り占めしたらよかったのに[n][voice:5]",
-   "en": "...You big dummy. You could've kept that to yourself and had her all to yourself, too!",
+   "en": "...You big dummy. You could've kept quiet and had her all to yourself!",
    "status": "done"
   },
   {

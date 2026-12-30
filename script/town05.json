@@ -7445,7 +7445,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あら～、随分と荒れ果ててるわね。これじゃ、作物も育たないわね。[voice:5]",
-   "en": "Oh, wow, this place is a total wasteland. No crops are ever going to grow here.",
+   "en": "Oh, wow, this place is a wreck. How's anything supposed to grow like this?",
    "status": "done"
   },
   {
@@ -7715,7 +7715,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]それまでは、体に気ィつけて。[n][color:3]長生きしてまっててくれよ。[n][color:3]　　　　　　　　　　　息子より",
-   "en": "Till then, take care of yourself, Dad. Stay healthy and hang in there till I come home. Love, your son",
+   "en": "Till then, take care of yourself, Dad.[n]I want you around for a good long time, so wait for me, okay?[n]Love, your son",
    "status": "done"
   },
   {
@@ -7760,7 +7760,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "よし、んだば約束通り、ハイコーンを持っていくだナス。",
-   "en": "Right, then. I'm a man of my word, by gum. Take yer high corn and go.",
+   "en": "Right, then. Here's yer high corn, just like I promised, by gum.",
    "status": "done"
   },
   {
@@ -8219,7 +8219,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]それまでは、体に気ィつけて[n][color:3]長生きしてまっててくれよ。[n][color:3]　　　　　　　　　　　息子より",
-   "en": "Till then, take care of yourself, Dad. Stay healthy and hang in there till I come home. Love, your son",
+   "en": "Till then, take care of yourself, Dad.[n]I want you around for a good long time, so wait for me, okay?[n]Love, your son",
    "status": "done"
   },
   {
@@ -8615,7 +8615,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]え～、困っちゃうわレース中なのにどうしよう、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:4]",
-   "en": "Awww, this is a real pain. We're in the middle of a race. What should we do, {hero}?",
+   "en": "Ohhh, but we're right in the middle of a race! What should we do, {hero}?",
    "status": "done"
   },
   {
@@ -8741,7 +8741,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]それまでは、体に気ィつけて[n][color:3]長生きしてまっててくれよ[n][color:3]　　　　　　　　　　　息子より",
-   "en": "Till then, take care of yourself, Dad. Stay healthy and hang in there till I come home. Love, your son",
+   "en": "Till then, take care of yourself, Dad.[n]I want you around for a good long time, so wait for me, okay?[n]Love, your son",
    "status": "done"
   },
   {
@@ -8786,7 +8786,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "よし！[n]んだば約束どおり、ハイコーンを持っていくだナス。",
-   "en": "Right! I'm a man of my word, by gum. Take yer high corn and go.",
+   "en": "Right![n]Here's yer high corn, just like I promised, by gum.",
    "status": "done"
   },
   {
@@ -9290,7 +9290,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "ハァ・・・せめて・・[n]せめてもう一度この土地に、大収穫の実りを捧げたかっただナス。",
-   "en": "*Sigh*... If only... If only I coulda given this land one more bumper harvest, by gum.",
+   "en": "*Sigh*... If only...[n]If only I coulda given this land one last bumper harvest...",
    "status": "done"
   },
   {
@@ -9596,7 +9596,7 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0][color:6]デパートガール[n]あらら、どうしちゃったの？[n]とっても興奮してますわ・・・[voice:5]",
-   "en": "Oh my, whatever is the matter? Such terrible excitement...",
+   "en": "Oh my, whatever is the matter? You're terribly worked up...",
    "status": "done"
   },
   {
@@ -10604,7 +10604,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]いい事聞いちゃったね、[n][name:A][name:B][name:C][name:D][name:E][name:F]！！[voice:2]",
-   "en": "We just heard something really good, huh, {hero}!!",
+   "en": "Wow, what a tip, huh, {hero}!!",
    "status": "done"
   },
   {
@@ -12062,7 +12062,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]チンピラＡ[n]おい、この先にある、[n]メヒカンの村を知ってるか？",
-   "en": "Oi, ya know that village of the Mehicans up ahead?",
+   "en": "Oi, ya know Mehican Village up ahead?",
    "status": "done"
   },
   {
@@ -12818,7 +12818,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]仮にも私たちのリーダーなの！[voice:5]",
-   "en": "And he's our leader, technically!",
+   "en": "He's our leader, after all!",
    "status": "done"
   },
   {
@@ -13763,7 +13763,7 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n][voice:0]キキッ！[n]なんだか・・・[n]いつもと逆で調子くるっちゃうな！[voice:2]",
-   "en": "Kiki! I dunno, man... It's the wrong way round from usual. Throws me right off!",
+   "en": "Kiki! Man... Usually it's the other way around! You're throwin' me off here!",
    "status": "done"
   },
   {
@@ -13961,7 +13961,7 @@
    "box": "dialogue",
    "speaker": "0027",
    "jp": "[voice:0]ここ[color:1]サウスアイランド[color:7]って所は[n]比較的気温が高く雨が降らない。[n]そのため、住民の気象もカラっとしてて、単純で・・・[voice:5]",
-   "en": "Here on [color:1]South Island[color:7], temperatures are relatively high, and it never rains. And so the locals have a sunny, dry disposition, too. They're simple folk...",
+   "en": "Here on [color:1]South Island[color:7], it's relatively hot and it never rains. The locals have sunny dispositions to match. Simple folk, really...",
    "status": "done"
   },
   {
@@ -14186,7 +14186,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]天空キャノンボールも前半戦を終え上位にランクインする選手たちの顔ぶれも、定まりつつある。",
-   "en": "The first half of the Sky Cannonball is over, and the lineup of racers at the top of the rankings is starting to settle.",
+   "en": "The opening stages of the Sky Cannonball are over, and the names at the top of the rankings are starting to settle into place.",
    "status": "done"
   },
   {
@@ -16139,7 +16139,7 @@
    "box": "dialogue",
    "speaker": "1058",
    "jp": "[voice:0]毎回、この様に賞金が贈られるから今後のレースの資金として、うまく活用していくんだな。[voice:5]",
-   "en": "You get prize money like this every time, so make sure you put it to good use as funds for the rest of the race.",
+   "en": "You get prize money like this every time, so make it last you through the race, got it?",
    "status": "done"
   },
   {
@@ -16922,7 +16922,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]写真家の助手[n]さいわい、体の方はカスリ傷ぐらいで済んだんだけど、浮空機の方が[n]イカれちゃって・・・トホホ。",
-   "en": "Luckily I got off with just a few scratches myself, but my skycraft's a goner... *Sniffle*.",
+   "en": "Luckily I got off with just a few scratches myself, but my skycraft's all busted up... *Sniffle*.",
    "status": "done"
   },
   {
@@ -17012,7 +17012,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]しょうがない、とにかくこの写真を届けに行きましょう。[voice:2]",
-   "en": "There's nothing else for it. Let's just go and deliver these photos.",
+   "en": "Oh well, let's just go deliver these photos.",
    "status": "done"
   },
   {
@@ -17444,7 +17444,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[voice:0]ありがとう。[n]この借りは、いつか必ず・・・[voice:5]",
-   "en": "Thank you. This debt, someday, I swear I'll...",
+   "en": "Thanks. Someday I'll pay you back for this, I swear I'll...",
    "status": "done"
   },
   {
@@ -18731,7 +18731,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]もちろん私たちだって、次はトップを狙うわよ！！[voice:2]",
-   "en": "We're gonna be going for the top next time too, of course!!",
+   "en": "You bet we're going for first place next time too!!",
    "status": "done"
   },
   {
@@ -21206,7 +21206,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]あっ、もしかしてあなた！[n]あの有名写真家の助手ですか？[voice:5]",
-   "en": "Oh, could it be! Are you that famous photographer's assistant?",
+   "en": "Oh, wait![n]Are you that famous photographer's assistant?",
    "status": "done"
   },
   {
@@ -23348,7 +23348,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]ちっ、なまいきな！[n]・・・トップでチェックインだよ。[voice:3]",
-   "en": "Tch, cheeky brats! ...You're checking in at the top.",
+   "en": "Tch, cheeky brats![n]...You checked in first.",
    "status": "done"
   },
   {
@@ -23420,7 +23420,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]フン、にくたらしい！[n]・・・３位でチェックインだよ。[voice:3]",
-   "en": "Hmph, you little pests! ...You're checking in in 3rd place.",
+   "en": "Hmph, you little pests![n]...You came in 3rd.",
    "status": "done"
   },
   {
@@ -23456,7 +23456,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]フン、にくたらしい！[n]・・・４位でチェックインだよ。[voice:3]",
-   "en": "Hmph, you little pests! ...You're checking in in 4th place.",
+   "en": "Hmph, you little pests![n]...You came in 4th.",
    "status": "done"
   },
   {

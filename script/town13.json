@@ -2338,7 +2338,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]私が、あんなザコどもにやられる、とでも言うのか？[voice:5]",
-   "en": "Do you suppose small fry like that could defeat me?",
+   "en": "Do you suppose such insignificant foes could defeat me?",
    "status": "done"
   },
   {
@@ -3022,7 +3022,7 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]少しの間ですから・・・[n]辛抱して下さい！！[voice:5]",
-   "en": "It is only for a short while... Please endure it!!",
+   "en": "It is only for a little while... Please bear with us!!",
    "status": "done"
   },
   {
@@ -3031,7 +3031,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やだ、やだ、何の辛抱？[n]",
-   "en": "No! No way! Endure WHAT?",
+   "en": "No! No way! Bear with WHAT?",
    "status": "done"
   },
   {
@@ -4525,7 +4525,7 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]俺は、お前と過ごした一時の出来事[color:3]を決して忘れはせぬ。[n][color:3]互いの心を知りながらも、決して[n][color:3]添い遂げる事が出来ないとしても",
-   "en": "I will never forget the brief time I spent with you. Even if we, who knew each other's hearts, can never share our lives.",
+   "en": "I will never forget our brief time together. We knew how deeply we loved each other, even if we could never share a life together.",
    "status": "done"
   },
   {
@@ -4534,7 +4534,7 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]これから育っていく新たなる世代に[color:3]この素晴らしい空を残してやらねば[color:3]この苦労も報われぬ・・・[n][color:3]そしてライネスの悲しみも・・・",
-   "en": "Unless we leave this wonderful sky to the new generation that will grow up from now on, all this hardship will have been for nothing... And your sorrow, too, Raines...",
+   "en": "If we cannot leave this beautiful sky to the next generation, all our struggles will have been in vain... And so will your sorrow, Raines...",
    "status": "done"
   },
   {
@@ -4948,7 +4948,7 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]俺は、お前と過ごした一時の出来事[color:3]を決して忘れはせぬ。[n][color:3]互いの心を知りながらも、決して[n][color:3]添い遂げる事が出来ないとしても",
-   "en": "I will never forget the brief time I spent with you. Even if we, who knew each other's hearts, can never share our lives.",
+   "en": "I will never forget our brief time together. We knew how deeply we loved each other, even if we could never share a life together.",
    "status": "done"
   },
   {
@@ -4957,7 +4957,7 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]これから育っていく新たなる世代に[color:3]この素晴らしい空を残してやらねば[color:3]この苦労も報われぬ・・・[n][color:3]そしてライネスの悲しみも・・・",
-   "en": "Unless we leave this wonderful sky to the new generation that will grow up from now on, all this hardship will have been for nothing... And your sorrow, too, Raines...",
+   "en": "If we cannot leave this beautiful sky to the next generation, all our struggles will have been in vain... And so will your sorrow, Raines...",
    "status": "done"
   },
   {
@@ -5038,7 +5038,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]呼び出した早々すまないが、すぐにおまえたちを、連れて行かねばならない所がある。[voice:5]",
-   "en": "Forgive me, when I have only just called you here, but there is a place to which I must take you at once.",
+   "en": "Forgive me for rushing you when you have only just arrived, but there is somewhere I must take you at once.",
    "status": "done"
   },
   {
@@ -5434,7 +5434,7 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]見つかれば、その場で殺されます。[voice:4]",
-   "en": "If they spot us, we'll be killed on the spot.",
+   "en": "If they see us, they'll kill us on the spot.",
    "status": "done"
   },
   {
@@ -6208,7 +6208,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]出しなさいよ！！[n][voice:5][wait][voice:0]ライネスのバカー！！[n][voice:5][wait][voice:0]この、おとこおんな！！[voice:5]",
-   "en": "Let us OUT!! [voice:5][wait][voice:0]Raines, you big meanie!! [voice:5][wait][voice:0]You... you he-woman!!",
+   "en": "Let us OUT!! [voice:5][wait][voice:0]Raines, you IDIOT!! [voice:5][wait][voice:0]You... you he-woman!!",
    "status": "done"
   },
   {

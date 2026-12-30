@@ -5313,7 +5313,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あっ、そうそう、[color:1]ラフラン[color:7]の場所を聞いてきたわよ！[n][color:6]中空層[color:7]の[color:2]西側[color:7]の空にあるんだって[voice:0]",
-   "en": "Oh, that's right! I asked around about where [color:1]Lafran[color:7] is! They say it's in the skies in the [color:2]west[color:7] of the [color:6]Mid Sky[color:7].",
+   "en": "Oh, that's right! I found out where [color:1]Lafran[color:7] is! It's way out [color:2]west[color:7] in the [color:6]Mid Sky[color:7]!",
    "status": "done"
   },
   {
@@ -6042,7 +6042,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:5][color:6]エッジ[n][speed:01]・・・ラウル！？[wait][voice:0]　いいの？[n]オレを一人前と認めてくれるの？[voice:5]",
-   "en": "...Raoul!?[wait][voice:0] Can I? You're saying I'm a real mechanic now, man?",
+   "en": "...Raoul!?[wait][voice:0] Really? You mean you think I'm a real mechanic now?",
    "status": "done"
   },
   {
@@ -6069,7 +6069,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:4][color:6]エッジ[n][speed:05]うぅぅ、ラウゥ・・・",
-   "en": "Uuuh, Raooou...",
+   "en": "*Sniff*... Raoooul...",
    "status": "done"
   },
   {
@@ -7176,7 +7176,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あらら・・そうなんだ。[voice:5]",
-   "en": "Oh, dear.. Is that so.",
+   "en": "Aww.. You mean I only get one?",
    "status": "done"
   },
   {
@@ -7905,7 +7905,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "毎回、参加者のうち１組ぐらいは[n]エントリーに遅刻して、[n]スタート前に失格しちゃう奴が[n]いるんだ！　がっはっはっ！",
-   "en": "Every time, there's at least one team that's late for the entry and gets disqualified before the race even starts! Bwah hah hah!",
+   "en": "Every time, there's at least one team that misses the entry deadline and gets disqualified before the race even starts! Bwah hah hah!",
    "status": "done"
   },
   {
@@ -8589,7 +8589,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[voice:0][color:6]ジュウ[n]それは、いったい[n]どこの誰なんだぅあ？[voice:5]",
-   "en": "An' who in the world would that be, noo?",
+   "en": "An' who in the world was that, then?",
    "status": "done"
   },
   {
@@ -8913,7 +8913,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:3]えっ、カンロが！？",
-   "en": "What!? Kanro has!?",
+   "en": "What!? Kanro's missing!?",
    "status": "done"
   },
   {
@@ -9066,7 +9066,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[voice:0][color:6]ジュウ[n]ああ、キャノンボールはレベルが[n]高いからのぉ・・・なめてかかると痛い目みぃるんだぁぞぉ。[voice:5]",
-   "en": "Aye, the competition's fierce in the Cannonball... Take it lightly an' ye'll be sorry, lad.",
+   "en": "Aye, the competition's fierce in the Cannonball... Take it lightly an' ye'll be sorry.",
    "status": "done"
   },
   {
@@ -10578,7 +10578,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[speed:04][voice:0]・・・私だって、あの子の成長を[n]誰よりも願って・・・[voice:5]",
-   "en": "...I want to see that boy grow up more than anyone, too...",
+   "en": "...Nobody wants to see that boy grow up more than I do...",
    "status": "done"
   },
   {
@@ -12216,7 +12216,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6]カンロ[n][speed:05]・・ムニュムニュ、お兄ちゃま、[n]夢のフライトデート・・・ムニャ",
-   "en": "..Mumble, mumble, Big Bwother, my dweam flight date... mumble...",
+   "en": "..Mumble, mumble, Big Bwother, my dweam sky date... mumble...",
    "status": "done"
   },
   {
@@ -12279,7 +12279,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ここまで頑張ってきて、エントリーに遅れたら悲しすぎるわ。[n]また明日の朝、迎えに行くから。[voice:2]",
-   "en": "We've worked so hard to get here. It'd be awful to miss the entry deadline! I'll come get you again tomorrow morning.",
+   "en": "We've worked so hard to get this far. I'd just die if we missed the entry deadline! I'll come get you again tomorrow morning.",
    "status": "done"
   },
   {
@@ -14457,7 +14457,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やったね、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]これで幾らか、資金の足しになる！[voice:2][sound:1033]",
-   "en": "We did it, {hero}! That'll help our funds a little!",
+   "en": "We did it, {hero}![n]That's a little more money for the race!",
    "status": "done"
   },
   {
@@ -14520,7 +14520,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]何よ、そういうあんたたちこそ[n]本当に食いしん坊ね・・・[voice:5]",
-   "en": "What about it? You guys are the real gluttons around here...",
+   "en": "Look who's talking! You two sure can put it away...",
    "status": "done"
   },
   {
@@ -15681,7 +15681,7 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0]もし、時間を過ぎたり、[n]ちゃんと、お店に戻ってこなかった場合はバイト代は支払えませんから気をつけてね。[voice:5]",
-   "en": "If you run over time, or don't come back to the shop properly, I can't pay you, so be careful.",
+   "en": "If you're late or don't come back to the shop to report in, I can't pay you. So watch the time!",
    "status": "done"
   },
   {
@@ -16302,7 +16302,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0]ウヒャッ！　ご、ごめん！[n]自分でいってきま～す！！[voice:4]",
-   "en": "Eeek! S-sorry, man! I'll take it myselfff!!",
+   "en": "Eeek! S-sorry![n]I'll take it myseeelf!!",
    "status": "done"
   },
   {

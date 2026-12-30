@@ -1595,7 +1595,7 @@
    "box": "dialogue",
    "speaker": "0054",
    "jp": "[color:6]グウヤ人[n]ギャウグ！　ゴウゴウ！[n]バギギ、クゥワァ！！",
-   "en": "Gyaugu! Gou, gou! Bagigi, kuwaaa!!",
+   "en": "Gyaugu! Goh-goh! Bagigi, kuwaaa!!",
    "status": "done"
   },
   {
@@ -1838,7 +1838,7 @@
    "box": "dialogue",
    "speaker": "0047",
    "jp": "[voice:0]たとえ何があろうとも、[n]スターシア軍人は、決してひるむ[n]ことは・[speed:05]・・・[speed:02]ん？[voice:5]",
-   "en": "No matter what may happen, a soldier of Starsia will never, ever flin.[speed:05]..[speed:02] Hm?",
+   "en": "A soldier of Starsia never flinches, no matter what comes his[speed:05]...[speed:02] Hm?",
    "status": "done"
   },
   {
@@ -2657,7 +2657,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・もしかして、[n]彼らが、グウヤ人じゃないの！[voice:5]",
-   "en": "...Wait, could these be the Guuya!",
+   "en": "...Wait, could these be the Guuya!?",
    "status": "done"
   },
   {
@@ -2720,7 +2720,7 @@
    "box": "dialogue",
    "speaker": "0054",
    "jp": "[color:6]グウヤ人[n]ゴウゴウ、キアパパ、[n]バギギ、クゥワァ！！",
-   "en": "Gou, gou, kiapapa! Bagigi, kuwaaa!!",
+   "en": "Goh-goh, kiapapa! Bagigi, kuwaaa!!",
    "status": "done"
   },
   {

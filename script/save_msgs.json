@@ -93,7 +93,7 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ中で～す　　　　　　　　　　　メモリーカードを抜いたり、　　　　　電源を切ったりしちゃダメだよ！　　　",
-   "en": "Saving![n]Do not remove the MEMORY CARD[n]or turn off the power!",
+   "en": "Saaaving![n]Don't remove the MEMORY CARD[n]or turn off the power!",
    "status": "done"
   },
   {
@@ -111,7 +111,7 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ終了～！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "Save complete!",
+   "en": "All saved!",
    "status": "done"
   },
   {

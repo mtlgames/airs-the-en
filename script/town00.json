@@ -5183,7 +5183,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]みんなと話すときは【話す】のコマンドよ。[voice:2]",
-   "en": "To talk to everybody, use the \"Talk\" command.",
+   "en": "To talk to everybody, use the <Talk> command.",
    "status": "done"
   },
   {
@@ -5669,7 +5669,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]そうだはぁ、おめさんがいねと、[n]メカに詳しい奴が、他にいねからなしたっけは、行くべ・・・[voice:5]",
-   "en": "Aye, that's it. Wi'out ye we'd have nobody who kens machines. Well, I'll be off then...",
+   "en": "Aye, that's it. Wi'out ye, there's nobody else who knows machines. Well, I'll be off then...",
    "status": "done"
   },
   {
@@ -6047,7 +6047,7 @@
    "box": "dialogue",
    "speaker": "2003",
    "jp": "[speed:05]あなた・・・[n][speed:02]　　どうして私を残して・・[n]　　　　逝ってしまったの・・・[speed:05]　",
-   "en": "Darling... [speed:02]Why did you have to pass on.. and leave me behind...",
+   "en": "Darling... [speed:02]Why did you have to go... and leave me all alone...?",
    "status": "done"
   },
   {
@@ -6614,7 +6614,7 @@
    "box": "choice",
    "speaker": "0036",
    "jp": "[color:3]しかし、これをお前が読んでいるということは、父さんのイヤな予感が当たってしまったという事になる。非常に残念でならない・・・",
-   "en": "But if you are reading this, I fear my worst suspicions have been confirmed. I am more sorry than I can say...",
+   "en": "But if you are reading this, it means my worst fears have come true. I am more sorry than I can say...",
    "status": "done"
   },
   {
@@ -8090,7 +8090,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]は、オレの親友だ！[n]ラウルの力で、何とかできないか？[voice:4]",
-   "en": "{hero}'s my best friend, man! Can't you pull some strings and do something, Raoul?",
+   "en": "{hero}'s my best friend, man! Can't you do something to help him, Raoul?",
    "status": "done"
   },
   {
@@ -8513,7 +8513,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]初めてのフライトか・・・[n]思い出すな・・・[voice:2]",
-   "en": "Your first flight, eh... Takes me back...",
+   "en": "First time flyin' off the island, eh... Takes me back...",
    "status": "done"
   },
   {
@@ -8819,7 +8819,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0]ラウルの力で、何とかできないか？[voice:4]",
-   "en": "Can't you pull some strings and do something, Raoul?",
+   "en": "Can't you do something to help him, Raoul?",
    "status": "done"
   },
   {
@@ -9422,7 +9422,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][color:6]エッジ[n]さて[speed:04]・・・[n]早いとこタプラーを仕上げちまおう[voice:5]",
-   "en": "Okay[speed:04]... Let's get this Tapler finished up quick",
+   "en": "Okay[speed:04]... Let's get this Tapler finished up quick!",
    "status": "done"
   },
   {
@@ -9620,7 +9620,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][speed:05]ま、[speed:02]とりあえず・・・[n][speed:01]おめでとさん！[voice:5]",
-   "en": "Well, [speed:02]anyway... [speed:01]Happy birthday, man!",
+   "en": "Well, [speed:02]anyway... [speed:01]Congrats, man!",
    "status": "done"
   },
   {
@@ -10988,7 +10988,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:0][color:6]カンロ[n][speed:05]「ていくうそう」[n][speed:02]・・・ってなんでしゅか？[voice:2]",
-   "en": "\"Lowe Skye\"... [speed:02]What's that?",
+   "en": "\"Low Sky\"... [speed:02]What's that?",
    "status": "done"
   },
   {
@@ -11087,7 +11087,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:0][color:6]カンロ[n][speed:05]「はいそひるず」[n][speed:02]・・・ってどこでしゅか？[voice:2]",
-   "en": "\"Hizo Hills\"... [speed:02]Whewe's that?",
+   "en": "\"Haiso Hills\"... [speed:02]Whewe's that?",
    "status": "done"
   },
   {
@@ -11609,7 +11609,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0][name:G][name:H][name:I][name:J][name:K][name:L]だって、同じように孤児院で育ったんだから、その気持ちは分かるだろぅお？[voice:5]",
-   "en": "Ye grew up in the orphanage just the same, {girl}, so ye ken how that feels, aye?",
+   "en": "Ye grew up in the orphanage too, {girl}. Ye know how that feels, aye?",
    "status": "done"
   },
   {
@@ -11690,7 +11690,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『まかせとけ！』[n]　『・・・なにが？』",
-   "en": "'Leave it to me!'[n]'...Leave what?'",
+   "en": "'Leave it to me!'[n]'...What are we doing?'",
    "status": "done"
   },
   {
@@ -11717,7 +11717,7 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n]負けた方が、子分になって。一生、言うことを効くってのはどう？",
-   "en": "How about the losers turn into the winners' lackeys and do whatever they say for life?",
+   "en": "How about the losers become our lackeys? Whoever wins gets to boss 'em around for life!",
    "status": "done"
   },
   {
@@ -13040,7 +13040,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "あら、あたしだって！[n]これでも軽タプラーで、ちょっとはならした女なのよ。",
-   "en": "Why, so do I! I may only fly a compact Tapler, but I'll have you know I was quite famous in my day.",
+   "en": "Why, of course I fly! I made quite a name for myself in a compact Tapler, I'll have you know!",
    "status": "done"
   },
   {
@@ -15380,7 +15380,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]しかし、これをお前が読んでいるということは、父さんのイヤな予感が当たってしまったという事になる。非常に残念でならない・・・",
-   "en": "But if you are reading this, it means that the bad feeling I had has come true. I regret that more than I can say...",
+   "en": "But if you are reading this, I fear my worst suspicions have been confirmed. I am more sorry than I can say...",
    "status": "done"
   },
   {
@@ -15407,7 +15407,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]世界中からの強豪が集まるこの大会に参加し、お前自身が成長する事にとても大きな意味があるからだ。",
-   "en": "The best pilots in the world come together for this race. What matters most is how much you'll grow by racing against them.",
+   "en": "The world's finest pilots come together for this race. Just competing against them will help you grow, and that alone is worth a great deal.",
    "status": "done"
   },
   {
@@ -16037,7 +16037,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]私だって[speed:04]・・・[speed:02]私だって[speed:04]・・・[n]一人が寂しい夜もあるんです。[n][speed:02]うぅぅ、うぅぅ・・・[voice:4]",
-   "en": "Even I[speed:04]... [speed:02]Even I[speed:04]... have nights when it's lonely being all alone. [speed:02]Sniff, boo hoo hoo...",
+   "en": "Even I[speed:04]... [speed:02]Even I[speed:04]... get lonely some nights, all by myself. [speed:02]Sob... sob...",
    "status": "done"
   },
   {
@@ -16253,7 +16253,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]みんな、まだかなあ・・・[n]今夜中には出発するぞうぉ。[voice:5]",
-   "en": "Where's everybody got to, eh...? We're settin' off afore the night's out, ye ken.",
+   "en": "Where's everybody got to, eh...? We're settin' off before the night's out, mind ye.",
    "status": "done"
   },
   {
@@ -17945,7 +17945,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]何やってんだ、ひとの家で！[n]騒々しいな・・・[voice:5]",
-   "en": "What're you two up to in somebody else's house! Such a racket...",
+   "en": "What're you two up to in MY house, eh!? What a racket...",
    "status": "done"
   },
   {

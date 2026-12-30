@@ -4273,7 +4273,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・あたしは、大切な友達を[n]いや、あのボルツだって本当は・・[voice:4]",
-   "en": "...I could've lost my best friends... And even Boltz... Deep down, he...",
+   "en": "...I might've lost my best friends...[n]And even Boltz... The truth is...",
    "status": "done"
   },
   {
@@ -4336,7 +4336,7 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n][voice:0]よく言うよ。[n]助けに行ったときには[n]ワンワン泣きじゃくってたくせに[voice:5]",
-   "en": "Oh, that's rich. You were bawlin' yer eyes out when we came to save you.",
+   "en": "Oh, that's rich.[n]You were bawling your eyes out when we came to save you.",
    "status": "done"
   },
   {
@@ -4399,7 +4399,7 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n][voice:0]もう、メソメソすんなよ。[n]まったく・・・[voice:2]",
-   "en": "Oh, quit yer snivelin' already. Honestly...",
+   "en": "Oh, quit sniveling already.[n]Honestly...",
    "status": "done"
   },
   {
@@ -5632,7 +5632,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[color:6]クェーサー[n][voice:0]ほほぅ、挑発してるつもりか？[n]クククッ、おもしれえ・・・[voice:2]",
-   "en": "Oh? Is that meant to provoke me? Heh heh heh, amusing...",
+   "en": "Oh? Trying to get a rise out of me?[n]Heh heh... Interesting...",
    "status": "done"
   },
   {
@@ -6775,7 +6775,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "グダグダしてる時間はない、[n]急いでくれ！！",
-   "en": "There is no time to waste. Make haste!!",
+   "en": "There is no time to waste.[n]Hurry!!",
    "status": "done"
   },
   {
@@ -6883,7 +6883,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ、一緒に行かないの？[voice:5]",
-   "en": "Aw, you're not coming with us?",
+   "en": "Wait... You're not coming with us?",
    "status": "done"
   },
   {

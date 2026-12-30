@@ -2625,7 +2625,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]私の物は、私の物！[n]アナタの物は、アナ・・・[voice:4]",
-   "en": "What's mine is mine! And what's yours is you...",
+   "en": "What's mine is mine! And what's yours is your...",
    "status": "done"
   },
   {
@@ -2634,7 +2634,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][speed:01][voice:1]ちがいましゅ！　ちがいましゅ！[n][voice:3]ちがいましゅ！　ちがいましゅ！[n][voice:1]ちがいましゅ！　ちがいましゅ！[voice:3]",
-   "en": "No, no! No, no! [voice:3]Not a mine! Not a yourth! [voice:1]No, no! No, no!",
+   "en": "No! No! [voice:3]No! No! [voice:1]No! No!",
    "status": "done"
   },
   {
@@ -3246,7 +3246,7 @@
    "box": "dialogue",
    "speaker": "0015",
    "jp": "[voice:0]僕だって、大切な女性の為だったらキチンとお父さんに挨拶ぐらいする[voice:3]",
-   "en": "For the woman I care about, even I would go and pay my proper respects to her father.",
+   "en": "Even I can go and talk to her father properly when it's for the woman I love.",
    "status": "done"
   },
   {
@@ -4281,7 +4281,7 @@
    "box": "dialogue",
    "speaker": "0084",
    "jp": "[color:6]やつれた男[n]失礼なことをぬかすなっ！！[n]お前なんかにゃ、死んでも話して[n]やるもんかい！　あっちいけ！",
-   "en": "Don't you give me your lip!! I wouldn't tell YOU my story if it killed me! Go on, scram!",
+   "en": "Don't you give me your lip!! I wouldn't tell YOU my story if my life depended on it! Go on, scram!",
    "status": "done"
   },
   {
@@ -4362,7 +4362,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]え～っ！！　そうなんだ！？[n]じゃあ、その建物って・・・・[voice:5]",
-   "en": "Whaaat!! Really!? Then, that building must be....",
+   "en": "Whaaat!! Really!? Then what's this building...?",
    "status": "done"
   },
   {

@@ -7896,7 +7896,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[color:6]クェーサー[n][voice:0]ホラ、何度でも挑戦しろよ。[n]お前のオヤジが泣いてるぞ・・・[voice:2]",
-   "en": "Go on. Challenge me as often as you like. Your old man must be weeping...",
+   "en": "Go on. Try as many times as you like. Your old man would be ashamed...",
    "status": "done"
   },
   {
@@ -9966,7 +9966,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "あ～も～、たべた～い！！[n]あら、ぼうやのほっぺたって[n]おいしそうねぇ・・・[n]くらえ、八つ当たり攻撃～！！",
-   "en": "Aaah, I wanna eeeat!! Ooh, little boy, those cheeks of yours look tasty... Take this! My taking-it-out-on-you attack!!",
+   "en": "Aaah, I wanna eeeat!! Ooh, little boy, those cheeks of yours look tasty... Take this! Misplaced Raaage!!",
    "status": "done"
   },
   {
@@ -10380,7 +10380,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そのネガと記事を差し止めるために金を出せってことね。[n]・・・で、いくらなの？[voice:5]",
-   "en": "So you want us to pay you to keep those photos and that article out of the paper. ...Well, how much?",
+   "en": "So you want us to pay you to keep those negatives and that article under wraps. ...Well, how much?",
    "status": "done"
   },
   {
@@ -11397,7 +11397,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]お母さん・・・いないの？[voice:5]",
-   "en": "You mean... you don't have a mom?",
+   "en": "Your mom's... gone?",
    "status": "done"
   },
   {
@@ -11469,7 +11469,7 @@
    "box": "dialogue",
    "speaker": "0106",
    "jp": "本当の空は、とっても素晴らしいとあなたに感じてもらえるように。",
-   "en": "So that you can feel how truly wonderful the real sky is.",
+   "en": "So you can see for yourself how beautiful the sky really is.",
    "status": "done"
   },
   {
@@ -12954,7 +12954,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]それよりも、[name:A][name:B][name:C][name:D][name:E][name:F][n]あいつら、ペンダントがどうとか言ってたわね。[voice:5]",
-   "en": "More importantly, {hero}, they said something about a pendant, didn't they?",
+   "en": "Hey, {hero}, didn't those guys say something about a pendant?",
    "status": "done"
   },
   {
@@ -17652,7 +17652,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[color:6]クェーサー[n][voice:0]ふっ、そんな事はどうでもいい！[n][voice:5][wait][voice:0]それよりも、院長だ！！[voice:3]",
-   "en": "Hmph. That does not matter. [voice:5][wait][voice:0]What matters is the director.",
+   "en": "Hmph. Forget that. [voice:5][wait][voice:0]The director comes first.",
    "status": "done"
   },
   {
@@ -17688,7 +17688,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]おまえ達・・・[n][voice:3][wait][voice:0]いや、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]お前が原因だ！！[voice:3]",
-   "en": "You two... [voice:3][wait][voice:0]No. {hero}, you are the cause of this.",
+   "en": "You two... [voice:3][wait][voice:0]No, {hero}. This happened because of you.",
    "status": "done"
   },
   {
@@ -17697,7 +17697,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]が原因って！？[n][voice:3][wait][voice:0]どういうことよ！！[voice:3]",
-   "en": "{hero} is the cause!? [voice:3][wait][voice:0]What do you mean!!",
+   "en": "Because of {hero}!? [voice:3][wait][voice:0]What's that supposed to mean!!",
    "status": "done"
   },
   {
@@ -17877,7 +17877,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]死にゆく生命とはしらずに。[n]主の生を守っていたのだぞ。[voice:3]",
-   "en": "He spent all that time keeping his lord alive, never knowing he was destined to die.",
+   "en": "He never knew he was keeping his lord alive for the sacrifice.",
    "status": "done"
   },
   {
@@ -17922,7 +17922,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]自分の主の家系を、死に至らしめてきた張本人なんだ。[n][voice:5][wait][voice:0]それで、[n][name:A][name:B][name:C][name:D][name:E][name:F]の顔を見たとき、[voice:5]",
-   "en": "They are the very ones who led his lord's bloodline to their deaths. [voice:5][wait][voice:0]So when he saw {hero}'s face,",
+   "en": "They sent generation after generation of his lord's family to their deaths. [voice:5][wait][voice:0]So when he saw {hero}'s face,",
    "status": "done"
   },
   {
@@ -17931,7 +17931,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]主への罪悪感が、[n]心を支配してしまったのだろう。[voice:5]",
-   "en": "his guilt toward his lord must have taken over his heart.",
+   "en": "the guilt he felt over what he had done to his lord must have overwhelmed him.",
    "status": "done"
   },
   {
@@ -18471,7 +18471,7 @@
    "box": "choice",
    "speaker": "0089",
    "jp": "[color:3]たとえ行く手を阻もうとも[n][color:3]真正面から、勝負してやる！！[n][color:3]オレは、世界をまたにかける大・・[color:7]",
-   "en": "Let it try and block my way. I'll take it on face-to-face!! For I am the world-roaming, great...",
+   "en": "Let it try to stop me. I'll take it head-on!! For I am the world's greatest...",
    "status": "done"
   },
   {
@@ -18759,7 +18759,7 @@
    "box": "dialogue",
    "speaker": "0025",
    "jp": "[color:6]アポード[n][voice:0]何をピリピリしてるんダ？[n]若いうちから神経をはりつめてると歳とってからフケこむド！[voice:5]",
-   "en": "What're ya so prickly for? Strain yer nerves when yer young an' ya get old real fast later on, doh!",
+   "en": "What're ya so prickly for? Keep worryin' like that and you'll be old before yer time, doh!",
    "status": "done"
   },
   {
@@ -19083,7 +19083,7 @@
    "box": "dialogue",
    "speaker": "0063",
    "jp": "何をやってるのか知らないが、[n]このところ、ひんぱんに出没するようになった。",
-   "en": "What it is up to, I do not know. But of late it has been showing itself often.",
+   "en": "No idea what it's up to. But it's been showing up a lot lately.",
    "status": "done"
   },
   {
@@ -19713,7 +19713,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あれれ・・・？[n]戦闘に勝ったのはいいけど[n]どこにいっちゃったのかしら・・[voice:4]",
-   "en": "Huuuh...? It's great that we won the fight, but where did he go...",
+   "en": "Huuuh...?[n]We won the fight and all,[n]but where'd he go...?",
    "status": "done"
   },
   {

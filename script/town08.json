@@ -2535,7 +2535,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[voice:0]おまえまでもが[n][speed:05]また母さんの夢をつぶして・・・[voice:4]",
-   "en": "If even you... [speed:05]went and crushed your mother's dream again...",
+   "en": "If I lost you, too... [speed:05]Your mother's dream would be shattered all over again...",
    "status": "done"
   },
   {
@@ -4173,7 +4173,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]本当にゴメン・・素直に嬉しいよ。是非、力を貸してくれ！[voice:2]",
-   "en": "I'm really sorry... And honestly, I'm glad. Please, lend us your strength!",
+   "en": "I'm really sorry... I'm glad you're on our side. We could really use your help!",
    "status": "done"
   },
   {
@@ -4326,7 +4326,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]素直に嬉しいよ[n]是非、力を貸してくれ！[voice:2]",
-   "en": "Honestly, I'm glad. Please, lend us your strength!",
+   "en": "I'm glad you're on our side. We could really use your help!",
    "status": "done"
   },
   {
@@ -4407,7 +4407,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0][color:6]ロンパルタン[n]劣等生の汚名返上だい！[voice:3]",
-   "en": "Time to clear our name! No more dunces, so there!",
+   "en": "Let's see 'em call us flunkouts after this! So there!",
    "status": "done"
   },
   {
@@ -4587,7 +4587,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・まさか、[name:A][name:B][name:C][name:D][name:E][name:F]！？[n]行ってみましょう！！[voice:5]",
-   "en": "...It can't be, {hero}!? Let's go and see!!",
+   "en": "...What if it IS her, {hero}!? Let's go see!!",
    "status": "done"
   },
   {
@@ -5055,7 +5055,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[color:3]身をもって伝えていこう───",
-   "en": "I will pass it all on to you, with everything that I am---",
+   "en": "I'll show you all that myself---",
    "status": "done"
   },
   {
@@ -5343,7 +5343,7 @@
    "box": "dialogue",
    "speaker": "0066",
    "jp": "[color:6]魔法学校長[n]・・・ああッ！",
-   "en": "...Aah!",
+   "en": "...Yes!",
    "status": "done"
   },
   {
@@ -5379,7 +5379,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[voice:0]もう二度と学校を潰そうなどとは、母さんの夢を潰そうなどとは、[n]・・・しないから！！[voice:5]",
-   "en": "I'll never try to crush the school again. I'll never try to crush your mother's dream... Never again!!",
+   "en": "I'll never try to destroy the school again... or destroy your mother's dream. Never again!!",
    "status": "done"
   },
   {
@@ -5811,7 +5811,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]ホワイクロットから蘇ったトゥルーラではないかとか、パンサーカンパニーによる極秘実験だとか、さまざまな説が飛び交っているが、",
-   "en": "All sorts of theories are flying around: that it is Trula, risen again from Whyclot, or a top-secret experiment by the Panther Company.",
+   "en": "All sorts of theories are flying around. Some say the lights come from Trula, risen again from Whyclot. Others blame a top-secret Panther Company experiment.",
    "status": "done"
   },
   {
@@ -5820,7 +5820,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]どうやら真相はスクープカメラマンたちのフラッシュらしい。",
-   "en": "The truth, it seems, is that they are the camera flashes of photographers chasing a scoop.",
+   "en": "Turns out they're just photographers chasing a scoop, snapping away with their flashes on.",
    "status": "done"
   },
   {

@@ -7425,7 +7425,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]もっと、他の者の迷惑を[n]考えろってんだ！[voice:3]",
-   "en": "Think a little more about the trouble you're causing other people, I say!",
+   "en": "How about thinkin' a little more of the rest of us for once!?",
    "status": "done"
   },
   {
@@ -7443,7 +7443,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]中空層[color:7]のど真ん中でよォ、[n]平気でポイ捨てをする奴がいるから注意してやったよ・・・[n]他の者の迷惑を考えろってんだ！",
-   "en": "Smack in the middle of the [color:6]Mid Sky[color:7], there's a guy who litters like it's nothing, so I told him off... Think about the trouble you're causing other people, I say!",
+   "en": "Smack in the middle of the [color:6]Mid Sky[color:7], there's a guy who litters like it's nothing, so I told him off... How about thinkin' of the rest of us for once!?",
    "status": "done"
   },
   {
@@ -7533,7 +7533,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]キミット[n]そういえば、あんたけっこう[n]笑えるもんな～[voice:2]",
-   "en": "Now that you mention it, you are pretty laughable.",
+   "en": "Now that you mention it, you ARE good for a laugh.",
    "status": "done"
   },
   {
@@ -7776,7 +7776,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]が浮空機を貸して[n]くれたのはいいけど、お父さんなんていないじゃんかぁ、バカァ！！[voice:3]",
-   "en": "It was good o' ye to lend us yer skycraft, {hero}, but our dad's no' here at all, ye dafty!!",
+   "en": "It was good o' ye to lend us yer skycraft, {hero}, but there's nobody here to meet us, ye dafty!!",
    "status": "done"
   },
   {
@@ -8703,7 +8703,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[color:6]アルフレッド[n][voice:0]キィ～、[n]弱みに付け込んで・・[voice:3]",
-   "en": "Eeeek, taking advantage of a man's weakness...",
+   "en": "Grrrr, taking advantage of a man's weakness...",
    "status": "done"
   },
   {
@@ -10485,7 +10485,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "家も財産もなくなり[n]路頭に迷うぐらいなら、[n]いっそ、誰かに拾われた方が・・",
-   "en": "With her home and everything she owned gone, rather than end up out on the street together, better that somebody take the child in...",
+   "en": "She'd lost her home, everything she owned. She figured if they were both going to end up on the streets, her little girl would be better off if somebody took her in...",
    "status": "done"
   },
   {
@@ -10521,7 +10521,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "お前に恨まれても構わない[n]ただ元気な姿を一目みたい！[n]・・・って、いつも言ってたわよ。",
-   "en": "\"I don't care if you hate me, I just want one look at you, alive and well!\" ...That's what she was always saying.",
+   "en": "\"Even if you hate me, I just want to see you alive and well, just once!\" ...That's what she was always saying.",
    "status": "done"
   },
   {
@@ -11277,7 +11277,7 @@
    "box": "dialogue",
    "speaker": "0007",
    "jp": "[color:6]シキ[n][voice:0]そうだ！そうだ！[n]ずいぶんと都合がよすぎるや！！[voice:3]",
-   "en": "Yeah, yeah, that's awful darn convenient for her!!",
+   "en": "Yeah! That's right! Pretty darn convenient for her, huh!?",
    "status": "done"
   },
   {
@@ -13734,7 +13734,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n][voice:0]ある事情があって、[n]学校にお金が必要なんだ。[voice:5]",
-   "en": "There's a certain situation, and the school needs money.",
+   "en": "Well, we've got a situation at school. We need money.",
    "status": "done"
   },
   {
@@ -13842,7 +13842,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n][voice:0]俺たち、学校が大好きなんだ[n]ちゃんと学ぶということは[n]とても楽しいことさ。[voice:2]",
-   "en": "We love our school, so there! Learning things properly is a whole lot of fun.",
+   "en": "We love our school. You know, it's really fun when you get to learn things properly.",
    "status": "done"
   },
   {
@@ -14130,7 +14130,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "とは言っても、そこには[n]観測基地がポツンと置かれ[n]そこに働く観測員とその家族が[n]生活しているだけじゃった。",
-   "en": "Mind you, there was nothing on it but one lonely observation base. Just the observers who worked there, and their families.",
+   "en": "Mind you, there was just one lonely observation base out there. Nobody lived there but the observer and his family.",
    "status": "done"
   },
   {
@@ -14157,7 +14157,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "観測員の家族は、久しぶりの[n]客人に、はしゃぎ、もてなし[n]楽しい夜を過ごした。",
-   "en": "The observer's family hadn't had a guest in ages. They were tickled pink. They laid on a welcome, and a merry night was had by all.",
+   "en": "The observer's family hadn't had a guest in ages. They were tickled pink! They gave him a proper welcome, and they all had a fine time that night.",
    "status": "done"
   },
   {
@@ -14580,7 +14580,7 @@
    "box": "dialogue",
    "speaker": "0092",
    "jp": "[color:6]チャッピー[n]ご、ごめんよぅ・・・[n]だ、だから、だから・・・",
-   "en": "I-I'm sorry, babe... B-but I told you, I told you...",
+   "en": "I-I'm sorry, babe... S-so please, please...",
    "status": "done"
   },
   {
@@ -16380,7 +16380,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "申し訳ありませんが、[n]『一般の情報』で勘弁ねが・・・[speed:20]　[speed:01]",
-   "en": "I do apologize, sir, but if you could make do with our 'general info' for no...",
+   "en": "I do apologize, sir, but if you could make do with our 'general info' for the time bei...",
    "status": "done"
   },
   {
@@ -16542,7 +16542,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "その最も重要な磁場を形成しているのが、[color:5]「天空魚」[color:7]たちなのです。",
-   "en": "And what creates the most important magnetic field of all is the [color:5]\"sky fish\"[color:7].",
+   "en": "And it's the [color:5]\"sky fish\"[color:7] that create that all-important magnetic field.",
    "status": "done"
   },
   {
@@ -17091,7 +17091,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あの女の人を、捜しましょう。[n]たしか[color:2]ホワイクロット[color:7]に行ったとか言ってたけど・・・[voice:5]",
-   "en": "Let's go look for that woman. I'm pretty sure she said she was going to [color:2]Whyclot[color:7]...",
+   "en": "Let's go look for that woman. Didn't those two say she headed for [color:2]Whyclot[color:7]...?",
    "status": "done"
   },
   {
@@ -17622,7 +17622,7 @@
    "box": "dialogue",
    "speaker": "0074",
    "jp": "ヤツは、同じ[color:5]オス天空魚[color:7]の中でも[n]特別な種類らしく、かつては[color:4]エンジェルサスラ[color:7]を守護していたらしい。",
-   "en": "it's a special breed, even among the [color:5]male sky fish[color:7]. They say it once guarded the [color:4]Angel Sasra[color:7].",
+   "en": "it's a special breed, even among the [color:5]male sky fish[color:7]. They say it once guarded [color:4]Angel Sasra[color:7].",
    "status": "done"
   },
   {
@@ -18297,7 +18297,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:6]しきる女[n]ハァハァ、どういうことだ！[n]あの化け物は、たしか・・・",
-   "en": "Huff, puff... What's the meaning of this!? That monster... isn't it...",
+   "en": "Huff, puff... What the heck's going on!? That monster... isn't it...",
    "status": "done"
   },
   {
@@ -18351,7 +18351,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうか、[color:2]トゥルーラ[color:7]の関心は[n][color:5]天空魚[color:7]にあるっていってたから。[voice:5]",
-   "en": "Oh, I get it. She did say it's [color:5]sky fish[color:7] that [color:2]Trula[color:7] is interested in.",
+   "en": "Oh, I get it! She did say [color:2]Trula[color:7] was after that [color:5]sky fish[color:7]!",
    "status": "done"
   },
   {
