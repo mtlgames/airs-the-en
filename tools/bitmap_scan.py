@@ -19,8 +19,10 @@ def candidates(exe, cd):
     mapped = [(b.offset, b.offset + len(b.raw)) for _, b, _, _ in fixed_blocks(exe, cd)
               if b.file == EXE and not b.packed]
     pattern = rb"(?:[\x5d-\xad\x53]{4,}|[\x01-\x50]{6,})(?=\x00|\xff)"
-    for match in re.compile(pattern).finditer(exe, 0x90800):
+    for match in re.compile(pattern).finditer(exe, 0x800):
         pos = match.start()
+        if 0x5f00 <= pos < 0x90800:  # executable instructions
+            continue
         if any(start <= pos < end for start, end in mapped):
             continue
         if 4 <= len(match[0]) <= 12 and len(set(match[0])) >= 4 and max(match[0]) - min(match[0]) >= 32:

@@ -87,6 +87,9 @@ local SCENES = {
   save_screen      = { kind = "town_action", town = 0, action = 12 },
   bounty_info      = { kind = "town_action", town = 0, action = 2, rich = true },
   dialogue_choice  = { kind = "town_action", town = 0, action = 99 },
+  talk_list        = { kind = "town_action", town = 1, action = 1, rich = true },
+  tune_parts       = { kind = "town_action", town = 1, action = 11, rich = true, enter_shop = true },
+  dock             = { kind = "town_action", town = 1, rich = true },
   race_results     = { kind = "town_action", town = 5, action = 131, fast = true },
   world_map        = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4 },
 
@@ -200,6 +203,8 @@ L.on_frame(function(n)
 
   -- PROJECT 3: Trigger scene transition once Title Screen is idle
   if not warped and is_safe() then
+    if PRESET_MODEL then set_flag(0x394, true) end
+    if TEST_NAMES then poke32(0x8001135C, 0x800AF3C8) end
     warped = true
     t0 = n
     L.log("WARP " .. SCENE .. " frame " .. n)
@@ -268,6 +273,8 @@ L.on_frame(function(n)
       if spec.fast then poke(0x800E25AC, 0) end
       if step == 1 then
         if not skip_arrival_dlg() and dock_ready() and L.route_done() then
+          if not spec.action then step = 99; return end
+          if SCENE=="tune_parts" then poke16(0x800DF590,1) end
           poke16(0x80170C02, spec.action)
           L.press("circle", 6)
           L.press("-", 20)

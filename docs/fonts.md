@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `tools/latin.py` | Original pixel alphabet drawn for this project | MIT, same as repo | yes | English pairs in dialogue and LE text | Six ink columns, 9 design rows expanded to a 16-byte glyph |
+
+The sprite alphabet stays in the original disc. The name and symbol fallback uses the running
+console's BIOS. The patch needs no glyphs copied from that BIOS.

@@ -26,7 +26,7 @@ class TestExtract(unittest.TestCase):
         check_rom.check()
         counts = extract.extract(disc.unpack(extract.ROM), ROOT, check=True)
         self.assertEqual(counts, dict(scripts=2532, bytes=2278672, glyphs=570789, ops=243836,
-                                      fixed_bytes=55612, dialogue=23090, bitmap=866, le=601, be=1))
+                                      fixed_bytes=55684, dialogue=23090, bitmap=869, le=601, be=1))
 
     def test_mixed_records(self):
         def load(name):
@@ -39,10 +39,12 @@ class TestExtract(unittest.TestCase):
         self.assertEqual(battle[10]["offset"], 0x33E6 - 0x3358)
         self.assertEqual(battle[-1]["jp"], "ラストキャノン ")
         self.assertEqual(load("retire")["entries"][0]["jp"], "リタイア")
+        self.assertEqual(load("save_slots")["entries"][1]["jp"].strip(), "あいています。")
         npc = load("npc")
         self.assertEqual(len(npc["entries"]), 254)
         for pos in npc["town_offsets"]:
             self.assertEqual(npc["entries"][pos // 8]["jp"], "アイラン    ")
+            self.assertEqual(npc["entries"][pos // 8]["status"], "data")
         self.assertEqual(load("keyboard")["entries"][23]["jp"], "アルファベットＲ１[F8]")
 
     def test_controls_and_branch_targets_after_end(self):

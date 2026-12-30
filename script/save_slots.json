@@ -1,0 +1,36 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 3908,
+ "size": 72,
+ "data": [],
+ "entries": [
+  {
+   "id": "E000F44_0000",
+   "offset": 0,
+   "box": "save_slots",
+   "max": 24,
+   "jp": "   メモリーカードをしらべちゅうなのです。  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E000F44_0018",
+   "offset": 24,
+   "box": "save_slots",
+   "max": 24,
+   "jp": "         あいています。        ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E000F44_0030",
+   "offset": 48,
+   "box": "save_slots",
+   "max": 24,
+   "jp": "        おかしなデータです       ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

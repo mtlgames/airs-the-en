@@ -1,5 +1,51 @@
 # Fonts and text rendering
 
+## Phase 5 decision and proof
+
+Use two fixed-width English letters in each BIOS tile. A proportional implementation would have to
+change seven callers' upload or sprite logic. The two-letter implementation fits in one existing
+EXE gap, needs no new VRAM and doubles capacity while preserving the original typewriter and colors.
+
+- `tools/latin.py` builds 95 original printable ASCII glyphs. Each row leaves two clear low bits
+  for the one-pixel shadow and a gutter. `pairs()` pads odd runs by one half-cell. Treat that pad
+  as a space when preparing text around controls. Runtime names still use one whole BIOS cell per
+  character. Blanks (8280) advance nothing. An odd five-letter name then “-san” is tested with no gap.
+- `tools/asm/pairs.asm` redirects the call at 8001AF34. The new lookup and row buffer in
+  800BB054..800BB8C3 interleave left/right rows in the byte order expected by 8001AF70.
+  Any word outside 2020..7E7E or with either byte outside printable ASCII uses the original path.
+  LE fields take swapped pairs. Control bytes, the sprite table and the heart stay on their native paths.
+- `python -X utf8 tools/marker_gate.py` rebuilds from the pinned disc, runs armips with warnings
+  fatal, cold boots the marker disc, takes the shots listed in `docs/boxes.tsv` and runs the
+  skill's boxes.py. Requires Pillow, armips and the same PCSX-Redux setup as the warp tool.
+  `--only torture` or `--only menu_news` retakes named shots on the existing build. For battle
+  panels first capture `battle_normal` from the same build. Temporary QA tasks in
+  `tools/debug/boxprobe.lua` call the game's own drawers at slot 0. They never go in the disc.
+- The interpreter test compares each foreground pixel of the ASCII page, both name suffixes,
+  four full dialogue rows and a 382-byte three-page stress probe against the source font.
+  The page cursor occupies the bottom right tile. Write 32 characters on a normal row **without**
+  a following newline, or up to 30 before [n]. The 16th tile increments the row itself. Reserve
+  two positions for the choice cursor at the start and two for the page arrow on the last line.
+  Fixed text such as descriptions has hand-arranged rows. Pre-wrap and pad each row to its cell count.
+- `work/qa/marker/text.tsv` maps three-digit base-36 tags to source IDs, including extra rows
+  for shared boxes. Short fragments show the low digits that fit. Fifteen dialogue entries only
+  have one literal cell. Their two-digit suffixes are unique within that set. The bitmap JP column uses W
+  for each non-ASCII sprite because boxes.py counts kana as two cells. `banks.tsv` records
+  actual versus available bytes. Markers are repetitive and say little about final LZSS sizes.
+  A green gate proves the sampled layouts, not the fit of future translations or every branch.
+
+### Reaching the smaller fields
+
+- The dock (facility 11) uses action 11 to equip parts. Use `tune_parts` for the actual tuning
+  panel. Facility 1 selects 8002B634 through 8002E2D0. The Exit string has ten bytes in storage
+  but loses its tail on this screen. The game uses 8-pixel steps, with an extra gap before the price.
+- `talk_list` is action 1. `PRESET_MODEL=1` sets story flag 394 hex to select the first preset
+  through 800261A0. Name entry Square chooses one of 16 random strings per character.
+- In battle, use a state after actor initialization. Level and inventory messages animate in
+  before text appears. The probe finishes their slide at the game's target coordinates and
+  captures frame 15. Weapon names require the HUD slots allocated by 80076F08 **after**
+  equipping attacks. Skill list offset 7 brings a ten-cell label into the five visible rows.
+  The result probe adds a weapon drop to check the second rendering of that table.
+
 The game uses **two completely separate font engines** (**verified** from `SLPS_019.16` disassembly and unpacked VRAM
 textures):
 

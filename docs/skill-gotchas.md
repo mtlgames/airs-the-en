@@ -6,3 +6,6 @@ One line each: the reference file it belongs in, then the fact.
 - emulator-qa.md: `emu.py --selfcheck` on a busy machine queues for a slot without a time limit; run it in the background with a log file, never in the foreground.
 - pipeline.md §Extract: 8-byte sprite names can go through a buffer copy instead of the sprite writer. Searching every occurrence of アイラン found 16 town pointers missed by the draw-call survey.
 - platform-ps1.md: The Airs town entries end with an opcode-2 map stream. Bound dialogue by its sector offset, not the end of the CDIMG entry.
+- pipeline.md §Extract: scan the small rodata area before PS1 code too. Three 24-sprite save labels at EXE +F44 were copied to the stack before drawing.
+- emulator-qa.md: PCSX-Redux can show the last submitted sprite packets after the task has cleared its RAM slots. Sample the draw interval as well as the screenshot frame.
+- platform-ps1.md: the memory-card title writer can overwrite just the low byte of SJIS digits and build the month suffix from MIPS immediates. Inspect a card written by the build.

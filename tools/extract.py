@@ -88,6 +88,7 @@ def fixed_blocks(exe, cd):
     def direct(name, start, end, rows, encoding="bitmap"):
         return name, Block(EXE, start, bytes(exe[start:end])), encoding, rows
 
+    yield direct("save_slots", 0xF44, 0xF8C, [("save_slots", 3, 24)])
     yield direct("town_descs", 0x9E510, 0x9EEF0, [("town_descs", 79, 32)], "le")
     yield direct("title_load", 0xA8868, 0xA8B80, [("title_load", 11, 72)], "le")
     yield direct("card_title", 0xA94E0, 0xA9520, [("card_title", 1, 64)], "be")
@@ -276,8 +277,11 @@ def extract(files, root, lang="en", check=False, force=False):
     npc["town_offsets"] = [ptr - 0x8000F800 - npc["offset"] for ptr in pointers]
     for pos in npc["town_offsets"]:
         require(pos in range(0, npc["size"], 8), f"bad NPC name pointer at +{pos:#x}")
+        # 80030EB4 copies the six live companion sprites over this placeholder.
+        # The two remaining spaces must stay blank.
+        npc["entries"][pos//8]["status"] = "data"
     for key, value in dict(scripts=2532, bytes=2278672, glyphs=570789, ops=243836,
-                           fixed_bytes=55612).items():
+                           fixed_bytes=55684).items():
         require(counts[key] == value, f"{key}: {counts[key]} != {value}")
 
     targets = {root / "tbl" / f"{name}.tbl": "\n".join(data) + "\n" for name, data in lines.items()}

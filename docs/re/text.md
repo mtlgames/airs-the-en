@@ -136,7 +136,8 @@ and every `ori rX, $zero, 0xF000` instruction in `SLPS_019.16`.
 | `0x800A6910..0x800A6B04` (`0x097110..0x097304`) | 50 × 10 B (00-padded) | **God Skills / Commands (copy 1 — menu)** (`りだつ１`, `せっきんふくう１`, ..., `オールファイア！`, `？？？？？？`, `ナシ`) |
 | `0x800A71FC..0x800A7214` (`0x0979FC..0x097A14`) | 4 × 6 B | **Default names:** `ティガロ` (Tigaro), `アイラン` (Airan), `ピッキィ` (Picky), `タプラーＪｒ` (Tapler Jr) |
 | `0x800ADA9C..0x800ADAB0` (`0x09E29C..0x09E2B0`) | 3 × 6 B | **Preset Tapler model names:** `エッジＳＰ`, `リトルエッジ`, `ラヴクトＳＰ` |
-| `0x800AF3C8..0x800AF6F0` (`0x09FBC8..0x09FEF0`) | 101 × 8 B | Character/test names from キャラテスト through ティチャー, including two blank slots. Usage of individual entries still needs marker proof. |
+| `0x80010744..0x8001078C` (`0xF44..0xF8C`) | 3 × 24 B | Save/load slot messages. 80022A44 copies 72 bytes to the stack. 80022F4C, 80022FB4 and 800230D4 read bad, empty and checking labels. |
+| `0x800AF3C8..0x800AF6F0` (`0x09FBC8..0x09FEF0`) | 101 × 8 B | Character/test names including two blank slots. No direct EXE pointer or matching LUI pair found. The 343B8 load addresses 800DF3C8. TEST_NAMES redirects town 1's list to prove the 8-cell sprite format. Retail use remains unconfirmed. |
 | `0x800AF6F4..0x800AF794` (`0x09FEF4..0x09FF94`) | 20 × 8 B | Inventory and equipment categories. Four bytes before the start are data. Callers at `0x8002C610`, `0x8002C66C`, `0x8002C6E8`, `0x8002C7BC` use `0x80030FCC`. |
 | `0x800B0EA4..0x800B1694` (`0x0A16A4..0x0A1E94`) | 254 × 8 B | Town NPC names. `0x80030E48` copies 16 absolute pointers from `0x80011358` (file `0x1B58`). All point at アイラン, last two reuse the first list. |
 | `0x800B1694..0x800B1734` (`0x0A1E94..0x0A1F34`) | 20 × 8 B | Race teams. Slot zero filled at runtime by `0x800316F0` and `0x80031898`, followed by 19 names. |
@@ -158,24 +159,35 @@ Run `python -X utf8 tools/extract.py --check` for just the corpus or `python -X 
 for the full suite. The default dump refuses existing files. Only use `--force` to intentionally
 discard all translations. `--lang` selects the translation field (default `en`).
 
-- `script/*.json` contains 25 dialogue banks and 17 fixed blocks. All offsets and sizes are bytes.
+- `script/*.json` contains 25 dialogue banks and 18 fixed blocks. All offsets and sizes are bytes.
   The file-level or script-level offset points into the named disc file. `packed` is the original
   stream size, `size` the uncompressed length, `ptr` the file offset of the pointer.
 - Each dialogue `layout` interleaves control runs and entry IDs. Runs start with `[` or a fullwidth
   space. IDs combine bank, decimal script number and original hex byte offset within the decompressed
   stream. Read through the full stream including branches after end commands. `speaker` records the last
   portrait argument in storage order, a context hint only. Inline tokens use ASCII arguments where
-  possible. Keep the paired Ⅲ inside time checks and the original unusual `[name:￥]` in `sky1_210_0014`
-  until checked in-game. The name operand consumes that word.
+  possible. Keep the paired Ⅲ inside time checks. Preserve the original operands for roundtrip.
+  For insertion use `markers.name_operand`. 8001B110 and 8001A7E8 subtract 60 hex from the
+  trailing byte, then index 24 words. The original ￥ in sky1_210_0014 would read index 47
+  instead of L after G..K. The digits in res_001_016C underflow. Map those to A..F, the
+  player addressed by the broker. Both corrections affect only the inserted stream.
 - Fixed IDs use E or C, the block's hex file offset and the field's hex offset within the raw block.
   `max` is the original field length in bytes, excluding FF. `data` holds [offset, length] pairs for
   headers, padding, reserved slots and terminators. Preserve these directly from the original block.
-  Rows with `status=data` are keyboard layouts or blank slots. Keep spacing, punctuation-only rows
-  and `[pad]` (LE 8754). The card title is a template with runtime fields. Check their offsets before editing.
+  Rows with `status=data` include keyboard layouts, blanks and the first NPC in each town.
+  80030EB4 replaces six bytes of those 14 unique rows with the current companion name. Keep
+  the trailing two spaces. B9 and [F8] are the keyboard tab arrows. Do not count them as letters.
+  Keep punctuation-only rows and `[pad]` (LE 8754) in the source.
+- Card title cells are numbered 0..31. Use `markers.card_title` as a template. The game
+  supplies name 5..10, slot 15..16, month 17..19, day 20..21, a/p 23, hour 25..26,
+  minutes 28..29 and progress 30..31. Several writes replace just the low byte of an SJIS word.
+  The marker hook replaces the code-built 水の月 etc. at 80038470 with space, 1..4 and slash.
+  The save gate verifies the actual title on an emulator scratch card. The console file manager
+  is external to the game. Its display was not tested.
 - `tbl/jp.tbl` contains the SJIS words in use including the game's 8187 heart. `tbl/bitmap.tbl`
   derives from the 248-word EXE glyph table. The second space code B7 and out-of-table sprites
   use byte escapes. The check regenerates both maps, compares source fields and re-encodes every
-  original text span. Of 55,612 fixed bytes, 54,956 are decoded and 656 explicitly retained as data.
+  original text span. Of 55,684 fixed bytes, 55,028 are decoded and 656 explicitly retained as data.
 - An unmasked search for name bytes, SJIS kana and sprite runs across the EXE, CDIMG and decompressed
   resources found the additional tables above. `python -X utf8 tools/bitmap_scan.py 0x9FBC8 0x9FEF0`
   inspects an EXE range. Without arguments it lists possible missed kana runs in the EXE data area.

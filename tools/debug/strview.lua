@@ -138,6 +138,15 @@ L.on_frame(function(n)
 
   -- Phase 2: settle 5 frames then start viewer
   if phase == 2 and n >= t0 + 5 then
+    if MARKER_NAMES then
+      -- Exercise odd-length and max-length substitutions even on a warp that
+      -- bypasses name entry. Use the game's own sprite -> SJIS table.
+      for i=0,11 do
+        local glyph=r8(0x800A71FC+i)
+        if i>=6 then glyph=0xd0 end -- W
+        w16(0x800E06F8+2*i,r16(0x800C17CC+2*glyph))
+      end
+    end
     w8(DLG_SPEED, 0)
     if mode == "queue" then
       -- Trigger res[2] once to initialize the game's dialogue window cleanly, then swap buffer on first active frame

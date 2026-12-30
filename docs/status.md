@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build (not started). Last build is the byte-identical Japanese disc.
+- **Phase:** 6. Translate (not started). The current disc is a diagnostic marker build.
 - **Done:**
   - Phase 0: template filled in, dump pinned in `rom.sha1`, pre-commit hook + guard hook wired, PCSX-Redux QA fork +
     SCPH-5500 BIOS + mkpsxiso, armips, xdelta3 fetched into `tools/`, selfcheck & boot smoke pass.
@@ -49,13 +49,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
     roundtrips (2,532 dialogue streams, 23,090 dialogue entries, 1,468 fixed rows across 55,612 bytes).
     `python -X utf8 tools/extract.py --check` also passed on its own. See `docs/re/text.md` for layout,
     newly mapped character/NPC/team/category names, retirement label and corrected battle strides.
-- **Next:** phase 5 (Engine spike and marker build).
-  - Compare the font options in `docs/re/font.md`, render ID markers, cold boot and measure all text
-    groups for the width gate. Retain the identity test. Use each bank's exclusive `limit` to avoid
-    overwriting town map data. Skip data rows and preserve inline tokens, blank cells and fixed headers.
-  - Inspect the original `[name:￥]` operand in `sky1_210_0014`, keyboard sprite F8, runtime card-title
-    fields and remaining short or code-built labels. Confirm actual usage of the character/test table.
+  - Phase 5 (2026-12-30): `python -X utf8 tools/marker_gate.py` exited 0. All 27 emulator runs
+    passed smoke, 35 measured layouts passed boxes.py, and the game wrote a checked scratch-card
+    title. Pixel tests passed for all 95 printable ASCII glyphs, name spacing and three pages.
+    `build/airs_en.bin` at 19:22 Sydney SHA-1 `d40056842bb733d930d75ae24651b0625c2c4409`.
+    Plain build still produces the original. Use `--marker` for this diagnostic disc.
+    `python -X utf8 tools/check.py` passed 21 tests including identity and 55,684 fixed bytes.
+    Three new save-slot strings and 14 runtime-only NPC placeholders bring the editable corpus
+    to 24,487 IDs in 43 JSON files. See `work/qa/marker/text.tsv`, `banks.tsv` and `shots/`.
+- **Next:** phase 6. Follow the skill's translation and graphics references. Configure the batch
+  check, glossary, translation and independent Codex review passes, including story and graphics.
+  - Use `docs/boxes.tsv`, `docs/re/font.md` and `docs/re/text.md`. Account for the 16-cell automatic
+    wrap, explicit breaks, page arrow, odd runs, runtime names, fixed-row padding, battle graphics
+    and variable-length FF fields. Keep the original source operands in JSON. Apply the two
+    out-of-range name fixes on insertion. Preserve the card writer's dynamic fields and tab arrows.
+  - Trial-compress real English early. Each script has 10,240 bytes and each bank has a hard
+    exclusive limit. The repetitive marker fits do not predict the compression of English.
+    Check the short shop category backing strip with actual translations and graphics.
 - **Open bugs:** none.
-- **Not verified:** keyboard input in the PCSX-Redux window (scripted input works); Redump hash comparison; FMV audio
+- **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
+  manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, FMV audio
   tracks (`ALLMOV.STR`, `S1..S6_2`) for spoken Japanese (check in Phase 6).
 - **Waiting on the user:** nothing.

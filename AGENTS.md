@@ -4,6 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root, Git Bash)
 - Build:    `python -X utf8 tools/build.py`        -> build/airs_en.bin + .cue (checks the dump against `rom.sha1` first)
+- Marker:   `python -X utf8 tools/marker_gate.py` builds with `--marker`, boots, tours and checks `docs/boxes.tsv`. The plain build still produces the original.
 - Check:    `python -X utf8 tools/check.py`  (tests; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/airs_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/airs_en.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --sav-cases "work/saves/*.mcd" --sav-route "2030 -;6 circle;340 -;6 circle;850 -" --sav-flag 800EB620=D4` (also `tools/debug/strview.py` for text boxes and `tools/debug/save.py` for `.mcd` edits; never ask the user to play to a scene)
