@@ -1,0 +1,6 @@
+# Skill gotchas
+
+One line each: the reference file it belongs in, then the fact.
+
+- platform-ps1.md: `dumpsxiso` 2.30 segfaults (exit 139, empty layout.xml) on The Airs' last file, S777.STR, and a `| tail` hides the crash: check the exit code and the layout.xml size.
+- emulator-qa.md: `emu.py --selfcheck` on a busy machine queues for a slot without a time limit; run it in the background with a log file, never in the foreground.

@@ -1,0 +1,4 @@
+# Cold boot to the title: no input, then Start.
+1800 -
+6 start
+600 -
