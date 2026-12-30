@@ -4033,7 +4033,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:6]女ギャンブラー[n]ハッハッハッ、たまらないわ！[n]１００エアが、[n]今じゃ１００００エアよ！！",
-   "en": "Hah hah hah, I can't get enough of this! My 100 Air has turned into 10000 Air!!",
+   "en": "Hah hah hah, I can't get enough of this! My 100 Air has turned into 10,000 Air!!",
    "status": "done"
   },
   {
@@ -7849,7 +7849,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:6]ギャンブラー[n]ちくしょう！　ブラックジャックで１０００エアもすった！",
-   "en": "Dammit! I blew 1000 Air at blackjack!",
+   "en": "Dammit! I blew 1,000 Air at blackjack!",
    "status": "done"
   },
   {

@@ -7308,7 +7308,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]ウチの関連業者や、いろんな連中がバンバン捨ててるト。[voice:5]",
-   "en": "Our contractors and all sorts of folks are dumping it there like crazy, dato.",
+   "en": "Our haulers and all sorts of folks are dumping it there like crazy, dato.",
    "status": "done"
   },
   {
@@ -7578,7 +7578,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]冗談じゃないよな。[n]うちの会社なんか、わざわざ業者に頼んで、別のエリアで捨てさせてるってのによ。[voice:3]",
-   "en": "It's no joke. Our company goes to the trouble of hiring contractors to dump it in some other area, you know.",
+   "en": "It's no joke. Our company goes to the trouble of hiring haulers to dump it in some other area, you know.",
    "status": "done"
   },
   {
@@ -8487,7 +8487,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]その[color:4]魔法の眼鏡[color:7]を[n]すごく欲しがってる人がいるの[n]１５００００エアで買い取りたい[n]って言ってるんだけど・・・[voice:5]",
-   "en": "There's somebody who wants those [color:4]magic glasses[color:7] real bad. They say they'll buy them for 150000 Air...",
+   "en": "There's somebody who wants those [color:4]magic glasses[color:7] real bad. They say they'll buy them for 150,000 Air...",
    "status": "done"
   },
   {
@@ -8505,7 +8505,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[color:6]アルフレッド[n][voice:0]１５００００エア！？[n]ホ、本当ですか？[n]それならここに・・・[voice:2]",
-   "en": "150000 Air!? R-Really? In that case, right here...",
+   "en": "150,000 Air!? R-Really? In that case, right here...",
    "status": "done"
   },
   {
@@ -8550,7 +8550,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[voice:0]どうかこの眼鏡のことは[n]女房に黙っててくれぇ[n]お願いだから、ねっ？[n]１０００エアでどうだい？[voice:2]",
-   "en": "Please, please don't tell my wife about these glasses! I'm begging you, okaaay? How does 1000 Air sound?",
+   "en": "Please, please don't tell my wife about these glasses! I'm begging you, okaaay? How does 1,000 Air sound?",
    "status": "done"
   },
   {
@@ -8559,7 +8559,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『そんなつもりじゃ・・』[n]　『ありがたくいただきます』[n]　『１０００エアじゃ不足だよ』",
-   "en": "'That's not what I meant...'[n]'I'll gladly take it.'[n]'1000 Air isn't enough.'",
+   "en": "'That's not what I meant...'[n]'I'll gladly take it.'[n]'1,000 Air isn't enough.'",
    "status": "done"
   },
   {
@@ -8658,7 +8658,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[color:3]１０００エアＧＥＴ！[color:7]",
-   "en": "Got 1000 Air!",
+   "en": "Got 1,000 Air!",
    "status": "done"
   },
   {
@@ -8712,7 +8712,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[voice:0]そ、それじゃあ[n]５０００エアでどうです？[voice:4]",
-   "en": "W-Well, then, how about 5000 Air?",
+   "en": "W-Well, then, how about 5,000 Air?",
    "status": "done"
   },
   {
@@ -8739,7 +8739,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[color:3]５０００エアＧＥＴ！[color:7]",
-   "en": "Got 5000 Air!",
+   "en": "Got 5,000 Air!",
    "status": "done"
   },
   {
@@ -9324,7 +9324,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "　『　１００エア』[n]　『１５００エア』[n]　『５０００エア』[n]　『もっと高値で』",
-   "en": "'100 Air'[n]'1500 Air'[n]'5000 Air'[n]'Even more.'",
+   "en": "'100 Air'[n]'1,500 Air'[n]'5,000 Air'[n]'Even more.'",
    "status": "done"
   },
   {
@@ -13635,7 +13635,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n]それに、浮空機も、[n]ずいぶんとモデルチェンジしたな。[voice:5]",
-   "en": "And your skycraft's had quite the model change, too.",
+   "en": "And your skycraft sure looks different, too.",
    "status": "done"
   },
   {
@@ -13833,7 +13833,7 @@
    "box": "dialogue",
    "speaker": "0011",
    "jp": "[voice:0]うちの校長先生は、最後まで[n]見放したりはしないから。[voice:2]",
-   "en": "but our headmaster never gives up on us, not to the very end.",
+   "en": "but our headmaster sticks by us to the very end.",
    "status": "done"
   },
   {
@@ -14049,7 +14049,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0]また浮空機が、[n]パワーアップしたでちゅ！[voice:5]",
-   "en": "Your thkycraft powered up again! It'th a better craft!",
+   "en": "My thkycraft got another upgrade!",
    "status": "done"
   },
   {
@@ -14337,7 +14337,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "尾翼の部分だけは、はじかれて[n][color:2]トゥルーラ[color:7]とともに氷づめに[n]なってしまったがな・・・",
-   "en": "His tail fin got knocked off, though, and it was frozen into the ice along with [color:2]Trula[color:7]...",
+   "en": "The tail fin broke off his skycraft, though, and froze in the ice along with [color:2]Trula[color:7]...",
    "status": "done"
   },
   {
@@ -14580,7 +14580,7 @@
    "box": "dialogue",
    "speaker": "0092",
    "jp": "[color:6]チャッピー[n]ご、ごめんよぅ・・・[n]だ、だから、だから・・・",
-   "en": "I-I'm sorry, babe... S-so, that's why, that's why I...",
+   "en": "I-I'm sorry, babe... B-but I told you, I told you...",
    "status": "done"
   },
   {
@@ -14913,7 +14913,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "まだ私が少年だった日々の思い出はすでに遠いものになってしまった[n]そしてこの箱も・・・",
-   "en": "The memories of my boyhood days have already faded into the distance, and so has this box...",
+   "en": "My boyhood memories seem so distant now... And this box, too...",
    "status": "done"
   },
   {
@@ -15480,7 +15480,7 @@
    "box": "dialogue",
    "speaker": "0092",
    "jp": "[color:6]通称チャッピー[n]そうか・・・ということは[n]俺たちもゴミはポイ捨てするしか[n]道はないってわけだな！",
-   "en": "I see... So that means the only way for us is to toss our trash, too!",
+   "en": "I see... Guess we've got no choice but to toss ours, too!",
    "status": "done"
   },
   {
@@ -15588,7 +15588,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "上司にこびへつらうことばかり[n]みょーに長けていて、金に汚い。",
-   "en": "All they're weirdly good at is sucking up to the boss, and they're filthy when it comes to money.",
+   "en": "They've got a real talent for sucking up to the boss, and they'll do anything for a buck.",
    "status": "done"
   },
   {
@@ -15687,7 +15687,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "ぐやじい～！！[n]お～いおいおいおい[n]お～いおいおいおい",
-   "en": "It's not faaaair!! Waaah hah hah hah! Waaah hah hah hah!",
+   "en": "It's not faaaair!! Boo hoo hoo hoo! Boo hoo hoo hoo!",
    "status": "done"
   },
   {
@@ -16227,7 +16227,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]じゃあ・・・[n]本当のおじいさんはどこに？[voice:5]",
-   "en": "Then... where's our real grandpa, lad?",
+   "en": "Then... where's the old man we're lookin' for, lad?",
    "status": "done"
   },
   {
@@ -16533,7 +16533,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "ご存知の通り、このフローティアは反重鉄の磁力バランスにより、空中に浮かんでいます。",
-   "en": "As you know, this Floatia floats in the air thanks to the balance of gravite's magnetic force.",
+   "en": "As you know, Floatia stays aloft thanks to a delicate balance of magnetic forces in the gravite.",
    "status": "done"
   },
   {
@@ -16830,7 +16830,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "次回の予定は、ネズミの３兄弟[n]ゲン、マサ、テツに・・・[speed:45]　[speed:01]",
-   "en": "Next time, we're planning on the three mouse brothers, Gen, Masa and Tetsu, and...",
+   "en": "Next time, we'll be joining the Three Mouse Brothers, Gen, Masa and Tetsu, and...",
    "status": "done"
   },
   {
@@ -17703,7 +17703,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]だから・・・あんたを追いかけてる２人組に取り上げられて、それで[n]あんたを捜してたのよ！！[voice:3]",
-   "en": "Like I SAID... those two who are chasing you took it off us! That's why we were looking for you!!",
+   "en": "That's just it! Those two chasing you took ours away! That's why we were looking for you!!",
    "status": "done"
   },
   {
@@ -18126,7 +18126,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:6]しきる女[n]ついに見つけたわよ、あの女！",
-   "en": "We've found her at last, that woman!",
+   "en": "We finally found that woman!",
    "status": "done"
   },
   {
@@ -18252,7 +18252,7 @@
    "box": "dialogue",
    "speaker": "0074",
    "jp": "[color:6]不安定な女[n][color:2]トゥルーラ[color:7]の狙いは、この[color:5]天空魚[color:7]さ",
-   "en": "What [color:2]Trula[color:7] is after is this [color:5]sky fish[color:7].",
+   "en": "[color:2]Trula[color:7]'s after this [color:5]sky fish[color:7].",
    "status": "done"
   },
   {
@@ -18315,7 +18315,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]異常気象のせいで、復活しちゃったのよ！！[voice:4]",
-   "en": "The freak weather brought it back to life!!",
+   "en": "The freak weather woke it up!!",
    "status": "done"
   },
   {
@@ -18531,7 +18531,7 @@
    "box": "dialogue",
    "speaker": "0074",
    "jp": "[color:6]不安定な女[n][color:2]トゥルーラ[color:7]の狙いは、あいつらが持ってる[color:5]天空魚[color:7]さ。",
-   "en": "What [color:2]Trula[color:7] is after is the [color:5]sky fish[color:7] those two are holding.",
+   "en": "[color:2]Trula[color:7]'s after the [color:5]sky fish[color:7] those two are holding.",
    "status": "done"
   },
   {

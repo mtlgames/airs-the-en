@@ -3424,7 +3424,7 @@
    "box": "dialogue",
    "speaker": "0063",
    "jp": "まずは、この最高層である[color:2]高空層[color:7]を突破するのだ！！",
-   "en": "First, break through this topmost layer, the [color:2]High Sky[color:7]!!",
+   "en": "First, I shall break through the highest layer, the [color:2]High Sky[color:7]!!",
    "status": "done"
   },
   {
@@ -3928,7 +3928,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "・・・ほれたぜ・・・（ぼそっ）",
-   "en": "...You've won me over... (mutter)",
+   "en": "...I think I'm in love... (mutter)",
    "status": "done"
   },
   {
@@ -4117,7 +4117,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ナオミット[n]おまえがあのアザトスの息子か[n]ウワサでは、すごいパイロットと[n]聞いているが、[voice:5]",
-   "en": "So you're the son of that Azathos. Rumor has it he was one amazing pilot,",
+   "en": "So you're the son of the great Azathos. I hear you're quite the pilot,",
    "status": "done"
   },
   {
@@ -4486,7 +4486,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:3]５０００エアＧＥＴ[color:7]",
-   "en": "Got 5000 Air",
+   "en": "Got 5,000 Air",
    "status": "done"
   },
   {
@@ -4702,7 +4702,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:1]ヤプンヤ島[color:7]からやってきた[n]熱い男達、チープブラザーズ、[n]ネズミの３兄弟だァ！！[sound:0010][speed:45]　[speed:01]",
-   "en": "The red-hot guys all the way from [color:1]Yapunya[color:7], the Cheap Brothers! Iiit's the three mouse brothers!!",
+   "en": "The red-hot guys all the way from [color:1]Yapunya[color:7], the Cheap Brothers! Iiit's the Three Mouse Brothers!!",
    "status": "done"
   },
   {
@@ -5116,7 +5116,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あんたたちの代わりに[n]ローウェイに取られたのよ！！[voice:3]",
-   "en": "Lowei took it off us, instead of you guys!!",
+   "en": "Lowei's holding it until we bring YOU in!!",
    "status": "done"
   },
   {
@@ -5251,7 +5251,7 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0]おれたちゃ、[n]おめえらと傷付け合うつもりは[n]これっぽっちも、ねぇんだよ。[voice:5]",
-   "en": "We ain't got the slightest wish to go hurtin' each other, us an' you.",
+   "en": "We ain't got the slightest wish to fight you lot, mate.",
    "status": "done"
   },
   {
@@ -5737,7 +5737,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[color:6]アルフレッド[n][voice:0]キィ～、[n]弱みに付け込んで・・・[voice:3]",
-   "en": "Eeeek, taking advantage of a man's weakness...",
+   "en": "Grrr! You know exactly where to twist the knife...",
    "status": "done"
   },
   {
@@ -6529,7 +6529,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]カレンを誘拐した浮空機かしら？[n]どっかで見たことあるような・・・[voice:5]",
-   "en": "Is that the skycraft that kidnapped Karen? I feel like I've seen it somewhere before...",
+   "en": "Is that the skycraft Karen's kidnapper used? I feel like I've seen it somewhere before...",
    "status": "done"
   },
   {
@@ -6988,7 +6988,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[sound:0010][color:6]女の声[n][voice:0]お前達は逃げられない[n]射程距離に入った。[n]こちらはいつでもＯＫ。[voice:5]",
-   "en": "You cannot escape. You have entered our firing range. We are ready at any time.",
+   "en": "You cannot escape. You are within range. We can fire at any moment.",
    "status": "done"
   },
   {
@@ -7096,7 +7096,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なあに？　[name:M][name:N][name:O][name:P][name:Q][name:R][n]「急がばまわれ」って言ってるの？見かけよりずっと堅実派ねぇ。[voice:2]",
-   "en": "What is it, {pet}? Are you trying to say \"slow and steady wins the race\"? You're a lot more careful than you look.",
+   "en": "What is it, {pet}? Are you saying \"the long way around is the quickest way there\"? You're a lot more careful than you look.",
    "status": "done"
   },
   {
@@ -7267,7 +7267,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]なんだ？　この感じは・・・[n]この、とぎすまされた「気」は、[n]前にも会ったことが・・・[voice:5]",
-   "en": "What is this feeling...? This spirit, honed to a fine edge... I have met it once before...",
+   "en": "What is this feeling...? This spirit, honed to a fine edge... I have felt it before...",
    "status": "done"
   },
   {
@@ -8320,7 +8320,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]・・・[n]私はやるときは、徹底的にやる。[n]覚悟しておけよ。[voice:3]",
-   "en": "{hero}... When I do a thing, I do it thoroughly. Prepare yourself.",
+   "en": "{hero}... I do nothing by halves. Prepare yourself.",
    "status": "done"
   },
   {
@@ -9400,7 +9400,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:3][voice:0]勝手なこと、言わないでよね[n]こっちだって、いいかげん[n]迷惑してるんだからッ！[voice:3]",
-   "en": "Don't go deciding that for us. We're getting pretty sick of this ourselves, you know!",
+   "en": "Quit acting like the whole world revolves around you! We've had just about enough of you two!",
    "status": "done"
   },
   {
@@ -9823,7 +9823,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[voice:0][name:G][name:H][name:I][name:J][name:K][name:L]さん、[n][name:G][name:H][name:I][name:J][name:K][name:L]さん、[n]知ってまちゅか？[voice:5]",
-   "en": "{girl}-than, {girl}-than, did you know?",
+   "en": "{girl}-san, {girl}-san! Did you know thith?",
    "status": "done"
   },
   {
@@ -9931,7 +9931,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]知らないわ・・・[n]そんなことより、ネズミの３兄弟を見なかった？[voice:5]",
-   "en": "Nope... Never mind that, have you seen the three mouse brothers?",
+   "en": "Nope... Never mind that, have you seen the Three Mouse Brothers?",
    "status": "done"
   },
   {
@@ -9949,7 +9949,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]知らないってば。[n]そういう、あんたこそ本当にネズミの３兄弟を・・・[voice:5]",
-   "en": "I said nope. What about YOU, are you sure you haven't seen the three mouse...",
+   "en": "I said nope. What about YOU? Are you sure you haven't seen the Three Mouse...",
    "status": "done"
   },
   {
@@ -9985,7 +9985,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、ボルツ？[n]あなたが思うほど、[n]クェーサーは・・・[voice:5]",
-   "en": "Hey, Boltz? I don't think Quasar cares about you as much as you...",
+   "en": "Hey, Boltz? I know you think you two are destined to fight, but Quasar...",
    "status": "done"
   },
   {
@@ -10138,7 +10138,7 @@
    "box": "dialogue",
    "speaker": "0073",
    "jp": "[color:1]ロッパンド[color:7]のキツイ労働から[n]やっと逃げて、ローウェイ様に[n]仕えようと思ったのに！！[n]カンタンにはつかまらないわよ。",
-   "en": "I finally got away from that slave-driving work in [color:1]Roppand[color:7] so I could serve Lowei-sama!! I ain't gonna be caught that easy.",
+   "en": "I finally got away from that backbreaking work in [color:1]Roppand[color:7] so I could serve Lowei-sama!! I ain't gonna be caught that easy.",
    "status": "done"
   },
   {
@@ -10372,7 +10372,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "ウワサどうりだね、[n]正直、つまんないけど、きみたちの人柄の良さは好意に値するよ[n]これからも、がんばってくれ。",
-   "en": "The rumors are true. Dull for me, frankly, but your good character deserves some goodwill. Keep it up, you two.",
+   "en": "The rumors are true. Makes for a dull story, frankly, but I can't help liking you two. Keep it up.",
    "status": "done"
   },
   {
@@ -10714,7 +10714,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]今大会初の１位となります[n][speed:01]ここからの追い上げに期待したい[n][speed:01]と思います。[speed:45]　[speed:01]",
-   "en": "That's his first number one of this race, folks! [speed:01]Let's all look forward to [speed:01]a big charge from here on!",
+   "en": "That's his first leg win of the race, folks! [speed:01]Let's see if he can [speed:01]keep closing that gap!",
    "status": "done"
   },
   {
@@ -11218,7 +11218,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『限定販売の七つ道具ある？』[n]　『ネズミ３兄弟を知ってる？』[n]　『ゲン達の七つ道具ある？』",
-   "en": "'Any limited Seven Tools?'[n]'The Three Mouse Brothers?'[n]'Got Gen's Seven Tools?'",
+   "en": "'Limited-run Seven Tools?'[n]'The Three Mouse Brothers?'[n]'Got Gen's Seven Tools?'",
    "status": "done"
   },
   {
@@ -11866,7 +11866,7 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[color:6]ゲン[n][voice:0]冗談じゃねぇ・・・[n]ヤツらの手にかかったら、生命の保証はねぇ！[voice:5]",
-   "en": "You've gotta be jokin'... Once that lot get their hands on you, there's no tellin' if you'll come out alive!",
+   "en": "You've gotta be jokin'... Once that lot get their hands on us, we might not make it out alive!",
    "status": "done"
   },
   {

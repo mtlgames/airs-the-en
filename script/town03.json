@@ -9971,7 +9971,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[sound:1033][color:3]１０００エアＧＥＴ！",
-   "en": "Got 1000 Air!",
+   "en": "Got 1,000 Air!",
    "status": "done"
   },
   {
@@ -10592,7 +10592,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "その間に、ネガは何とかしておく。報酬は５０００エアだすよ。",
-   "en": "I'll do something about the negatives in the meantime. And I'll pay you 5000 Air.",
+   "en": "I'll do something about the negatives in the meantime. And I'll pay you 5,000 Air.",
    "status": "done"
   },
   {
@@ -10736,7 +10736,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[sound:1033][color:3]５０００エアＧＥＴ！[color:7]",
-   "en": "Got 5000 Air!",
+   "en": "Got 5,000 Air!",
    "status": "done"
   },
   {

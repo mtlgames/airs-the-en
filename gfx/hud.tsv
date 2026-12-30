@@ -1,0 +1,50 @@
+x	y	w	h	jp	en	style
+160	32	32	32	機	GU	size=normal zoom=2 ink=1 bg=0 align=c track=4
+192	32	32	32	銃	NS	size=normal zoom=2 ink=1 bg=0 align=c track=4 dx=-2
+224	0	32	32	暴	WI	size=normal zoom=2 ink=1 bg=0 align=c track=4 dx=2
+224	32	32	32	走	LD	size=normal zoom=2 ink=1 bg=0 align=c track=4
+224	64	32	32	!	!	size=normal zoom=2 ink=1 bg=0 align=c track=4
+0	96	32	32	2	2 H	size=normal zoom=2 ink=1 bg=0 align=c track=1
+32	96	32	32	時	OU	size=normal zoom=2 ink=1 bg=0 align=c track=4
+64	96	32	32	間	RS	size=normal zoom=2 ink=1 bg=0 align=c track=4 dx=-2
+96	96	32	32	経	PA	size=normal zoom=2 ink=1 bg=0 align=c track=4 dx=2
+128	96	32	32	過	SS	size=normal zoom=2 ink=1 bg=0 align=c track=4
+160	96	32	32	…	...	size=normal zoom=2 ink=1 bg=0 align=c track=4
+0	192	32	32	航	GR	size=normal zoom=2 ink=1 bg=0 align=c track=4
+32	192	32	32	行	OU	size=normal zoom=2 ink=1 bg=0 align=c track=4
+64	192	32	32	不	ND	size=normal zoom=2 ink=1 bg=0 align=c track=4
+96	192	32	32	能	ED	size=normal zoom=2 ink=1 bg=0 align=c track=4
+256	160	228	32	オフィシャルの修理完了!!	OFFICIAL REPAIR DONE!!	size=normal zoom=2 ink=1 bg=0 align=c
+1	65	30	14	睡魔	Drowsy	size=normal ink=1 bg=4 align=c
+33	65	30	14	熟睡	Asleep	size=normal ink=1 bg=4 align=c
+65	65	30	14	頭痛	Ache	size=normal ink=1 bg=6 align=c
+97	65	30	14	吐き気	Nausea	size=normal ink=1 bg=6 align=c
+129	65	30	14	麻痺	Stun	size=normal ink=1 bg=6 align=c
+161	65	30	14	近視	Myopia	size=normal ink=1 bg=8 align=c
+193	65	30	14	忘却	Forget	size=normal ink=1 bg=10 align=c
+1	81	30	14	しびれ	Numb	size=normal ink=1 bg=10 align=c
+33	81	30	14	暴走	Wild	size=normal ink=1 bg=12 align=c
+65	81	30	14	気絶	Faint	size=normal ink=1 bg=12 align=c
+97	81	30	14	寒気	Chill	size=normal ink=1 bg=14 align=c
+129	81	30	14	悪寒	Shiver	size=normal ink=1 bg=14 align=c
+161	81	30	14	しもやけ	Nipped	size=normal ink=1 bg=14 align=c
+193	81	30	14	冷凍	Frozen	size=normal ink=1 bg=14 align=c
+193	97	30	14	凍傷	Frost	size=normal ink=1 bg=14 align=c
+193	113	19	14	俊敏	Agile	size=normal ink=1 bg=3 align=c
+193	112	19	1	(kanji tips)	-	from=193,160
+212	112	12	16	(arrow)	-	from=212,160
+193	129	19	14	熟練	Skill	size=normal ink=1 bg=3 align=c
+193	128	19	1	(kanji tips)	-	from=193,160
+212	128	12	16	(arrow)	-	from=212,160
+193	145	19	14	精神	Will	size=normal ink=1 bg=3 align=c
+193	144	19	1	(kanji tips)	-	from=193,160
+212	144	12	16	(arrow)	-	from=212,160
+193	161	19	14	運	Luck	size=normal ink=1 bg=3 align=c
+193	177	19	14	覚醒	Wake	size=normal ink=1 bg=3 align=c track=0
+193	176	19	1	(kanji tips)	-	from=193,160
+212	176	12	16	(arrow)	-	from=212,160
+384	64	32	16	危低	Danger	size=normal ink=15 shadow=5 bg=0 align=c
+416	64	32	16	天高	Top	size=normal ink=15 shadow=5 bg=0 align=c
+384	80	32	16	低空	Low	size=normal ink=15 shadow=5 bg=0 align=c
+384	96	32	16	中空	Mid	size=normal ink=15 shadow=5 bg=0 align=c
+384	112	32	16	高空	High	size=normal ink=15 shadow=5 bg=0 align=c

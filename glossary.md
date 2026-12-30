@@ -205,6 +205,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 天空日誌 | Sky Journal |  |  |  |
 | 選手宿舎 | racers' lodgings |  |  |  |
 | からだ屋さん | Body Shop |  | shop name, no honorific |  |
+| 暗黒屋さん | Dark Shop |  | shop name, no honorific |  |
+| 闘牛場 | bullring |  |  |  |
 | 情報屋さん | info shop / Info Shop |  | the shop, no honorific |  |
 | 飛交易公司さん | Fei Trading Company |  | the company, no honorific |  |
 | 裏情報 | hot tips / hot tip |  |  |  |

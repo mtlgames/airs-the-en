@@ -2815,7 +2815,7 @@
    "box": "dialogue",
    "speaker": "0090",
    "jp": "さすがは、巨大企業パンサーカンパニーだよな・・・",
-   "en": "That's the mega-giant Panther Company for ya...",
+   "en": "That's the mighty Panther Company for ya...",
    "status": "done"
   },
   {
@@ -2824,7 +2824,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]バイヤー[n]あぶねぇーなー、初心者か？[n]絶対ぶつけるなよ！！[n]こちとら反重鉄の輸送・・・",
-   "en": "Hey, watch it! What are ya, a beginner? Don't you dare bump us!! We're haulin' gravite over he...",
+   "en": "Hey, watch it! What are ya, a beginner? Don't you dare bump us!! We're haulin' a load of gravite...",
    "status": "done"
   },
   {
@@ -2932,7 +2932,7 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "でも、どうせなら、[n]天使の結晶石のほうがいいわ。",
-   "en": "But if you're giving, I'd rather have an Angel Crystal.",
+   "en": "But if you're getting me a present, I'd rather have an Angel Crystal.",
    "status": "done"
   },
   {
@@ -2941,7 +2941,7 @@
    "box": "dialogue",
    "speaker": "0077",
    "jp": "[color:6]散歩中のおばあさん[n]これこれ、お若いの。[n]そんなに近寄るとあぶないじゃろ。",
-   "en": "Now, now, you young things. It's dangerous to snuggle up that close, dearies.",
+   "en": "Now, now, youngsters. It's dangerous to fly that close, dearies.",
    "status": "done"
   },
   {
@@ -3517,7 +3517,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "さあ、いそいで店に戻らなきゃ。[n]今日は、オールナイトでお祭り騒ぎだって、マスター言ってたからね。",
-   "en": "Now, I've got to hurry back to the bar. The master said we're partying all night long today.",
+   "en": "Now I'd better hurry back to the bar. The boss said we're partying all night tonight!",
    "status": "done"
   },
   {
@@ -4210,7 +4210,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ポインタが消えたら、高度があったということだから、あとはグルーッと周りを見れば必ず見つかるハズ！[voice:2]",
-   "en": "Once the pointer's gone, we're at the right altitude, so then we just take a loooong look around, and we're bound to find it!",
+   "en": "Once the pointer disappears, we're at the right altitude. Then we just look aaaall the way around, and we're bound to spot it!",
    "status": "done"
   },
   {
@@ -4219,7 +4219,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、わかった？[n]チカチカしたら、マーカーの方向に高度をあわせてグルーッ、よ！[voice:5]",
-   "en": "Got that, {hero}? If it goes blinky-blink, match the altitude the way the marker points, then take a loooong look around!",
+   "en": "Got that, {hero}? When it goes blinky-blink, follow the marker up or down, then look aaaall the way around!",
    "status": "done"
   },
   {
@@ -4273,7 +4273,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ～、もうこんな時間よ。[n]エントリーに間に合うのかしら。[n][voice:5]",
-   "en": "Oh nooo, look at the time. Are we going to make it for the entry?",
+   "en": "Oh nooo, look at the time! Are we gonna make it in time to sign up?",
    "status": "done"
   },
   {
@@ -4570,7 +4570,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "・・・[color:1]シャンチェン[color:7]の竹林に、[n]落ちるように着陸したような・・・パンダ族の長老の家の前あたりじゃなかったかなあ。",
-   "en": "...I believe she landed in the bamboo forest on [color:1]Shanchen[color:7], more or less by falling into it... Around the front of the Panda Clan elder's house, wasn't it?",
+   "en": "...I think I saw her come down in the bamboo forest on [color:1]Shanchen[color:7]. More of a crash than a landing... Right in front of the Panda Clan elder's house, I believe.",
    "status": "done"
   },
   {
@@ -4840,7 +4840,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、[n]残り４枚の石板があるわよ。[n]やっぱり別の石板と取り換える？[voice:5]",
-   "en": "{hero}, the other four tablets are still here. Want to swap for a different tablet after all?",
+   "en": "{hero}, the other four tablets are still here. Want to pick a different pair after all?",
    "status": "done"
   },
   {
@@ -5704,7 +5704,7 @@
    "box": "dialogue",
    "speaker": "0092",
    "jp": "あんなにフラフラして、昼間っから酒でも飲んでるんじゃないのか？",
-   "en": "Weaving all over the place like that. You don't suppose he's been drinking in broad daylight?",
+   "en": "Weaving all over the place like that... You don't suppose that pilot's been drinking in broad daylight?",
    "status": "done"
   },
   {
@@ -6100,7 +6100,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "[color:6]男[n]こうして空のデートをするのは、[n]何回目だろう？",
-   "en": "How many times does this make, going on a date in the sky like this?",
+   "en": "How many dates have we been on up here in the sky now?",
    "status": "done"
   },
   {

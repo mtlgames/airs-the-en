@@ -1,0 +1,33 @@
+x	y	w	h	jp	en	style
+0	0	40	16	カレンダー	Calendar	ink=15 bg=0 size=normal
+40	0	40	16	コンフィグ	Config	ink=15 bg=0 size=normal
+80	0	40	16	ステータス	Status	ink=15 bg=0 size=normal
+120	0	32	16	イベント	Event	ink=15 bg=0 size=normal
+160	0	80	16	そのままランク別に	As Is, by Rank	ink=15 bg=0 size=normal
+160	16	96	16	過去の内容を分ける	Split Past Entries	ink=15 bg=0 size=normal
+0	32	16	16	次の	To	ink=15 bg=0 size=normal align=r dx=-1
+32	32	16	16	まで	-	ink=15 bg=0
+48	32	56	16	スタート時刻	Start Time	ink=15 bg=0 size=normal
+104	32	48	16	ゴール時刻	Goal Time	ink=15 bg=0 size=normal
+0	48	64	16	フロントパーツ	Front Part	ink=15 bg=0 size=normal align=c
+64	48	48	16	装着武器	Weapon	ink=15 bg=0 size=normal align=c
+160	48	80	16	ゴッドスキルコマンド	God Skill Command	ink=15 bg=0 size=normal
+0	64	48	16	リヤパーツ	Rear Part	ink=15 bg=0 size=normal align=c
+48	64	48	16	装着武器	Weapon	ink=15 bg=0 size=normal align=c
+112	64	32	16	エンジン	Engine	ink=15 bg=0 size=normal align=c
+160	64	56	16	内容を見る	View Details	ink=15 bg=0 size=normal
+216	64	16	16	空	Sky	ink=15 bg=0 size=normal
+0	80	64	16	フロントパーツ	Front Part	ink=15 bg=0 size=normal align=c
+80	80	40	16	キャノピー	Canopy	ink=15 bg=0 size=normal align=c
+160	80	48	16	浮空機	Craft	ink=15 bg=0 size=normal align=c
+208	80	32	16	種類	Type	ink=15 bg=0 size=normal align=c
+0	96	56	16	リヤパーツ	Rear Part	ink=15 bg=0 size=normal align=c
+56	96	56	8	つぎのLVまで(dakuten)	-	ink=15 bg=0
+56	104	24	8	つぎの	To	ink=15 bg=0 size=small align=r dx=-1
+96	104	16	8	まで	-	ink=15 bg=0
+112	104	24	8	にんき	Fame	ink=15 bg=0 size=small align=c
+160	96	40	16	店情報	Shop Info	ink=15 bg=0 size=normal align=c
+200	96	16	16	数	Qty	ink=15 bg=0 size=normal align=c
+216	96	32	16	名前	Name	ink=15 bg=0 size=normal align=c
+160	112	32	16	その他	Other	ink=15 bg=0 size=normal align=c
+208	112	40	16	つかう	Use	ink=15 bg=0 size=normal align=c

@@ -1,0 +1,7 @@
+x	y	w	h	jp	en	style
+0	184	16	14	第	No.	ink=15 bg=0 shadow=2 size=normal align=c
+16	184	48	14	パイロット	Pilot	ink=15 bg=0 shadow=2 size=normal align=c
+64	184	64	14	総浮空時間	Total Time	ink=15 bg=0 shadow=2 size=normal align=c
+128	184	64	14	通過タイム	Split Time	ink=15 bg=0 shadow=2 size=normal align=c
+192	184	48	14	通過CP	CPs	ink=15 bg=0 shadow=2 size=normal align=c
+0	198	48	16	浮空機	Craft	ink=15 bg=0 shadow=2 size=normal align=c

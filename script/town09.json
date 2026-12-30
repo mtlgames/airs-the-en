@@ -907,8 +907,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ねえ、[speed:04]ここって・・・[n][speed:02]みんなが言ってた、[n]あの幻の島クラウシアよね？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, [speed:04]is this... [speed:02]Is this Clausia, that phantom island everyone was talking about?",
+   "status": "done"
   },
   {
    "id": "town09_100_00CE",
@@ -916,8 +916,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ひゃー、オドロキ！！[n]やっぱり、本当にあったんだ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Wooow, what a surprise!! So it really was here all along!!",
+   "status": "done"
   },
   {
    "id": "town09_100_0120",
@@ -934,8 +934,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ライネスさんが、言ってたのって[n]きっと、ここの事だわ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "I bet this is the place Raines-san was talking about!",
+   "status": "done"
   },
   {
    "id": "town09_100_01D0",
@@ -943,8 +943,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "ねえ、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]探索してまわりましょう！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, {hero}! Let's go exploring!",
+   "status": "done"
   },
   {
    "id": "town09_100_0230",
@@ -961,8 +961,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ねえ、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]まさか、まだ浮空しないわよね？[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, {hero}! You're not thinking of taking off already, are you?",
+   "status": "done"
   },
   {
    "id": "town09_101_0074",
@@ -970,8 +970,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]せっかく来たんだから、[n]もっと探索してみましょうよ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "We came all this way, so let's explore some more!",
+   "status": "done"
   },
   {
    "id": "town09_101_00C6",
@@ -979,8 +979,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキ、ピキィ！",
-   "en": "",
-   "status": "todo"
+   "en": "Piki, pikiii!",
+   "status": "done"
   },
   {
    "id": "town09_102_002E",
@@ -997,8 +997,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]なんとか、ザジに認められれば、[n][color:5]天空魚[color:7]がもらえるかもしれない！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "If we can just get Zaji to accept you, he might give us a [color:5]sky fish[color:7]!",
+   "status": "done"
   },
   {
    "id": "town09_102_00CA",
@@ -1006,8 +1006,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]自信を持って、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]だって、あなたは正真正銘の[n][name:A][name:B][name:C][name:D][name:E][name:F]・ラヴクトなんだから！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Believe in yourself, {hero}! I mean, you're the one and only, the genuine {hero} Lovect!",
+   "status": "done"
   },
   {
    "id": "town09_102_015C",
@@ -1024,8 +1024,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さあ、急いで、[n]次のチェックポイントを[n]目指しましょう！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, let's hurry and head for the next checkpoint!",
+   "status": "done"
   },
   {
    "id": "town09_103_00B0",
@@ -1033,8 +1033,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ねぇ、[name:A][name:B][name:C][name:D][name:E][name:F]～[n]せっかく来たんだから、[n]もっと探索してみましょうよ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, {hero}! We came all this waaay, so let's explore some more!",
+   "status": "done"
   },
   {
    "id": "town09_103_0144",
@@ -1042,8 +1042,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なんかここなら、スゴイ[color:5]天空魚[color:7]とか見つけられそうじゃない？[n]う～ん、ワクワクしちゃう！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Doesn't this look like a place where we could find some amazing [color:5]sky fish[color:7]? Ooh, I'm so excited!!",
+   "status": "done"
   },
   {
    "id": "town09_104_002C",
@@ -1051,8 +1051,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]相変らず、[color:5]天空魚[color:7]が[n]たくさんいるわね。[sound:0047][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "There sure are a lot of [color:5]sky fish[color:7] here, same as ever.",
+   "status": "done"
   },
   {
    "id": "town09_104_00C4",
@@ -1060,8 +1060,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]それにしても、スゴイわね・・・[n][color:5]天空魚[color:7]だらけ[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Still, this is incredible... There's [color:5]sky fish[color:7] everywhere!",
+   "status": "done"
   },
   {
    "id": "town09_104_0166",
@@ -1069,8 +1069,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やっぱり、見れば見るほど[n]欲しくなるわね・・・[voice:2][sound:0047]",
-   "en": "",
-   "status": "todo"
+   "en": "Yep, the more I look at them, the more I want one...",
+   "status": "done"
   },
   {
    "id": "town09_104_01D0",
@@ -1078,8 +1078,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なんとしても、ザジに認められて、[color:5]天空魚[color:7]をもらって行きましょう！[voice:5][sound:0047]",
-   "en": "",
-   "status": "todo"
+   "en": "We've GOT to get Zaji to accept you, so we can take a [color:5]sky fish[color:7] with us!",
+   "status": "done"
   },
   {
    "id": "town09_104_025E",
@@ -1087,8 +1087,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]まあ、なんてキレイな泉なの！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, wow, what a beautiful spring!",
+   "status": "done"
   },
   {
    "id": "town09_104_02A2",
@@ -1096,8 +1096,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]まだ、こんな所が、[n]フローティアには残っていたのね[voice:5][sound:0047]",
-   "en": "",
-   "status": "todo"
+   "en": "So there was still a place like this left in Floatia...",
+   "status": "done"
   },
   {
    "id": "town09_104_02E8",
@@ -1105,8 +1105,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:04]・・・・・[speed:01]うわあ[n]みっ、見てみて、[name:A][name:B][name:C][name:D][name:E][name:F]！[n][sound:0047]こんなにいっぱい、[color:5]天空魚[color:7]が！！[voice:3][sound:0047]",
-   "en": "",
-   "status": "todo"
+   "en": "......[speed:01]Whoaaa! L-Look, {hero}, look! [sound:0047]There's so many [color:5]sky fish[color:7]!!",
+   "status": "done"
   },
   {
    "id": "town09_104_038A",
@@ -1141,8 +1141,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5]う～むむ・・[voice:0]なんとしても[n]もらって行きたいわねぇ[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmmm... [voice:0]I am NOT leaving here without one!",
+   "status": "done"
   },
   {
    "id": "town09_104_0528",
@@ -1186,8 +1186,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]・・・でも、これどうやって[n]持って行ったらいいのかしら？[voice:5][sound:0047]",
-   "en": "",
-   "status": "todo"
+   "en": "...But how are we supposed to carry it with us?",
+   "status": "done"
   },
   {
    "id": "town09_105_001E",
@@ -1195,8 +1195,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][sound:0047]やだ、どうしちゃったのかしら！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh no, what's gotten into them!?",
+   "status": "done"
   },
   {
    "id": "town09_105_006E",
@@ -1204,8 +1204,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[sound:0047][voice:0][color:5]天空魚[color:7]たちが、[n]バタバタと騒ぎ始めてる！[n][sound:0047]なにかに、反応してるのかしら？[voice:5][sound:0047]",
-   "en": "",
-   "status": "todo"
+   "en": "The [color:5]sky fish[color:7] are all starting to flap around like crazy! [sound:0047]Are they reacting to something?",
+   "status": "done"
   },
   {
    "id": "town09_105_00E6",
@@ -1213,8 +1213,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]やだな、[n]なにか不吉な感じがする・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't like this. I've got a really bad feeling...",
+   "status": "done"
   },
   {
    "id": "town09_105_012A",
@@ -1231,8 +1231,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]よく眠れたか・・・[n]では、ドックまでついてこい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You slept well...? Then follow me to the dock.",
+   "status": "done"
   },
   {
    "id": "town09_106_00DC",
@@ -1240,8 +1240,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]どうだ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]すべて準備は、ととのったか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, {hero}. Is all made ready?",
+   "status": "done"
   },
   {
    "id": "town09_106_013C",
@@ -1249,8 +1249,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『はい』[n]　『まだです』",
-   "en": "",
-   "status": "todo"
+   "en": "'Yes.'[n]'Not yet.'",
+   "status": "done"
   },
   {
    "id": "town09_106_018A",
@@ -1258,8 +1258,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]うむ・・・よかろう。[n]しかし、お前に与えられた時間を[n]よく考えるのだぞ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmm... Very well. But think hard on the time that is given to you.",
+   "status": "done"
   },
   {
    "id": "town09_106_0206",
@@ -1267,8 +1267,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]すごーい！！[n]こんな景色見たことないわ！[n]この世のものとは思えない・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Amaaazing!! I've never seen a view like this! It's like something out of this world...",
+   "status": "done"
   },
   {
    "id": "town09_106_0276",
@@ -1276,8 +1276,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]キャッ！[n]だ、誰かいるッ！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Eek! S-Somebody's there!",
+   "status": "done"
   },
   {
    "id": "town09_106_02D0",
@@ -1285,8 +1285,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]ナンダ、お前ら？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you?",
+   "status": "done"
   },
   {
    "id": "town09_106_030E",
@@ -1294,8 +1294,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]えっ？　ナンダって言われても[n][voice:4][wait][voice:0]そういうあんただって・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? What do you mean, what are WE? [voice:4][wait][voice:0]What about YOU...?",
+   "status": "done"
   },
   {
    "id": "town09_106_0382",
@@ -1303,8 +1303,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]ワシの名は、ザジ。[n]この島の番人。[n]お前らよく、ここ、入れたな？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "My name, Zaji. Guardian of this island. How is it you could enter here?",
+   "status": "done"
   },
   {
    "id": "town09_106_03E0",
@@ -1312,8 +1312,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どうして？",
-   "en": "",
-   "status": "todo"
+   "en": "Why wouldn't we?",
+   "status": "done"
   },
   {
    "id": "town09_106_0418",
@@ -1321,8 +1321,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]普通の者、ここ、入れない[n]お前、キーマスターか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Common folk cannot enter here. You. Are you a Keymaster?",
+   "status": "done"
   },
   {
    "id": "town09_106_0466",
@@ -1330,8 +1330,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]へ？　キーマスター？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? A Keymaster?",
+   "status": "done"
   },
   {
    "id": "town09_106_04AC",
@@ -1339,8 +1339,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]ここ、入れる、門の番人だけ[n]お前・・・[voice:5][wait][voice:0]ラヴクト、違うか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Only guardians of the gate can enter here. You... [voice:5][wait][voice:0]Lovect. Am I wrong?",
+   "status": "done"
   },
   {
    "id": "town09_106_050C",
@@ -1348,8 +1348,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やだ、[name:A][name:B][name:C][name:D][name:E][name:F]、[n]あなたたち知り合い？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa, {hero}, do you two know each other?",
+   "status": "done"
   },
   {
    "id": "town09_106_057E",
@@ -1366,8 +1366,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]ふむふむ・・・[name:A][name:B][name:C][name:D][name:E][name:F]。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm, hm... {hero}.",
+   "status": "done"
   },
   {
    "id": "town09_106_05EC",
@@ -1375,8 +1375,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]アザトスという男に、[n]同じ名の子供がいたが・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "A man called Azathos had a child of that same name...",
+   "status": "done"
   },
   {
    "id": "town09_106_0630",
@@ -1384,8 +1384,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうよ、だから彼がその息子、[n][name:A][name:B][name:C][name:D][name:E][name:F]・ラヴクトよ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Right! And this is him, his son, {hero} Lovect!",
+   "status": "done"
   },
   {
    "id": "town09_106_06A6",
@@ -1393,8 +1393,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]・・・よくは知らぬ。[n]その名をかたるバカ者は、[n]いくらでもいる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...That, I do not know. Fools who borrow that name are many.",
+   "status": "done"
   },
   {
    "id": "town09_106_06FA",
@@ -1402,8 +1402,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]ならば、キーマスターの[n]ペンダントはあるか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Then, the Keymaster's pendant. You have it?",
+   "status": "done"
   },
   {
    "id": "town09_106_073A",
@@ -1411,8 +1411,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ペンダント？[n][name:A][name:B][name:C][name:D][name:E][name:F]、持ってる？[n]そんなの、持ってないわよね？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "A pendant? {hero}, do you have one? You don't have anything like that, do you?",
+   "status": "done"
   },
   {
    "id": "town09_106_07BC",
@@ -1420,8 +1420,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]やはり・・そうか。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "So... As I thought.",
+   "status": "done"
   },
   {
    "id": "town09_106_07EC",
@@ -1429,8 +1429,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そんな事言っても、[n][name:A][name:B][name:C][name:D][name:E][name:F]は[n]偽者なんかじゃないわ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't care what you say, {hero} is no fake!",
+   "status": "done"
   },
   {
    "id": "town09_106_0864",
@@ -1438,8 +1438,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]ふむ・・・ならば・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm... In that case...",
+   "status": "done"
   },
   {
    "id": "town09_106_088E",
@@ -1447,8 +1447,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]ラヴクトといえば、[n]浮空能力に優れた血を継ぐ者たち。果たして、お前にその能力が[n]あるとでも言うのか・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The Lovects. A bloodline gifted in the art of flight. Do you claim that you, too, have that gift...?",
+   "status": "done"
   },
   {
    "id": "town09_106_090A",
@@ -1456,8 +1456,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もちろんよ！[n]ねぇ、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Of course he does! Right, {hero}?",
+   "status": "done"
   },
   {
    "id": "town09_106_096A",
@@ -1465,8 +1465,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]さすれば・・・[n][voice:5][wait][voice:0]ワシにその能力の証（あかし）を[n]見せてみよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "If that is so... [voice:5][wait][voice:0]Show me. Show me proof of that gift.",
+   "status": "done"
   },
   {
    "id": "town09_106_09CA",
@@ -1474,8 +1474,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][speed:04]ラヴクトの証を・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The proof of a Lovect...",
+   "status": "done"
   },
   {
    "id": "town09_106_09FE",
@@ -1483,8 +1483,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうすればいいの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What does he have to do?",
+   "status": "done"
   },
   {
    "id": "town09_106_0A42",
@@ -1492,8 +1492,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]お前の浮空能力はもちろんのこと、その機体の改造能力、自身の精神力あらゆるものを見せてもらう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Your skill in flight. Your skill in tuning your craft. The strength of your spirit. You will show me all of it.",
+   "status": "done"
   },
   {
    "id": "town09_106_0AB2",
@@ -1501,8 +1501,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]なあに、簡単なことだ・・・[n][voice:5][wait][voice:0]真にラヴクトの血を継ぐ者ならな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Bah, a simple matter... [voice:5][wait][voice:0]for one who truly carries Lovect blood.",
+   "status": "done"
   },
   {
    "id": "town09_106_0B16",
@@ -1510,8 +1510,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ！[n]ピキリャッキ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiii! Pikyarakki!",
+   "status": "done"
   },
   {
    "id": "town09_106_0B60",
@@ -1519,8 +1519,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]お前は、だまっていなさい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You, be silent.",
+   "status": "done"
   },
   {
    "id": "town09_106_0B8E",
@@ -1528,8 +1528,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]どうだ、心の準備が整えば、[n]すぐにでも始めるが？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Well? When your heart is ready, we begin at once.",
+   "status": "done"
   },
   {
    "id": "town09_106_0BDE",
@@ -1537,8 +1537,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『はい、お願いします』[n]　『少し待ってください』",
-   "en": "",
-   "status": "todo"
+   "en": "'Yes, please.'[n]'Please wait a little.'",
+   "status": "done"
   },
   {
    "id": "town09_107_004C",
@@ -1546,8 +1546,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]おまえたち[n]いつまでチンタラやってる。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "You two. How long will you dawdle?",
+   "status": "done"
   },
   {
    "id": "town09_107_0086",
@@ -1555,8 +1555,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]ものすごく遅い。[n]もう、あまり時間ない！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Too slow, far too slow. Little time is left!",
+   "status": "done"
   },
   {
    "id": "town09_107_00C2",
@@ -1564,8 +1564,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ペンダントなら、見つけたわ！[n]ホラ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "If it's the pendant you want, we found it! Look!!",
+   "status": "done"
   },
   {
    "id": "town09_107_0142",
@@ -1573,8 +1573,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]欠けている・・・？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "It is chipped...?",
+   "status": "done"
   },
   {
    "id": "town09_107_0168",
@@ -1582,8 +1582,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]とにかく、時間がないっ！[n]それもって、[color:3]カダスゲート[color:7]行け！[n]お前、キーマスターの役目忘れるな[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "No matter. There is no time! Take it, go to the [color:3]Kadath Gate[color:7]! You, do not forget the Keymaster's duty.",
+   "status": "done"
   },
   {
    "id": "town09_107_01E8",
@@ -1591,8 +1591,8 @@
    "box": "dialogue",
    "speaker": "2101",
    "jp": "[voice:0][color:3]カダスゲート[color:7]を開けて、[n][color:4]エンジェルサスラ[color:7]を返すこと！[n]下界の成魚サスラ死ぬ[n]死んだらこの世も終わる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Open the [color:3]Kadath Gate[color:7]. Return [color:4]Angel Sasra[color:7]! Or the grown Sasra in the world below dies. If she dies, this world, too, ends.",
+   "status": "done"
   },
   {
    "id": "town09_107_0270",
@@ -1600,8 +1600,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]何を訳の分からないこと[n]言ってんのよ！[n]ちゃんと説明しなさいよ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You're not making any sense! Explain it to us properly!",
+   "status": "done"
   },
   {
    "id": "town09_107_02D8",
@@ -1609,8 +1609,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]だいたいね、こんな欠けた状態で[n]大丈夫なの！？　不安になっちゃうじゃないのよ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "And anyway, is it even gonna work, all chipped like this!? You're making me nervous here!",
+   "status": "done"
   },
   {
    "id": "town09_107_033A",
@@ -1618,8 +1618,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]まったく、本当に騒々しい娘だな。何にでもくってかかる所なんか、[n]父親にそっくりだ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Truly, what a noisy girl. Snapping at each and every thing. In that, you are just like your father!",
+   "status": "done"
   },
   {
    "id": "town09_107_03AA",
@@ -1636,8 +1636,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:02]んもう、いい、行きましょう！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh, fine, whatever! Let's go!!",
+   "status": "done"
   },
   {
    "id": "town09_107_040A",
@@ -1645,8 +1645,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]忘れるな、[name:A][name:B][name:C][name:D][name:E][name:F][n]キーマスターの役目。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Do not forget, {hero}. The Keymaster's duty.",
+   "status": "done"
   },
   {
    "id": "town09_107_0456",
@@ -1654,8 +1654,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]始まりの終わり[n]終わりのはじまり[n]また、繰り返される。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The end of the beginning, the beginning of the end. It repeats again.",
+   "status": "done"
   },
   {
    "id": "town09_107_04C8",
@@ -1663,8 +1663,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][screen:1]キャー！！[speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Eeeek!!",
+   "status": "done"
   },
   {
    "id": "town09_107_0502",
@@ -1672,8 +1672,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:4][screen:1]ピキィーッ！！[speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiiii!!",
+   "status": "done"
   },
   {
    "id": "town09_107_0540",
@@ -1681,8 +1681,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]むおおッ！　バカなッ！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Mwoooh! It cannot be!",
+   "status": "done"
   },
   {
    "id": "town09_107_0586",
@@ -1690,8 +1690,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どうしたの！？[n]この大陸も落ちてしまうの？[voice:4][sound:2007][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "What's wrong!? Is this continent gonna fall, too?",
+   "status": "done"
   },
   {
    "id": "town09_107_0616",
@@ -1699,8 +1699,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n][speed:06]・・・カ、カダスゲート、開いた。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "...K-Kadath Gate. It has opened.",
+   "status": "done"
   },
   {
    "id": "town09_107_0660",
@@ -1708,8 +1708,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええっ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat!?",
+   "status": "done"
   },
   {
    "id": "town09_107_069A",
@@ -1717,8 +1717,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]もうひとつの特殊な力が・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "The other power, the special one...",
+   "status": "done"
   },
   {
    "id": "town09_107_06D4",
@@ -1726,8 +1726,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ねぇ、どういう事！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, what do you mean!?",
+   "status": "done"
   },
   {
    "id": "town09_107_070E",
@@ -1735,8 +1735,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]そうだ、[color:5]エンジェルサスラ[color:7]は？[n]また[color:5]エンジェルサスラ[color:7]を[n]捜さなくちゃいけないの？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, what about [color:5]Angel Sasra[color:7]? Do we have to go looking for [color:5]Angel Sasra[color:7] again?",
+   "status": "done"
   },
   {
    "id": "town09_107_0780",
@@ -1744,8 +1744,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]とにかく急げ、[color:3]カダスゲート[color:7]へ！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Just make haste! To the [color:3]Kadath Gate[color:7]!",
+   "status": "done"
   },
   {
    "id": "town09_107_07BC",
@@ -1753,8 +1753,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]こうなったら、仕方がない[n]特別な浮空機を渡そう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "If it has come to this, there is no choice. A special skycraft, I give you.",
+   "status": "done"
   },
   {
    "id": "town09_107_0800",
@@ -1762,8 +1762,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]特別な浮空機？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "A special skycraft?",
+   "status": "done"
   },
   {
    "id": "town09_107_0840",
@@ -1771,8 +1771,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]というよりは、返そう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "No. I give it back.",
+   "status": "done"
   },
   {
    "id": "town09_107_086A",
@@ -1780,8 +1780,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]もとは、お前のオヤジのものだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It was your father's, once.",
+   "status": "done"
   },
   {
    "id": "town09_107_08A6",
@@ -1798,8 +1798,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]オヤジって・・・[n]アザトスの浮空機ってこと？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "His father's... You mean this is Azathos's skycraft?",
+   "status": "done"
   },
   {
    "id": "town09_107_093C",
@@ -1807,8 +1807,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]１０年前、[n][color:3]カダスゲート[color:7]、飛び込んで死んだ。[n][color:4]エンジェルサスラ[color:7]、守られた。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "10 years ago, he flew into the [color:3]Kadath Gate[color:7], and died. [color:4]Angel Sasra[color:7] was protected.",
+   "status": "done"
   },
   {
    "id": "town09_107_09AA",
@@ -1816,8 +1816,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]予測もしないアクシデント。[n]飛び込んだのは、自らの意志。[n]使命を果たす、強い意志。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "An accident no one foresaw. He flew in by his own will. A strong will, to fulfill his mission.",
+   "status": "done"
   },
   {
    "id": "town09_107_0A10",
@@ -1843,8 +1843,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]ボケッとするな、早く行け。[n]これが最後の役目[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Do not stand there gaping. Go, quickly. This is the last duty.",
+   "status": "done"
   },
   {
    "id": "town09_107_0ACA",
@@ -1852,8 +1852,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]浮遊大陸、[n]本当の終わりのはじまり・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The floating continents... The beginning of the true end...",
+   "status": "done"
   },
   {
    "id": "town09_107_0B10",
@@ -1870,8 +1870,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]お前ら、ペンダント見つけて[n]再びここに来る。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You two. Find the pendant, then come here again.",
+   "status": "done"
   },
   {
    "id": "town09_108_0062",
@@ -1879,8 +1879,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]時間ないッ！　いそげッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "There is no time! Make haste!",
+   "status": "done"
   },
   {
    "id": "town09_108_00BE",
@@ -1915,8 +1915,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]ボケッとするな、早く行け[n]もしや、これが最後の役目[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Do not stand there gaping. Go, quickly. This may be the last duty.",
+   "status": "done"
   },
   {
    "id": "town09_109_0052",
@@ -1933,8 +1933,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あれ・・・[name:M][name:N][name:O][name:P][name:Q][name:R]は[speed:20]？",
-   "en": "",
-   "status": "todo"
+   "en": "Huh...? Where's {pet}[speed:20]?",
+   "status": "done"
   },
   {
    "id": "town09_111_0022",
@@ -1942,8 +1942,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:06]・・・[speed:02]行きましょう！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...[speed:02]Let's go!!",
+   "status": "done"
   },
   {
    "id": "town09_111_00EE",
@@ -1951,8 +1951,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]ＯＫ！！[n][speed:01]じゃあ、空に出ましょう！！[voice:5][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay!! [speed:01]Then let's head out into the sky!!",
+   "status": "done"
   },
   {
    "id": "town09_111_016C",
@@ -2023,8 +2023,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]ロマンチックな、この夜空へと[n][speed:01]さあ、飛び立つわよ！[voice:2][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Off into this romantic night sky... [speed:01]Come on, let's fly!",
+   "status": "done"
   },
   {
    "id": "town09_113_0050",
@@ -2032,8 +2032,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]よし、ではお前の浮空能力を試す。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Good. Then I test your skill in flight.",
+   "status": "done"
   },
   {
    "id": "town09_113_0084",
@@ -2041,8 +2041,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]最初にワシの力で、[n]お前を[color:1]危低層[color:7]まで飛ばす。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "First, by my power, I send you down to the [color:1]Danger Sky[color:7].",
+   "status": "done"
   },
   {
    "id": "town09_113_00C2",
@@ -2050,8 +2050,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]そして[color:3]２時間以内[color:7]に[n]再びここのドックまで戻ってこい。ラヴクトなら可能なハズだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Then, [color:3]within 2 hours[color:7], return to this dock. A Lovect should be able to do it.",
+   "status": "done"
   },
   {
    "id": "town09_113_0122",
@@ -2059,8 +2059,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]スタートは、明朝[color:3]７：００[color:7]！[n]それまでは、しばし体を休めろ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You start tomorrow morning at [color:3]7:00[color:7]! Until then, rest your body a while.",
+   "status": "done"
   },
   {
    "id": "town09_113_016E",
@@ -2068,8 +2068,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]体調が悪かったとか眠かったなんて言い訳は通用しなくなる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Then no excuse will serve you. Not poor health, not lack of sleep.",
+   "status": "done"
   },
   {
    "id": "town09_113_01E4",
@@ -2077,8 +2077,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]よし、ではもう一度[n]お前の浮空能力を試す。[n][color:3]２時間以内[color:7]に戻ってこい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Good. Then once more, I test your skill in flight. Return [color:3]within 2 hours[color:7].",
+   "status": "done"
   },
   {
    "id": "town09_113_0244",
@@ -2086,8 +2086,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "ラヴクトの浮空能力が優れているといわれるのは、単純なスピードだけの速さではない。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The Lovects are called gifted in flight. This is not for simple speed alone.",
+   "status": "done"
   },
   {
    "id": "town09_113_029A",
@@ -2095,8 +2095,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]いかに、速く目的地に着く為に、[n]その航路の選び方や、トラブルの対処方法をよく理解しているかだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "To reach their goal swiftly, they know well how to choose a course, and how to deal with trouble. That is why.",
+   "status": "done"
   },
   {
    "id": "town09_113_0302",
@@ -2113,8 +2113,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]よし、ではもう一度[n]お前の浮空能力を試す。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Good. Then once more, I test your skill in flight.",
+   "status": "done"
   },
   {
    "id": "town09_113_03C0",
@@ -2122,8 +2122,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]今度は時間を延長するから、[n][color:3]３時間以内[color:7]に戻ってこい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This time, I give you longer. Return [color:3]within 3 hours[color:7].",
+   "status": "done"
   },
   {
    "id": "town09_113_0406",
@@ -2131,8 +2131,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "ラヴクトの浮空能力同様、[n]その改造能力も、優れている。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "As with their skill in flight, so, too, the Lovects are gifted in tuning their craft.",
+   "status": "done"
   },
   {
    "id": "town09_113_0444",
@@ -2140,8 +2140,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]いかに機体の持つ能力を[n]最大に引き出すことができるか。[n]それは、パーツ同士の相性を、[n]きちんと理解しているからだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "They can draw out all the power a craft holds. That is because they truly understand which parts go well with one another.",
+   "status": "done"
   },
   {
    "id": "town09_113_04C0",
@@ -2158,8 +2158,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]おおっ！　よくぞ戻った。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohh! You have done well to return.",
+   "status": "done"
   },
   {
    "id": "town09_114_0134",
@@ -2167,8 +2167,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やったわァ！　[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You did iiit! {hero}!",
+   "status": "done"
   },
   {
    "id": "town09_114_0198",
@@ -2185,8 +2185,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]約束どおり、[n]お前をラヴクトと認めよう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "As promised, I accept you as a Lovect.",
+   "status": "done"
   },
   {
    "id": "town09_114_020C",
@@ -2194,8 +2194,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]そして、この[color:5]天空魚[color:7]を[n]持っていくがよい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And this [color:5]sky fish[color:7]. Take it with you.",
+   "status": "done"
   },
   {
    "id": "town09_114_0246",
@@ -2203,8 +2203,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[sound:1033][color:3]天空魚　ＧＥＴ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "Got a sky fish!",
+   "status": "done"
   },
   {
    "id": "town09_114_027E",
@@ -2212,8 +2212,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[sound:1033][color:4]経験値　６００ＵＰ！",
-   "en": "",
-   "status": "todo"
+   "en": "EXP +600!",
+   "status": "done"
   },
   {
    "id": "town09_114_02EA",
@@ -2221,8 +2221,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]まるで、なっておらぬ。[n]タイムオーバーだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This will not do at all. Your time is over.",
+   "status": "done"
   },
   {
    "id": "town09_114_0328",
@@ -2230,8 +2230,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]・・・やはり、お前は[n]ラヴクトをかたる偽りの者か。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...So you are false after all. One who only borrows the Lovect name.",
+   "status": "done"
   },
   {
    "id": "town09_114_036E",
@@ -2239,8 +2239,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]待って！　もう一度、[n]もう一度挑戦させてください。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait! Please, let him try one more time. Just once more!",
+   "status": "done"
   },
   {
    "id": "town09_114_03DC",
@@ -2257,8 +2257,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]何度やっても、同じではないのか？・・・ならば、再び準備が整ったらワシの小屋まで来るがよい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Will it not be the same, however often you try? ...Very well. When you are ready again, come to my hut.",
+   "status": "done"
   },
   {
    "id": "town09_114_04F4",
@@ -2266,8 +2266,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]それでは、始めるとしよう。[n]機体に乗り込み、集中せよ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Then, let us begin. Board your craft. Focus your mind.",
+   "status": "done"
   },
   {
    "id": "town09_114_0582",
@@ -2275,8 +2275,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]ゆけ、ラヴクトと名乗る者よ！[voice:3][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Go, you who call yourself Lovect!",
+   "status": "done"
   },
   {
    "id": "town09_115_0050",
@@ -2284,8 +2284,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]さて、どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[n][color:5]天空魚[color:7]は、手に入ったから[n]ひとまず、[color:1]ロッパンド[color:7]に行こう！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "So, what now, {hero}? We've got our [color:5]sky fish[color:7], so let's head for [color:1]Roppand[color:7] for now!",
+   "status": "done"
   },
   {
    "id": "town09_115_011A",
@@ -2293,8 +2293,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なにやってんの、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]早く、ザジのところへ行こうよ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you doing, {hero}? Come on, let's go see Zaji!",
+   "status": "done"
   },
   {
    "id": "town09_115_01A2",
@@ -2302,8 +2302,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]むむむ・・・[n]もう、こんな時間か。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm... Is it this hour already?",
+   "status": "done"
   },
   {
    "id": "town09_115_01D8",
@@ -2311,8 +2311,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]・ラヴクトよ。[n]ひとつお前に、重要な話がある。[n]ワシの小屋までついてこい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero} Lovect. I have a grave matter to tell you. Follow me to my hut.",
+   "status": "done"
   },
   {
    "id": "town09_116_0022",
@@ -2320,8 +2320,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]アララ・・、ザジがいない・・[n]なんだか、不可思議なトコね・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Uh-oh... Zaji's not here... This place is kinda mysterious, isn't it...?",
+   "status": "done"
   },
   {
    "id": "town09_116_00A6",
@@ -2329,8 +2329,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なんなんですか、話って？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "So what did you want to tell us?",
+   "status": "done"
   },
   {
    "id": "town09_116_00F0",
@@ -2338,8 +2338,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]この世界を支えてきた[n]４つの家系について[n]聞いたことがあるだろ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The four families who have held up this world. You have heard of them, yes?",
+   "status": "done"
   },
   {
    "id": "town09_116_014E",
@@ -2347,8 +2347,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]えっ・・・？",
-   "en": "",
-   "status": "todo"
+   "en": "Huh...?",
+   "status": "done"
   },
   {
    "id": "town09_116_0184",
@@ -2356,8 +2356,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]グウヤ、マッキンタイア・・・[n][voice:5][wait][sound:3999][sound:2999][sound:2002][voice:0]そして、[name:A][name:B][name:C][name:D][name:E][name:F]が[n]血を受け継いだ、ラヴクト。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Guuya. McIntyre... [voice:5][wait][sound:3999][sound:2999][sound:2002][voice:0]And Lovect, whose blood {hero} has inherited.",
+   "status": "done"
   },
   {
    "id": "town09_116_021C",
@@ -2365,8 +2365,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]それぞれには、代々、果たされる[n]使命というものがある・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Each has a mission, to be fulfilled from generation to generation...",
+   "status": "done"
   },
   {
    "id": "town09_116_026A",
@@ -2374,8 +2374,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、さっき「４つ」って[n]言わなかった？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, didn't you say \"four\" just now?",
+   "status": "done"
   },
   {
    "id": "town09_116_02C4",
@@ -2383,8 +2383,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]うむ、直接その使命には[n]関わらないのだが、[n]マシューという一族が存在する。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm. There is one more family, the Matthews. In the mission itself, they take no direct part.",
+   "status": "done"
   },
   {
    "id": "town09_116_0322",
@@ -2392,8 +2392,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]３つの家系の中でも、特にその能力を重要視されるラヴクトの血を[n]絶やさぬ為に、陰となりサポートをしてきた・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Of the three families, the power of the Lovects is held most vital. So that their blood never dies out, the Matthews have supported them from the shadows...",
+   "status": "done"
   },
   {
    "id": "town09_116_0398",
@@ -2401,8 +2401,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]キーマスターと呼ばれるラヴクトはまさに扉を開く者たち・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The Lovects, who are called Keymasters, are truly the ones who open the door...",
+   "status": "done"
   },
   {
    "id": "town09_116_03DC",
@@ -2410,8 +2410,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]しかし、そのキーマスターが持っている大事なペンダントが、[n]紛失したまま、見つかっておらん。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "But the precious pendant the Keymaster carries was lost, and has not been found.",
+   "status": "done"
   },
   {
    "id": "town09_116_044A",
@@ -2419,8 +2419,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あ、この前、言ってたやつね。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, the one you were talking about before.",
+   "status": "done"
   },
   {
    "id": "town09_116_0498",
@@ -2428,8 +2428,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、[n]お前の力で、そのペンダントを見つけ出し、再び戻ってこい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}. By your own power, find that pendant. Then return here again.",
+   "status": "done"
   },
   {
    "id": "town09_116_051E",
@@ -2437,8 +2437,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、待ってよ！[n]急にそんなこと言われても[n]私たちだってレースが・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, hold on! You can't just spring that on us! We've got a race to...",
+   "status": "done"
   },
   {
    "id": "town09_116_059A",
@@ -2446,8 +2446,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]あまり、時間がない。[n][name:A][name:B][name:C][name:D][name:E][name:F]、[n]キーマスターの役目、忘れるな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "There is little time. {hero}, do not forget the Keymaster's duty.",
+   "status": "done"
   },
   {
    "id": "town09_116_05FE",
@@ -2455,8 +2455,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]すでに、[color:4]エンジェルサスラ[color:7]は[n]復活している・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Already, [color:4]Angel Sasra[color:7] has revived...",
+   "status": "done"
   },
   {
    "id": "town09_116_0648",
@@ -2464,8 +2464,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・行こう・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "...Let's go...",
+   "status": "done"
   },
   {
    "id": "town09_117_0014",
@@ -2473,8 +2473,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あれ？[n]ザジはいないのかしら？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? Isn't Zaji here?",
+   "status": "done"
   },
   {
    "id": "town09_117_006E",
@@ -2482,8 +2482,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピッキー！　ピッキー！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikkiii! Pikkiii!",
+   "status": "done"
   },
   {
    "id": "town09_117_00CA",
@@ -2491,8 +2491,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]・・・ん、どうした？[n]騒々しい・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hm, what is it? Such noise...",
+   "status": "done"
   },
   {
    "id": "town09_117_010C",
@@ -2500,8 +2500,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ、ザジ！！[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, Zaji!!",
+   "status": "done"
   },
   {
    "id": "town09_117_0144",
@@ -2509,8 +2509,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]見つけてきたわよ、[n]例のペンダント！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "We found it! That pendant you wanted!!",
+   "status": "done"
   },
   {
    "id": "town09_117_017E",
@@ -2518,8 +2518,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]ふむ・・・どれどれ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm... Let me see.",
+   "status": "done"
   },
   {
    "id": "town09_117_01B0",
@@ -2527,8 +2527,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んもう、手に入れるのに[n]どれだけ大変だったか・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Honestly, you have no idea what we went through to get it...",
+   "status": "done"
   },
   {
    "id": "town09_117_020A",
@@ -2536,8 +2536,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]まあ、[name:A][name:B][name:C][name:D][name:E][name:F]の浮空技術を[n]もってすれば、不可能な・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "But hey, with {hero}'s flying skills, nothing's impos...",
+   "status": "done"
   },
   {
    "id": "town09_117_0284",
@@ -2545,8 +2545,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]ぜーんぜん、ちがうな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Wrong. Entirely wrong.",
+   "status": "done"
   },
   {
    "id": "town09_117_02B8",
@@ -2554,8 +2554,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]は？",
-   "en": "",
-   "status": "todo"
+   "en": "Huh?",
+   "status": "done"
   },
   {
    "id": "town09_117_02E6",
@@ -2563,8 +2563,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]おろかものが・・・[n]これは、キーマスターのペンダントではない。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Fools... This is not the Keymaster's pendant.",
+   "status": "done"
   },
   {
    "id": "town09_117_0342",
@@ -2572,8 +2572,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、待ってよ！[n]これじゃないの！？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, wait a minute! This isn't it!?",
+   "status": "done"
   },
   {
    "id": "town09_117_039C",
@@ -2581,8 +2581,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]本物は、もっと輝きが強いんじゃ。出直してこい・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The true one shines more brightly. Go, and begin again...",
+   "status": "done"
   },
   {
    "id": "town09_117_03EC",
@@ -2590,8 +2590,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]え～っ！！[n]じゃ、今までの苦労は・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat!? Then everything we went through was...",
+   "status": "done"
   },
   {
    "id": "town09_117_0458",
@@ -2599,8 +2599,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あ、ちょっと！[n]んもう、ザジ～！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, hey! Ugh, Zajiii!!",
+   "status": "done"
   },
   {
    "id": "town09_117_04B6",
@@ -2617,8 +2617,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ハァ・・・これでまた、[n]ふりだしに戻るってわけか・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "*Sigh*... So we're right back to square one...",
+   "status": "done"
   },
   {
    "id": "town09_117_054A",
@@ -2626,8 +2626,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]しょうがない、[color:1]ロッパンド[color:7]に[n]戻りましょうか。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh well. Guess we'd better go back to [color:1]Roppand[color:7].",
+   "status": "done"
   },
   {
    "id": "town09_118_002C",
@@ -2635,8 +2635,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]さて、今度こそ・・・[n]あら？　またザジはいないの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay, this time for sure... Huh? Zaji's not here again?",
+   "status": "done"
   },
   {
    "id": "town09_118_009A",
@@ -2653,8 +2653,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]・・・ん、どうした？[n]また、お前たちか・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hm, what is it? You two again...?",
+   "status": "done"
   },
   {
    "id": "town09_118_0140",
@@ -2671,8 +2671,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]見つけてきたわよ！[n]輝くペンダント！！[n][voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "We found it! The shining pendant!!",
+   "status": "done"
   },
   {
    "id": "town09_118_01B2",
@@ -2680,8 +2680,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]ほほう・・・どれどれ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hoh... Let me see.",
+   "status": "done"
   },
   {
    "id": "town09_118_01E6",
@@ -2698,8 +2698,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]まあ、今回は私もけっこう・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "And you know, this time I was pretty...",
+   "status": "done"
   },
   {
    "id": "town09_118_0290",
@@ -2707,8 +2707,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]やっぱり、ちがうな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Wrong again.",
+   "status": "done"
   },
   {
    "id": "town09_118_02C2",
@@ -2716,8 +2716,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なななっ？",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-Wh-What?",
+   "status": "done"
   },
   {
    "id": "town09_118_02F6",
@@ -2725,8 +2725,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]これも、キーマスターのペンダントではない。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This, too, is not the Keymaster's pendant.",
+   "status": "done"
   },
   {
    "id": "town09_118_033E",
@@ -2734,8 +2734,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]いいかげんにしてよ！！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, give me a BREAK!!",
+   "status": "done"
   },
   {
    "id": "town09_118_037E",
@@ -2743,8 +2743,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]どうしてちがうの？[n]ちゃんと輝いてんじゃないの！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What's wrong with it? It's shining, isn't it!?",
+   "status": "done"
   },
   {
    "id": "town09_118_03C4",
@@ -2752,8 +2752,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]本物には、五ぼう星のマーク、[n]すなわちラヴクト家のエンブレムが刻まれておる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The true one bears the mark of a five-pointed star. That is the emblem of the Lovect family.",
+   "status": "done"
   },
   {
    "id": "town09_118_042E",
@@ -2761,8 +2761,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、ひどいわ！[n]だったら最初っから、言ってよ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, that's so mean! Why didn't you say so in the FIRST place!?",
+   "status": "done"
   },
   {
    "id": "town09_118_0494",
@@ -2770,8 +2770,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]これも、修行のうちじゃ。[n]出直してこい・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "All part of your training. Go, and begin again...",
+   "status": "done"
   },
   {
    "id": "town09_118_04DE",
@@ -2779,8 +2779,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]え～っ、またぁ！！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat, AGAIN!?",
+   "status": "done"
   },
   {
    "id": "town09_118_0536",
@@ -2806,8 +2806,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ハァ・・・んもう、イヤ！[n]とっととレースに戻りましょう！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "*Sigh*... Ugh, I've had it! Let's just get back to the race!!",
+   "status": "done"
   },
   {
    "id": "town09_118_0652",
@@ -3031,8 +3031,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]ラヴクト！[n][voice:3][wait][voice:0]レースは終了してしまったんだな。[voice:3][wait][voice:0]終わりの終わりなんだな。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Lovect! [voice:3][wait][voice:0]The race is over, it is. [voice:3][wait][voice:0]The end of the end, it is.",
+   "status": "done"
   },
   {
    "id": "town09_121_0050",
@@ -3346,8 +3346,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]うんっ！[n][voice:5][wait][voice:0]お前たち、時計を見てみろ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hm! [voice:5][wait][voice:0]You two, look at the clock!!",
+   "status": "done"
   },
   {
    "id": "town09_122_0062",
@@ -3364,8 +3364,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]もう、時間が無い！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "There is no more time!",
+   "status": "done"
   },
   {
    "id": "town09_122_00CC",
@@ -3373,8 +3373,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]何の？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Time for what?",
+   "status": "done"
   },
   {
    "id": "town09_122_0104",
@@ -3382,8 +3382,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[sound:0011][voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキノ？",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiwha?",
+   "status": "done"
   },
   {
    "id": "town09_122_0144",
@@ -3391,8 +3391,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]おろか者！！[n]レースのだ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Fool!! For the race!!",
+   "status": "done"
   },
   {
    "id": "town09_122_017E",
@@ -3400,8 +3400,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]えー！[n]何で言ってくれないの！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What!? Why didn't you TELL us!?",
+   "status": "done"
   },
   {
    "id": "town09_122_01D0",
@@ -3409,8 +3409,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]それも修行のうち。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "All part of your training.",
+   "status": "done"
   },
   {
    "id": "town09_122_0202",
@@ -3418,8 +3418,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ザジ！何とかならないの！！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Zaji! Can't you do something!?",
+   "status": "done"
   },
   {
    "id": "town09_122_0250",
@@ -3427,8 +3427,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]う～む・・・[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm...",
+   "status": "done"
   },
   {
    "id": "town09_122_027C",
@@ -3436,8 +3436,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そこの池の[color:5]天空魚[color:7]くれるとか？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Like, give us a [color:5]sky fish[color:7] from that pond there?",
+   "status": "done"
   },
   {
    "id": "town09_122_02D2",
@@ -3445,8 +3445,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]おろか者！[n]ラヴクトの証をたてぬ者に、渡すわけにはいかん！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Fool! I cannot hand one to those who have not shown the proof of a Lovect!",
+   "status": "done"
   },
   {
    "id": "town09_122_0334",
@@ -3454,8 +3454,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:3]ピキキモノ！",
-   "en": "",
-   "status": "todo"
+   "en": "Pikifool!",
+   "status": "done"
   },
   {
    "id": "town09_122_0350",
@@ -3463,8 +3463,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]じゃが・・・[n]無い事もない！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "And yet... there may be a way!",
+   "status": "done"
   },
   {
    "id": "town09_122_038A",
@@ -3472,8 +3472,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]本当！[n][voice:2][wait][voice:0]早く！早く教えてよ！！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Really!? [voice:2][wait][voice:0]Quick! Tell us, quick!!",
+   "status": "done"
   },
   {
    "id": "town09_122_03E6",
@@ -3481,8 +3481,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]う～む。[n][voice:5][wait][voice:0]フローティアのどこかにいる・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmmm. [voice:5][wait][voice:0]They are somewhere in Floatia...",
+   "status": "done"
   },
   {
    "id": "town09_122_0438",
@@ -3499,8 +3499,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0][color:5]天空魚[color:7]は・・・[n]フローティアのどこかにいる・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The [color:5]sky fish[color:7]... They are somewhere in Floatia...",
+   "status": "done"
   },
   {
    "id": "town09_122_04C6",
@@ -3508,8 +3508,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どこかって言われても・・・[n][voice:4][wait][voice:0]ザジ！本当は知ってるんでしょ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "\"Somewhere\" doesn't help us... [voice:4][wait][voice:0]Zaji! You really know, don't you!?",
+   "status": "done"
   },
   {
    "id": "town09_122_053C",
@@ -3517,8 +3517,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]分からない。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I do not know.",
+   "status": "done"
   },
   {
    "id": "town09_122_0566",
@@ -3526,8 +3526,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うそでしょ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Liar!",
+   "status": "done"
   },
   {
    "id": "town09_122_05A4",
@@ -3544,8 +3544,8 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0]全ての力を出して探すのだ！ラヴクトなら可能かもしれん！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Search with all your power! For a Lovect, it may be possible!!",
+   "status": "done"
   },
   {
    "id": "town09_124_0014",
@@ -3616,8 +3616,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]まあ、[name:A][name:B][name:C][name:D][name:E][name:F]の浮空技術を[n]もってすれば、軽いもんよ。[n]２つも見つけちゃったわ！！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, with {hero}'s flying skills, it was a piece of cake. We found TWO of them!!",
+   "status": "done"
   },
   {
    "id": "town09_124_029E",
@@ -3652,8 +3652,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、待ってよ！[n]これ両方とも違うの！？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, wait a minute! They're BOTH wrong!?",
+   "status": "done"
   },
   {
    "id": "town09_124_03BA",
@@ -3688,8 +3688,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]え～っ、そんな！！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat, no waaay!!",
+   "status": "done"
   },
   {
    "id": "town09_124_052C",
@@ -3724,8 +3724,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうしたの、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]さあ、休みましょう・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What's wrong, {hero}? Come on, let's get some rest...",
+   "status": "done"
   }
  ]
 }

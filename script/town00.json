@@ -18728,7 +18728,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:3]５０００エア　ＧＥＴ！[color:7]",
-   "en": "Got 5000 Air!",
+   "en": "Got 5,000 Air!",
    "status": "done"
   },
   {
@@ -18746,7 +18746,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[sound:1033][color:3]１０００エア　ＧＥＴ！[color:7]",
-   "en": "Got 1000 Air!",
+   "en": "Got 1,000 Air!",
    "status": "done"
   },
   {

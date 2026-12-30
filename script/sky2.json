@@ -4324,7 +4324,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0][color:1]ビアラ[color:7]の次は、[color:2]高空層[color:7]でちゅ。[n]今のうちにパワーアップちておかないと、苦労ちまちゅ。[voice:2]",
-   "en": "After [color:1]Biara[color:7] cometh the [color:2]High Sky[color:7]. If you do not power up now, you will have a hard time.",
+   "en": "After [color:1]Biara[color:7], it ith the [color:2]High Sky[color:7]. Power up now or you will have a hard time.",
    "status": "done"
   },
   {
@@ -5107,7 +5107,7 @@
    "box": "dialogue",
    "speaker": "0032",
    "jp": "[color:6]エコロジスト[n]私の家があった[color:1]サウスアイランド[color:7]は「天使の鼓動」でつぶれてしまい、こうして新しい土地へと・・・",
-   "en": "My home on [color:1]South Island[color:7] was flattened by the \"Angel's Heartbeat\", and so here I am, off to a new land...",
+   "en": "The \"Angel's Heartbeat\" devastated [color:1]South Island[color:7], where I used to live, and now I'm off in search of a new home...",
    "status": "done"
   },
   {
@@ -5503,7 +5503,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "あなた達でしょ？[n]悪いことばっかりしてる、[n][name:H][name:G][name:J][name:I][name:L][name:K]っていう子は！",
-   "en": "It's you two, isn't it? You're that naughty child who's always up to no good, [name:H][name:G][name:J][name:I][name:L][name:K]!",
+   "en": "It's you two, isn't it? And you must be [name:H][name:G][name:J][name:I][name:L][name:K], the naughty little girl who's always up to no good!",
    "status": "done"
   },
   {
@@ -5701,7 +5701,7 @@
    "box": "dialogue",
    "speaker": "0077",
    "jp": "[color:6]昔を思う老婆[n][color:1]サウスアイランド[color:7]のさらに[color:2]東[color:7]に、[n]小さな孤島があるんだけど、[n]あんたたち、知ってるかい？",
-   "en": "There's a lonely little island even farther [color:2]east[color:7] of [color:1]South Island[color:7]. Do you two know it, dearie?",
+   "en": "There's a lonely little island even farther [color:2]east[color:7] of [color:1]South Island[color:7]. Ever heard of it, dearies?",
    "status": "done"
   },
   {
@@ -6016,7 +6016,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]その時は、俺たちパンサー軍団が、黙っちゃいないからなっ！！[voice:3]",
-   "en": "If you do, we of the Panther army won't take it lying down!!",
+   "en": "If you do, you can bet the Panther army won't take it lying down!!",
    "status": "done"
   },
   {
@@ -6106,7 +6106,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "じゃあな！　ドロゾフ様の期待を、裏切るようなマネを、するんじゃあないぞ！！[voice:5]",
-   "en": "See ya! Don't you go doing anything to betray Dorozov-sama's hopes in you!!",
+   "en": "See ya! Don't you go lettin' Dorozov-sama down!!",
    "status": "done"
   },
   {
@@ -6115,7 +6115,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ソーミット[n]フフフッ、みつけたぞ！！[n]お前らだろォ、ドロゾフ様の期待を裏切ったやつらは・・・[voice:5]",
-   "en": "Heh heh heh, found you!! You're the ones, aren't you? The ones who betrayed Dorozov-sama's hopes...",
+   "en": "Heh heh heh, found you!! You're the ones who let Dorozov-sama down, aren't you...",
    "status": "done"
   },
   {
@@ -6358,7 +6358,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]ムミット[n][voice:0]アホか！[n]八方美人ってのは、調子のいい奴のことを言うのだぁ！[voice:5]",
-   "en": "Are you stupid!? Two-faced means somebody who sucks up to everyone!",
+   "en": "Are you stupid!? Two-faced means you put on a different face for everybody just to get on their good side!",
    "status": "done"
   },
   {
@@ -6754,7 +6754,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:6]ヤセたい女[n]ヒッフ、ヘッフ・・こ、これで、[n]ハァ・・消費カロリーは・・フゥ、やっと・・ヒカラ麦パン１個分。",
-   "en": "Hff, puff... Th-That makes... hahh... the calories I've burned... phew, finally... one loaf of hikara wheat bread.",
+   "en": "Hff, puff... Th-There... hahh... I've finally burned off... phew... one loaf of hikara wheat bread.",
    "status": "done"
   },
   {
@@ -6862,7 +6862,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]無職の男[n]ハァ・・・なぁ、君たち何か仕事の[color:4]情報[color:7]を知らないかい？",
-   "en": "Haaah... Say, do you two know any [color:4]info[color:7] about jobs?",
+   "en": "Haaah... Say, have you two got any [color:4]info[color:7] on job openings?",
    "status": "done"
   },
   {
@@ -7141,7 +7141,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[color:6]アルフレッド[n][voice:0]いやなら、別にいいんですけどね。倍の２０００エアで、どうですか？[voice:2]",
-   "en": "If you don't want it, that's perfectly all right with me. How about double the price, 2000 Air?",
+   "en": "If you don't want it, that's perfectly all right with me. How about double the price, 2,000 Air?",
    "status": "done"
   },
   {
@@ -8347,7 +8347,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "もとはといえば、ここは[color:2]高空層[color:7]に[n]位置してたはずなのに・・・[n]おかげで、氷も解けだしていくありさまだ・・・",
-   "en": "By rights, this place should be up in the [color:2]High Sky[color:7]... And now that it isn't, even the ice has started melting on us...",
+   "en": "This place used to be up in the [color:2]High Sky[color:7]... Now it's sunk so low, even the ice has started melting on us...",
    "status": "done"
   },
   {
@@ -8662,7 +8662,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "最低でも[color:3]５人以上[color:7]は、注意してくること！[n]そしたら、[color:5]望みの物[color:7]をくれてやる。",
-   "en": "I want at least [color:3]5 people[color:7] or more given a talking-to! Do that, and I'll give you [color:5]what you want[color:7].",
+   "en": "Give at least [color:3]5 people[color:7] a good talking-to! Do that, and I'll give you [color:5]what you want[color:7].",
    "status": "done"
   },
   {
@@ -9904,7 +9904,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[color:6]パロパロ[n][voice:0]ああ・・・[color:1]ビアラ[color:7]なんて、[n]何年ぶりやろ？[voice:5]",
-   "en": "Ahh... [color:1]Biara[color:7]. How many years has it been, I wonder?",
+   "en": "Ahh... [color:1]Biara[color:7]. How many years has it been since I was there, anyhow?",
    "status": "done"
   },
   {
@@ -10048,7 +10048,7 @@
    "box": "dialogue",
    "speaker": "0015",
    "jp": "[voice:0]しっかりと、自分たちのやる事さえやってれば・・・[voice:5]",
-   "en": "As long as we just do our own thing properly...",
+   "en": "As long as we take care of our part...",
    "status": "done"
   },
   {
@@ -10426,7 +10426,7 @@
    "box": "dialogue",
    "speaker": "0028",
    "jp": "[voice:0]私と貴方が、[n]運命的な出会いをした日よ！[voice:2]",
-   "en": "It's the day that you and I had our fateful encounter!",
+   "en": "It's the day fate brought us together, mon amour!",
    "status": "done"
   },
   {
@@ -10579,7 +10579,7 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[color:6]マサ[n][voice:0]ゲン兄ちゃん、どうしよう～。[voice:4]",
-   "en": "Gen, what are we gonna dooo?",
+   "en": "Gen-nii-chan, what are we gonna dooo?",
    "status": "done"
   },
   {
@@ -10597,7 +10597,7 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0]最悪の時は、あのエリアに逃げ込めば、やつらは絶対入ってこれねぇ！[voice:5]",
-   "en": "If worst comes to worst, we duck into that area. Them lot ain't never gonna follow us in there!",
+   "en": "If worse comes to worst, we duck into that area. No way that lot can get in there!",
    "status": "done"
   },
   {
@@ -11497,7 +11497,7 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "ほしかったら、金をはらいな[n]１０００エアでどうら？",
-   "en": "If ya want it, pay up. How's 1000 Air sound to ya?",
+   "en": "If ya want it, pay up. How's 1,000 Air sound to ya?",
    "status": "done"
   },
   {
@@ -11533,7 +11533,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、[name:A][name:B][name:C][name:D][name:E][name:F][n]１０００エアも持ってないわよ！[voice:4]",
-   "en": "Um, {hero}? We don't even HAVE 1000 Air!",
+   "en": "Um, {hero}? We don't even HAVE 1,000 Air!",
    "status": "done"
   },
   {
@@ -13549,7 +13549,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]ジャンク屋[n]え～と、そうだな・・・[n][wait]９００００エアでどうだ？",
-   "en": "Lemme see, now... [wait]How's 90000 Air sound?",
+   "en": "Lemme see, now... [wait]How's 90,000 Air sound?",
    "status": "done"
   },
   {

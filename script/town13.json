@@ -1465,8 +1465,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]すごーい！[n]こんな島があるんだ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Wooow! I never knew there was an island like this!",
+   "status": "done"
   },
   {
    "id": "town13_101_0084",
@@ -1483,8 +1483,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]ライネス様、無事ご帰還、[n]お疲れ様でした。",
-   "en": "",
-   "status": "todo"
+   "en": "Raines-sama, welcome home, safe and sound. You must be weary.",
+   "status": "done"
   },
   {
    "id": "town13_101_0100",
@@ -1492,8 +1492,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:5][color:6]ライネス[n]うむ。[n][wait][voice:0]さあ、付いてこい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Indeed. [wait][voice:0]Now, follow me.",
+   "status": "done"
   },
   {
    "id": "town13_102_0028",
@@ -1519,8 +1519,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]ライネス様、お帰りなさいませ。[n]何です？　そのウス汚いガキは？",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome back, Raines-sama. What's this? Who are these grubby brats?",
+   "status": "done"
   },
   {
    "id": "town13_102_0114",
@@ -1528,8 +1528,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:3][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なによ、失礼ねッ！",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, how rude!",
+   "status": "done"
   },
   {
    "id": "town13_102_015E",
@@ -1537,8 +1537,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ライネス様、ご無事でなによりです[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Raines-sama, I am so relieved to see you safe.",
+   "status": "done"
   },
   {
    "id": "town13_102_01A2",
@@ -1546,8 +1546,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:5][color:6]ライネス[n]うむ。",
-   "en": "",
-   "status": "todo"
+   "en": "Indeed.",
+   "status": "done"
   },
   {
    "id": "town13_102_01C6",
@@ -1555,8 +1555,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]とりあえず、収容所へ入れておきますか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Shall I put them in the prison for the time being?",
+   "status": "done"
   },
   {
    "id": "town13_102_021A",
@@ -1564,8 +1564,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピ、ピッ？",
-   "en": "",
-   "status": "todo"
+   "en": "Pi, pi?",
+   "status": "done"
   },
   {
    "id": "town13_102_026A",
@@ -1573,8 +1573,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]ネズミどもと同じく、おまえらも、処刑だ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You shall be executed as well, just like those mice.",
+   "status": "done"
   },
   {
    "id": "town13_102_02B4",
@@ -1591,8 +1591,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]はっ、かしこまりましたッ！[n]さあ、おまえたち。[n]こっちに来い！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, my lady! Come along, you two. This way!",
+   "status": "done"
   },
   {
    "id": "town13_102_034E",
@@ -1600,8 +1600,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:1][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]まって、ちょっと、ライネス！！[n]処刑だなんて。[n]ねぇーッ、ねぇってばーッ！！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, hold on, Raines!! Executed!? You can't be serious. Hey! Come ON, listen to me!!",
+   "status": "done"
   },
   {
    "id": "town13_102_0400",
@@ -1609,8 +1609,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]おまえらは、みな処刑だ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "All of you shall be executed.",
+   "status": "done"
   },
   {
    "id": "town13_102_043A",
@@ -1645,8 +1645,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さあ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]今度こそ、すぐに浮空しましょう！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, {hero}. This time, we take off right away!",
+   "status": "done"
   },
   {
    "id": "town13_103_00BA",
@@ -1654,8 +1654,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]目標は、この大陸の[color:2]南側[color:7]にある、[n]リングゲートよッ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "We're aiming for the Ring Gate on the [color:2]south side[color:7] of this continent!",
+   "status": "done"
   },
   {
    "id": "town13_103_0112",
@@ -1672,8 +1672,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]みなさん、大丈夫なようです。[n]今なら、ちょうど誰も・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Everyone, it seems to be all clear. There's no one around just now...",
+   "status": "done"
   },
   {
    "id": "town13_103_020E",
@@ -1681,8 +1681,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]よっしゃ！[n]じゃあ行こうぜい！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Blimey, that's the ticket! Off we go, then!",
+   "status": "done"
   },
   {
    "id": "town13_103_0254",
@@ -1690,8 +1690,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さあ、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]すぐに浮空しましょう！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, {hero}! Let's take off right away!",
+   "status": "done"
   },
   {
    "id": "town13_103_02B4",
@@ -1744,8 +1744,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さあ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]すぐに浮空しましょう！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Come on, {hero}. Let's take off right away!",
+   "status": "done"
   },
   {
    "id": "town13_103_0510",
@@ -1762,8 +1762,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょっと、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]あんた、正気！？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, {hero}! Are you out of your MIND!?",
+   "status": "done"
   },
   {
    "id": "town13_104_0068",
@@ -1771,8 +1771,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]見つかったら、収容所に逆戻りよ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "If they catch us, it's straight back to prison!",
+   "status": "done"
   },
   {
    "id": "town13_104_00A6",
@@ -1789,8 +1789,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]あ、おまえら、何やってる？",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, you lot, what are you up to?",
+   "status": "done"
   },
   {
    "id": "town13_104_0112",
@@ -1798,8 +1798,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]んもう・・・[n]みつかっちゃったじゃない！[n][name:A][name:B][name:C][name:D][name:E][name:F]のバカッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Ugh... Now look, they caught us! {hero}, you dummy!",
+   "status": "done"
   },
   {
    "id": "town13_104_0190",
@@ -1807,8 +1807,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]こらッ！[n]おとなしく収容所に入ってろ！",
-   "en": "",
-   "status": "todo"
+   "en": "Oi! Back in the prison with you, and behave yourselves!",
+   "status": "done"
   },
   {
    "id": "town13_104_01DC",
@@ -1816,8 +1816,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリャーッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiryaaa!",
+   "status": "done"
   },
   {
    "id": "town13_105_0042",
@@ -1825,8 +1825,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]では、この要塞島の[color:2]南側[color:7]にあるリングゲートに、まっすぐ突っ込めばよい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Then you need only plunge straight into the Ring Gate on the [color:2]south side[color:7] of this Fortress Island.",
+   "status": "done"
   },
   {
    "id": "town13_105_00B2",
@@ -1852,8 +1852,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]・・・[name:A][name:B][name:C][name:D][name:E][name:F]さん。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...{hero}-san.",
+   "status": "done"
   },
   {
    "id": "town13_105_016E",
@@ -1861,8 +1861,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0]どうか、私たちのことを理解して下さい。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Please, try to understand us.",
+   "status": "done"
   },
   {
    "id": "town13_105_01A0",
@@ -1870,8 +1870,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0]これも、血族ゆえの運命なのです。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This, too, is a fate that comes with our bloodline.",
+   "status": "done"
   },
   {
    "id": "town13_105_01D4",
@@ -1879,8 +1879,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・さあ。[n][voice:0]行きましょう、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "...Come on. [voice:0]Let's go, {hero}!",
+   "status": "done"
   },
   {
    "id": "town13_106_0022",
@@ -1888,8 +1888,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なにやってるの、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]早く、浮空しましょう！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you doing, {hero}! Hurry up and take off!",
+   "status": "done"
   },
   {
    "id": "town13_106_00A2",
@@ -1897,8 +1897,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なにやってるの、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]リングゲートへ向かいましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you doing, {hero}! Let's head for the Ring Gate.",
+   "status": "done"
   },
   {
    "id": "town13_107_000A",
@@ -1906,8 +1906,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]あれ、あんたがた！[n]もう、行ってしまうのか？",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, it's you two! Leaving already?",
+   "status": "done"
   },
   {
    "id": "town13_107_0048",
@@ -1915,8 +1915,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "それなら、ちゃんとライネス様に、挨拶してから行きなよ！",
-   "en": "",
-   "status": "todo"
+   "en": "Then mind you say a proper goodbye to Raines-sama before you go!",
+   "status": "done"
   },
   {
    "id": "town13_108_002C",
@@ -1924,8 +1924,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]おお、来たな・・・[n]部屋でライネス様が待っておられる早く行ってこい！",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, there you are... Raines-sama is waiting in her room. Go on, hurry up!",
+   "status": "done"
   },
   {
    "id": "town13_108_009E",
@@ -1933,8 +1933,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]おお、来たな・・・[n]大丈夫だよ、心配しなくても、この前のことは、水に流すとさ。",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, there you are... It's all right, don't worry. She says that last business is water under the bridge.",
+   "status": "done"
   },
   {
    "id": "town13_108_00FE",
@@ -1942,8 +1942,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "それより、部屋でライネス様が待っておられる。",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind that. Raines-sama is waiting in her room.",
+   "status": "done"
   },
   {
    "id": "town13_108_012C",
@@ -1951,8 +1951,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "早く行ってこい！",
-   "en": "",
-   "status": "todo"
+   "en": "Go on, hurry up!",
+   "status": "done"
   },
   {
    "id": "town13_109_000A",
@@ -1960,8 +1960,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]おい！[n]部屋でライネス様が待ってるって、言ってるだろッ！[n]早く行ってこい！",
-   "en": "",
-   "status": "todo"
+   "en": "Hey! I told you, Raines-sama is waiting in her room! Go on, hurry up!",
+   "status": "done"
   },
   {
    "id": "town13_110_001E",
@@ -1969,8 +1969,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]よし、それじゃあ私についてこい！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Very well. Then follow me!",
+   "status": "done"
   },
   {
    "id": "town13_110_0056",
@@ -1978,8 +1978,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]どれぐらい腕があがったか・・・[n]見せてもらおう・・・[n]さあ、行くぞ[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Let us see... how far your skills have come... Now, let us go, {hero}!",
+   "status": "done"
   },
   {
    "id": "town13_110_00C6",
@@ -1987,8 +1987,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]まかせといてよ！[n]私たち、驚くくらい成長したんだから。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Just you watch! You'll be amazed how much we've grown.",
+   "status": "done"
   },
   {
    "id": "town13_110_0138",
@@ -2005,8 +2005,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:2][color:6]ライネス[n]フフフ・・[n][voice:0]地上でなら何とでも言える！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Heh heh heh... [voice:0]Anyone can talk big on the ground!",
+   "status": "done"
   },
   {
    "id": "town13_110_0206",
@@ -2014,8 +2014,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:3][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ムッ！[n][voice:0]さあ、行こう[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:5][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Hmph! [voice:0]Come on, let's go, {hero}!",
+   "status": "done"
   },
   {
    "id": "town13_111_000A",
@@ -2023,8 +2023,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]この島に、男が入って来るのは、[n]何年ぶりだろう・・・",
-   "en": "",
-   "status": "todo"
+   "en": "How many years has it been since a man last came to this island...",
+   "status": "done"
   },
   {
    "id": "town13_111_0050",
@@ -2032,8 +2032,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "ここは、オレとマーケットのやつら以外、み～んな女さ！",
-   "en": "",
-   "status": "todo"
+   "en": "Apart from me and the market lot, everybody here's a woman!",
+   "status": "done"
   },
   {
    "id": "town13_111_0086",
@@ -2041,8 +2041,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "女ばかりの島と聞いて、ハーレムだと思ったら大間違い！[n]",
-   "en": "",
-   "status": "todo"
+   "en": "An island full of women, so it must be a harem, right? Boy, would you be wrong!",
+   "status": "done"
   },
   {
    "id": "town13_111_00BE",
@@ -2050,8 +2050,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "何事もバランスが大切だな・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Balance matters in all things, you know...",
+   "status": "done"
   },
   {
    "id": "town13_112_000A",
@@ -2059,8 +2059,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]おお！[n]いったい世界は、どうなっちまうんだ！",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no! What on earth is the world coming to!?",
+   "status": "done"
   },
   {
    "id": "town13_113_0042",
@@ -2095,8 +2095,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]おやおや、これはこれは・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Well, well, what have we here, dearies...",
+   "status": "done"
   },
   {
    "id": "town13_116_005A",
@@ -2104,8 +2104,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "さ、さあ、一刻も早く、ライネス様のお部屋へ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "N-now, make haste to Raines-sama's room. There is not a moment to lose...",
+   "status": "done"
   },
   {
    "id": "town13_116_00CA",
@@ -2122,8 +2122,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]おおっ！　おぬしは！[n]ラヴクト家の血を引くもの！",
-   "en": "",
-   "status": "todo"
+   "en": "Ohh! You! You carry the blood of the Lovect family!",
+   "status": "done"
   },
   {
    "id": "town13_116_0164",
@@ -2131,8 +2131,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どうして、分かるの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "How can you tell?",
+   "status": "done"
   },
   {
    "id": "town13_116_01AA",
@@ -2140,8 +2140,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]その目を見ればわかるわ！",
-   "en": "",
-   "status": "todo"
+   "en": "One look at those eyes and I know!",
+   "status": "done"
   },
   {
    "id": "town13_116_01DE",
@@ -2149,8 +2149,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええっ、本当かしら？[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat, really? I wonder.",
+   "status": "done"
   },
   {
    "id": "town13_116_0226",
@@ -2158,8 +2158,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]ラヴクトの血を継ぐ者よ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "O heir to the Lovect blood...",
+   "status": "done"
   },
   {
    "id": "town13_116_0254",
@@ -2167,8 +2167,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "この世界に点在している、[n]占いの部屋には、必ず立ち寄るべし",
-   "en": "",
-   "status": "todo"
+   "en": "All across this world lie the rooms of fortune-tellers. Be sure to visit every one.",
+   "status": "done"
   },
   {
    "id": "town13_116_0290",
@@ -2176,8 +2176,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "すべて、同じ血を引く種族なれば、彼らの言うこと、しっかり聞いて、忘れるなかれ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "They are all a people of one blood. Heed well what they say, and never forget it...",
+   "status": "done"
   },
   {
    "id": "town13_116_02EE",
@@ -2185,8 +2185,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]で、何か私たちに、助言をしてくれるの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "So, do you have some advice for us?",
+   "status": "done"
   },
   {
    "id": "town13_116_0346",
@@ -2194,8 +2194,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]ここでは何も言えぬ。[n]まだ、時期尚早ゆえ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Here, I can say nothing. The time is not yet ripe...",
+   "status": "done"
   },
   {
    "id": "town13_116_0390",
@@ -2203,8 +2203,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]何よ、ソレっ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What's THAT supposed to mean!",
+   "status": "done"
   },
   {
    "id": "town13_116_03D0",
@@ -2212,8 +2212,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]もっと、力をつけなされ。[n]さすれば道は開ける。",
-   "en": "",
-   "status": "todo"
+   "en": "Grow stronger, dearie. Then the way shall open.",
+   "status": "done"
   },
   {
    "id": "town13_116_041A",
@@ -2221,8 +2221,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どんな道よッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "WHAT way!?",
+   "status": "done"
   },
   {
    "id": "town13_116_045A",
@@ -2230,8 +2230,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]それは、自分で見つけるもの。",
-   "en": "",
-   "status": "todo"
+   "en": "That you must find for yourself.",
+   "status": "done"
   },
   {
    "id": "town13_116_0492",
@@ -2239,8 +2239,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なによ！[n]全然、助言になってないじゃない！行きましょう、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, come ON! That's not advice at all! Let's go, {hero}!",
+   "status": "done"
   },
   {
    "id": "town13_116_0516",
@@ -2248,8 +2248,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]必ず・・・[n]どこへ行こうとも、占いの部屋へ。",
-   "en": "",
-   "status": "todo"
+   "en": "Without fail... wherever you may go, seek the fortune-tellers' rooms.",
+   "status": "done"
   },
   {
    "id": "town13_116_055E",
@@ -2257,8 +2257,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]だったら、今、何か教えてよッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Then tell us something NOW!",
+   "status": "done"
   },
   {
    "id": "town13_116_05AE",
@@ -2266,8 +2266,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]時期尚早ゆえ・・・",
-   "en": "",
-   "status": "todo"
+   "en": "The time is not yet ripe...",
+   "status": "done"
   },
   {
    "id": "town13_116_05DC",
@@ -2275,8 +2275,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もういいッ！[n]行くわよ、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "That does it! We're leaving, {hero}!",
+   "status": "done"
   },
   {
    "id": "town13_117_000A",
@@ -2293,8 +2293,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]だから、どんな道よッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "I said, WHAT way!?",
+   "status": "done"
   },
   {
    "id": "town13_117_0098",
@@ -2302,8 +2302,8 @@
    "box": "dialogue",
    "speaker": "0061",
    "jp": "[color:6]コーザン婆[n]・・・時期尚早。",
-   "en": "",
-   "status": "todo"
+   "en": "...The time is not ripe.",
+   "status": "done"
   },
   {
    "id": "town13_117_00C4",
@@ -2320,8 +2320,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5]行くわよ、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "We're leaving, {hero}!",
+   "status": "done"
   },
   {
    "id": "town13_118_0014",
@@ -2329,8 +2329,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ライネス様！[n]ご無事で何よりです。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Raines-sama! I am so relieved to see you safe.",
+   "status": "done"
   },
   {
    "id": "town13_118_006E",
@@ -2338,8 +2338,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]私が、あんなザコどもにやられる、とでも言うのか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Do you suppose small fry like that could defeat me?",
+   "status": "done"
   },
   {
    "id": "town13_118_00C0",
@@ -2347,8 +2347,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]いいえ、とんでもございません。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no, perish the thought.",
+   "status": "done"
   },
   {
    "id": "town13_118_00FA",
@@ -2356,8 +2356,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0]・・・その子供たちは捕虜ですか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Are those children prisoners?",
+   "status": "done"
   },
   {
    "id": "town13_118_012E",
@@ -2365,8 +2365,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]いや、大切な客人だ。[n]丁重に扱ってくれ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "No, they are honored guests. Treat them with every courtesy.",
+   "status": "done"
   },
   {
    "id": "town13_118_0178",
@@ -2374,8 +2374,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ははっ！[n][voice:5][wait]・・あの・・・[n]どういったお知り合いで？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, my lady! [voice:5][wait]...Um... How is it that you know them?",
+   "status": "done"
   },
   {
    "id": "town13_118_01D4",
@@ -2383,8 +2383,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]気になるか？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Are you curious?",
+   "status": "done"
   },
   {
    "id": "town13_118_0202",
@@ -2392,8 +2392,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]はい、なにぶんここへ来る部外者は久しぶりなものですから・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes. It has been so very long since an outsider last came here...",
+   "status": "done"
   },
   {
    "id": "town13_118_0262",
@@ -2401,8 +2401,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]うむ・・・[n]１０数年ぶりかな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Indeed... More than ten years, I believe.",
+   "status": "done"
   },
   {
    "id": "town13_118_02A2",
@@ -2410,8 +2410,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]はい、まだ先代の・・[n]ライネス様のお母様が、仕切っておられたかと。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes. Your predecessor... Raines-sama's mother was still in charge then, I recall.",
+   "status": "done"
   },
   {
    "id": "town13_118_0308",
@@ -2419,8 +2419,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ここは、代々女性が治めているの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "So this place is always ruled by a woman?",
+   "status": "done"
   },
   {
    "id": "town13_118_035A",
@@ -2428,8 +2428,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]有史以前からのしきたりにより、[n]そう決められています。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is so decreed, by a custom older than history.",
+   "status": "done"
   },
   {
    "id": "town13_118_03B4",
@@ -2437,8 +2437,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]へぇーっ、そうなの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ohhh, is it really?",
+   "status": "done"
   },
   {
    "id": "town13_118_03FA",
@@ -2446,8 +2446,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]前回の部外者といえば、アザトス様でございますよね？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The last outsider would have been Azathos-sama, would it not?",
+   "status": "done"
   },
   {
    "id": "town13_118_0450",
@@ -2455,8 +2455,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:2][color:6]ライネス[n]・・・そうなるな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...So it would.",
+   "status": "done"
   },
   {
    "id": "town13_118_0484",
@@ -2464,8 +2464,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]えええーッ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "WHAAAT!?",
+   "status": "done"
   },
   {
    "id": "town13_118_04C8",
@@ -2473,8 +2473,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]どうなさいました？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Is something the matter?",
+   "status": "done"
   },
   {
    "id": "town13_118_04FE",
@@ -2482,8 +2482,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]フフ、そこにいる少年は、アザトスの息子だ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Heh heh. The boy standing there is Azathos's son.",
+   "status": "done"
   },
   {
    "id": "town13_118_0550",
@@ -2491,8 +2491,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n][speed:10]い、いま、[speed:02]なんと申されました？[n][speed:10]・・・[speed:02]アザトス様の子？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "J-just now, [speed:02]what did you say? [speed:10]...[speed:02]Azathos-sama's child?",
+   "status": "done"
   },
   {
    "id": "town13_118_05C8",
@@ -2500,8 +2500,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]そうよ、[name:A][name:B][name:C][name:D][name:E][name:F]よ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right, this is {hero}!",
+   "status": "done"
   },
   {
    "id": "town13_118_061E",
@@ -2518,8 +2518,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]祖父の名を、もらったらしいな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It seems he was given his grandfather's name.",
+   "status": "done"
   },
   {
    "id": "town13_118_06BA",
@@ -2527,8 +2527,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]な、なぜそこまで知っているの？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "H-how do you know THAT much?",
+   "status": "done"
   },
   {
    "id": "town13_118_070A",
@@ -2536,8 +2536,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ラヴクト家と我がマシュー家とは、深いつながりがございます。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The Lovect family and our own Matthew family share a deep bond.",
+   "status": "done"
   },
   {
    "id": "town13_118_0768",
@@ -2545,8 +2545,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]マシュー家？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The Matthew family?",
+   "status": "done"
   },
   {
    "id": "town13_118_07A6",
@@ -2554,8 +2554,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]言い忘れてたな・・・[n]私はライネス・マシュー。[n]第１１３代当主だ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, I neglected to say... I am Raines Matthew, 113th head of the family.",
+   "status": "done"
   },
   {
    "id": "town13_118_080A",
@@ -2563,8 +2563,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]へぇーっ！[n]女空賊とばかり思ってたわ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Wow! And here I thought you were just some lady sky pirate.",
+   "status": "done"
   },
   {
    "id": "town13_118_0862",
@@ -2572,8 +2572,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ぶ、無礼者！[n]我らは、れっきとした貴族だッ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "H-how dare you! We are nobility, true and proper!",
+   "status": "done"
   },
   {
    "id": "town13_118_08B2",
@@ -2581,8 +2581,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]そう騒ぐな。[n]フローティアの民は、みんな、そう呼んでいる。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Do not make such a fuss. All the people of Floatia call me that.",
+   "status": "done"
   },
   {
    "id": "town13_118_0904",
@@ -2590,8 +2590,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]気にはしておらん。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It does not trouble me.",
+   "status": "done"
   },
   {
    "id": "town13_118_092A",
@@ -2599,8 +2599,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]し、しかし・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "B-but, my lady...",
+   "status": "done"
   },
   {
    "id": "town13_118_095E",
@@ -2608,8 +2608,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]すべて、パンサーカンパニーの差し金だろう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is all the Panther Company's doing, no doubt.",
+   "status": "done"
   },
   {
    "id": "town13_118_09AA",
@@ -2626,8 +2626,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]あのマッキンタイアめッ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Curse that McIntyre!",
+   "status": "done"
   },
   {
    "id": "town13_118_0A2A",
@@ -2635,8 +2635,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]もうよい。[n]今に始まったことではないわ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Enough. This is nothing new.",
+   "status": "done"
   },
   {
    "id": "town13_118_0A6A",
@@ -2644,8 +2644,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]ヤツラとは、永遠に敵対する、運命なのだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "They are our enemies for all eternity. Such is our fate.",
+   "status": "done"
   },
   {
    "id": "town13_118_0AA6",
@@ -2653,8 +2653,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふーん。",
-   "en": "",
-   "status": "todo"
+   "en": "Huuuh.",
+   "status": "done"
   },
   {
    "id": "town13_118_0ADC",
@@ -2662,8 +2662,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]今日は、疲れただろう。[n]ゆっくり休むといい。[n]後の話しは明日としよう。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You must be tired today. Rest well. We shall speak of the rest tomorrow.",
+   "status": "done"
   },
   {
    "id": "town13_118_0B44",
@@ -2680,8 +2680,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]島を見てまわるもよし。[n]この部屋で休むもよし。[n]自由にしていいぞ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Look around the island, or rest here in this room. You are free to do as you please!",
+   "status": "done"
   },
   {
    "id": "town13_118_0BDC",
@@ -2689,8 +2689,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]・・私は・・・[n]まだやることがあるから、これで。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...As for me... I have matters still to attend to, so I take my leave.",
+   "status": "done"
   },
   {
    "id": "town13_118_0C20",
@@ -2698,8 +2698,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]はっ、お疲れ様です！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, my lady! Please do not overtire yourself!",
+   "status": "done"
   },
   {
    "id": "town13_118_0C96",
@@ -2707,8 +2707,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0]ライネス様は、ああ言われたが。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "That is what Raines-sama says, however...",
+   "status": "done"
   },
   {
    "id": "town13_118_0CBE",
@@ -2716,8 +2716,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "あまり外へ出て、問題を起こさない様に・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Kindly do not go out too much, or cause any trouble...",
+   "status": "done"
   },
   {
    "id": "town13_118_0CF4",
@@ -2725,8 +2725,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]はーい、大丈夫でーす。[n]心配しないで、私たちは、とっても大人しいですから。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, ma'aaam, we'll be fiiine. Don't you worry. We're ever so well-behaved.",
+   "status": "done"
   },
   {
    "id": "town13_118_0D66",
@@ -2734,8 +2734,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ねっ、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Right, {hero}?",
+   "status": "done"
   },
   {
    "id": "town13_118_0D9A",
@@ -2743,8 +2743,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]よろしくお願いします。[n]では、私もこれで・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I am counting on you. Now, I shall take my leave as well...",
+   "status": "done"
   },
   {
    "id": "town13_118_0E2A",
@@ -2761,8 +2761,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]出るな[speed:02]と言われると、なぜだか無性に出たくなるのが、本能よね・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Tell somebody \"don't go out\"[speed:02] and suddenly they're just dying to go out. It's pure instinct, isn't it...",
+   "status": "done"
   },
   {
    "id": "town13_118_0EC0",
@@ -2779,8 +2779,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]さて・・・[n]今夜は好意に甘えて、ここで休ませてもらいましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Well then... Let's take them up on their kindness and spend the night here.",
+   "status": "done"
   },
   {
    "id": "town13_119_008E",
@@ -2788,8 +2788,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]きゃっ！[n][voice:0]びっくりした・・・どなた？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Eek! [voice:0]You scared me... Who are you?",
+   "status": "done"
   },
   {
    "id": "town13_119_00E8",
@@ -2797,8 +2797,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[color:6]レイラ[n][voice:0]あなたが、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Are you {hero}?",
+   "status": "done"
   },
   {
    "id": "town13_119_012C",
@@ -2806,8 +2806,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なによ急に？[n]馴れ馴れしいわねッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What's this, all of a sudden? Aren't we friendly!",
+   "status": "done"
   },
   {
    "id": "town13_119_0180",
@@ -2815,8 +2815,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]あなたには関係ない。[n]私は、[name:A][name:B][name:C][name:D][name:E][name:F]と話したいの。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "This does not concern you. I wish to speak with {hero}.",
+   "status": "done"
   },
   {
    "id": "town13_119_01F6",
@@ -2824,8 +2824,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なに言ってんの？[n]いい加減にしなさいよッ！！[n][voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you talking about? Cut it OUT!!",
+   "status": "done"
   },
   {
    "id": "town13_119_024C",
@@ -2833,8 +2833,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]なんだか、わかんないけど。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't know what your deal is,",
+   "status": "done"
   },
   {
    "id": "town13_119_0270",
@@ -2842,8 +2842,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:3][screen:1]思いっきり感じ悪いわね！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "but you are SO rude!",
+   "status": "done"
   },
   {
    "id": "town13_119_02B4",
@@ -2851,8 +2851,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]どうかしましたか？[n]大きな声を出されて。[voice:5][sound:0018]",
-   "en": "",
-   "status": "todo"
+   "en": "Is something the matter? I heard raised voices.",
+   "status": "done"
   },
   {
    "id": "town13_119_030A",
@@ -2860,8 +2860,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]この娘が、生意気なのよ。[n]一体誰なの？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "This girl's got some nerve, that's what. Who IS she?",
+   "status": "done"
   },
   {
    "id": "town13_119_0362",
@@ -2869,8 +2869,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ああ、これは、お嬢様。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, why, it is you, my young lady.",
+   "status": "done"
   },
   {
    "id": "town13_119_03A6",
@@ -2887,8 +2887,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]私、[name:A][name:B][name:C][name:D][name:E][name:F]とお話がしたい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I wish to talk with {hero}.",
+   "status": "done"
   },
   {
    "id": "town13_119_0428",
@@ -2896,8 +2896,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・お嬢様って、誰の？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...\"My young lady\"? Whose?",
+   "status": "done"
   },
   {
    "id": "town13_119_0472",
@@ -2905,8 +2905,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]ライネス・マシュー様の、一人娘でございます。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "She is the only daughter of Raines Matthew-sama.",
+   "status": "done"
   },
   {
    "id": "town13_119_04C2",
@@ -2914,8 +2914,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええっ！？[n]ライネスさんには子供がいるの？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "WHAT!? Raines-san has a kid?",
+   "status": "done"
   },
   {
    "id": "town13_119_051E",
@@ -2923,8 +2923,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]なにか、おかしいですか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Is there something odd about that?",
+   "status": "done"
   },
   {
    "id": "town13_119_055A",
@@ -2932,8 +2932,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]い、いや・・[n]あんな男らしい方に・・・[n]あっ、ゴメンなさい。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "N-no, it's just... someone so manly... Oh, I'm sorry!",
+   "status": "done"
   },
   {
    "id": "town13_119_05C8",
@@ -2941,8 +2941,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]この島では、ライネス様の様な御方が女らしいと言われます。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "On this island, a person like Raines-sama is what we call womanly.",
+   "status": "done"
   },
   {
    "id": "town13_119_0624",
@@ -2950,8 +2950,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふーん。[n]なんかココ、住みやすそう・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Huuuh. I could get used to living here...",
+   "status": "done"
   },
   {
    "id": "town13_119_0692",
@@ -2959,8 +2959,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]お願い。[n][name:A][name:B][name:C][name:D][name:E][name:F]と２人で話をさせて？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Please. May I speak with {hero}, just the two of us?",
+   "status": "done"
   },
   {
    "id": "town13_119_06E8",
@@ -2986,8 +2986,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]少し、席を外しましょうか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Shall we step out for a little while?",
+   "status": "done"
   },
   {
    "id": "town13_119_078E",
@@ -2995,8 +2995,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええっ！？　どうして？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat!? Why should we?",
+   "status": "done"
   },
   {
    "id": "town13_119_07E0",
@@ -3004,8 +3004,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]いいから、行きましょう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Never mind why. Let us go.",
+   "status": "done"
   },
   {
    "id": "town13_119_0830",
@@ -3013,8 +3013,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]ッ！！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}!!",
+   "status": "done"
   },
   {
    "id": "town13_119_0880",
@@ -3022,8 +3022,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]少しの間ですから・・・[n]辛抱して下さい！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is only for a short while... Please endure it!!",
+   "status": "done"
   },
   {
    "id": "town13_119_08F0",
@@ -3031,8 +3031,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やだ、やだ、何の辛抱？[n]",
-   "en": "",
-   "status": "todo"
+   "en": "No! No way! Endure WHAT?",
+   "status": "done"
   },
   {
    "id": "town13_119_093E",
@@ -3040,8 +3040,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "あ、あ・・ちょと・・・[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "H-hey... wait a...",
+   "status": "done"
   },
   {
    "id": "town13_119_097E",
@@ -3049,8 +3049,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]・・・どうもすいません。[n]失礼は分かっていますが。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "...I am so sorry. I know this is rude of me,",
+   "status": "done"
   },
   {
    "id": "town13_119_09C6",
@@ -3058,8 +3058,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]少しの間、私の話を聞いて下さい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "but please, listen to what I have to say for a little while.",
+   "status": "done"
   },
   {
    "id": "town13_119_09FC",
@@ -3067,8 +3067,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『イヤだ！』[n]　『少しだけなら』[n]　『いいよ』",
-   "en": "",
-   "status": "todo"
+   "en": "'No way!'[n]'Just for a bit.'[n]'Sure.'",
+   "status": "done"
   },
   {
    "id": "town13_119_0A54",
@@ -3076,8 +3076,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]ええっ！？[n]そうですか・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh!? I see...",
+   "status": "done"
   },
   {
    "id": "town13_119_0A86",
@@ -3085,8 +3085,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]で、でも・・・[n]本当に、少しの間でいいですから。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "B-but... it really will take only a little while.",
+   "status": "done"
   },
   {
    "id": "town13_119_0ACC",
@@ -3094,8 +3094,8 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n][n]　『だからイヤだ！』[n]　『少しだけなら』",
-   "en": "",
-   "status": "todo"
+   "en": "'I said no way!'[n]'Just for a bit.'",
+   "status": "done"
   },
   {
    "id": "town13_119_0B18",
@@ -3103,8 +3103,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]そうですか[speed:04]・・・[speed:02]分かりました。[n]もう、いいです・・・[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "I see[speed:04]...[speed:02] I understand. It is all right. Never mind...",
+   "status": "done"
   },
   {
    "id": "town13_119_0B6E",
@@ -3112,8 +3112,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "さようなら。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Goodbye.",
+   "status": "done"
   },
   {
    "id": "town13_119_0C00",
@@ -3121,8 +3121,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やだ、あの子泣いてたじゃない。[n][voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no. That girl was crying.",
+   "status": "done"
   },
   {
    "id": "town13_119_0C4E",
@@ -3130,8 +3130,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！[n]何の話だったのッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! What did she want to talk about!?",
+   "status": "done"
   },
   {
    "id": "town13_119_0C86",
@@ -3139,8 +3139,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5]えっ？・・・聞いてないの？[n][wait][voice:2]なんで・・・ホントに？[n][wait][name:M][name:N][name:O][name:P][name:Q][name:R]、ホントなの？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? ...You didn't hear her out? [wait][voice:2]Why...? Really? [wait]{pet}, is that true?",
+   "status": "done"
   },
   {
    "id": "town13_119_0D06",
@@ -3148,8 +3148,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピクリキッキ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Pikurikikki!",
+   "status": "done"
   },
   {
    "id": "town13_119_0D46",
@@ -3157,8 +3157,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]、[n]何、やってんのッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}, what is the MATTER with you!?",
+   "status": "done"
   },
   {
    "id": "town13_119_0DAE",
@@ -3166,8 +3166,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]ありがとう。[n]もし、あなたに断られたら・・[n]どうしようかと思ってた・・・[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Thank you. If you had refused me... I do not know what I would have done...",
+   "status": "done"
   },
   {
    "id": "town13_119_0E0C",
@@ -3175,8 +3175,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]ママは・・・[speed:01]あっ！？[n][speed:02]ライネスは・・・[n]昔の話を何も話してくれません。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Mama is... [speed:01]Oh!? [speed:02]I mean, Raines... She never tells me anything about the past.",
+   "status": "done"
   },
   {
    "id": "town13_119_0E68",
@@ -3184,8 +3184,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]アザトスとライネスの関係だとか。私のパパは誰だとか。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What Azathos and Raines were to each other. Who my papa is.",
+   "status": "done"
   },
   {
    "id": "town13_119_0EA8",
@@ -3193,8 +3193,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]私は色々知りたいんです。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "There is so much I want to know.",
+   "status": "done"
   },
   {
    "id": "town13_119_0ECA",
@@ -3202,8 +3202,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]自分の出生について、知らないなんて、私、耐えられないんです。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "I cannot bear it, not knowing about my own birth.",
+   "status": "done"
   },
   {
    "id": "town13_119_0F10",
@@ -3211,8 +3211,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]あなたなら、この気持ち、理解してくれると思って。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I thought that you, of all people, would understand this feeling.",
+   "status": "done"
   },
   {
    "id": "town13_119_0F4A",
@@ -3220,8 +3220,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]お願いです！[n]ライネスから、聞き出してもらえませんか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Please! Could you find out from Raines for me?",
+   "status": "done"
   },
   {
    "id": "town13_119_0F8A",
@@ -3229,8 +3229,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]周りにいる人たちでさえも、私には何も教えてくれません。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Even the people around me will not tell me a thing.",
+   "status": "done"
   },
   {
    "id": "town13_119_0FCA",
@@ -3238,8 +3238,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "どうか、[name:A][name:B][name:C][name:D][name:E][name:F]さん。[n]よろしくお願いします！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I beg you, {hero}-san. Please, do this for me!",
+   "status": "done"
   },
   {
    "id": "town13_119_1088",
@@ -3247,8 +3247,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どう？[n]いったいなんだったの・・・[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Well? What was that all about...?",
+   "status": "done"
   },
   {
    "id": "town13_119_10D8",
@@ -3256,8 +3256,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・えっ！　出生の秘密？[n]なにそれ？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Huh! The secret of her birth? What's that mean?",
+   "status": "done"
   },
   {
    "id": "town13_119_1108",
@@ -3265,8 +3265,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ライネスとアザトスの関係？[n]それは、私も知りたいわね・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What Raines and Azathos were to each other? I'd like to know that myself...",
+   "status": "done"
   },
   {
    "id": "town13_119_114C",
@@ -3274,8 +3274,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]これは、ライネスに会って直接聞くしかないわね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Nothing for it but to go see Raines and ask her straight out.",
+   "status": "done"
   },
   {
    "id": "town13_120_000A",
@@ -3283,8 +3283,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ねえ、[name:A][name:B][name:C][name:D][name:E][name:F]～[n]今日は、いっぱい色んな事があってつかれちゃった・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, {hero}... So many things happened today, I'm worn out...",
+   "status": "done"
   },
   {
    "id": "town13_120_009C",
@@ -3301,8 +3301,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]とりあえず、今夜は好意に甘えて、一晩休んで行きましょう？[n]・・・ねっ？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "For now, let's take them up on their kindness and rest here for the night. ...Okay?",
+   "status": "done"
   },
   {
    "id": "town13_120_0158",
@@ -3319,8 +3319,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:02][color:5]ライネス[color:7][n]・・ねぇ、アザトス。[n]わたくしと一緒に踊りましょう？",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]Raines[color:7]: ...Azathos? Will you dance with me?",
+   "status": "done"
   },
   {
    "id": "town13_121_00C4",
@@ -3328,8 +3328,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5][name:A][name:B][name:C][name:D][name:E][name:F]Ｊｒ．[color:7][n]踊ってあげなさい、アザトス・・・",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]{hero} Jr.[color:7]: Dance with her, Azathos...",
+   "status": "done"
   },
   {
    "id": "town13_121_010E",
@@ -3337,8 +3337,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "今宵一夜だけの花嫁だ。[n]我ら[color:2]ラヴクト家[color:7]と、[n][color:2]マシュー家[color:7]との儀式。",
-   "en": "",
-   "status": "todo"
+   "en": "She is your bride for this one night only. It is a rite between our [color:2]Lovect family[color:7] and the [color:2]Matthew family[color:7].",
+   "status": "done"
   },
   {
    "id": "town13_121_0160",
@@ -3346,8 +3346,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "分かってくれアザトス。[n]いくら好き同士であっても、[n]お前達は一緒には暮らせん。",
-   "en": "",
-   "status": "todo"
+   "en": "Please understand, Azathos. However much you love each other, you two cannot live together.",
+   "status": "done"
   },
   {
    "id": "town13_121_01B0",
@@ -3355,8 +3355,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5]ライネス[color:7][n]・・・分かっております。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]Raines[color:7]: ...I understand.",
+   "status": "done"
   },
   {
    "id": "town13_121_01DC",
@@ -3364,8 +3364,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "お父様、どうか心配なさらないで。私たちは大丈夫です。",
-   "en": "",
-   "status": "todo"
+   "en": "Father, please do not worry. We will be all right.",
+   "status": "done"
   },
   {
    "id": "town13_121_0212",
@@ -3373,8 +3373,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "私達[color:2]マシュー家[color:7]は、[n]女種族代々のならわしを、[n]破る気などございません。[n]それは、アザトス様も同じ事。",
-   "en": "",
-   "status": "todo"
+   "en": "We of the [color:2]Matthew family[color:7] have no wish to break the custom our line of women has kept for generations. It is the same for Azathos-sama.",
+   "status": "done"
   },
   {
    "id": "town13_121_0280",
@@ -3382,8 +3382,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:2]ラヴクト家[color:7]の子孫としての使命は、しっかり果たされるはず。",
-   "en": "",
-   "status": "todo"
+   "en": "He will surely fulfill his mission as a descendant of the [color:2]Lovect family[color:7].",
+   "status": "done"
   },
   {
    "id": "town13_121_02C2",
@@ -3391,8 +3391,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5][name:A][name:B][name:C][name:D][name:E][name:F]Ｊｒ．[n]・・・そうか。[n]それが分かっておれば、私は何も言わん。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]{hero} Jr.[color:7]: ...I see. If you understand that much, I shall say no more.",
+   "status": "done"
   },
   {
    "id": "town13_121_031E",
@@ -3400,8 +3400,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5]ライネス[color:7][n]この世の秩序を守るもの。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]Raines[color:7]: That which keeps the order of this world.",
+   "status": "done"
   },
   {
    "id": "town13_121_034A",
@@ -3409,8 +3409,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:2]マシュー家[color:7]の、[color:4]シャーマン[color:7]の力と、[color:2]ラヴクト家[color:7]の、[color:3]キーマスター[color:7]たる力が重なり合った時にこそ成立する、[color:1]真[color:7]のエネルギー。",
-   "en": "",
-   "status": "todo"
+   "en": "The [color:4]shaman[color:7] power of the [color:2]Matthew family[color:7], and the power of the [color:2]Lovect family[color:7] as [color:3]Keymasters[color:7]. Only when the two are joined does the [color:1]true[color:7] energy come into being.",
+   "status": "done"
   },
   {
    "id": "town13_121_03E4",
@@ -3418,8 +3418,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "それを[color:1]護衛[color:7]し、上手く天空魚を循環させるのは、[color:2]マッキンタイア家[color:7]・・",
-   "en": "",
-   "status": "todo"
+   "en": "And the ones who [color:1]guard[color:7] it, and keep the sky fish circulating as they should, are the [color:2]McIntyre family[color:7]...",
+   "status": "done"
   },
   {
    "id": "town13_121_0436",
@@ -3427,8 +3427,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5][name:A][name:B][name:C][name:D][name:E][name:F]Ｊｒ．[n]それを言われると、私もつらい。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]{hero} Jr.[color:7]: It pains me, too, to hear you speak of that.",
+   "status": "done"
   },
   {
    "id": "town13_121_047A",
@@ -3436,8 +3436,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:2]マッキンタイア[color:7]は、自らの、使命を忘れ、私利私欲に走り始めている。",
-   "en": "",
-   "status": "todo"
+   "en": "The [color:2]McIntyres[color:7] have forgotten their mission, and begun to chase their own selfish gain.",
+   "status": "done"
   },
   {
    "id": "town13_121_04C4",
@@ -3445,8 +3445,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5]ライネス[color:7][n]もう、私ども[color:2]マシュー家[color:7]は、[n][color:2]マッキンタイア[color:7]をあてにはしておりませぬ。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]Raines[color:7]: We of the [color:2]Matthew family[color:7] no longer count on the [color:2]McIntyres[color:7].",
+   "status": "done"
   },
   {
    "id": "town13_121_052C",
@@ -3454,8 +3454,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:1]護衛[color:7]などされなくても、自らの力を付けてきております。",
-   "en": "",
-   "status": "todo"
+   "en": "Even with no one to [color:1]guard[color:7] us, we have been building up strength of our own.",
+   "status": "done"
   },
   {
    "id": "town13_121_056A",
@@ -3463,8 +3463,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5][name:A][name:B][name:C][name:D][name:E][name:F]Ｊｒ．[color:7][n]すまない。[n]私の力の無さを許してくれ。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]{hero} Jr.[color:7]: I am sorry. Forgive me for having so little power.",
+   "status": "done"
   },
   {
    "id": "town13_121_05BA",
@@ -3472,8 +3472,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5]ライネス[color:7][n]何をおっしゃいます。[n][name:A][name:B][name:C][name:D][name:E][name:F]様は、しっかりやっておられます。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]Raines[color:7]: What are you saying? You have done so very well, {hero}-sama.",
+   "status": "done"
   },
   {
    "id": "town13_121_061C",
@@ -3481,8 +3481,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5][name:A][name:B][name:C][name:D][name:E][name:F]Ｊｒ．[color:7][n]うむ・・・[n]私も、できうる限りの事は、やってきたと思っておる。",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]{hero} Jr.[color:7]: Yes... I, too, believe I have done all that I possibly could.",
+   "status": "done"
   },
   {
    "id": "town13_121_0684",
@@ -3490,8 +3490,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "あとは、せがれの、アザトスに託すのみだ。",
-   "en": "",
-   "status": "todo"
+   "en": "All that is left is to entrust the rest to my son, Azathos.",
+   "status": "done"
   },
   {
    "id": "town13_121_06AE",
@@ -3499,8 +3499,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[color:5]ライネス[color:7][n]さあ、アザトス？[n]踊りましょう！",
-   "en": "",
-   "status": "todo"
+   "en": "[color:5]Raines[color:7]: Come, Azathos. Let us dance!",
+   "status": "done"
   },
   {
    "id": "town13_121_06E2",
@@ -3508,8 +3508,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "今宵限りの関係ですが・・・[n]",
-   "en": "",
-   "status": "todo"
+   "en": "What we have is only for tonight...",
+   "status": "done"
   },
   {
    "id": "town13_121_0700",
@@ -3517,8 +3517,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "私は、あなたを、一生愛します。",
-   "en": "",
-   "status": "todo"
+   "en": "But I will love you all my life.",
+   "status": "done"
   },
   {
    "id": "town13_121_0720",
@@ -3526,8 +3526,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "でも、気になさらないで。[n]あなたには使命があるのですから。",
-   "en": "",
-   "status": "todo"
+   "en": "Please, do not let it trouble you. You have your mission.",
+   "status": "done"
   },
   {
    "id": "town13_121_075C",
@@ -3535,8 +3535,8 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "さようなら、アザトス。[n]お元気で・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Farewell, Azathos. Take care...",
+   "status": "done"
   },
   {
    "id": "town13_122_0014",
@@ -3544,8 +3544,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]！　起きてよッ！[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! Wake UP!",
+   "status": "done"
   },
   {
    "id": "town13_122_0070",
@@ -3553,8 +3553,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]大丈夫？[n]随分とうなされてたけど？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Are you okay? You were having an awful nightmare.",
+   "status": "done"
   },
   {
    "id": "town13_122_00B0",
@@ -3571,8 +3571,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]ゆっくり眠れたか、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Did you sleep well, {hero}?",
+   "status": "done"
   },
   {
    "id": "town13_122_013E",
@@ -3580,8 +3580,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・え、ええ・・",
-   "en": "",
-   "status": "todo"
+   "en": "...Y-yeah...",
+   "status": "done"
   },
   {
    "id": "town13_122_0188",
@@ -3589,8 +3589,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]・・ピキッ・・",
-   "en": "",
-   "status": "todo"
+   "en": "...Piki...",
+   "status": "done"
   },
   {
    "id": "town13_122_01C4",
@@ -3598,8 +3598,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]昨日、娘が何か迷惑をかけたとか。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I hear my daughter caused you some trouble yesterday.",
+   "status": "done"
   },
   {
    "id": "town13_122_0206",
@@ -3607,8 +3607,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]いいえ、大した事じゃないんです。ただ、あの・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no, it was nothing much. It's just, um...",
+   "status": "done"
   },
   {
    "id": "town13_122_0268",
@@ -3616,8 +3616,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]娘が何か・・・[n][name:A][name:B][name:C][name:D][name:E][name:F]と話したとか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Did my daughter perhaps... speak with {hero}?",
+   "status": "done"
   },
   {
    "id": "town13_122_02E4",
@@ -3625,8 +3625,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]いえ、それが・・・[n][name:A][name:B][name:C][name:D][name:E][name:F]は何も・・・[n]何も聞かなかったんです。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "No, actually... {hero} didn't... He didn't listen to anything she said.",
+   "status": "done"
   },
   {
    "id": "town13_122_0364",
@@ -3634,8 +3634,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]そ、そうか・・・[n]それで部屋から、出てこない訳か。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I-I see... So that is why she will not come out of her room.",
+   "status": "done"
   },
   {
    "id": "town13_122_03B8",
@@ -3652,8 +3652,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]いや、大丈夫。[n]レイラのことは、私も少し手をやいておる。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "No, it is all right. Leila can be something of a handful for me as well.",
+   "status": "done"
   },
   {
    "id": "town13_122_0458",
@@ -3661,8 +3661,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょうど、思春期なんですよ！[n]私も経験あります、ハハハ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "She's just at that age! I've been there myself, ha ha ha!",
+   "status": "done"
   },
   {
    "id": "town13_122_04C2",
@@ -3670,8 +3670,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]そうだと思う。[n]どうか気にしないで欲しい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I suppose so. Please, do not let it trouble you.",
+   "status": "done"
   },
   {
    "id": "town13_122_050E",
@@ -3679,8 +3679,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]私たちなら大丈夫。[n]全然気にしてませんから。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "We're fine. It doesn't bother us one bit.",
+   "status": "done"
   },
   {
    "id": "town13_122_056C",
@@ -3688,8 +3688,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]さて、これから、お前たちに・・・行ってもらわねばならぬ所がある。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Now then, there is a place to which I must... have you go.",
+   "status": "done"
   },
   {
    "id": "town13_122_05CE",
@@ -3697,8 +3697,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええっ、でも・・・[n]今は、レースの最中なんです。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Huh? But... we're in the middle of a race right now.",
+   "status": "done"
   },
   {
    "id": "town13_122_0630",
@@ -3706,8 +3706,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]・・・もちろん、わかっている。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Of course. I am well aware.",
+   "status": "done"
   },
   {
    "id": "town13_122_0666",
@@ -3715,8 +3715,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]フェンネル！　フェンネール！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Fennel! Fenneeel!",
+   "status": "done"
   },
   {
    "id": "town13_122_06DE",
@@ -3724,8 +3724,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]はいッ！[voice:5][sound:0018]",
-   "en": "",
-   "status": "todo"
+   "en": "Yes, my lady!",
+   "status": "done"
   },
   {
    "id": "town13_122_0714",
@@ -3733,8 +3733,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]アレを・・・。[n][wait][name:A][name:B][name:C][name:D][name:E][name:F]に渡してあげなさい。",
-   "en": "",
-   "status": "todo"
+   "en": "Bring it... [wait]Give it to {hero}.",
+   "status": "done"
   },
   {
    "id": "town13_122_0770",
@@ -3742,8 +3742,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:5][color:6]フェンネル[n]・・・はい。",
-   "en": "",
-   "status": "todo"
+   "en": "...Yes, my lady.",
+   "status": "done"
   },
   {
    "id": "town13_122_0792",
@@ -3751,8 +3751,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[sound:1033][color:3]空賊のツメＧＥＴ！[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "Got the Sky Pirate's Claw!",
+   "status": "done"
   },
   {
    "id": "town13_122_07D6",
@@ -3760,8 +3760,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]これは、何ですか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What is this?",
+   "status": "done"
   },
   {
    "id": "town13_122_081A",
@@ -3769,8 +3769,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]リングゲートを通る為のあかしだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is the token that lets you pass through the Ring Gates.",
+   "status": "done"
   },
   {
    "id": "town13_122_085C",
@@ -3778,8 +3778,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]はい？[n]何ですか、そのリングゲートって？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Come again? What's a \"Ring Gate\"?",
+   "status": "done"
   },
   {
    "id": "town13_122_08B6",
@@ -3787,8 +3787,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]この島の[color:2]南側[color:7]に浮かんでいる、[n]時空への入り口だ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "An entrance to space-time, floating on the [color:2]south side[color:7] of this island.",
+   "status": "done"
   },
   {
    "id": "town13_122_0906",
@@ -3796,8 +3796,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]この世界に点在する他のリングゲートに、瞬時に移動できる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It can carry you in an instant to the other Ring Gates scattered across this world.",
+   "status": "done"
   },
   {
    "id": "town13_122_0948",
@@ -3805,8 +3805,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[sound:1033][color:4]「リングゲートとは！？」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's a Ring Gate!?\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town13_122_09AA",
@@ -3814,8 +3814,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええーッ！[n]それはスゴーイッ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat! That is so COOL!",
+   "status": "done"
   },
   {
    "id": "town13_122_09FA",
@@ -3823,8 +3823,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0][color:5]天空魚[color:7]も、まだ手に入れていないのであろう？",
-   "en": "",
-   "status": "todo"
+   "en": "You have yet to catch a [color:5]sky fish[color:7], have you not?",
+   "status": "done"
   },
   {
    "id": "town13_122_0A4A",
@@ -3832,8 +3832,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うそッ！　もしかしてくれるの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "No way! Don't tell me you're giving us one?",
+   "status": "done"
   },
   {
    "id": "town13_122_0A9A",
@@ -3841,8 +3841,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]早まるな・・・[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Do not be so hasty...",
+   "status": "done"
   },
   {
    "id": "town13_122_0AC0",
@@ -3850,8 +3850,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]リングゲートの先にたどりついた時そこには無数の[color:5]天空魚[color:7]がいるとだけ言っておくさ。",
-   "en": "",
-   "status": "todo"
+   "en": "I shall say only this. When you arrive on the far side of the Ring Gate, you will find countless [color:5]sky fish[color:7] there.",
+   "status": "done"
   },
   {
    "id": "town13_122_0B26",
@@ -3859,8 +3859,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]行こう！[n][name:A][name:B][name:C][name:D][name:E][name:F]、絶対に行こう！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Let's go! {hero}, we have GOT to go!",
+   "status": "done"
   },
   {
    "id": "town13_122_0B94",
@@ -3877,8 +3877,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうなんです。[n]レイラは、自分の出生が分からないって、落ち込んでます。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "That's right. Leila's really down about not knowing the truth of her birth.",
+   "status": "done"
   },
   {
    "id": "town13_122_0C52",
@@ -3886,8 +3886,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]・・・やはり、そのことか。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "...So it was that, after all.",
+   "status": "done"
   },
   {
    "id": "town13_122_0C8E",
@@ -3895,8 +3895,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうして教えてあげないんですか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Why won't you tell her?",
+   "status": "done"
   },
   {
    "id": "town13_122_0CE0",
@@ -3904,8 +3904,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]まだ教えるには若すぎる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "She is still too young to be told.",
+   "status": "done"
   },
   {
    "id": "town13_122_0D1A",
@@ -3913,8 +3913,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうでしょうか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Is she really?",
+   "status": "done"
   },
   {
    "id": "town13_122_0D5C",
@@ -3922,8 +3922,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]何がいいたい？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you trying to say?",
+   "status": "done"
   },
   {
    "id": "town13_122_0D8C",
@@ -3931,8 +3931,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]私がレイラだったら、やっぱり知りたいし、年齢なんて関係ないです。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "If I were Leila, I'd want to know, too. Age has nothing to do with it.",
+   "status": "done"
   },
   {
    "id": "town13_122_0DFE",
@@ -3940,8 +3940,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n]マシュー家のならわしだ。[n]女種族の我々には、父親は関係ないのだ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is the custom of the Matthew family. We are a line of women. Fathers do not matter to us.",
+   "status": "done"
   },
   {
    "id": "town13_122_0E5C",
@@ -3949,8 +3949,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もしかして・・・レイラは！？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Wait, could it be... Is Leila...!?",
+   "status": "done"
   },
   {
    "id": "town13_122_0EAA",
@@ -3958,8 +3958,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]・・・勘の鋭い子だ。[n]だが、お前さんが思うほど、単純な話ではない。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...You are a sharp one, child. But it is not as simple a matter as you think.",
+   "status": "done"
   },
   {
    "id": "town13_122_0F0E",
@@ -3967,8 +3967,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうして！？[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Why not!?",
+   "status": "done"
   },
   {
    "id": "town13_122_0F4C",
@@ -3976,8 +3976,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]世間の者には、理解できない話だ。そう・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is something the outside world could never understand. Yes...",
+   "status": "done"
   },
   {
    "id": "town13_122_0F8E",
@@ -3985,8 +3985,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]知らない方が幸せなこともある。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Some people are happier not knowing.",
+   "status": "done"
   },
   {
    "id": "town13_122_0FC0",
@@ -3994,8 +3994,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そんなの分かんない！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "I don't get that at all!",
+   "status": "done"
   },
   {
    "id": "town13_122_1006",
@@ -4003,8 +4003,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]この世界は永遠じゃない。[n]そんなことが、世間の者たちに理解できるか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "This world is not eternal. Do you think the people out there could understand such a thing?",
+   "status": "done"
   },
   {
    "id": "town13_122_106C",
@@ -4021,8 +4021,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]この世界を、存続させるために、[n]マシュー、ラヴクト、[n]マッキンタイア・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "For this world to go on, it needs the power of the Matthews, the Lovects, the McIntyres...",
+   "status": "done"
   },
   {
    "id": "town13_122_1104",
@@ -4030,8 +4030,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]そしてグウヤの力が必要となる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "and the Guuya.",
+   "status": "done"
   },
   {
    "id": "town13_122_112C",
@@ -4039,8 +4039,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]そんな事が分かれば・・・[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "If such a thing were to become known...",
+   "status": "done"
   },
   {
    "id": "town13_122_1150",
@@ -4048,8 +4048,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]世界はパニックとなる。[n]個人の感情よりも、使命を最優先し[speed:05]秘密は守らねばならぬ・・・[speed:02][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The world would fall into panic. The mission must come before our own feelings, [speed:05]and the secret must be kept...",
+   "status": "done"
   },
   {
    "id": "town13_122_11C2",
@@ -4057,8 +4057,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]そんな・・・",
-   "en": "",
-   "status": "todo"
+   "en": "That's just...",
+   "status": "done"
   },
   {
    "id": "town13_122_11FC",
@@ -4066,8 +4066,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n][name:A][name:B][name:C][name:D][name:E][name:F]も、今に分かる。[n]自分に課せられた血族の使命を。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero} will understand soon enough. The mission that his bloodline has laid upon him.",
+   "status": "done"
   },
   {
    "id": "town13_122_125C",
@@ -4075,8 +4075,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]この世に偶然なものはない。[n]全て必然的に動いている・・・[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Nothing in this world is chance. All things move by necessity...",
+   "status": "done"
   },
   {
    "id": "town13_122_12A0",
@@ -4084,8 +4084,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]だから、今・・・[n]お前達はレースにも参加している。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "That is why, now... you two have even come to take part in the race.",
+   "status": "done"
   },
   {
    "id": "town13_122_12DC",
@@ -4093,8 +4093,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]マッキンタイアは、使命をねじ曲げてしまっているが・・・[n]お前達なら、それを修正することも可能だろう。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The McIntyres have twisted their mission out of shape... But you two may be able to set it right.",
+   "status": "done"
   },
   {
    "id": "town13_122_134A",
@@ -4120,8 +4120,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]アレを・・・[n][voice:5][wait][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]に渡してあげなさい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Bring it... [voice:5][wait][voice:0]Give it to {hero}.",
+   "status": "done"
   },
   {
    "id": "town13_122_145E",
@@ -4183,8 +4183,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]この世界に点在する、他のリングゲートに、瞬時に移動できる。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It can carry you in an instant to the other Ring Gates scattered across this world.",
+   "status": "done"
   },
   {
    "id": "town13_122_163A",
@@ -4210,8 +4210,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0][color:5]天空魚[color:7]も、まだ手に入れてないのであろう？",
-   "en": "",
-   "status": "todo"
+   "en": "You have yet to catch a [color:5]sky fish[color:7], have you not?",
+   "status": "done"
   },
   {
    "id": "town13_122_173A",
@@ -4237,8 +4237,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]そのリングゲートの先にたどりついた時・・・[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "When you arrive on the far side of that Ring Gate...",
+   "status": "done"
   },
   {
    "id": "town13_122_17E6",
@@ -4246,8 +4246,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]そこには無数の[color:5]天空魚[color:7]がいるとだけ言っておくさ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "you will find countless [color:5]sky fish[color:7] there. I shall say only that.",
+   "status": "done"
   },
   {
    "id": "town13_122_1830",
@@ -4273,8 +4273,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]では、行くがいい！[n][speed:05]・・・幸運を祈る。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Now, go! [speed:05]...I wish you good fortune.",
+   "status": "done"
   },
   {
    "id": "town13_122_1932",
@@ -4282,8 +4282,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:2][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]はい！",
-   "en": "",
-   "status": "todo"
+   "en": "We will!",
+   "status": "done"
   },
   {
    "id": "town13_122_1966",
@@ -4291,8 +4291,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]何かあったら、また来るがいいさ。色々と力になるぞ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "If anything happens, you are welcome to come again. I shall help you in any way I can.",
+   "status": "done"
   },
   {
    "id": "town13_122_19BA",
@@ -4300,8 +4300,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]はいッ！！[n]ライネスさん、ありがとう！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Okay!! Thank you, Raines-san!",
+   "status": "done"
   },
   {
    "id": "town13_122_1A1C",
@@ -4327,8 +4327,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n][name:A][name:B][name:C][name:D][name:E][name:F]も・・・[n]いい子を見つけたものだ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}... has found himself a fine girl.",
+   "status": "done"
   },
   {
    "id": "town13_122_1B5E",
@@ -4336,8 +4336,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:5][color:6]フェンネル[n][speed:05]・・はい・・・",
-   "en": "",
-   "status": "todo"
+   "en": "...Yes, my lady...",
+   "status": "done"
   },
   {
    "id": "town13_122_1B92",
@@ -4345,8 +4345,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]何を考えておる？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you thinking?",
+   "status": "done"
   },
   {
    "id": "town13_122_1BC4",
@@ -4354,8 +4354,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]い、いえ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "N-nothing, my lady...",
+   "status": "done"
   },
   {
    "id": "town13_122_1BF6",
@@ -4363,8 +4363,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]ハハハハハッ！[n]あまり勘ぐるな。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ha ha ha ha ha! Do not read too much into it.",
+   "status": "done"
   },
   {
    "id": "town13_122_1C38",
@@ -4372,8 +4372,8 @@
    "box": "dialogue",
    "speaker": "0034",
    "jp": "[voice:0][color:6]フェンネル[n]あの・・・[n]わたし、彼らを見送ってきます！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Um... I shall go and see them off!",
+   "status": "done"
   },
   {
    "id": "town13_123_002C",
@@ -4381,8 +4381,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[color:6]レイラ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！[n]やっぱり、また来てくれたのね。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}! You did come back again, after all.",
+   "status": "done"
   },
   {
    "id": "town13_123_0086",
@@ -4390,8 +4390,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、勘違いしないでよ。[n][name:A][name:B][name:C][name:D][name:E][name:F]は、あんたの為に来たんじゃないの！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, don't get the wrong idea. {hero} did NOT come here for your sake!",
+   "status": "done"
   },
   {
    "id": "town13_123_0106",
@@ -4399,8 +4399,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あんたの、お母様に呼ばれ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It was your mother who called us...",
+   "status": "done"
   },
   {
    "id": "town13_123_0138",
@@ -4408,8 +4408,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[color:6]レイラ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]・・・、[n]わたし、こんなものを見つけてしまったの。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}... I have found something I should not have.",
+   "status": "done"
   },
   {
    "id": "town13_123_01A2",
@@ -4417,8 +4417,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわっ、おもいっきり無視！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Wow, she totally ignored me!",
+   "status": "done"
   },
   {
    "id": "town13_123_01E4",
@@ -4426,8 +4426,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・なにそれ、手紙じゃない。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...What's that? It's a letter.",
+   "status": "done"
   },
   {
    "id": "town13_123_0216",
@@ -4435,8 +4435,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[color:6]レイラ[n][voice:0]お母様のクローゼットの奥に、隠してあったのを、偶然見つけてしまったの。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "It was hidden at the back of my mother's closet. I came across it by chance.",
+   "status": "done"
   },
   {
    "id": "town13_123_0272",
@@ -4444,8 +4444,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]いけないと思いながらも、勝手に持ち出してしまって。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I knew it was wrong, and yet I took it without asking.",
+   "status": "done"
   },
   {
    "id": "town13_123_02B0",
@@ -4453,8 +4453,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]・・でも、なんだか・・・[n]一人で読むのは怖くて。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "...But somehow... I am afraid to read it alone.",
+   "status": "done"
   },
   {
    "id": "town13_123_02EA",
@@ -4462,8 +4462,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、あなたが変わりに、読んでくれないかしら？[n]・・・お願い。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}, could you read it in my place? ...Please.",
+   "status": "done"
   },
   {
    "id": "town13_123_037C",
@@ -4471,8 +4471,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]「ライネス宛ての手紙」[n][n][color:3]・・・あれから何年経つのだろう。",
-   "en": "",
-   "status": "todo"
+   "en": "\"A Letter to Raines\" ...How many years have passed since then, I wonder.",
+   "status": "done"
   },
   {
    "id": "town13_123_03C2",
@@ -4480,8 +4480,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]時間が経つのは早いもので、失い[n][color:3]かけている遠い過去の記憶をひも[n][color:3]とかねばならない。",
-   "en": "",
-   "status": "todo"
+   "en": "Time goes by so quickly. I must unroll memories of a distant past that I am beginning to lose.",
+   "status": "done"
   },
   {
    "id": "town13_123_0424",
@@ -4489,8 +4489,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]我が家にも同じ頃、跡取りが誕生[n][color:3]した。　この子が、私と同じ宿命[n][color:3]を背負わなければならないと思う[n][color:3]と心が痛む。",
-   "en": "",
-   "status": "todo"
+   "en": "Around the same time, an heir was born to my family as well. It pains my heart to think that this child will have to bear the same fate as I do.",
+   "status": "done"
   },
   {
    "id": "town13_123_04A4",
@@ -4498,8 +4498,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]ラヴクト家に生まれた男は、知って[color:3]のように既に決められた使命があり[color:3]それを絶対さけることはできない。",
-   "en": "",
-   "status": "todo"
+   "en": "As you know, a man born to the Lovect family has a mission already decided for him, and there is absolutely no escaping it.",
+   "status": "done"
   },
   {
    "id": "town13_123_0514",
@@ -4507,8 +4507,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]もちろんマシュー家にもそれなりの[color:3]苦しみがあるのだろう。[n][color:3]女を長として成立させ、外の世界と[color:3]一線を引き続けるマシュー家。",
-   "en": "",
-   "status": "todo"
+   "en": "Of course, the Matthew family must have sorrows of its own. The Matthews, who set a woman at their head and go on drawing a line between themselves and the outside world.",
+   "status": "done"
   },
   {
    "id": "town13_123_059C",
@@ -4516,8 +4516,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]この世が誕生した時から続いてきた[color:3]我がラヴクト家とマシュー家の関係[color:3]も、他の者には理解できないだろう",
-   "en": "",
-   "status": "todo"
+   "en": "The bond between our Lovect family and the Matthew family has lasted since this world was born. No one else could ever understand that, either.",
+   "status": "done"
   },
   {
    "id": "town13_123_060C",
@@ -4525,8 +4525,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]俺は、お前と過ごした一時の出来事[color:3]を決して忘れはせぬ。[n][color:3]互いの心を知りながらも、決して[n][color:3]添い遂げる事が出来ないとしても",
-   "en": "",
-   "status": "todo"
+   "en": "I will never forget the brief time I spent with you. Even if we, who knew each other's hearts, can never share our lives.",
+   "status": "done"
   },
   {
    "id": "town13_123_0694",
@@ -4534,8 +4534,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]これから育っていく新たなる世代に[color:3]この素晴らしい空を残してやらねば[color:3]この苦労も報われぬ・・・[n][color:3]そしてライネスの悲しみも・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Unless we leave this wonderful sky to the new generation that will grow up from now on, all this hardship will have been for nothing... And your sorrow, too, Raines...",
+   "status": "done"
   },
   {
    "id": "town13_123_0720",
@@ -4543,8 +4543,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]この世の仕組みとか、お互いの家系[color:3]の宿命とか、今となっては、すべて[color:3]が馬鹿らしいと俺は思う。",
-   "en": "",
-   "status": "todo"
+   "en": "The way this world works, the fates of our two families... Looking at it now, it all seems foolish to me.",
+   "status": "done"
   },
   {
    "id": "town13_123_0788",
@@ -4552,8 +4552,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]しかし今更何を言っても仕方ない。[color:3]だがライネス、お前はこの世界や、[color:3]家系にとらわれずに生きろ。",
-   "en": "",
-   "status": "todo"
+   "en": "But it's no use saying anything at this point. Still, Raines, I want you to live without being bound by this world, or by your family.",
+   "status": "done"
   },
   {
    "id": "town13_123_07F2",
@@ -4561,8 +4561,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]勝ち気で男まさりの影にひそむ、[n][color:3]優しく女らしいお前が好きだった。[color:3]いい思い出をありがとう・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Behind that strong will, bolder than any man's, there was a gentle and womanly you, and I loved her. Thank you for the beautiful memories...",
+   "status": "done"
   },
   {
    "id": "town13_123_085E",
@@ -4570,8 +4570,8 @@
    "box": "choice",
    "speaker": "0055",
    "jp": "[color:3]　親愛なるライネスへ[n][n][color:3]　　　　　アザトス・ラヴクトより",
-   "en": "",
-   "status": "todo"
+   "en": "To my dear Raines, from Azathos Lovect",
+   "status": "done"
   },
   {
    "id": "town13_123_08DA",
@@ -4579,8 +4579,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]・・どうだった、[name:A][name:B][name:C][name:D][name:E][name:F]？[n][voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "...What did it say, {hero}?",
+   "status": "done"
   },
   {
    "id": "town13_123_091C",
@@ -4588,8 +4588,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]やっぱり・・・[n]私の出生の秘密について何か？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Was it, as I thought... something about the secret of my birth?",
+   "status": "done"
   },
   {
    "id": "town13_123_095C",
@@ -4597,8 +4597,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どうなの、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, {hero}?",
+   "status": "done"
   },
   {
    "id": "town13_123_09BC",
@@ -4606,8 +4606,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリー？",
-   "en": "",
-   "status": "todo"
+   "en": "Pikirii?",
+   "status": "done"
   },
   {
    "id": "town13_123_0A08",
@@ -4615,8 +4615,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]おお、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]ずいぶん遅かったな。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, {hero}! You took quite some time.",
+   "status": "done"
   },
   {
    "id": "town13_123_0A60",
@@ -4624,8 +4624,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]お母様！？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Mother!?",
+   "status": "done"
   },
   {
    "id": "town13_123_0A94",
@@ -4633,8 +4633,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]そりゃ、こっちだって、いろいろと事情があるんだから！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, excuuuse us, but we've got our own stuff going on, you know!",
+   "status": "done"
   },
   {
    "id": "town13_123_0AFA",
@@ -4642,8 +4642,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]ハハハ、悪かった！[n][voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ha ha ha, my apologies!",
+   "status": "done"
   },
   {
    "id": "town13_123_0B26",
@@ -4651,8 +4651,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]それなら、リングゲートを使わせてやればよかったな。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "In that case, I ought to have let you use the Ring Gate.",
+   "status": "done"
   },
   {
    "id": "town13_123_0B6C",
@@ -4660,8 +4660,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あァ、あの輪・・・[n][voice:5][wait][voice:0]い、いや、その、・・・はい？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, yeah, that ring thing... [voice:5][wait][voice:0]N-no, I mean, uh... Pardon?",
+   "status": "done"
   },
   {
    "id": "town13_123_0BCE",
@@ -4669,8 +4669,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]な、なんですか。[n]そのリングゥゲィトォって？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-what's that? What's this \"Riiing Gaaate\" of which you speak?",
+   "status": "done"
   },
   {
    "id": "town13_123_0C0E",
@@ -4696,8 +4696,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:04]ええーッ！[voice:5][wait][voice:0]　うっそー！[n][voice:5][wait][voice:0]し、信じらんなーい！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whaaat! [voice:5][wait][voice:0]No waaay! [voice:5][wait][voice:0]I-I can't belieeeve it!",
+   "status": "done"
   },
   {
    "id": "town13_123_0D1E",
@@ -4705,8 +4705,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][speed:02]そ、それはスゴーイッ！[n]まったく初耳・・・[voice:5][speed:20]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Th-that's AMAZING! First I've ever heard of it...",
+   "status": "done"
   },
   {
    "id": "town13_123_0D74",
@@ -4714,8 +4714,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[color:6]レイラ[n][voice:0]・・ふふふ、[name:G][name:H][name:I][name:J][name:K][name:L]さん。[n]もういいんです。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hee hee hee. {girl}-san, you can stop now.",
+   "status": "done"
   },
   {
    "id": "town13_123_0DD6",
@@ -4723,8 +4723,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]以前のように娘が手引きしなくてもこれからはいつでも使わせてやる。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "You need no longer have my daughter sneak you in, as before. From now on, you may use it whenever you like.",
+   "status": "done"
   },
   {
    "id": "town13_123_0E38",
@@ -4732,8 +4732,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]な、なによバレてたの？[n]んもう・・・[n]恥かいちゃったじゃないの。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Wh-what, you KNEW? Ugh... Now I've gone and made a fool of myself.",
+   "status": "done"
   },
   {
    "id": "town13_123_0EB4",
@@ -4741,8 +4741,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキキキー！",
-   "en": "",
-   "status": "todo"
+   "en": "Pikikikiii!",
+   "status": "done"
   },
   {
    "id": "town13_123_0EEE",
@@ -4750,8 +4750,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]おだまり、[name:M][name:N][name:O][name:P][name:Q][name:R]！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Hush, {pet}!",
+   "status": "done"
   },
   {
    "id": "town13_123_0F4A",
@@ -4759,8 +4759,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]ごめんなさい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I am sorry.",
+   "status": "done"
   },
   {
    "id": "town13_123_0F6E",
@@ -4768,8 +4768,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]でも私、[name:G][name:H][name:I][name:J][name:K][name:L]さんの事、[n]ちょっと、誤解してたみたい・・[n]仲良くなれそうだわ。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "But I think I may have misjudged you a little, {girl}-san... I believe we could be friends.",
+   "status": "done"
   },
   {
    "id": "town13_123_0FE2",
@@ -4777,8 +4777,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・やだ、何よ急に。[n]ハハハ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "...Oh, stop, where's this coming from? Ha ha ha!",
+   "status": "done"
   },
   {
    "id": "town13_123_1034",
@@ -4786,8 +4786,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]のんびり話をしているヒマはない。すぐに、おまえたちを連れて行かねばならない所がある。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "There is no time for idle talk. There is a place to which I must take you at once.",
+   "status": "done"
   },
   {
    "id": "town13_123_10A0",
@@ -4795,8 +4795,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]ドックへ急ごう！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "To the dock, quickly!",
+   "status": "done"
   },
   {
    "id": "town13_123_10C4",
@@ -4804,8 +4804,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]あ、あの・・・気をつけてね。[n][name:A][name:B][name:C][name:D][name:E][name:F]。[n]それに、[name:G][name:H][name:I][name:J][name:K][name:L]も。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Um... please be careful, {hero}. And you too, {girl}.",
+   "status": "done"
   },
   {
    "id": "town13_123_114C",
@@ -4813,8 +4813,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:3][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ、ピキィ！",
-   "en": "",
-   "status": "todo"
+   "en": "Piki, piki!",
+   "status": "done"
   },
   {
    "id": "town13_123_118A",
@@ -4822,8 +4822,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]あはっ、ごめんなさい。[n]可愛いモモンガさんも！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, forgive me. You too, cute little Flying Squirrel-san!",
+   "status": "done"
   },
   {
    "id": "town13_123_11E2",
@@ -4840,8 +4840,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]大丈夫！[n]また、遊びに来るよ。[n][speed:05]レイラ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "We'll be fine! We'll come visit again, [speed:05]Leila!",
+   "status": "done"
   },
   {
    "id": "town13_123_127A",
@@ -4849,8 +4849,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]よし、行くぞ！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Very well, let us go!",
+   "status": "done"
   },
   {
    "id": "town13_123_12D0",
@@ -4858,8 +4858,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょっとぉ・・・[n]急に呼んでおいて、誰もいないじゃない！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Heyyy... They call us here in a rush, and there's nobody home!",
+   "status": "done"
   },
   {
    "id": "town13_123_1344",
@@ -4867,8 +4867,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:3][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリィッ！",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiriii!",
+   "status": "done"
   },
   {
    "id": "town13_123_137E",
@@ -4876,8 +4876,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・ん？[n][wait][voice:0]なにこれ、手紙じゃない？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "...Hm? [wait][voice:0]What's this, a letter?",
+   "status": "done"
   },
   {
    "id": "town13_123_13D0",
@@ -4885,8 +4885,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]どうしよう。[n]勝手に読んだらマズイかな？[n][name:A][name:B][name:C][name:D][name:E][name:F]・・・[n]よ、読んでみてよ！",
-   "en": "",
-   "status": "todo"
+   "en": "What do we do? Would it be bad to read it without asking? {hero}... Y-you read it!",
+   "status": "done"
   },
   {
    "id": "town13_123_1468",
@@ -4894,8 +4894,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]「ライネス宛ての手紙」[n][n][color:3]・・・あれから何年経つのだろう。",
-   "en": "",
-   "status": "todo"
+   "en": "\"A Letter to Raines\" ...How many years have passed since then, I wonder.",
+   "status": "done"
   },
   {
    "id": "town13_123_14AE",
@@ -4903,8 +4903,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]時間が経つのは早いもので、失い[n][color:3]かけている遠い過去の記憶をひも[n][color:3]とかねばならない。",
-   "en": "",
-   "status": "todo"
+   "en": "Time goes by so quickly. I must unroll memories of a distant past that I am beginning to lose.",
+   "status": "done"
   },
   {
    "id": "town13_123_1510",
@@ -4912,8 +4912,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]我が家にも同じ頃、跡取りが誕生[n][color:3]した。　この子が、私と同じ宿命[n][color:3]を背負わなければならないと思う[n][color:3]と心が痛む。",
-   "en": "",
-   "status": "todo"
+   "en": "Around the same time, an heir was born to my family as well. It pains my heart to think that this child will have to bear the same fate as I do.",
+   "status": "done"
   },
   {
    "id": "town13_123_1590",
@@ -4921,8 +4921,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]ラヴクト家に生まれた男は、知って[color:3]のように既に決められた使命があり[color:3]それは絶対さけることはできない。",
-   "en": "",
-   "status": "todo"
+   "en": "As you know, a man born to the Lovect family has a mission already decided for him, and there is absolutely no escaping it.",
+   "status": "done"
   },
   {
    "id": "town13_123_1600",
@@ -4930,8 +4930,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]もちろんマシュー家にもそれなりの[color:3]苦しみがあるのだろう。[n][color:3]女を長として成立させ、外の世界と[color:3]一線を引き続けるマシュー家。",
-   "en": "",
-   "status": "todo"
+   "en": "Of course, the Matthew family must have sorrows of its own. The Matthews, who set a woman at their head and go on drawing a line between themselves and the outside world.",
+   "status": "done"
   },
   {
    "id": "town13_123_1688",
@@ -4939,8 +4939,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]この世が誕生した時から続いてきた[color:3]我がラヴクト家とマシュー家の関係[color:3]も、他の者には理解できないだろう",
-   "en": "",
-   "status": "todo"
+   "en": "The bond between our Lovect family and the Matthew family has lasted since this world was born. No one else could ever understand that, either.",
+   "status": "done"
   },
   {
    "id": "town13_123_16F8",
@@ -4948,8 +4948,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]俺は、お前と過ごした一時の出来事[color:3]を決して忘れはせぬ。[n][color:3]互いの心を知りながらも、決して[n][color:3]添い遂げる事が出来ないとしても",
-   "en": "",
-   "status": "todo"
+   "en": "I will never forget the brief time I spent with you. Even if we, who knew each other's hearts, can never share our lives.",
+   "status": "done"
   },
   {
    "id": "town13_123_1780",
@@ -4957,8 +4957,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]これから育っていく新たなる世代に[color:3]この素晴らしい空を残してやらねば[color:3]この苦労も報われぬ・・・[n][color:3]そしてライネスの悲しみも・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Unless we leave this wonderful sky to the new generation that will grow up from now on, all this hardship will have been for nothing... And your sorrow, too, Raines...",
+   "status": "done"
   },
   {
    "id": "town13_123_180C",
@@ -4966,8 +4966,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]この世の仕組みとか、お互いの家系[color:3]の宿命とか、今となっては、すべて[color:3]が馬鹿らしいと俺は思う。",
-   "en": "",
-   "status": "todo"
+   "en": "The way this world works, the fates of our two families... Looking at it now, it all seems foolish to me.",
+   "status": "done"
   },
   {
    "id": "town13_123_1874",
@@ -4975,8 +4975,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]しかし今更何を言っても仕方ない。[color:3]だがライネス、お前はこの世界や、[color:3]家系にとらわれずに生きろ。",
-   "en": "",
-   "status": "todo"
+   "en": "But it's no use saying anything at this point. Still, Raines, I want you to live without being bound by this world, or by your family.",
+   "status": "done"
   },
   {
    "id": "town13_123_18DE",
@@ -4984,8 +4984,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]勝ち気で男まさりの影にひそむ、[n][color:3]優しく女らしいお前が好きだった。[color:3]いい思い出をありがとう・・・",
-   "en": "",
-   "status": "todo"
+   "en": "Behind that strong will, bolder than any man's, there was a gentle and womanly you, and I loved her. Thank you for the beautiful memories...",
+   "status": "done"
   },
   {
    "id": "town13_123_194A",
@@ -4993,8 +4993,8 @@
    "box": "choice",
    "speaker": "0002",
    "jp": "[color:3]　親愛なるライネスへ[n][n][color:3]　　　　　アザトス・ラヴクトより",
-   "en": "",
-   "status": "todo"
+   "en": "To my dear Raines, from Azathos Lovect",
+   "status": "done"
   },
   {
    "id": "town13_123_19C6",
@@ -5002,8 +5002,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どうなの、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]なんの手紙だったの？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, {hero}? What kind of letter was it?",
+   "status": "done"
   },
   {
    "id": "town13_123_1A3C",
@@ -5020,8 +5020,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]おお、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]来てくれたか。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah, {hero}! You have come.",
+   "status": "done"
   },
   {
    "id": "town13_123_1ADA",
@@ -5029,8 +5029,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:5][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やばっ！？",
-   "en": "",
-   "status": "todo"
+   "en": "Uh-oh!?",
+   "status": "done"
   },
   {
    "id": "town13_123_1B1C",
@@ -5038,8 +5038,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]呼び出した早々すまないが、すぐにおまえたちを、連れて行かねばならない所がある。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Forgive me, when I have only just called you here, but there is a place to which I must take you at once.",
+   "status": "done"
   },
   {
    "id": "town13_123_1B82",
@@ -5056,8 +5056,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]えー、また行くのォー！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Awww, we have to go somewhere AGAIN!?",
+   "status": "done"
   },
   {
    "id": "town13_123_1BF8",
@@ -5065,8 +5065,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリィ。",
-   "en": "",
-   "status": "todo"
+   "en": "Pikirii.",
+   "status": "done"
   },
   {
    "id": "town13_123_1C30",
@@ -5074,8 +5074,8 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0][color:6]ライネス[n]ホラ、行くぞ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Come now, let us go!",
+   "status": "done"
   },
   {
    "id": "town13_124_00A2",
@@ -5083,8 +5083,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]あら、ずいぶんとお早いお戻りで。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, my. You are back very soon indeed.",
+   "status": "done"
   },
   {
    "id": "town13_124_00E2",
@@ -5092,8 +5092,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:2][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あはははは・・・[n][voice:4]ごめんね、レイラ。[n]ドジふんじゃって・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Ah ha ha ha ha... [voice:4]Sorry, Leila. We kinda messed up...",
+   "status": "done"
   },
   {
    "id": "town13_124_0154",
@@ -5101,8 +5101,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]まったく、困ったもんですね。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Honestly, what am I to do with you?",
+   "status": "done"
   },
   {
    "id": "town13_124_0186",
@@ -5110,8 +5110,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]これじゃあ、再び強くなって戻ってくるのは、いつのことになるやら。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "At this rate, who can say when you will ever come back stronger?",
+   "status": "done"
   },
   {
    "id": "town13_124_01E4",
@@ -5128,8 +5128,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]さあ、もう一度、手引きします。[n]こちらへ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Come, I will help you escape once more. This way, please...",
+   "status": "done"
   },
   {
    "id": "town13_124_0372",
@@ -5137,8 +5137,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょっと、おねがいよー！！[n]勘弁してッ！！[voice:4][sound:0015]",
-   "en": "",
-   "status": "todo"
+   "en": "Hey, pleeease!! Have a heart!!",
+   "status": "done"
   },
   {
    "id": "town13_124_03D8",
@@ -5146,8 +5146,8 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[voice:0][color:6]マサ[n]何を勘弁するんだ？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "A heart? Can ya eat it?",
+   "status": "done"
   },
   {
    "id": "town13_124_0412",
@@ -5164,8 +5164,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]よっ、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]待ってたぜぃ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Oi, {hero}! We've been waitin' for ya, mate!",
+   "status": "done"
   },
   {
    "id": "town13_124_04BA",
@@ -5173,8 +5173,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]お帰りなさい！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Welcome back!",
+   "status": "done"
   },
   {
    "id": "town13_124_04E6",
@@ -5182,8 +5182,8 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[voice:0][color:6]マサ[n]ど、どうなったの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "S-so what happened?",
+   "status": "done"
   },
   {
    "id": "town13_124_0516",
@@ -5191,8 +5191,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ああ、あんたたち・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, it's you guys...",
+   "status": "done"
   },
   {
    "id": "town13_124_055E",
@@ -5200,8 +5200,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]ここから、出られるんだろ？[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "We're gettin' outta here, ain't we?",
+   "status": "done"
   },
   {
    "id": "town13_124_0596",
@@ -5209,8 +5209,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]出られるんだけど・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Well, we ARE getting out, but...",
+   "status": "done"
   },
   {
    "id": "town13_124_05DE",
@@ -5218,8 +5218,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]何か歯切れが悪いですね？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You don't sound very sure about it.",
+   "status": "done"
   },
   {
    "id": "town13_124_0614",
@@ -5227,8 +5227,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ここから出るときは・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "The day we get out of here is...",
+   "status": "done"
   },
   {
    "id": "town13_124_065E",
@@ -5236,8 +5236,8 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[voice:0][color:6]マサ[n]出るときは・・・何なんだ？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "The day we get out is... what?",
+   "status": "done"
   },
   {
    "id": "town13_124_0696",
@@ -5245,8 +5245,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]私たちが、処刑される時ね！！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "The day we get executed!!",
+   "status": "done"
   },
   {
    "id": "town13_124_06E4",
@@ -5254,8 +5254,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]いいっ！！[n]・・・それは、それは気の毒に。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Yikes!! ...Blimey, that's, uh, that's rotten luck for ya.",
+   "status": "done"
   },
   {
    "id": "town13_124_072C",
@@ -5263,8 +5263,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]バッカね、あんたたちもよ。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "You dummies, that means you, too.",
+   "status": "done"
   },
   {
    "id": "town13_124_0778",
@@ -5272,8 +5272,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]どういうことですか？[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "What do you mean by that?",
+   "status": "done"
   },
   {
    "id": "town13_124_07AA",
@@ -5281,8 +5281,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]パンサーカンパニーに味方して、[n]ライネス達と戦ったら、負けちゃったの。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "We took the Panther Company's side and fought Raines and her crew, and we lost.",
+   "status": "done"
   },
   {
    "id": "town13_124_0822",
@@ -5290,8 +5290,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]・・・てめぇら！[n]あれほど言ったのに！[n]バカなことしやがって・・・[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "...Why, you lot! After all I told ya! Of all the daft things to go an' do...",
+   "status": "done"
   },
   {
    "id": "town13_124_0878",
@@ -5299,8 +5299,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0]おいらたちも、その巻き添えかい？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "An' now we're gettin' dragged down with ya, are we?",
+   "status": "done"
   },
   {
    "id": "town13_124_08A2",
@@ -5308,8 +5308,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0]たった今、俺がぶっ殺してやらぁ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "I'll do ya in meself, right here an' now!",
+   "status": "done"
   },
   {
    "id": "town13_124_08D6",
@@ -5317,8 +5317,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]ゲンにいちゃん、やめてください！[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Gen, please, stop it!",
+   "status": "done"
   },
   {
    "id": "town13_124_091E",
@@ -5326,8 +5326,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]みなさん、静かにッ。[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Quiet, please, everyone.",
+   "status": "done"
   },
   {
    "id": "town13_124_095C",
@@ -5335,8 +5335,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリキ？",
-   "en": "",
-   "status": "todo"
+   "en": "Pikiriki?",
+   "status": "done"
   },
   {
    "id": "town13_124_0994",
@@ -5344,8 +5344,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あなた、誰？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Who are you?",
+   "status": "done"
   },
   {
    "id": "town13_124_09D2",
@@ -5353,8 +5353,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]私は、ライネスの娘、レイラです。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I am Leila, Raines's daughter.",
+   "status": "done"
   },
   {
    "id": "town13_124_0A12",
@@ -5362,8 +5362,8 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[voice:4][color:6]マサ[n]ヒェーッ！",
-   "en": "",
-   "status": "todo"
+   "en": "Eeeeek!",
+   "status": "done"
   },
   {
    "id": "town13_124_0A36",
@@ -5371,8 +5371,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]勘違いしないでください。[n]私はあなたたちを助けにきました。[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Please, do not misunderstand. I have come to help you.",
+   "status": "done"
   },
   {
    "id": "town13_124_0A90",
@@ -5389,8 +5389,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]話すと長くなるので・・・[n]今は、時間がありません。[n]さァ、早く逃げて下さい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It is a long story... and there is no time for it now. Please, you must escape, quickly.",
+   "status": "done"
   },
   {
    "id": "town13_124_0B3C",
@@ -5398,8 +5398,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]かたじけねぇ！[n]でも、どうやって？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Much obliged, miss! But how d'we do it?",
+   "status": "done"
   },
   {
    "id": "town13_124_0B7C",
@@ -5407,8 +5407,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]ここから、ドックへ抜け出せます。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "You can slip through to the dock from here.",
+   "status": "done"
   },
   {
    "id": "town13_124_0BB2",
@@ -5416,8 +5416,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]あなたたちの浮空機も、ドックに、用意してあります。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Your skycraft is also waiting for you at the dock.",
+   "status": "done"
   },
   {
    "id": "town13_124_0BF8",
@@ -5425,8 +5425,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]でも、空に出たら、また・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "But once we're up in the sky, they'll just...",
+   "status": "done"
   },
   {
    "id": "town13_124_0C46",
@@ -5434,8 +5434,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]見つかれば、その場で殺されます。[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "If they spot us, we'll be killed on the spot.",
+   "status": "done"
   },
   {
    "id": "town13_124_0C84",
@@ -5443,8 +5443,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:2][color:6]レイラ[n]大丈夫。",
-   "en": "",
-   "status": "todo"
+   "en": "You will be all right.",
+   "status": "done"
   },
   {
    "id": "town13_124_0C9E",
@@ -5452,8 +5452,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]この島の[color:2]南側[color:7]にある、リングゲートをくぐっていけば・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "If you pass through the Ring Gate on the [color:2]south side[color:7] of this island...",
+   "status": "done"
   },
   {
    "id": "town13_124_0CF0",
@@ -5461,8 +5461,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]リングゲート？[n]それは、何なの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Ring Gate? What's that?",
+   "status": "done"
   },
   {
    "id": "town13_124_0D42",
@@ -5470,8 +5470,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]この世界に点在する、他のリングゲートに、ワープできます・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "you can warp to the other Ring Gates scattered across this world...",
+   "status": "done"
   },
   {
    "id": "town13_124_0D9E",
@@ -5479,8 +5479,8 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[voice:5][color:6]マサ[n]ワー・・プゥ？",
-   "en": "",
-   "status": "todo"
+   "en": "Waaar... puh?",
+   "status": "done"
   },
   {
    "id": "town13_124_0DC6",
@@ -5488,8 +5488,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]時空を超えて、瞬間的に移動する事だよ。[n][voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It means crossing space-time to move somewhere in an instant.",
+   "status": "done"
   },
   {
    "id": "town13_124_0E02",
@@ -5497,8 +5497,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0]本で読んだことがある。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I read about it in a book.",
+   "status": "done"
   },
   {
    "id": "town13_124_0E2C",
@@ -5506,8 +5506,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]私が作動させますから。[n]飛び立ったら、直ちにそのゲートをくぐって行って下さい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I will activate it. As soon as you take off, please go straight through that gate.",
+   "status": "done"
   },
   {
    "id": "town13_124_0E9A",
@@ -5515,8 +5515,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]どこに飛べるんですか？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Where will it take us?",
+   "status": "done"
   },
   {
    "id": "town13_124_0ECE",
@@ -5524,8 +5524,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]うまくいけば・・・[n]あなたたちの望むところへ。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "If all goes well... to the place you wish to go.",
+   "status": "done"
   },
   {
    "id": "town13_124_0F1C",
@@ -5533,8 +5533,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]そいつぁ、すげーや！[n]じゃあ、[color:1]ロッパンド[color:7]までひとっ走り頼むわ！[voice:2]",
-   "en": "",
-   "status": "todo"
+   "en": "Cor, that's brilliant! Give us a quick run over to [color:1]Roppand[color:7], then!",
+   "status": "done"
   },
   {
    "id": "town13_124_0F80",
@@ -5542,8 +5542,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]なんか、勘違いしてる・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I think he's got the wrong idea...",
+   "status": "done"
   },
   {
    "id": "town13_124_0FAE",
@@ -5551,8 +5551,8 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[sound:1033][color:4]「リングゲートとは！？」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's a Ring Gate!?\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town13_124_1010",
@@ -5560,8 +5560,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]でも、どうして私たちを？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "But why are you helping us?",
+   "status": "done"
   },
   {
    "id": "town13_124_105A",
@@ -5569,8 +5569,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]それは、今言えませんが・・・",
-   "en": "",
-   "status": "todo"
+   "en": "I cannot tell you that now...",
+   "status": "done"
   },
   {
    "id": "town13_124_1088",
@@ -5578,8 +5578,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[name:A][name:B][name:C][name:D][name:E][name:F]さん。[n]あなたがもう少し強くなったら必ずもう一度ここへ来て下さい。[n]その時にお話ができると思います[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}-san. When you have grown a little stronger, please, you must come here once more. I believe I can tell you then.",
+   "status": "done"
   },
   {
    "id": "town13_124_1112",
@@ -5587,8 +5587,8 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]わかった・・・[n]わかったから、さあ早く！",
-   "en": "",
-   "status": "todo"
+   "en": "Right you are... We get it, so come on, let's scarper!",
+   "status": "done"
   },
   {
    "id": "town13_124_1164",
@@ -5596,8 +5596,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]では、こちらへ・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Then, this way, please...",
+   "status": "done"
   },
   {
    "id": "town13_125_0054",
@@ -6055,8 +6055,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]よ～し、行くわよッ！！[voice:5][speed:30]　[speed:01]",
-   "en": "",
-   "status": "todo"
+   "en": "Okaaay, here we go!!",
+   "status": "done"
   },
   {
    "id": "town13_127_0102",
@@ -6091,8 +6091,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6]要塞島の男[n]こら！　お前たち！[n]ここは、お前らのようなヤツらが、来るとこじゃない！",
-   "en": "",
-   "status": "todo"
+   "en": "Hey! You lot! This is no place for the likes of you!",
+   "status": "done"
   },
   {
    "id": "town13_128_0084",
@@ -6100,8 +6100,8 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "さっさと、立ち去らないと！[n]外に放り出すぞ！！",
-   "en": "",
-   "status": "todo"
+   "en": "Clear off right now! Or I'll toss you out myself!!",
+   "status": "done"
   },
   {
    "id": "town13_128_00D0",
@@ -6154,8 +6154,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]これじゃあ・・・強くなって戻ってくるのは、いつのことに、なるやら・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "At this rate... who can say when you will ever come back stronger...?",
+   "status": "done"
   },
   {
    "id": "town13_129_01EA",
@@ -6190,8 +6190,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]こんな所にほおり込んで、どうするつもりよ！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "What are you going to do with us, throwing us in a place like this!?",
+   "status": "done"
   },
   {
    "id": "town13_129_0428",
@@ -6208,8 +6208,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]出しなさいよ！！[n][voice:5][wait][voice:0]ライネスのバカー！！[n][voice:5][wait][voice:0]この、おとこおんな！！[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Let us OUT!! [voice:5][wait][voice:0]Raines, you big meanie!! [voice:5][wait][voice:0]You... you he-woman!!",
+   "status": "done"
   },
   {
    "id": "town13_129_04F0",
@@ -6217,8 +6217,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]静かにッ！[voice:3]",
-   "en": "",
-   "status": "todo"
+   "en": "Quiet, please!",
+   "status": "done"
   },
   {
    "id": "town13_129_0524",
@@ -6235,8 +6235,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]うわっ！！[n]・・・あなた、誰？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Whoa!! ...Who are you?",
+   "status": "done"
   },
   {
    "id": "town13_129_05AC",
@@ -6244,8 +6244,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]私はライネスの娘、レイラです。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I am Leila, Raines's daughter.",
+   "status": "done"
   },
   {
    "id": "town13_129_05EA",
@@ -6253,8 +6253,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]や、やだ・・・[n]いや、さっき叫んでたのはウソで、だから、その・・・[voice:4]",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, no... I mean, all that stuff I was yelling just now was a lie, so, um, you see...",
+   "status": "done"
   },
   {
    "id": "town13_129_065E",
@@ -6289,8 +6289,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ほ、ほんとに！！[n]・・・でも、どうやって？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "R-really!? ...But how?",
+   "status": "done"
   },
   {
    "id": "town13_129_07C0",
@@ -6334,8 +6334,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]この島の[color:2]南側[color:7]にあるリングゲートをくぐっていけば・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "If you pass through the Ring Gate on the [color:2]south side[color:7] of this island...",
+   "status": "done"
   },
   {
    "id": "town13_129_08F4",
@@ -6352,8 +6352,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]この世界に点在する他のゲートに、ワープできます・・・[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "you can warp to the other gates scattered across this world...",
+   "status": "done"
   },
   {
    "id": "town13_129_09A4",
@@ -6361,8 +6361,8 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピープゥ？",
-   "en": "",
-   "status": "todo"
+   "en": "Piii-puh?",
+   "status": "done"
   },
   {
    "id": "town13_129_09DC",
@@ -6370,8 +6370,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][color:6]レイラ[n]時空を超えて、瞬時に移動することができるのものです。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "It lets you cross space-time and move somewhere in an instant.",
+   "status": "done"
   },
   {
    "id": "town13_129_0A26",
@@ -6388,8 +6388,8 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どこに飛べるの？[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "Where will it take us?",
+   "status": "done"
   },
   {
    "id": "town13_129_0ACA",
@@ -6406,8 +6406,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[sound:1033][color:4]「リングゲートとは！？」が[n][color:4]情報としてプールされました[color:7]",
-   "en": "",
-   "status": "todo"
+   "en": "\"What's a Ring Gate!?\" was added to your info.",
+   "status": "done"
   },
   {
    "id": "town13_129_0B70",
@@ -6433,8 +6433,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]さん。[n]あなたが、もう少し強くなったら、必ず、もう一度ここへ来て下さい。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "{hero}-san. When you have grown a little stronger, please, you must come here once more.",
+   "status": "done"
   },
   {
    "id": "town13_129_0C56",
@@ -6442,8 +6442,8 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]その時にお話ができると思います。[voice:5]",
-   "en": "",
-   "status": "todo"
+   "en": "I believe I can tell you then.",
+   "status": "done"
   },
   {
    "id": "town13_129_0C9A",

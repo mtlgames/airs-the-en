@@ -3186,7 +3186,7 @@
    "box": "dialogue",
    "speaker": "0027",
    "jp": "[color:6]マチュマチュ[n][voice:0]さあ、始めよう、[n]君と僕のメモリアルフライトを！[voice:5]",
-   "en": "Come, let us begin, the memorial flight of you and me!",
+   "en": "Come, mon amour! Let's make this a flight we'll remember forever!",
    "status": "done"
   },
   {
@@ -3195,7 +3195,7 @@
    "box": "dialogue",
    "speaker": "0028",
    "jp": "[color:6]プペプペ[n][voice:0]ええ、始めましょう、[n]貴方と私のラブリーキャノンボールを[color:4]♥[color:7]",
-   "en": "Yes, let us begin, the lovely Cannonball of you and me[color:4]♥[color:7]",
+   "en": "Yes, mon amour! Let our lovely little Cannonball begin[color:4]♥[color:7]",
    "status": "done"
   },
   {
@@ -3456,7 +3456,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわっ・・・[n]めんどうなのに会っちゃったわ！[voice:5]",
-   "en": "Uh-oh... Of all the pains to run into!",
+   "en": "Uh-oh... We just had to run into that little pain!",
    "status": "done"
   },
   {
@@ -3843,7 +3843,7 @@
    "box": "dialogue",
    "speaker": "0063",
    "jp": "[color:6]ハヤテ[n]欲しがりません勝つまでは！おかあさ～ん！！",
-   "en": "I want nothing, until victory is ours! Motherrr!!",
+   "en": "No luxuries till victory! Motherrr!!",
    "status": "done"
   },
   {
@@ -4059,7 +4059,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ダミット[n][speed:01]ここは[color:1]ハイソヒルズ[color:7]だ。[n][speed:01]機体コードを確認します[speed:03]・・・[n][speed:01]おつかれさまでした。[voice:5][speed:30]　[speed:01]",
-   "en": "This is [color:1]Haiso Hills[color:7]. [speed:01]Verifying your craft code[speed:03]... [speed:01]Thank you for your trouble.",
+   "en": "This is [color:1]Haiso Hills[color:7]. [speed:01]Verifying your craft code[speed:03]... [speed:01]Thank you for your patience.",
    "status": "done"
   },
   {
@@ -4437,7 +4437,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[screen:0][color:6]ゴウ[n][voice:0]いいかげんにしろ、セン！！[n]俺達に気をつかってるんだとしたら冗談じゃねえぞ！！[voice:3]",
-   "en": "Cut it out already, Sen!! If yer doin' this 'cause yer worried about us, that ain't funny!!",
+   "en": "Cut it out, Sen!! If yer holdin' back on our account, I won't stand for it!!",
    "status": "done"
   },
   {
@@ -4662,7 +4662,7 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "あれはちょうど[color:1]ラフラン[color:7]の、[n]真下あたりになるのかなぁ・・・",
-   "en": "I guess that'd be right about directly below [color:1]Lafran[color:7]...",
+   "en": "I guess that was pretty much right under [color:1]Lafran[color:7]...",
    "status": "done"
   },
   {
@@ -4959,7 +4959,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "まったく、中小企業の痛みを、[n]知って欲しいですね！！",
-   "en": "Honestly, I wish they knew the pain of us smaller businesses!!",
+   "en": "Honestly, I wish they knew what us small business owners go through!!",
    "status": "done"
   },
   {
@@ -5130,7 +5130,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "あれはちょうど[color:1]ラフラン[color:7]の、[n]真下あたりになるのかなぁ・・・",
-   "en": "I suppose that would be right about directly below [color:1]Lafran[color:7]...",
+   "en": "I suppose that would be somewhere right under [color:1]Lafran[color:7]...",
    "status": "done"
   },
   {
@@ -5310,7 +5310,7 @@
    "box": "dialogue",
    "speaker": "0098",
    "jp": "[color:6]厚化粧の女[n]パンサーカンパニーの[n]キャンペーンガールなんて、[n]やってらんないわ！",
-   "en": "Being a campaign girl for the Panther Company? I am so over it!",
+   "en": "Working as a promo girl for the Panther Company? I am SO over it!",
    "status": "done"
   },
   {
@@ -5454,7 +5454,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "それ以外でも、実は大陸に着陸するだけで回復するって知ってた？",
-   "en": "But did you know that, besides that, it also recovers just by landing on a continent?",
+   "en": "But did you know you can also restore it just by landing on a continent?",
    "status": "done"
   },
   {
@@ -5535,7 +5535,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "そこで、聞いた話なんだけど、[n][name:A][name:B][name:C][name:D][name:E][name:F]チーム？とかいう子供が不正をおこなってまでレースに出てるらしいけど。",
-   "en": "And I heard something there. Seems some kid called, what was it, Team {hero}? is in the race, and even cheated to get in.",
+   "en": "And guess what I heard there! Some kid on, what was it, Team {hero}? Apparently he cheated his way into the race!",
    "status": "done"
   },
   {
@@ -5661,7 +5661,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]ガルミット[n]ふん、お前たちが、[n]あのアザトスの息子か・・・[voice:5]",
-   "en": "Hmph, so you lot are with the son of that Azathos...",
+   "en": "Hmph. So you're the son of the famous Azathos...",
    "status": "done"
   },
   {
@@ -5697,7 +5697,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]おれ、憧れてたんだ。[n]お前も、親父さんに負けないようにガンバんなよ！[voice:5]",
-   "en": "I looked up to him, y'know. Do your best too, and don't let your old man beat you!",
+   "en": "I looked up to him, y'know. Give it all you've got! Show us you're every bit the pilot your old man was!",
    "status": "done"
   },
   {
@@ -5787,7 +5787,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]そうすれば、ドロゾフ様の勝利が、またひとつ確実となる。[voice:2]",
-   "en": "And then Dorozov-sama's victory will be one step more certain.",
+   "en": "That'll put Dorozov-sama one step closer to victory.",
    "status": "done"
   },
   {
@@ -6660,7 +6660,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "もとはといえば、ここのエリアは、[color:2]高空層[color:7]に位置してたハズなんだ。[n]おかげで、氷も解けだしていくありさまだ・・・",
-   "en": "This area's supposed to be way up in the [color:2]High Sky[color:7], by rights. Thanks to that, even the ice has started melting...",
+   "en": "This whole area used to be up in the [color:2]High Sky[color:7]. Now that we've sunk so low, even the ice is starting to melt...",
    "status": "done"
   },
   {
@@ -6939,7 +6939,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "きっと伝えてあげてね。[n]そうすれば、あの母親も救われる。",
-   "en": "Please be sure to tell her. If you do, it'll be a salvation for that mother.",
+   "en": "Please be sure to tell her, dear. That would mean some peace at last for her mother.",
    "status": "done"
   },
   {
@@ -7281,7 +7281,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]なんと、今回最年少チームの、[n][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]選手だ！[n][speed:20]　[speed:01]・・・えっ？[speed:20]　[n][speed:01]フィルムがない！？[speed:45]　[speed:01]",
-   "en": "Why, it's this year's youngest team, [speed:01]our racer {hero}![speed:20] [speed:01]...Huh?[speed:20] [speed:01]We're out of film!?",
+   "en": "Why, it's [speed:01]{hero}, from this year's youngest team![speed:20] [speed:01]...Huh?[speed:20] [speed:01]We're out of film!?",
    "status": "done"
   },
   {
@@ -7443,7 +7443,7 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "ほしかったら、金をはらいな。[n]１０００エアでどうら？",
-   "en": "If ya want it, pay up. How's 1000 Air sound to ya?",
+   "en": "If ya want it, pay up. How's 1,000 Air sound to ya?",
    "status": "done"
   },
   {
@@ -7452,7 +7452,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『１０００エアで買う』[n]　『５００エアに値切る』[n]　『力ずくでうばいとる』",
-   "en": "'Buy it for 1000 Air.'[n]'Haggle down to 500 Air.'[n]'Take it by force.'",
+   "en": "'Buy it for 1,000 Air.'[n]'Haggle down to 500 Air.'[n]'Take it by force.'",
    "status": "done"
   },
   {
@@ -7479,7 +7479,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]１０００エアも持ってないわよ！[voice:4]",
-   "en": "Um, {hero}? We don't even HAVE 1000 Air!",
+   "en": "Um, {hero}? We don't even HAVE 1,000 Air!",
    "status": "done"
   },
   {
@@ -7668,7 +7668,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "上司にこびへつらうことばかりが、みょーに長けていて、金に汚い。",
-   "en": "All they're weirdly good at is sucking up to the boss, and they're filthy when it comes to money.",
+   "en": "They've got a real talent for sucking up to the boss, and they'll do anything for a buck.",
    "status": "done"
   },
   {
@@ -7974,7 +7974,7 @@
    "box": "dialogue",
    "speaker": "0090",
    "jp": "[color:6]ずんぐりバアさん[n]落ちてる入れ歯拾ったぐらいで、[n]年寄りに恩を着せようとするなんてなんて子供だ！",
-   "en": "Picking up one dropped set of false teeth and expecting your elders to be grateful! What a dreadful child!",
+   "en": "You pick up a set of false teeth and think your elders owe you a favor!? What a dreadful child!",
    "status": "done"
   },
   {
@@ -9081,7 +9081,7 @@
    "box": "dialogue",
    "speaker": "0098",
    "jp": "先ほども[color:6]中空層[color:7]のど真ん中で、[n]堂々とポイ捨てをする方々を、目にしましたが、こういうものは個々の意識から変えねばなりません。",
-   "en": "Just now, right in the middle of the [color:6]Mid Sky[color:7], we saw people littering without a hint of shame. This sort of thing has to change with each person's own awareness.",
+   "en": "Just now, right in the middle of the [color:6]Mid Sky[color:7], we saw people littering without a hint of shame. We all need to change the way we think about litter!",
    "status": "done"
   },
   {
@@ -9288,7 +9288,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]それに、こうしてレースに参加できてるっちゅうことは、まんざら不幸でもないやろが？[voice:5]",
-   "en": "Besides, ya got into the race just like this, didn't ya? So ya can't be all that unlucky, am I right?",
+   "en": "Besides, ya made it into the race, didn't ya? So ya can't be all that unlucky, am I right?",
    "status": "done"
   },
   {
@@ -9369,7 +9369,7 @@
    "box": "dialogue",
    "speaker": "0084",
    "jp": "積んであった宝箱を、さんざんまき散らしたあげく、今もどこかに浮遊してると聞いたことがある。",
-   "en": "It scattered the treasure chests it was carrying all over the place, and I've heard they're still floating around somewhere, eh?",
+   "en": "It scattered its treasure chests all over the place, and I hear the wreck's still floating around somewhere, even now.",
    "status": "done"
   },
   {
@@ -9567,7 +9567,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0]どうもぅ、はじめまして。[n]僕は、[color:1]ビアラ[color:7]出身のムハーダです。よろしくぅ。[voice:5]",
-   "en": "Hellooo, pleased to meet you. I'm Muhada, from [color:1]Biara[color:7]. Ever so nice to meet youuu.",
+   "en": "Hellooo, everyone. I'm Muhada, from [color:1]Biara[color:7]. Ever so nice to meet youuu.",
    "status": "done"
   },
   {
@@ -10116,7 +10116,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[voice:0][speed:01]とにかくすごい勢いで、カッ飛んでいきます。[n][name:A][name:B][name:C][name:D][name:E][name:F]選手！[n]若さあふれるフライトです。[voice:2][sound:0010][speed:30]　[speed:01]",
-   "en": "In any case, he's tearing along at a terrific speed! That's our {hero}! A flight just bursting with youth!",
+   "en": "Just look at {hero} go, folks! He's tearing through the sky! Ah, to be young again!",
    "status": "done"
   },
   {
@@ -10224,7 +10224,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[voice:0][speed:01]若さを武器に、ベテラン陣の中へ、食い込んでいって下さい！[voice:5][sound:0010][speed:30]　[speed:01]",
-   "en": "Let your youth be your weapon, and break right into those veteran ranks!",
+   "en": "Put that youthful energy to work and give those veterans a run for their money!",
    "status": "done"
   },
   {
@@ -10512,7 +10512,7 @@
    "box": "dialogue",
    "speaker": "0032",
    "jp": "[color:6]お父ちゃん[n]・・そうだよ、あの子の言う通りだ片付けなよ・・・なあ、おまえ。",
-   "en": "...She's right, you know. That girl's got a point, we should clean it up... Right, dear?",
+   "en": "...That little girl's right, you know. You ought to pick it up... Don't you think, dear?",
    "status": "done"
   },
   {
@@ -10998,7 +10998,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "最低でも[color:3]５人以上[color:7]は、注意してくること！[n]そうしたら[color:5]望みの物[color:7]をくれてやる。",
-   "en": "I want at least [color:3]5 people[color:7] or more given a talking-to! Do that, and I'll give you [color:5]what you want[color:7].",
+   "en": "Give at least [color:3]5 people[color:7] a talking-to! Do that, and I'll give you [color:5]what you want[color:7].",
    "status": "done"
   },
   {
@@ -11223,7 +11223,7 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "これが、サラリーマンのつらさだよなあ。",
-   "en": "Ain't that the misery of a company man...",
+   "en": "That's the trouble with workin' for a living, ain't it?",
    "status": "done"
   },
   {
@@ -11529,7 +11529,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]我々、実況チームも今回は、[n][speed:01]最新の報道機に乗り込み、完全密着[speed:01]でレースの模様をお伝えします！[speed:45]　[speed:01]",
-   "en": "This time, we of the commentary team [speed:01]are aboard the very latest press craft, sticking right with the racers [speed:01]to bring you all the action!",
+   "en": "This time, your commentary team [speed:01]is aboard a brand-new press craft, following the racers every step of the way [speed:01]to bring you all the action!",
    "status": "done"
   },
   {
@@ -11565,7 +11565,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]なんと、今回最年少チームの[n][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]選手だ！[n][speed:45]　[speed:01]",
-   "en": "Why, it's this year's youngest team, [speed:01]our racer {hero}!",
+   "en": "Why, it's [speed:01]{hero}, pilot of this year's youngest team!",
    "status": "done"
   },
   {
@@ -11619,7 +11619,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]さあ、そして今回最年少チームの[n][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]選手も[n][speed:01][color:5]天空魚[color:7]を手に入れ、まもなく[n][speed:01]チェックインを・・・[speed:20]　[speed:01]",
-   "en": "And now this year's youngest team, [speed:01]our racer {hero}, [speed:01]has got a [color:5]sky fish[color:7] too, and any moment now [speed:01]will be checking i--",
+   "en": "And now, flying for this year's youngest team, [speed:01]{hero} [speed:01]has secured a [color:5]sky fish[color:7] too, and any moment now [speed:01]he'll be checking i--",
    "status": "done"
   },
   {
@@ -11745,7 +11745,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]さあ、そして今回最年少チームの、[speed:01][name:A][name:B][name:C][name:D][name:E][name:F]選手も[n][speed:01][color:5]天空魚[color:7]を手に入れ、まもなく[n][speed:01]チェックインを・・・[speed:20]　[speed:01]",
-   "en": "And now this year's youngest team, [speed:01]our racer {hero}, [speed:01]has got a [color:5]sky fish[color:7] too, and any moment now [speed:01]will be checking i--",
+   "en": "And now, flying for this year's youngest team, [speed:01]{hero} [speed:01]has secured a [color:5]sky fish[color:7] too, and any moment now [speed:01]he'll be checking i--",
    "status": "done"
   },
   {
@@ -11844,7 +11844,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[sound:0010][speed:01]そして、今回最年少チームの、[n][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]選手も[n][speed:01][color:5]天空魚[color:7]を手に入れ、ようやく[n][speed:01]チェックインを・・・[speed:45]　[speed:01]",
-   "en": "And now this year's youngest team, [speed:01]our racer {hero}, [speed:01]has got a [color:5]sky fish[color:7] too, and at long last [speed:01]is checking i--",
+   "en": "And now, flying for this year's youngest team, [speed:01]{hero} [speed:01]has secured a [color:5]sky fish[color:7] too, and at long last [speed:01]he's checking i--",
    "status": "done"
   },
   {

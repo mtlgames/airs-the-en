@@ -5664,7 +5664,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]アザミット[n]見つけたぞ、賞金首！！[n]お前らをやっつけたら[n]賞金１０００００エア手に入る！[voice:5]",
-   "en": "Found you, you bounty heads!! I take you two down, and I get a 100,000 Air reward!",
+   "en": "Found you! You're the ones with a price on your heads!! I take you two down, and I get 100,000 Air!",
    "status": "done"
   },
   {
@@ -5799,7 +5799,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]トアミット[n]見つけたぞ！　賞金首！！[n]フッフッフッ、お前をやっつければ賞金５０００００エア手に入る！[voice:2]",
-   "en": "Found you, you bounty heads!! Heh heh heh, I take you down, and I get a 500,000 Air reward!",
+   "en": "Found you! You're the ones with a price on your heads!! Heh heh heh, I take you down, and I get 500,000 Air!",
    "status": "done"
   },
   {
@@ -5880,7 +5880,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "そんじょそこらの[n]ガキとは違うのよ。[n]こちとら、ラヴクト家の[n]血統書つきのガキなんだから！！[voice:3]",
-   "en": "We're not just any old brats, buster. I'll have you know we're Lovect family brats, with a pedigree and everything!!",
+   "en": "Our pilot's no ordinary brat, buster! He's a purebred Lovect, papers and all!!",
    "status": "done"
   },
   {
@@ -5997,7 +5997,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]サラミット[n]見つけたぞ！　賞金首！！[n]１０００００エアはおれのもんだ！",
-   "en": "Found you, you bounty heads!! That 100,000 Air is mine!",
+   "en": "Found you! You're the ones with a price on your heads!! That 100,000 Air is mine!",
    "status": "done"
   },
   {
@@ -6006,7 +6006,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][color:6]サラミット[n]見つけたぞ！　賞金首！！[n][voice:2]",
-   "en": "Found you, you bounty heads!!",
+   "en": "Found you! You're the ones with a price on your heads!!",
    "status": "done"
   },
   {
@@ -6699,7 +6699,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]元気な子どもが生まれるといいね。無事病院も見つかったし、[n]やれやれってところね・・・フゥ[voice:5]",
-   "en": "I hope it's a healthy little baby. Well, we found a hospital in one piece, so I guess we can relax now... Phew.",
+   "en": "I hope it's a healthy little baby. Well, we made it to the hospital, so I guess we can relax now... Phew.",
    "status": "done"
   },
   {

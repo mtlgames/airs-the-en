@@ -1,0 +1,6 @@
+x	y	w	h	jp	en	style
+96	0	48	16	メニュー	Menu	ink=1 bg=0 shadow=6 size=normal
+144	0	32	16	上昇	Climb	ink=1 bg=0 shadow=6 size=normal
+176	0	32	16	下降	Dive	ink=1 bg=0 shadow=6 size=normal
+0	16	96	16	キャンセル/減速	Cancel/Decelerate	ink=1 bg=0 shadow=6 size=normal
+96	16	72	16	決定/加速	OK/Accelerate	ink=1 bg=0 shadow=6 size=normal
