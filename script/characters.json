@@ -1,0 +1,918 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 654280,
+ "size": 808,
+ "data": [],
+ "entries": [
+  {
+   "id": "E09FBC8_0000",
+   "offset": 0,
+   "box": "characters",
+   "max": 8,
+   "jp": "キャラテスト  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0008",
+   "offset": 8,
+   "box": "characters",
+   "max": 8,
+   "jp": "じょうほうテスト",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0010",
+   "offset": 16,
+   "box": "characters",
+   "max": 8,
+   "jp": "        ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09FBC8_0018",
+   "offset": 24,
+   "box": "characters",
+   "max": 8,
+   "jp": "        ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09FBC8_0020",
+   "offset": 32,
+   "box": "characters",
+   "max": 8,
+   "jp": "アザトス    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0028",
+   "offset": 40,
+   "box": "characters",
+   "max": 8,
+   "jp": "クエーサー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0030",
+   "offset": 48,
+   "box": "characters",
+   "max": 8,
+   "jp": "ゴウ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0038",
+   "offset": 56,
+   "box": "characters",
+   "max": 8,
+   "jp": "シキ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0040",
+   "offset": 64,
+   "box": "characters",
+   "max": 8,
+   "jp": "ジュウ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0048",
+   "offset": 72,
+   "box": "characters",
+   "max": 8,
+   "jp": "スイ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0050",
+   "offset": 80,
+   "box": "characters",
+   "max": 8,
+   "jp": "セン      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0058",
+   "offset": 88,
+   "box": "characters",
+   "max": 8,
+   "jp": "カララキラ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0060",
+   "offset": 96,
+   "box": "characters",
+   "max": 8,
+   "jp": "ロンパルタン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0068",
+   "offset": 104,
+   "box": "characters",
+   "max": 8,
+   "jp": "ワイルドボーイ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0070",
+   "offset": 112,
+   "box": "characters",
+   "max": 8,
+   "jp": "カレン     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0078",
+   "offset": 120,
+   "box": "characters",
+   "max": 8,
+   "jp": "セイロン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0080",
+   "offset": 128,
+   "box": "characters",
+   "max": 8,
+   "jp": "ゲン      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0088",
+   "offset": 136,
+   "box": "characters",
+   "max": 8,
+   "jp": "テツ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0090",
+   "offset": 144,
+   "box": "characters",
+   "max": 8,
+   "jp": "マサ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0098",
+   "offset": 152,
+   "box": "characters",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00A0",
+   "offset": 160,
+   "box": "characters",
+   "max": 8,
+   "jp": "ムハーダ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00A8",
+   "offset": 168,
+   "box": "characters",
+   "max": 8,
+   "jp": "カンタール   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00B0",
+   "offset": 176,
+   "box": "characters",
+   "max": 8,
+   "jp": "フェイ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00B8",
+   "offset": 184,
+   "box": "characters",
+   "max": 8,
+   "jp": "ドロゾフ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00C0",
+   "offset": 192,
+   "box": "characters",
+   "max": 8,
+   "jp": "レオポルド   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00C8",
+   "offset": 200,
+   "box": "characters",
+   "max": 8,
+   "jp": "アポード    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00D0",
+   "offset": 208,
+   "box": "characters",
+   "max": 8,
+   "jp": "シュミット   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00D8",
+   "offset": 216,
+   "box": "characters",
+   "max": 8,
+   "jp": "マチュマチュ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00E0",
+   "offset": 224,
+   "box": "characters",
+   "max": 8,
+   "jp": "プペプペ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00E8",
+   "offset": 232,
+   "box": "characters",
+   "max": 8,
+   "jp": "アルフレッド  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00F0",
+   "offset": 240,
+   "box": "characters",
+   "max": 8,
+   "jp": "ボルツ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_00F8",
+   "offset": 248,
+   "box": "characters",
+   "max": 8,
+   "jp": "マスター    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0100",
+   "offset": 256,
+   "box": "characters",
+   "max": 8,
+   "jp": "スターシアへい ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0108",
+   "offset": 264,
+   "box": "characters",
+   "max": 8,
+   "jp": "バカラッチ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0110",
+   "offset": 272,
+   "box": "characters",
+   "max": 8,
+   "jp": "フェンネル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0118",
+   "offset": 280,
+   "box": "characters",
+   "max": 8,
+   "jp": "ライネス    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0120",
+   "offset": 288,
+   "box": "characters",
+   "max": 8,
+   "jp": "サワラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0128",
+   "offset": 296,
+   "box": "characters",
+   "max": 8,
+   "jp": "ドリポリー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0130",
+   "offset": 304,
+   "box": "characters",
+   "max": 8,
+   "jp": "カンロ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0138",
+   "offset": 312,
+   "box": "characters",
+   "max": 8,
+   "jp": "ラウル     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0140",
+   "offset": 320,
+   "box": "characters",
+   "max": 8,
+   "jp": "エッジ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0148",
+   "offset": 328,
+   "box": "characters",
+   "max": 8,
+   "jp": "ジェニファー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0150",
+   "offset": 336,
+   "box": "characters",
+   "max": 8,
+   "jp": "チューナー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0158",
+   "offset": 344,
+   "box": "characters",
+   "max": 8,
+   "jp": "おやっさん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0160",
+   "offset": 352,
+   "box": "characters",
+   "max": 8,
+   "jp": "カレン・パパ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0168",
+   "offset": 360,
+   "box": "characters",
+   "max": 8,
+   "jp": "せいとＡ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0170",
+   "offset": 368,
+   "box": "characters",
+   "max": 8,
+   "jp": "せいとＢ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0178",
+   "offset": 376,
+   "box": "characters",
+   "max": 8,
+   "jp": "ぐんじん    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0180",
+   "offset": 384,
+   "box": "characters",
+   "max": 8,
+   "jp": "ローウェイ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0188",
+   "offset": 392,
+   "box": "characters",
+   "max": 8,
+   "jp": "ザジ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0190",
+   "offset": 400,
+   "box": "characters",
+   "max": 8,
+   "jp": "パンダちょうろう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0198",
+   "offset": 408,
+   "box": "characters",
+   "max": 8,
+   "jp": "ペールポップ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01A0",
+   "offset": 416,
+   "box": "characters",
+   "max": 8,
+   "jp": "とうぎゅう   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01A8",
+   "offset": 424,
+   "box": "characters",
+   "max": 8,
+   "jp": "カゲプミーシャ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01B0",
+   "offset": 432,
+   "box": "characters",
+   "max": 8,
+   "jp": "グウヤじん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01B8",
+   "offset": 440,
+   "box": "characters",
+   "max": 8,
+   "jp": "レイラ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01C0",
+   "offset": 448,
+   "box": "characters",
+   "max": 8,
+   "jp": "アムルえんちょう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01C8",
+   "offset": 456,
+   "box": "characters",
+   "max": 8,
+   "jp": "こうきなひと  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01D0",
+   "offset": 464,
+   "box": "characters",
+   "max": 8,
+   "jp": "ひしょ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01D8",
+   "offset": 472,
+   "box": "characters",
+   "max": 8,
+   "jp": "じぬし     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01E0",
+   "offset": 480,
+   "box": "characters",
+   "max": 8,
+   "jp": "チャナ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01E8",
+   "offset": 488,
+   "box": "characters",
+   "max": 8,
+   "jp": "フォーチュナー ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01F0",
+   "offset": 496,
+   "box": "characters",
+   "max": 8,
+   "jp": "うりこ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_01F8",
+   "offset": 504,
+   "box": "characters",
+   "max": 8,
+   "jp": "ハヤテ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0200",
+   "offset": 512,
+   "box": "characters",
+   "max": 8,
+   "jp": "マッコイ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0208",
+   "offset": 520,
+   "box": "characters",
+   "max": 8,
+   "jp": "アントン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0210",
+   "offset": 528,
+   "box": "characters",
+   "max": 8,
+   "jp": "ピーダーズ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0218",
+   "offset": 536,
+   "box": "characters",
+   "max": 8,
+   "jp": "Ｄｒ．ＫＣ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0220",
+   "offset": 544,
+   "box": "characters",
+   "max": 8,
+   "jp": "イゾラ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0228",
+   "offset": 552,
+   "box": "characters",
+   "max": 8,
+   "jp": "チンピラ１   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0230",
+   "offset": 560,
+   "box": "characters",
+   "max": 8,
+   "jp": "チンピラ２   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0238",
+   "offset": 568,
+   "box": "characters",
+   "max": 8,
+   "jp": "チンピラ３   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0240",
+   "offset": 576,
+   "box": "characters",
+   "max": 8,
+   "jp": "チンピラ４   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0248",
+   "offset": 584,
+   "box": "characters",
+   "max": 8,
+   "jp": "チンピラ５   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0250",
+   "offset": 592,
+   "box": "characters",
+   "max": 8,
+   "jp": "チンピラ６   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0258",
+   "offset": 600,
+   "box": "characters",
+   "max": 8,
+   "jp": "ウシ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0260",
+   "offset": 608,
+   "box": "characters",
+   "max": 8,
+   "jp": "おじいちゃん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0268",
+   "offset": 616,
+   "box": "characters",
+   "max": 8,
+   "jp": "おばあちゃん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0270",
+   "offset": 624,
+   "box": "characters",
+   "max": 8,
+   "jp": "おにいちゃん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0278",
+   "offset": 632,
+   "box": "characters",
+   "max": 8,
+   "jp": "おねぇちゃん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0280",
+   "offset": 640,
+   "box": "characters",
+   "max": 8,
+   "jp": "しょうねん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0288",
+   "offset": 648,
+   "box": "characters",
+   "max": 8,
+   "jp": "しょうじょ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0290",
+   "offset": 656,
+   "box": "characters",
+   "max": 8,
+   "jp": "カバ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0298",
+   "offset": 664,
+   "box": "characters",
+   "max": 8,
+   "jp": "カンガルー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02A0",
+   "offset": 672,
+   "box": "characters",
+   "max": 8,
+   "jp": "キツネ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02A8",
+   "offset": 680,
+   "box": "characters",
+   "max": 8,
+   "jp": "キリン     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02B0",
+   "offset": 688,
+   "box": "characters",
+   "max": 8,
+   "jp": "クマ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02B8",
+   "offset": 696,
+   "box": "characters",
+   "max": 8,
+   "jp": "シカ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02C0",
+   "offset": 704,
+   "box": "characters",
+   "max": 8,
+   "jp": "シマウマ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02C8",
+   "offset": 712,
+   "box": "characters",
+   "max": 8,
+   "jp": "ゾウ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02D0",
+   "offset": 720,
+   "box": "characters",
+   "max": 8,
+   "jp": "タヌキ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02D8",
+   "offset": 728,
+   "box": "characters",
+   "max": 8,
+   "jp": "トラ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02E0",
+   "offset": 736,
+   "box": "characters",
+   "max": 8,
+   "jp": "パンダ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02E8",
+   "offset": 744,
+   "box": "characters",
+   "max": 8,
+   "jp": "ひつじ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02F0",
+   "offset": 752,
+   "box": "characters",
+   "max": 8,
+   "jp": "フラミンゴ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_02F8",
+   "offset": 760,
+   "box": "characters",
+   "max": 8,
+   "jp": "ペンギン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0300",
+   "offset": 768,
+   "box": "characters",
+   "max": 8,
+   "jp": "ライオン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0308",
+   "offset": 776,
+   "box": "characters",
+   "max": 8,
+   "jp": "ラクダ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0310",
+   "offset": 784,
+   "box": "characters",
+   "max": 8,
+   "jp": "ネコ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0318",
+   "offset": 792,
+   "box": "characters",
+   "max": 8,
+   "jp": "ナース     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FBC8_0320",
+   "offset": 800,
+   "box": "characters",
+   "max": 8,
+   "jp": "ティチャー   ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

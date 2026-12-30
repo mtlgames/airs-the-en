@@ -1,0 +1,1276 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 736088,
+ "size": 1176,
+ "data": [
+  [
+   0,
+   8
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   13,
+   3
+  ],
+  [
+   16,
+   2
+  ],
+  [
+   19,
+   5
+  ],
+  [
+   24,
+   2
+  ],
+  [
+   31,
+   1
+  ],
+  [
+   32,
+   32
+  ],
+  [
+   64,
+   2
+  ],
+  [
+   74,
+   2
+  ],
+  [
+   84,
+   2
+  ],
+  [
+   92,
+   2
+  ],
+  [
+   94,
+   2
+  ],
+  [
+   96,
+   2
+  ],
+  [
+   103,
+   3
+  ],
+  [
+   106,
+   2
+  ],
+  [
+   113,
+   3
+  ],
+  [
+   116,
+   2
+  ],
+  [
+   124,
+   2
+  ],
+  [
+   126,
+   2
+  ],
+  [
+   135,
+   1
+  ],
+  [
+   136,
+   6
+  ],
+  [
+   146,
+   6
+  ],
+  [
+   152,
+   6
+  ],
+  [
+   165,
+   3
+  ],
+  [
+   168,
+   6
+  ],
+  [
+   182,
+   2
+  ],
+  [
+   184,
+   6
+  ],
+  [
+   194,
+   6
+  ],
+  [
+   200,
+   6
+  ],
+  [
+   214,
+   2
+  ],
+  [
+   216,
+   6
+  ],
+  [
+   231,
+   1
+  ],
+  [
+   232,
+   6
+  ],
+  [
+   247,
+   1
+  ],
+  [
+   248,
+   6
+  ],
+  [
+   258,
+   6
+  ],
+  [
+   264,
+   6
+  ],
+  [
+   278,
+   2
+  ],
+  [
+   280,
+   6
+  ],
+  [
+   294,
+   2
+  ],
+  [
+   296,
+   6
+  ],
+  [
+   312,
+   6
+  ],
+  [
+   327,
+   1
+  ],
+  [
+   328,
+   6
+  ],
+  [
+   334,
+   10
+  ],
+  [
+   344,
+   6
+  ],
+  [
+   350,
+   10
+  ],
+  [
+   360,
+   6
+  ],
+  [
+   366,
+   10
+  ],
+  [
+   376,
+   6
+  ],
+  [
+   386,
+   6
+  ],
+  [
+   392,
+   6
+  ],
+  [
+   404,
+   4
+  ],
+  [
+   408,
+   6
+  ],
+  [
+   417,
+   7
+  ],
+  [
+   424,
+   6
+  ],
+  [
+   434,
+   6
+  ],
+  [
+   440,
+   6
+  ],
+  [
+   450,
+   6
+  ],
+  [
+   456,
+   6
+  ],
+  [
+   472,
+   6
+  ],
+  [
+   485,
+   3
+  ],
+  [
+   488,
+   6
+  ],
+  [
+   497,
+   7
+  ],
+  [
+   504,
+   6
+  ],
+  [
+   518,
+   2
+  ],
+  [
+   520,
+   6
+  ],
+  [
+   532,
+   4
+  ],
+  [
+   536,
+   6
+  ],
+  [
+   547,
+   5
+  ],
+  [
+   552,
+   6
+  ],
+  [
+   565,
+   3
+  ],
+  [
+   568,
+   6
+  ],
+  [
+   583,
+   1
+  ],
+  [
+   584,
+   6
+  ],
+  [
+   598,
+   2
+  ],
+  [
+   600,
+   6
+  ],
+  [
+   614,
+   2
+  ],
+  [
+   616,
+   6
+  ],
+  [
+   622,
+   10
+  ],
+  [
+   632,
+   6
+  ],
+  [
+   642,
+   6
+  ],
+  [
+   648,
+   6
+  ],
+  [
+   658,
+   6
+  ],
+  [
+   664,
+   6
+  ],
+  [
+   678,
+   2
+  ],
+  [
+   680,
+   6
+  ],
+  [
+   694,
+   2
+  ],
+  [
+   696,
+   6
+  ],
+  [
+   706,
+   6
+  ],
+  [
+   712,
+   6
+  ],
+  [
+   725,
+   3
+  ],
+  [
+   728,
+   6
+  ],
+  [
+   740,
+   4
+  ],
+  [
+   744,
+   6
+  ],
+  [
+   757,
+   3
+  ],
+  [
+   760,
+   6
+  ],
+  [
+   774,
+   2
+  ],
+  [
+   776,
+   6
+  ],
+  [
+   790,
+   2
+  ],
+  [
+   792,
+   6
+  ],
+  [
+   805,
+   3
+  ],
+  [
+   808,
+   6
+  ],
+  [
+   824,
+   6
+  ],
+  [
+   839,
+   1
+  ],
+  [
+   840,
+   6
+  ],
+  [
+   853,
+   3
+  ],
+  [
+   856,
+   6
+  ],
+  [
+   862,
+   10
+  ],
+  [
+   872,
+   6
+  ],
+  [
+   878,
+   10
+  ],
+  [
+   888,
+   6
+  ],
+  [
+   898,
+   6
+  ],
+  [
+   904,
+   12
+  ],
+  [
+   916,
+   2
+  ],
+  [
+   926,
+   2
+  ],
+  [
+   936,
+   2
+  ],
+  [
+   946,
+   2
+  ],
+  [
+   956,
+   2
+  ],
+  [
+   966,
+   2
+  ],
+  [
+   976,
+   2
+  ],
+  [
+   986,
+   2
+  ],
+  [
+   996,
+   2
+  ],
+  [
+   1006,
+   2
+  ],
+  [
+   1016,
+   2
+  ],
+  [
+   1026,
+   2
+  ],
+  [
+   1036,
+   2
+  ],
+  [
+   1046,
+   2
+  ],
+  [
+   1056,
+   2
+  ],
+  [
+   1066,
+   2
+  ],
+  [
+   1076,
+   2
+  ],
+  [
+   1086,
+   2
+  ],
+  [
+   1096,
+   2
+  ],
+  [
+   1106,
+   2
+  ],
+  [
+   1116,
+   2
+  ],
+  [
+   1126,
+   2
+  ],
+  [
+   1136,
+   2
+  ],
+  [
+   1146,
+   2
+  ],
+  [
+   1156,
+   2
+  ],
+  [
+   1166,
+   2
+  ]
+ ],
+ "entries": [
+  {
+   "id": "E0B3B58_000A",
+   "offset": 10,
+   "box": "rewards",
+   "max": 3,
+   "jp": "エア：",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0012",
+   "offset": 18,
+   "box": "rewards",
+   "max": 1,
+   "jp": "：",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_001A",
+   "offset": 26,
+   "box": "rewards",
+   "max": 5,
+   "jp": "アイテム：",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0042",
+   "offset": 66,
+   "box": "inventory_full",
+   "max": 8,
+   "jp": "これ   アイテ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_004C",
+   "offset": 76,
+   "box": "inventory_full",
+   "max": 8,
+   "jp": "ムをもてないので",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0056",
+   "offset": 86,
+   "box": "inventory_full",
+   "max": 6,
+   "jp": "をあきらめた",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0062",
+   "offset": 98,
+   "box": "level_up",
+   "max": 5,
+   "jp": "ＬＥＶＥＬ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_006C",
+   "offset": 108,
+   "box": "level_up",
+   "max": 5,
+   "jp": "ＵＰ ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0076",
+   "offset": 118,
+   "box": "level_up",
+   "max": 6,
+   "jp": "アップＧＰ：",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0080",
+   "offset": 128,
+   "box": "level_up",
+   "max": 7,
+   "jp": "ゴッドスキル：",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_008E",
+   "offset": 142,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "りだつ１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_009E",
+   "offset": 158,
+   "box": "battle_skills",
+   "max": 7,
+   "jp": "せっきんふくう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_00AE",
+   "offset": 174,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "こうげきかいひ１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_00BE",
+   "offset": 190,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "りだつ２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_00CE",
+   "offset": 206,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "こうげきかいひ２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_00DE",
+   "offset": 222,
+   "box": "battle_skills",
+   "max": 9,
+   "jp": "しゅうちゅうほうか",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_00EE",
+   "offset": 238,
+   "box": "battle_skills",
+   "max": 9,
+   "jp": "かいてんそうしゃ１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_00FE",
+   "offset": 254,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "りだつ３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_010E",
+   "offset": 270,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "せっきんふくう２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_011E",
+   "offset": 286,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "こうげきかいひ３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_012E",
+   "offset": 302,
+   "box": "battle_skills",
+   "max": 10,
+   "jp": "しゅうちゅうほうか２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_013E",
+   "offset": 318,
+   "box": "battle_skills",
+   "max": 9,
+   "jp": "かいてんそうしゃ２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_017E",
+   "offset": 382,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "  ナシ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_018E",
+   "offset": 398,
+   "box": "battle_skills",
+   "max": 6,
+   "jp": "しんこきゅう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_019E",
+   "offset": 414,
+   "box": "battle_skills",
+   "max": 3,
+   "jp": "ひめい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_01AE",
+   "offset": 430,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "らんしゃ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_01BE",
+   "offset": 446,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "わるぐち",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_01CE",
+   "offset": 462,
+   "box": "battle_skills",
+   "max": 10,
+   "jp": "おおきくしんこきゅう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_01DE",
+   "offset": 478,
+   "box": "battle_skills",
+   "max": 7,
+   "jp": "こいのつぶやき",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_01EE",
+   "offset": 494,
+   "box": "battle_skills",
+   "max": 3,
+   "jp": "ばせい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_01FE",
+   "offset": 510,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "きょうらんしゃ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_020E",
+   "offset": 526,
+   "box": "battle_skills",
+   "max": 6,
+   "jp": "あいのビンタ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_021E",
+   "offset": 542,
+   "box": "battle_skills",
+   "max": 5,
+   "jp": "なげキッス",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_022E",
+   "offset": 558,
+   "box": "battle_skills",
+   "max": 7,
+   "jp": "あいのささやき",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_023E",
+   "offset": 574,
+   "box": "battle_skills",
+   "max": 9,
+   "jp": "いかりの２れんぱつ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_024E",
+   "offset": 590,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "ごくらんしゃ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_025E",
+   "offset": 606,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "オールファイア！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_027E",
+   "offset": 638,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "  ナシ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_028E",
+   "offset": 654,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "しゅうり",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_029E",
+   "offset": 670,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "そうてんてつだい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_02AE",
+   "offset": 686,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "こうそくそうてん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_02BE",
+   "offset": 702,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "ひっかき",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_02CE",
+   "offset": 718,
+   "box": "battle_skills",
+   "max": 7,
+   "jp": "ぜんぶしゅうり",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_02DE",
+   "offset": 734,
+   "box": "battle_skills",
+   "max": 6,
+   "jp": "だいしゅうり",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_02EE",
+   "offset": 750,
+   "box": "battle_skills",
+   "max": 7,
+   "jp": "きじゅうせいび",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_02FE",
+   "offset": 766,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "ハイパーそうてん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_030E",
+   "offset": 782,
+   "box": "battle_skills",
+   "max": 8,
+   "jp": "かんぜんしゅうり",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_031E",
+   "offset": 798,
+   "box": "battle_skills",
+   "max": 7,
+   "jp": "ぜんぶそうてん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_032E",
+   "offset": 814,
+   "box": "battle_skills",
+   "max": 10,
+   "jp": "そうてんかんりょう！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_033E",
+   "offset": 830,
+   "box": "battle_skills",
+   "max": 9,
+   "jp": "ぜんぶだいしゅうり",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_034E",
+   "offset": 846,
+   "box": "battle_skills",
+   "max": 7,
+   "jp": "ツインそうてん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_037E",
+   "offset": 894,
+   "box": "battle_skills",
+   "max": 4,
+   "jp": "  ナシ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0396",
+   "offset": 918,
+   "box": "attacks",
+   "max": 8,
+   "jp": "スパークエナジー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03A0",
+   "offset": 928,
+   "box": "attacks",
+   "max": 8,
+   "jp": "サンダーエナジー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03AA",
+   "offset": 938,
+   "box": "attacks",
+   "max": 8,
+   "jp": "プラズマエナジー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03B4",
+   "offset": 948,
+   "box": "attacks",
+   "max": 8,
+   "jp": "プラズマワイド ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03BE",
+   "offset": 958,
+   "box": "attacks",
+   "max": 8,
+   "jp": "プラズマリターン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03C8",
+   "offset": 968,
+   "box": "attacks",
+   "max": 8,
+   "jp": "コールドショット",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03D2",
+   "offset": 978,
+   "box": "attacks",
+   "max": 8,
+   "jp": "アイスショット ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03DC",
+   "offset": 988,
+   "box": "attacks",
+   "max": 8,
+   "jp": "フリーズショット",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03E6",
+   "offset": 998,
+   "box": "attacks",
+   "max": 8,
+   "jp": "アイスドリル  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03F0",
+   "offset": 1008,
+   "box": "attacks",
+   "max": 8,
+   "jp": "アイスストーム ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_03FA",
+   "offset": 1018,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ソニックウェーヴ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0404",
+   "offset": 1028,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ソニックプレス ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_040E",
+   "offset": 1038,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ソニックヴーム ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0418",
+   "offset": 1048,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ノヴァ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0422",
+   "offset": 1058,
+   "box": "attacks",
+   "max": 8,
+   "jp": "パワーノヴァ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_042C",
+   "offset": 1068,
+   "box": "attacks",
+   "max": 8,
+   "jp": "スリープボム  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0436",
+   "offset": 1078,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ネオスリープボム",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0440",
+   "offset": 1088,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ブラインドボム ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_044A",
+   "offset": 1098,
+   "box": "attacks",
+   "max": 8,
+   "jp": "パラリシスボム ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0454",
+   "offset": 1108,
+   "box": "attacks",
+   "max": 8,
+   "jp": "バイオボム   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_045E",
+   "offset": 1118,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ファイアキャノン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0468",
+   "offset": 1128,
+   "box": "attacks",
+   "max": 8,
+   "jp": "フレイムキャノン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0472",
+   "offset": 1138,
+   "box": "attacks",
+   "max": 8,
+   "jp": "フレアキャノン ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_047C",
+   "offset": 1148,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ブレイクキャノン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0486",
+   "offset": 1158,
+   "box": "attacks",
+   "max": 8,
+   "jp": "マキシキャノン ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B3B58_0490",
+   "offset": 1168,
+   "box": "attacks",
+   "max": 8,
+   "jp": "ラストキャノン ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

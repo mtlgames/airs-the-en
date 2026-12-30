@@ -1,0 +1,585 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 729892,
+ "size": 384,
+ "data": [],
+ "entries": [
+  {
+   "id": "E0B2324_0000",
+   "offset": 0,
+   "box": "random_names",
+   "max": 6,
+   "jp": "チャーハン ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0006",
+   "offset": 6,
+   "box": "random_names",
+   "max": 6,
+   "jp": "アンディ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_000C",
+   "offset": 12,
+   "box": "random_names",
+   "max": 6,
+   "jp": "タクビィ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0012",
+   "offset": 18,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ダーワ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0018",
+   "offset": 24,
+   "box": "random_names",
+   "max": 6,
+   "jp": "カッシーニ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_001E",
+   "offset": 30,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ロズウェル ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0024",
+   "offset": 36,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ロバート  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_002A",
+   "offset": 42,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ミッチー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0030",
+   "offset": 48,
+   "box": "random_names",
+   "max": 6,
+   "jp": "むくちなこ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0036",
+   "offset": 54,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ペンチ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_003C",
+   "offset": 60,
+   "box": "random_names",
+   "max": 6,
+   "jp": "うずらデカ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0042",
+   "offset": 66,
+   "box": "random_names",
+   "max": 6,
+   "jp": "けんいちくん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0048",
+   "offset": 72,
+   "box": "random_names",
+   "max": 6,
+   "jp": "さぶろう  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_004E",
+   "offset": 78,
+   "box": "random_names",
+   "max": 6,
+   "jp": "こうじ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0054",
+   "offset": 84,
+   "box": "random_names",
+   "max": 6,
+   "jp": "スズキ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_005A",
+   "offset": 90,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ぶちくん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0060",
+   "offset": 96,
+   "box": "random_names",
+   "max": 6,
+   "jp": "タピオカ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0066",
+   "offset": 102,
+   "box": "random_names",
+   "max": 6,
+   "jp": "メル    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_006C",
+   "offset": 108,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ショコラ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0072",
+   "offset": 114,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ライチー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0078",
+   "offset": 120,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ナナ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_007E",
+   "offset": 126,
+   "box": "random_names",
+   "max": 6,
+   "jp": "インパ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0084",
+   "offset": 132,
+   "box": "random_names",
+   "max": 6,
+   "jp": "アムラン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_008A",
+   "offset": 138,
+   "box": "random_names",
+   "max": 6,
+   "jp": "イオ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0090",
+   "offset": 144,
+   "box": "random_names",
+   "max": 6,
+   "jp": "クリン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0096",
+   "offset": 150,
+   "box": "random_names",
+   "max": 6,
+   "jp": "サンタ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_009C",
+   "offset": 156,
+   "box": "random_names",
+   "max": 6,
+   "jp": "サトウ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00A2",
+   "offset": 162,
+   "box": "random_names",
+   "max": 6,
+   "jp": "タナカ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00A8",
+   "offset": 168,
+   "box": "random_names",
+   "max": 6,
+   "jp": "しらとり  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00AE",
+   "offset": 174,
+   "box": "random_names",
+   "max": 6,
+   "jp": "スザンナ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00B4",
+   "offset": 180,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ドロシー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00BA",
+   "offset": 186,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ベッキー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00C0",
+   "offset": 192,
+   "box": "random_names",
+   "max": 6,
+   "jp": "モモ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00C6",
+   "offset": 198,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ちゃねずみ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00CC",
+   "offset": 204,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ザザ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00D2",
+   "offset": 210,
+   "box": "random_names",
+   "max": 6,
+   "jp": "もじゃもじゃ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00D8",
+   "offset": 216,
+   "box": "random_names",
+   "max": 6,
+   "jp": "パキ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00DE",
+   "offset": 222,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ラヴゥ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00E4",
+   "offset": 228,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ギョウザ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00EA",
+   "offset": 234,
+   "box": "random_names",
+   "max": 6,
+   "jp": "デカプー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00F0",
+   "offset": 240,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ムサシ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00F6",
+   "offset": 246,
+   "box": "random_names",
+   "max": 6,
+   "jp": "エウロパ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_00FC",
+   "offset": 252,
+   "box": "random_names",
+   "max": 6,
+   "jp": "タナカ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0102",
+   "offset": 258,
+   "box": "random_names",
+   "max": 6,
+   "jp": "いちろう  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0108",
+   "offset": 264,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ごろごろ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_010E",
+   "offset": 270,
+   "box": "random_names",
+   "max": 6,
+   "jp": "おちびちゃん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0114",
+   "offset": 276,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ももんが  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_011A",
+   "offset": 282,
+   "box": "random_names",
+   "max": 6,
+   "jp": "こねずみ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0120",
+   "offset": 288,
+   "box": "random_names",
+   "max": 6,
+   "jp": "のぼりべつ１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0126",
+   "offset": 294,
+   "box": "random_names",
+   "max": 6,
+   "jp": "タイタニアン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_012C",
+   "offset": 300,
+   "box": "random_names",
+   "max": 6,
+   "jp": "いちばんぼし",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0132",
+   "offset": 306,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ギブリ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0138",
+   "offset": 312,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ウエルカンド",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_013E",
+   "offset": 318,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ラヴクト  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0144",
+   "offset": 324,
+   "box": "random_names",
+   "max": 6,
+   "jp": "シューレビー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_014A",
+   "offset": 330,
+   "box": "random_names",
+   "max": 6,
+   "jp": "キラーホーク",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0150",
+   "offset": 336,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ＥＢＳーＲ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0156",
+   "offset": 342,
+   "box": "random_names",
+   "max": 6,
+   "jp": "カップラー ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_015C",
+   "offset": 348,
+   "box": "random_names",
+   "max": 6,
+   "jp": "べっぷ  ２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0162",
+   "offset": 354,
+   "box": "random_names",
+   "max": 6,
+   "jp": "くさつ  ３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0168",
+   "offset": 360,
+   "box": "random_names",
+   "max": 6,
+   "jp": "いかほ  ４",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_016E",
+   "offset": 366,
+   "box": "random_names",
+   "max": 6,
+   "jp": "のざわ  ５",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_0174",
+   "offset": 372,
+   "box": "random_names",
+   "max": 6,
+   "jp": "あさむし ６",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B2324_017A",
+   "offset": 378,
+   "box": "random_names",
+   "max": 6,
+   "jp": "ネクスト  ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -28,7 +28,12 @@ control ops; max single script = **9,250 B**, RAM buffer limit = `0x80171800..0x
    - **1 Museum / Info container** (`CDIMG` entry `97`, scene mode `0x800DF390 == 0x80`): always at `+70` sectors
      (`0x8019B000` in staging buffer).
 
-| Entry | CDIMG sec | Rel sec | Avail B | Used B | Scripts | Decomp B | Role |
+**Allocation warning.** Extent below counts from the header through the end of the CDIMG entry. Towns
+also hold a separate opcode-2 stream there. Use the exclusive `limit` in each extracted file for insertion.
+`tools/extract.py` derives it from the loader command and verifies that only zero bytes follow the last
+script up to that boundary. All 100 resident streams run contiguously up to their pointer table.
+
+| Entry | CDIMG sec | Rel sec | Extent B | Used B | Scripts | Decomp B | Role |
 |---|---:|---:|---:|---:|---:|---:|---|
 | 3 | 2683 | +127 | 88,064 | 83,466 | 163 | 151,758 | Town 0 (Welcand) |
 | 5 | 3099 | +101 | 77,824 | 72,131 | 160 | 121,080 | Town 1 |
@@ -76,7 +81,7 @@ buffer)!
 | `0x819A` | `★` | 4 | `0x8001B0F0` (1 char) | **Insert character from player/Tapler name buffer** `0x800E06F8[(arg - 0x11) * 2]` (`★０..★５`, `★Ｇ..★Ｌ`) |
 | `0x819B` | `○` | 6 | `0x8001B114` (2 digits) | Set text typing delay (`0x800E25AC`) |
 | `0x819C` | `●` | 4 | `0x8001B0F0` (1 digit) | Set `0x800DF3C8` |
-| `0x819E` | `◎` | 6 | `0x8001B114` (2 digits) | Sub-command (`0x8001CC04`) |
+| `0x819E` | `◇` | 6 | `0x8001B114` (2 digits) | Sub-command (`0x8001CC04`) |
 | `0x819F` | `◆` | 10 | `0x8001CEE4` (4 digits) | Play SFX/BGM (`0x80032D84`) |
 | `0x81A0` | `□` | 10 | `0x8001CF90` (sign+3d) | Give (`< 1000`, `0x8002F3C8`) or remove (`>= 1000`, `0x8002F61C`) item/part |
 | `0x81A6` | `※` | 10 | `0x8001CEE4` (4 digits) | Trigger shop / facility / battle (`0x80036960`) |
@@ -127,15 +132,51 @@ and every `ori rX, $zero, 0xF000` instruction in `SLPS_019.16`.
 | EXE RAM (file offset) | Size / Stride | Contents |
 |---|---|---|
 | `0x800A5FD4..0x800A68E4` (`0x0967D4..0x0970E4`) | 232 × 10 B (00-padded) | **Item & Tapler Part names** (`パスポート` .. `タイニーシェル` .. weapons, matching `0x800AB32C` descriptions 1:1) |
-| `0x800A68E4..0x800A6910` (`0x0970E4..0x097110`) | 10 B records | Tune/shop labels (`ＥＸＩＴ`, `ノーマルパーツ`, `Ｌｖ．２チューン`, `チューンＭＡＸです`) |
+| `0x800A68E4..0x800A6910` (`0x0970E4..0x097110`) | 10 B, 2 pad, 3 × 10 B, 2 pad | EXIT (some draws read only 8 B) and three tune labels starting at `0x800A68F0` (caller `0x8002E5BC`) |
 | `0x800A6910..0x800A6B04` (`0x097110..0x097304`) | 50 × 10 B (00-padded) | **God Skills / Commands (copy 1 — menu)** (`りだつ１`, `せっきんふくう１`, ..., `オールファイア！`, `？？？？？？`, `ナシ`) |
 | `0x800A71FC..0x800A7214` (`0x0979FC..0x097A14`) | 4 × 6 B | **Default names:** `ティガロ` (Tigaro), `アイラン` (Airan), `ピッキィ` (Picky), `タプラーＪｒ` (Tapler Jr) |
 | `0x800ADA9C..0x800ADAB0` (`0x09E29C..0x09E2B0`) | 3 × 6 B | **Preset Tapler model names:** `エッジＳＰ`, `リトルエッジ`, `ラヴクトＳＰ` |
-| `0x800C19BC..0x800C1B24` (`0x0B21BC..0x0B2324`) | 3 pages | **Name entry keyboard layout & tab labels** (`ひらがなＲ１`, `←Ｌ１カタカナアルファベットＲ１`, `←Ｌ１ひらがな`; already includes `A-Z`, `a-z`, `0-9`) |
+| `0x800AF3C8..0x800AF6F0` (`0x09FBC8..0x09FEF0`) | 101 × 8 B | Character/test names from キャラテスト through ティチャー, including two blank slots. Usage of individual entries still needs marker proof. |
+| `0x800AF6F4..0x800AF794` (`0x09FEF4..0x09FF94`) | 20 × 8 B | Inventory and equipment categories. Four bytes before the start are data. Callers at `0x8002C610`, `0x8002C66C`, `0x8002C6E8`, `0x8002C7BC` use `0x80030FCC`. |
+| `0x800B0EA4..0x800B1694` (`0x0A16A4..0x0A1E94`) | 254 × 8 B | Town NPC names. `0x80030E48` copies 16 absolute pointers from `0x80011358` (file `0x1B58`). All point at アイラン, last two reuse the first list. |
+| `0x800B1694..0x800B1734` (`0x0A1E94..0x0A1F34`) | 20 × 8 B | Race teams. Slot zero filled at runtime by `0x800316F0` and `0x80031898`, followed by 19 names. |
+| `0x800C19BC..0x800C1B24` (`0x0B21BC..0x0B2324`) | 3 × 120 B | `0x800447CC` draws 117 cells per page. 100 keyboard cells, 7 left and 10 right tab cells, then 3 unused bytes. Preserve the extra sprite `[F8]` after R1. |
 | `0x800C1B24..0x800C1CA4` (`0x0B2324..0x0B24A4`) | ~64 × 6 B | **Preset / random name generator list** (`チャーハン`, `アンディ`, ..., `ウエルカンド`, `ラヴクト`, ...) |
 | `0x800C3358..0x800C33E0` (`0x0B3B58..0x0B3BE0`) | `0xFF`-terminated | **Battle HUD & victory/level-up messages** (`エア：`, `アイテム：`, `これ...アイテムをもてないので...をあきらめた`, `ＬＥＶＥＬ`, `ＵＰ！！`, `アップＧＰ：`, `ゴッドスキル：`) |
-| `0x800C33E1..0x800C36DF` (`0x0B3BE1..0x0B3EDF`) | `0xFF`-terminated in records | **God Skills / Commands (copy 2 — battle)** (`りだつ１`, `せっきんふくう`, ..., `しゅうり`, `そうてんてつだい`, ..., `ナシ`) — **duplicate copy; must translate both!** |
-| `0x800C36EE..0x800C37F0` (`0x0B3EEE..0x0B3FF0`) | 26 × 10 B (2 B header + 8 B name) | **Battle weapon / special attack names** (`スパークエナジー`, `サンダーエナジー`, ..., `ラストキャノン`) |
+| `0x800C33E0..0x800C36E0` (`0x0B3BE0..0x0B3EE0`) | 48 × 16 B | Battle skills. Six data bytes then up to 10 glyphs, stopping at FF (`0x8007FC2C`). 42 populated fields. Translate separately from menu skills. |
+| `0x800C36EC..0x800C37F0` (`0x0B3EEC..0x0B3FF0`) | 26 × 10 B | Two header bytes then eight attack-name cells starting at `0x800C36EE`. The preceding 12 bytes after the skills are indices. |
+| `0x800DEF90..0x800DEF94` (`0x0CF790..0x0CF794`) | 4 B | リタイア, copied at `0x80031DAC`. |
 
-*(Note: verify in Phase 4/5 whether any additional short 1-byte strings exist near `0x800DEF58` (`リタイア`) or inside
-`0x800A0000..0x800DF000` when the marker build runs.)*
+The battle result text has two position bytes per record. Three 8-byte records at `0x800C3360` hold
+reward labels. Three 10-byte records at `0x800C3398` form one inventory-full message (アイテ / ム).
+Four 10-byte records at `0x800C33B8` hold level-up labels. The intervening data and FF terminators
+must survive insertion. Verified the strides at `0x8007DE0C`, `0x8007DA60` and `0x8007D3BC`.
+
+## Phase 4 source format and coverage
+
+Run `python -X utf8 tools/extract.py --check` for just the corpus or `python -X utf8 tools/check.py`
+for the full suite. The default dump refuses existing files. Only use `--force` to intentionally
+discard all translations. `--lang` selects the translation field (default `en`).
+
+- `script/*.json` contains 25 dialogue banks and 17 fixed blocks. All offsets and sizes are bytes.
+  The file-level or script-level offset points into the named disc file. `packed` is the original
+  stream size, `size` the uncompressed length, `ptr` the file offset of the pointer.
+- Each dialogue `layout` interleaves control runs and entry IDs. Runs start with `[` or a fullwidth
+  space. IDs combine bank, decimal script number and original hex byte offset within the decompressed
+  stream. Read through the full stream including branches after end commands. `speaker` records the last
+  portrait argument in storage order, a context hint only. Inline tokens use ASCII arguments where
+  possible. Keep the paired Ⅲ inside time checks and the original unusual `[name:￥]` in `sky1_210_0014`
+  until checked in-game. The name operand consumes that word.
+- Fixed IDs use E or C, the block's hex file offset and the field's hex offset within the raw block.
+  `max` is the original field length in bytes, excluding FF. `data` holds [offset, length] pairs for
+  headers, padding, reserved slots and terminators. Preserve these directly from the original block.
+  Rows with `status=data` are keyboard layouts or blank slots. Keep spacing, punctuation-only rows
+  and `[pad]` (LE 8754). The card title is a template with runtime fields. Check their offsets before editing.
+- `tbl/jp.tbl` contains the SJIS words in use including the game's 8187 heart. `tbl/bitmap.tbl`
+  derives from the 248-word EXE glyph table. The second space code B7 and out-of-table sprites
+  use byte escapes. The check regenerates both maps, compares source fields and re-encodes every
+  original text span. Of 55,612 fixed bytes, 54,956 are decoded and 656 explicitly retained as data.
+- An unmasked search for name bytes, SJIS kana and sprite runs across the EXE, CDIMG and decompressed
+  resources found the additional tables above. `python -X utf8 tools/bitmap_scan.py 0x9FBC8 0x9FEF0`
+  inspects an EXE range. Without arguments it lists possible missed kana runs in the EXE data area.
+  The scan is heuristic. Marker screens must still check short strings, code-built labels and graphics.

@@ -1,0 +1,4459 @@
+{
+ "file": "CDIMG.BIN",
+ "encoding": "dialogue",
+ "limit": 7198720,
+ "scripts": [
+  {
+   "number": 100,
+   "offset": 7176192,
+   "size": 1204,
+   "packed": 639,
+   "ptr": 7174144,
+   "layout": [
+    "[set:2504][reset][flag:0324][cmd:09][jump:03][reset][flag:0323][cmd:09][jump:04][reset][flag:0417][cmd:09][jump:00][reset][flag:0444][cmd:09][jump:05][jump:00][label:00][reset][flag:0421][cmd:09][jump:01][event:2902][cmd:05][label:01][set:0421][event:2902][portrait:0002]",
+    "town02_100_00C2",
+    "[page][reset][flag:0394][cmd:09][cmd:05][reset][flag:0395][cmd:09][jump:02][cmd:05][label:02]",
+    "town02_100_017E",
+    "[page][cmd:05][label:03][cmd:02][portrait:0002]",
+    "town02_100_01CA",
+    "[cmd:99][cmd:25][page]",
+    "town02_100_0238",
+    "[page]",
+    "town02_100_027C",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:04][cmd:02][portrait:0002]",
+    "town02_100_02E6",
+    "[page][cmd:99][cmd:25]",
+    "town02_100_0372",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:05][cmd:02][portrait:0002]",
+    "town02_100_03D4",
+    "[cmd:99][cmd:25][speed:30]　[speed:01][cmd:90]",
+    "town02_100_0462",
+    "[cmd:30][cmd:90][cmd:26][cmd:05]"
+   ]
+  },
+  {
+   "number": 101,
+   "offset": 7176831,
+   "size": 1648,
+   "packed": 795,
+   "ptr": 7174148,
+   "layout": [
+    "[set:2504][reset][flag:0423][cmd:09][jump:00][reset][flag:3039][cmd:09][jump:10][cmd:99][chain:0099][label:10][cmd:02][portrait:0002]",
+    "town02_101_0060",
+    "[cmd:99][cmd:25][speed:30]　[speed:01][cmd:90][sound:0011][portrait:0003]",
+    "town02_101_00D2",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:00][reset][flag:0425][cmd:09][jump:01][sound:0138][portrait:0078]",
+    "town02_101_0152",
+    "[page][portrait:0002]",
+    "town02_101_01C8",
+    "[page]",
+    "town02_101_01FE",
+    "[cmd:99][cmd:25][page][set:0423][sound:0011][portrait:0003]",
+    "town02_101_0266",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:01][reset][flag:0430][cmd:09][jump:02][cmd:02][portrait:0002]",
+    "town02_101_02E2",
+    "[cmd:99][cmd:25][page][sound:0011][portrait:0003]",
+    "town02_101_0348",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:02][event:2902][portrait:0002]",
+    "town02_101_03B6",
+    "[page]",
+    "town02_101_0402",
+    "[page][sound:0011][portrait:0003]",
+    "town02_101_047A",
+    "[page][portrait:0002]",
+    "town02_101_04B4",
+    "[page]",
+    "town02_101_0528",
+    "[page][sound:0011][portrait:0003]",
+    "town02_101_0598",
+    "[page][cmd:02][cmd:99][cmd:25][portrait:0002]",
+    "town02_101_05E8",
+    "[set:0430][speed:30]　[speed:01][cmd:30][cmd:90][cmd:26][cmd:05]"
+   ]
+  },
+  {
+   "number": 102,
+   "offset": 7177626,
+   "size": 214,
+   "packed": 152,
+   "ptr": 7174152,
+   "layout": [
+    "[reset][flag:0423][cmd:09][jump:01][portrait:0002]",
+    "town02_102_0022",
+    "[page][cmd:05][label:01][portrait:0002]",
+    "town02_102_0088",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 103,
+   "offset": 7177778,
+   "size": 670,
+   "packed": 491,
+   "ptr": 7174156,
+   "layout": [
+    "[reset][flag:0423][cmd:09][jump:01][jump:03][label:01][reset][flag:0424][cmd:09][jump:02][portrait:0092]",
+    "town02_103_0046",
+    "[page]",
+    "town02_103_0074",
+    "[page][cmd:05][label:02][portrait:0092]",
+    "town02_103_00D2",
+    "[page][set:0424][cmd:05][label:03][reset][flag:0297][cmd:09][jump:04][portrait:0092]",
+    "town02_103_016E",
+    "[page][cmd:05][label:04][portrait:0092]",
+    "town02_103_01D6",
+    "[page]",
+    "town02_103_023E",
+    "[page][set:0297][cmd:05]"
+   ]
+  },
+  {
+   "number": 104,
+   "offset": 7178269,
+   "size": 398,
+   "packed": 262,
+   "ptr": 7174160,
+   "layout": [
+    "[reset][flag:0444][cmd:09][jump:01][reset][flag:0405][cmd:09][jump:00][portrait:0002]",
+    "town02_104_003A",
+    "[page][cmd:05][label:00][portrait:0002]",
+    "town02_104_00B4",
+    "[page][cmd:05][label:01][portrait:0002]",
+    "town02_104_0122",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 105,
+   "offset": 7178531,
+   "size": 382,
+   "packed": 243,
+   "ptr": 7174164,
+   "layout": [
+    "[reset][flag:0428][cmd:09][jump:01][jump:00][label:00][portrait:0092]",
+    "town02_105_002E",
+    "[page][cmd:05][label:01][reset][flag:0405][cmd:09][jump:02][portrait:0092]",
+    "town02_105_0096",
+    "[page][set:0428][cmd:05][label:02][portrait:0092]",
+    "town02_105_0116",
+    "[page][set:0428][cmd:05]"
+   ]
+  },
+  {
+   "number": 106,
+   "offset": 7178774,
+   "size": 1164,
+   "packed": 607,
+   "ptr": 7174168,
+   "layout": [
+    "[sound:0017][set:0491][reset][time:0000Ⅲ0059][time:0900Ⅲ1259][cmd:09][jump:02][reset][flag:0425][cmd:09][jump:06][reset][flag:0429][cmd:09][jump:04][reset][flag:0296][cmd:09][jump:01][cmd:05][label:01][cmd:17][portrait:0092]",
+    "town02_106_00AE",
+    "[page][set:0296][cmd:05][label:02][reset][time:0200Ⅲ0859][cmd:09][jump:03][cmd:07][reset][flag:0423][cmd:09][jump:07][event:2902][portrait:0002]",
+    "town02_106_0146",
+    "[page][sub:02][cmd:05][label:07][clock][event:2902][portrait:0002]",
+    "town02_106_01DA",
+    "[page][cmd:05][label:03][reset][time:0100Ⅲ0159][cmd:09][cmd:05][cmd:17][portrait:0092]",
+    "town02_106_0280",
+    "[page][sub:03][cmd:05][label:04][cmd:17][portrait:0092]",
+    "town02_106_02F6",
+    "[page][reset][flag:0296][cmd:09][jump:05][cmd:05][label:05]",
+    "town02_106_0348",
+    "[page]",
+    "town02_106_0390",
+    "[page][set:0429][set:0296][cmd:05][label:06][cmd:17][portrait:0092]",
+    "town02_106_03F2",
+    "[page]",
+    "town02_106_0420",
+    "[page][set:0429][set:0296][cmd:05]"
+   ]
+  },
+  {
+   "number": 107,
+   "offset": 7179381,
+   "size": 286,
+   "packed": 268,
+   "ptr": 7174172,
+   "layout": [
+    "[sound:0017][sound:0138][portrait:0078]",
+    "town02_107_001E",
+    "[page][portrait:0002]",
+    "town02_107_0094",
+    "[page]",
+    "town02_107_00CA",
+    "[page][set:0423][sub:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 108,
+   "offset": 7179649,
+   "size": 496,
+   "packed": 309,
+   "ptr": 7174176,
+   "layout": [
+    "[reset][time:0000Ⅲ0100][time:0900Ⅲ2359][cmd:09][jump:01][reset][flag:0296][cmd:09][jump:03][cmd:05][label:03][set:0296][cmd:17][portrait:0092]",
+    "town02_108_0074",
+    "[page][reset][flag:0405][cmd:09][cmd:05]",
+    "town02_108_00B0",
+    "[page]",
+    "town02_108_00E4",
+    "[page][cmd:05][label:01][reset][time:0200Ⅲ0859][cmd:09][jump:02][cmd:07][cmd:05][label:02][reset][time:0100Ⅲ0159][cmd:09][cmd:05][cmd:17][portrait:0092]",
+    "town02_108_0194",
+    "[page]",
+    "town02_108_01CC",
+    "[page][sub:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 109,
+   "offset": 7179958,
+   "size": 378,
+   "packed": 338,
+   "ptr": 7174180,
+   "layout": [
+    "[reset][flag:0425][cmd:09][jump:01][portrait:0086]",
+    "town02_109_0022",
+    "[page]",
+    "town02_109_007E",
+    "[page][cmd:05][label:01][portrait:0086]",
+    "town02_109_00E6",
+    "[page]",
+    "town02_109_0126",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 110,
+   "offset": 7180296,
+   "size": 106,
+   "packed": 104,
+   "ptr": 7174184,
+   "layout": [
+    "[portrait:0078]",
+    "town02_110_000A",
+    "[page]",
+    "town02_110_0038",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 111,
+   "offset": 7180400,
+   "size": 174,
+   "packed": 178,
+   "ptr": 7174188,
+   "layout": [
+    "[portrait:0086]",
+    "town02_111_000A",
+    "[page]",
+    "town02_111_005A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 112,
+   "offset": 7180578,
+   "size": 148,
+   "packed": 149,
+   "ptr": 7174192,
+   "layout": [
+    "[portrait:0078]",
+    "town02_112_000A",
+    "[page]",
+    "town02_112_004A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 113,
+   "offset": 7180727,
+   "size": 680,
+   "packed": 313,
+   "ptr": 7174196,
+   "layout": [
+    "[reset][flag:0296][cmd:09][jump:01][cmd:17][reset][flag:0434][cmd:09][jump:00][event:2950][portrait:0050]",
+    "town02_113_004A",
+    "[page][set:0296][cmd:05][label:00][event:2950][portrait:0050]",
+    "town02_113_00DA",
+    "[page][set:0296][cmd:05][label:01][reset][flag:0425][cmd:09][jump:02][cmd:17][event:2950][portrait:0050]",
+    "town02_113_017A",
+    "[page][set:0296][cmd:05][label:02][reset][flag:0432][cmd:09][jump:03][event:2950][portrait:0050]",
+    "town02_113_01E8",
+    "[page][set:0296][cmd:05][label:03][cmd:17][event:2950][portrait:0050]",
+    "town02_113_0248",
+    "[page][set:0432][set:0296][cmd:05]"
+   ]
+  },
+  {
+   "number": 114,
+   "offset": 7181040,
+   "size": 188,
+   "packed": 155,
+   "ptr": 7174200,
+   "layout": [
+    "[reset][time:2100Ⅲ2159][cmd:09][jump:01][reset][flag:0296][cmd:09][jump:01][cmd:17][event:2950][portrait:0050]",
+    "town02_114_0054",
+    "[page][sub:03][cmd:05][label:01][cmd:07][set:0296][set:0490][cmd:05]"
+   ]
+  },
+  {
+   "number": 115,
+   "offset": 7181195,
+   "size": 266,
+   "packed": 184,
+   "ptr": 7174204,
+   "layout": [
+    "[reset][flag:0296][cmd:09][jump:01][cmd:17][event:2950][portrait:0050]",
+    "town02_115_0032",
+    "[page][cmd:05][label:01][cmd:17][event:2950][portrait:0050]",
+    "town02_115_00AA",
+    "[page][set:0296][cmd:05]"
+   ]
+  },
+  {
+   "number": 116,
+   "offset": 7181379,
+   "size": 1630,
+   "packed": 949,
+   "ptr": 7174208,
+   "layout": [
+    "[reset][flag:0423][cmd:09][jump:01][reset][flag:0426][cmd:09][jump:00][cmd:17][portrait:0050]",
+    "town02_116_0040",
+    "[page][cmd:05][label:00][cmd:17][portrait:0050]",
+    "town02_116_007A",
+    "[page]",
+    "town02_116_00A4",
+    "[page]",
+    "town02_116_00DE",
+    "[item:0051][set:2051][sound:1033][page][portrait:0002]",
+    "town02_116_0122",
+    "[page][portrait:0050]",
+    "town02_116_0166",
+    "[page]",
+    "town02_116_01A4",
+    "[page]",
+    "town02_116_01E2",
+    "[page][portrait:0002]",
+    "town02_116_0208",
+    "[page][portrait:0050]",
+    "town02_116_0248",
+    "[page][set:0426][cmd:05][label:01][reset][flag:0425][cmd:09][jump:02][jump:04][label:02][reset][flag:0426][cmd:09][jump:03][cmd:17][portrait:0050]",
+    "town02_116_02C8",
+    "[page]",
+    "town02_116_02FA",
+    "[page]",
+    "town02_116_0358",
+    "[page]",
+    "town02_116_03CC",
+    "[page]",
+    "town02_116_03F8",
+    "[page][portrait:0002]",
+    "town02_116_0450",
+    "[page][portrait:0050]",
+    "town02_116_0492",
+    "[set:0425][clear:0426][page][cmd:05][label:03][cmd:17][portrait:0002]",
+    "town02_116_051E",
+    "[page][portrait:0050]",
+    "town02_116_0594",
+    "[page]",
+    "town02_116_05AA",
+    "[page][set:0426][cmd:05][label:04][cmd:17][portrait:0050]",
+    "town02_116_0602",
+    "[page]",
+    "town02_116_063A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 117,
+   "offset": 7182328,
+   "size": 362,
+   "packed": 300,
+   "ptr": 7174212,
+   "layout": [
+    "[cmd:17][reset][flag:0425][cmd:09][jump:01][portrait:0050]",
+    "town02_117_0028",
+    "[page]",
+    "town02_117_007A",
+    "[page][cmd:05][label:01][portrait:0050]",
+    "town02_117_00BE",
+    "[page]",
+    "town02_117_0110",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 118,
+   "offset": 7182628,
+   "size": 1020,
+   "packed": 613,
+   "ptr": 7174216,
+   "layout": [
+    "[cmd:17][reset][flag:0423][cmd:09][jump:00][event:3902][portrait:0002]",
+    "town02_118_0032",
+    "[page][sub:02][cmd:05][label:00][reset][flag:0425][cmd:09][jump:01][event:3902][portrait:0002]",
+    "town02_118_00CE",
+    "[page][sub:03][cmd:05][label:01][portrait:0050]",
+    "town02_118_0152",
+    "[page][portrait:0002]",
+    "town02_118_0198",
+    "[page][portrait:0050]",
+    "town02_118_01E2",
+    "[page]",
+    "town02_118_020C",
+    "[page]",
+    "town02_118_0260",
+    "[page]",
+    "town02_118_028C",
+    "[page][portrait:0002]",
+    "town02_118_02E0",
+    "[page][portrait:0050]",
+    "town02_118_0322",
+    "[set:0425][clear:0426][page][portrait:0002]",
+    "town02_118_039C",
+    "[page][sub:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 119,
+   "offset": 7183241,
+   "size": 284,
+   "packed": 194,
+   "ptr": 7174220,
+   "layout": [
+    "[reset][flag:0998][cmd:09][cmd:05][reset][flag:1198][cmd:09][jump:01][clock][event:2902][portrait:0002]",
+    "town02_119_0046",
+    "[page][cmd:05][label:01][event:2902][portrait:0002]",
+    "town02_119_00AC",
+    "[page][set:1198][cmd:05]"
+   ]
+  },
+  {
+   "number": 120,
+   "offset": 7183435,
+   "size": 5622,
+   "packed": 2151,
+   "ptr": 7174224,
+   "layout": [
+    "[event:2902][reset][flag:0431][cmd:09][jump:00][portrait:0002]",
+    "town02_120_002C",
+    "[page]",
+    "town02_120_0084",
+    "[page][sound:0001][cmd:04][cmd:99][cmd:40][speed:06][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:96][cmd:41][jump:01][label:00][portrait:0002]",
+    "town02_120_012E",
+    "[page][sound:0001][cmd:04][cmd:99][cmd:40][speed:02][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:96][cmd:41][jump:01][label:01][event:2002][portrait:0002]",
+    "town02_120_0204",
+    "[page]",
+    "town02_120_024A",
+    "[page][sound:0011][portrait:0003]",
+    "town02_120_0292",
+    "[page][portrait:0002]",
+    "town02_120_02D4",
+    "[page]",
+    "town02_120_032C",
+    "[page][event:3202][event:X922][event:1222][sound:0001][portrait:0022]",
+    "town02_120_0378",
+    "[page][portrait:0002]",
+    "town02_120_03C6",
+    "[page]",
+    "town02_120_040E",
+    "[page]",
+    "town02_120_0436",
+    "[page][portrait:0022]",
+    "town02_120_0488",
+    "[page][cmd:02]",
+    "town02_120_04B0",
+    "[page][portrait:0002]",
+    "town02_120_04F2",
+    "[page][portrait:0022]",
+    "town02_120_0562",
+    "[page][portrait:0002]",
+    "town02_120_05E6",
+    "[page]",
+    "town02_120_062C",
+    "[page][portrait:0022]",
+    "town02_120_0684",
+    "[page][portrait:0002]",
+    "town02_120_06D6",
+    "[page]",
+    "town02_120_072A",
+    "[page][portrait:0022]",
+    "town02_120_076A",
+    "[page][portrait:0002]",
+    "town02_120_0794",
+    "[page][sound:0011][portrait:0003]",
+    "town02_120_07EC",
+    "[page]",
+    "town02_120_081A",
+    "[event:2222][sound:1034][speed:05]　[speed:02][event:1222][page][portrait:0002]",
+    "town02_120_085E",
+    "[page][portrait:0022]",
+    "town02_120_08B0",
+    "[page][portrait:0002]",
+    "town02_120_08EE",
+    "[page][portrait:0022]",
+    "town02_120_094A",
+    "[page][portrait:0002]",
+    "town02_120_097C",
+    "[page]",
+    "town02_120_09C0",
+    "[page][portrait:0022]",
+    "town02_120_0A24",
+    "[page]",
+    "town02_120_0A44",
+    "[page][portrait:0002]",
+    "town02_120_0A76",
+    "[page]",
+    "town02_120_0AEA",
+    "[page][portrait:0022]",
+    "town02_120_0B1C",
+    "[page][portrait:0002]",
+    "town02_120_0B52",
+    "[page][portrait:0022]",
+    "town02_120_0BC8",
+    "[page][portrait:0002]",
+    "town02_120_0BFE",
+    "[page][sound:0001][cmd:04][cmd:99][cmd:40][event:W202][event:W222][event:W102][event:W122][speed:02][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:97][cmd:96][cmd:41][event:0902][event:1922][event:2222][event:3202][portrait:0022]",
+    "town02_120_0D06",
+    "[page][portrait:0002]",
+    "town02_120_0D4E",
+    "[page][event:7222]",
+    "town02_120_0DA8",
+    "[page][portrait:0022]",
+    "town02_120_0E06",
+    "[page][portrait:0002]",
+    "town02_120_0E38",
+    "[page]",
+    "town02_120_0E94",
+    "[page][portrait:0022]",
+    "town02_120_0ED6",
+    "[page]",
+    "town02_120_0F32",
+    "[page][portrait:0002]",
+    "town02_120_0F90",
+    "[page]",
+    "town02_120_0FC6",
+    "[page][portrait:0022]",
+    "town02_120_1002",
+    "[page][portrait:0002]",
+    "town02_120_1044",
+    "[event:1202][event:6222][voice:3][page][event:3202][event:7222]",
+    "town02_120_10A8",
+    "[page][event:1202][event:6222]",
+    "town02_120_10E2",
+    "[page][event:3202][event:7222]",
+    "town02_120_110E",
+    "[page]",
+    "town02_120_117A",
+    "[page][portrait:0022]",
+    "town02_120_11F6",
+    "[page][portrait:0002]",
+    "town02_120_121E",
+    "[page][portrait:0022]",
+    "town02_120_127C",
+    "[page]",
+    "town02_120_12FE",
+    "[page][portrait:0002]",
+    "town02_120_1376",
+    "[page][sound:0138][sound:0011][portrait:0003]",
+    "town02_120_13F4",
+    "[page][cmd:03][set:1198][set:0427][sound:0141][reset][time:0000Ⅲ0059][cmd:09][jump:02][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][sub:03][cmd:05][label:02][reset][time:0100Ⅲ0159][cmd:09][jump:03][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][sub:03][cmd:05][label:03][reset][time:0200Ⅲ0259][cmd:09][jump:04][clock][clock][clock][clock][clock][clock][clock][clock][clock][clock][sub:03][cmd:05][label:04][reset][time:0300Ⅲ0359][cmd:09][jump:05][clock][clock][clock][clock][clock][clock][clock][clock][sub:03][cmd:05][label:05][reset][time:0400Ⅲ0459][cmd:09][jump:06][clock][clock][clock][clock][clock][clock][sub:03][cmd:05][label:06][reset][time:0500Ⅲ0559][cmd:09][jump:07][clock][clock][clock][clock][sub:03][cmd:05][label:07][sub:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 121,
+   "offset": 7185586,
+   "size": 1540,
+   "packed": 1152,
+   "ptr": 7174228,
+   "layout": [
+    "[cmd:07][event:2102][sound:0003][event:P072][choices]",
+    "town02_121_0026",
+    "[page][choices]",
+    "town02_121_0074",
+    "[page][choices]",
+    "town02_121_0106",
+    "[page][choices]",
+    "town02_121_019E",
+    "[page][choices]",
+    "town02_121_022E",
+    "[page][choices]",
+    "town02_121_02C0",
+    "[page][choices]",
+    "town02_121_0352",
+    "[page][choices]",
+    "town02_121_03E4",
+    "[page][sound:0003][event:P172][clock][cmd:17][reset][flag:0495][cmd:09][jump:01][cmd:05][label:01][portrait:0002]",
+    "town02_121_0472",
+    "[page]",
+    "town02_121_04E8",
+    "[page]",
+    "town02_121_0576",
+    "[page][set:0495][cmd:05]"
+   ]
+  },
+  {
+   "number": 122,
+   "offset": 7186738,
+   "size": 778,
+   "packed": 494,
+   "ptr": 7174232,
+   "layout": [
+    "[cmd:07][sound:0003][event:P072][reset][flag:0431][cmd:09][jump:01][jump:02][label:01][choices]",
+    "town02_122_0040",
+    "[page][choices]",
+    "town02_122_0088",
+    "[page][choices]",
+    "town02_122_00EE",
+    "[page][sound:0003][event:P172][clock][cmd:17][cmd:05][label:02][choices]",
+    "town02_122_0186",
+    "[page][choices]",
+    "town02_122_01D2",
+    "[page][choices]",
+    "town02_122_0234",
+    "[page][choices]",
+    "town02_122_02C0",
+    "[page][sound:0003][event:P172][clock][cmd:17][cmd:05]"
+   ]
+  },
+  {
+   "number": 123,
+   "offset": 7187232,
+   "size": 1034,
+   "packed": 660,
+   "ptr": 7174236,
+   "layout": [
+    "[reset][flag:0425][cmd:09][jump:02][jump:00][label:00][reset][flag:0423][cmd:09][jump:01][chain:0118][label:01][sound:0138][portrait:0078]",
+    "town02_123_0060",
+    "[page][portrait:0002]",
+    "town02_123_00D6",
+    "[page]",
+    "town02_123_010C",
+    "[page][set:0423][sub:02][cmd:05][label:02][event:2002][portrait:0002]",
+    "town02_123_017A",
+    "[page]",
+    "town02_123_01C6",
+    "[page][sound:0011][portrait:0003]",
+    "town02_123_023E",
+    "[page][portrait:0002]",
+    "town02_123_0278",
+    "[page]",
+    "town02_123_02EC",
+    "[page][sound:0011][portrait:0003]",
+    "town02_123_035C",
+    "[page][portrait:0002]",
+    "town02_123_039A",
+    "[page][set:0430][sub:02][cmd:05]"
+   ]
+  },
+  {
+   "number": 124,
+   "offset": 7187892,
+   "size": 706,
+   "packed": 460,
+   "ptr": 7174240,
+   "layout": [
+    "[reset][flag:0425][cmd:09][jump:01][chain:0123][label:01][portrait:0002]",
+    "town02_124_0032",
+    "[page]",
+    "town02_124_007E",
+    "[page][sound:0011][portrait:0003]",
+    "town02_124_00F6",
+    "[page][portrait:0002]",
+    "town02_124_0130",
+    "[page]",
+    "town02_124_01A4",
+    "[page][sound:0011][portrait:0003]",
+    "town02_124_0214",
+    "[page][portrait:0002]",
+    "town02_124_0252",
+    "[page][set:0430][sub:02][cmd:05]"
+   ]
+  },
+  {
+   "number": 125,
+   "offset": 7188352,
+   "size": 4408,
+   "packed": 2161,
+   "ptr": 7174244,
+   "layout": [
+    "[reset][flag:0998][cmd:09][cmd:05][reset][flag:0647][cmd:09][jump:01][chain:0119][label:01][reset][flag:0431][cmd:09][jump:02][portrait:2005][event:W902][event:V202][portrait:0002]",
+    "town02_125_0080",
+    "[page][cmd:07][sound:1034][event:V102][portrait:2100]",
+    "town02_125_010C",
+    "[page]",
+    "town02_125_012E",
+    "[page][sound:0011][portrait:0003]",
+    "town02_125_0166",
+    "[page][cmd:04][portrait:2101][event:V902][event:S014][cmd:17][page][portrait:0002]",
+    "town02_125_01CA",
+    "[page][event:2214][portrait:0014]",
+    "town02_125_0214",
+    "[page][portrait:0002]",
+    "town02_125_024E",
+    "[page][portrait:0014]",
+    "town02_125_0298",
+    "[page]",
+    "town02_125_02B4",
+    "[page][portrait:0002]",
+    "town02_125_02FA",
+    "[page][portrait:0014]",
+    "town02_125_0342",
+    "[page][portrait:0002]",
+    "town02_125_03AC",
+    "[page][portrait:0014]",
+    "town02_125_040A",
+    "[page]",
+    "town02_125_0458",
+    "[page][portrait:0002]",
+    "town02_125_04DC",
+    "[page][portrait:0014]",
+    "town02_125_0528",
+    "[page]",
+    "town02_125_058A",
+    "[page][event:0015][portrait:0015]",
+    "town02_125_061E",
+    "[page][portrait:0014]",
+    "town02_125_0654",
+    "[page][portrait:0015]",
+    "town02_125_06B6",
+    "[page]",
+    "town02_125_070A",
+    "[page][portrait:0002]",
+    "town02_125_074A",
+    "[page][portrait:0014]",
+    "town02_125_0796",
+    "[page][portrait:0002]",
+    "town02_125_07B8",
+    "[page][portrait:0015]",
+    "town02_125_082C",
+    "[page][portrait:0002]",
+    "town02_125_0892",
+    "[page][portrait:0014]",
+    "town02_125_08FE",
+    "[page][portrait:0015]",
+    "town02_125_0952",
+    "[page]",
+    "town02_125_09B8",
+    "[page]",
+    "town02_125_09FC",
+    "[page]",
+    "town02_125_0A46",
+    "[page]",
+    "town02_125_0A80",
+    "[page][portrait:0014]",
+    "town02_125_0AD8",
+    "[page][event:S215][event:T214][page][portrait:0002]",
+    "town02_125_0B18",
+    "[page][event:2214][portrait:0014]",
+    "town02_125_0B9E",
+    "[page]",
+    "town02_125_0BC2",
+    "[page]",
+    "town02_125_0BFE",
+    "[page][portrait:0002]",
+    "town02_125_0C32",
+    "[page][portrait:0014]",
+    "town02_125_0C68",
+    "[page][portrait:0002]",
+    "town02_125_0CC4",
+    "[page][portrait:0014]",
+    "town02_125_0D10",
+    "[page][portrait:0002]",
+    "town02_125_0D58",
+    "[page]",
+    "town02_125_0DCE",
+    "[clear:2017][item:-017][page][portrait:0014]",
+    "town02_125_0E14",
+    "[page][portrait:0003]",
+    "town02_125_0E88",
+    "[page][portrait:0015]",
+    "town02_125_0ECC",
+    "[page][portrait:0014]",
+    "town02_125_0F28",
+    "[page]",
+    "town02_125_0F64",
+    "[page][event:W215][event:W214][portrait:0002]",
+    "town02_125_0FD2",
+    "[page][sound:0011][portrait:0003]",
+    "town02_125_1030",
+    "[page][event:2202][portrait:0002]",
+    "town02_125_1078",
+    "[page]",
+    "town02_125_10E6",
+    "[page][clock][clock][set:0647][facility:0300][cmd:05][label:02][chain:0119]"
+   ]
+  },
+  {
+   "number": 126,
+   "offset": 7190513,
+   "size": 258,
+   "packed": 215,
+   "ptr": 7174248,
+   "layout": [
+    "[set:2504][reset][flag:0998][cmd:09][cmd:05][reset][flag:0647][cmd:09][jump:01][cmd:05][label:01][reset][flag:0431][cmd:09][cmd:05][event:2902][portrait:0002]",
+    "town02_126_0072",
+    "[page]",
+    "town02_126_00CA",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 127,
+   "offset": 7190728,
+   "size": 2022,
+   "packed": 685,
+   "ptr": 7174252,
+   "layout": [
+    "[cmd:02][reset][flag:3039][cmd:09][jump:99][cmd:99][cmd:03][chain:0099][label:99][cmd:99][cmd:25][reset][flag:0998][cmd:09][jump:10][reset][flag:0601][cmd:09][jump:20][portrait:0002]",
+    "town02_127_0080",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:10][sound:0011][portrait:0003]",
+    "town02_127_0112",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:20][reset][flag:0395][cmd:09][jump:04][reset][flag:0435][cmd:09][jump:00][jump:01][label:00][portrait:0002]",
+    "town02_127_01B8",
+    "[cmd:90][sound:0011][portrait:0003]",
+    "town02_127_0264",
+    "[cmd:90][portrait:0002]",
+    "town02_127_02B0",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:01][reset][flag:0647][cmd:09][jump:02][reset][flag:1876][cmd:09][jump:05][jump:02][label:02][reset][flag:2024][cmd:09][jump:03][portrait:0002]",
+    "town02_127_037E",
+    "[cmd:90][sound:0011][portrait:0003]",
+    "town02_127_0414",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:03][portrait:0002]",
+    "town02_127_047E",
+    "[cmd:90]",
+    "town02_127_0506",
+    "[cmd:90][sound:0011][portrait:0003]",
+    "town02_127_057E",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:04][portrait:0002]",
+    "town02_127_05EA",
+    "[cmd:90][sound:0011][portrait:0003]",
+    "town02_127_0670",
+    "[cmd:30][cmd:90][cmd:26][cmd:05][label:05][set:1876][portrait:0002]",
+    "town02_127_06E4",
+    "[cmd:90][sound:0011][portrait:0003]",
+    "town02_127_078C",
+    "[cmd:30][cmd:90][cmd:26][cmd:05]"
+   ]
+  },
+  {
+   "number": 128,
+   "offset": 7191413,
+   "size": 1424,
+   "packed": 685,
+   "ptr": 7174256,
+   "layout": [
+    "[set:0490][cmd:07][reset][time:0700Ⅲ0859][cmd:09][jump:00][set:0296][cmd:05][label:00][reset][flag:0433][cmd:09][jump:01][jump:02][label:01][portrait:0002]",
+    "town02_128_0076",
+    "[page][sound:0011][portrait:0003]",
+    "town02_128_00FC",
+    "[page][set:0433][cmd:05][label:02][reset][flag:0434][cmd:09][jump:03][jump:07][label:03][portrait:0002]",
+    "town02_128_0170",
+    "[page][portrait:0001][choices]",
+    "town02_128_01EA",
+    "[choose:2][jump:04][jump:05][label:04][portrait:0002]",
+    "town02_128_0234",
+    "[page][sub:03][cmd:05][label:05][portrait:0002]",
+    "town02_128_0298",
+    "[clock][page]",
+    "town02_128_0304",
+    "[page][portrait:0001][choices]",
+    "town02_128_0336",
+    "[choose:2][jump:04][jump:06][label:06][portrait:0002]",
+    "town02_128_0380",
+    "[page][screen:0][sound:0011][portrait:0003]",
+    "town02_128_03DA",
+    "[page][screen:0][cmd:17][event:2050][portrait:0050]",
+    "town02_128_042C",
+    "[page][portrait:0002]",
+    "town02_128_045C",
+    "[page][clock][set:0434][fame:-005][sub:03][cmd:05][label:07][portrait:0002]",
+    "town02_128_04DE",
+    "[page][portrait:0001][choices]",
+    "town02_128_0556",
+    "[choose:2][jump:04][jump:06]"
+   ]
+  },
+  {
+   "number": 129,
+   "offset": 7192098,
+   "size": 982,
+   "packed": 647,
+   "ptr": 7174260,
+   "layout": [
+    "[reset][flag:0425][cmd:09][jump:01][sound:0138][portrait:0078]",
+    "town02_129_002C",
+    "[page][portrait:0002]",
+    "town02_129_00A2",
+    "[page]",
+    "town02_129_00D8",
+    "[page][set:0423][sub:03][cmd:05][label:01][event:2002][portrait:0002]",
+    "town02_129_0146",
+    "[page]",
+    "town02_129_0192",
+    "[page][sound:0011][portrait:0003]",
+    "town02_129_020A",
+    "[page][portrait:0002]",
+    "town02_129_0244",
+    "[page]",
+    "town02_129_02B8",
+    "[page][sound:0011][portrait:0003]",
+    "town02_129_0328",
+    "[page][portrait:0002]",
+    "town02_129_0366",
+    "[page][set:0430][sub:02][cmd:05]"
+   ]
+  },
+  {
+   "number": 130,
+   "offset": 7192745,
+   "size": 1228,
+   "packed": 704,
+   "ptr": 7174264,
+   "layout": [
+    "[reset][flag:0493][cmd:09][jump:02][portrait:0076]",
+    "town02_130_0022",
+    "[page]",
+    "town02_130_0074",
+    "[page][portrait:0002]",
+    "town02_130_00BA",
+    "[page][portrait:0001][choices]",
+    "town02_130_0112",
+    "[choose:2][jump:00][jump:03][label:03][portrait:0076]",
+    "town02_130_0164",
+    "[page]",
+    "town02_130_01AE",
+    "[page][fame:-005][cmd:05][label:02][portrait:0076]",
+    "town02_130_0214",
+    "[page]",
+    "town02_130_0276",
+    "[page][portrait:0002]",
+    "town02_130_02DE",
+    "[page][portrait:0001][choices]",
+    "town02_130_0336",
+    "[choose:2][jump:00][jump:01][label:00][portrait:0002]",
+    "town02_130_0378",
+    "[page][portrait:0076]",
+    "town02_130_03DE",
+    "[page][cmd:04][set:0492][sub:02][cmd:05][label:01][portrait:0076]",
+    "town02_130_0438",
+    "[page]",
+    "town02_130_048A",
+    "[page][set:0493][fame:-003][cmd:05]"
+   ]
+  },
+  {
+   "number": 131,
+   "offset": 7193449,
+   "size": 942,
+   "packed": 628,
+   "ptr": 7174268,
+   "layout": [
+    "[set:2504][portrait:0076]",
+    "town02_131_0014",
+    "[page]",
+    "town02_131_0068",
+    "[page][portrait:0002]",
+    "town02_131_00A8",
+    "[page]",
+    "town02_131_00DE",
+    "[page][portrait:0076]",
+    "town02_131_014A",
+    "[page]",
+    "town02_131_019A",
+    "[page][portrait:0002]",
+    "town02_131_0202",
+    "[page][portrait:0076]",
+    "town02_131_024C",
+    "[page][portrait:0002]",
+    "town02_131_02BA",
+    "[page][portrait:0076]",
+    "town02_131_0316",
+    "[page][portrait:0002]",
+    "town02_131_0340",
+    "[page][set:0494][fame:0005][cmd:05]"
+   ]
+  },
+  {
+   "number": 132,
+   "offset": 7194077,
+   "size": 3532,
+   "packed": 1766,
+   "ptr": 7174272,
+   "layout": [
+    "[reset][flag:0444][cmd:09][jump:02][reset][flag:1877][cmd:09][jump:02][reset][flag:0970][cmd:09][jump:00][portrait:0084]",
+    "town02_132_0052",
+    "[page][cmd:05][label:00][reset][flag:0972][cmd:09][jump:02][reset][flag:0973][cmd:09][jump:01][portrait:0084]",
+    "town02_132_00E6",
+    "[page][portrait:0001][choices]",
+    "town02_132_0134",
+    "[choose:2][jump:07][jump:08][label:01][reset][flag:1002][cmd:09][jump:90][portrait:0084]",
+    "town02_132_0198",
+    "[page][portrait:0002]",
+    "town02_132_01F4",
+    "[page][portrait:0084]",
+    "town02_132_0242",
+    "[page][sound:0011][voice:4][portrait:0003]",
+    "town02_132_02A6",
+    "[page][portrait:0002]",
+    "town02_132_02DC",
+    "[page][portrait:0084]",
+    "town02_132_035C",
+    "[page]",
+    "town02_132_03A6",
+    "[page][jump:99][label:90][portrait:0084]",
+    "town02_132_03EA",
+    "[page][jump:99][label:99][portrait:0002]",
+    "town02_132_0444",
+    "[page][portrait:0001][choices]",
+    "town02_132_04BE",
+    "[choose:2][jump:07][jump:08][label:02][reset][flag:0971][cmd:09][jump:06][reset][flag:0972][cmd:09][jump:03][portrait:0084]",
+    "town02_132_0536",
+    "[page][cmd:05][label:03][portrait:0084]",
+    "town02_132_05A8",
+    "[page][portrait:0001][choices]",
+    "town02_132_05F4",
+    "[choose:2][jump:04][jump:05][label:04][portrait:0084]",
+    "town02_132_0640",
+    "[page]",
+    "town02_132_0690",
+    "[page]",
+    "town02_132_06B0",
+    "[page]",
+    "town02_132_070C",
+    "[page]",
+    "town02_132_076C",
+    "[page]",
+    "town02_132_07B6",
+    "[page]",
+    "town02_132_07EE",
+    "[page][set:0972][cmd:05][label:05][portrait:0084]",
+    "town02_132_0860",
+    "[page]",
+    "town02_132_087E",
+    "[page][cmd:05][label:06][set:0971][portrait:0084]",
+    "town02_132_08D2",
+    "[page][portrait:0086]",
+    "town02_132_0916",
+    "[page][portrait:0084]",
+    "town02_132_098C",
+    "[page][portrait:0086]",
+    "town02_132_0A00",
+    "[page][portrait:0084]",
+    "town02_132_0A3C",
+    "[page][portrait:0002]",
+    "town02_132_0AAE",
+    "[page][portrait:0001][choices]",
+    "town02_132_0B32",
+    "[choose:2][jump:04][jump:05][label:07][set:0970][portrait:0084]",
+    "town02_132_0B82",
+    "[page]",
+    "town02_132_0BCA",
+    "[page]",
+    "town02_132_0C06",
+    "[page]",
+    "town02_132_0C42",
+    "[page][portrait:0002]",
+    "town02_132_0CAE",
+    "[page]",
+    "town02_132_0D0E",
+    "[page][set:0135][cmd:05][label:08][set:0973][portrait:0084]",
+    "town02_132_0D7C",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 133,
+   "offset": 7195843,
+   "size": 590,
+   "packed": 416,
+   "ptr": 7174276,
+   "layout": [
+    "[cmd:02][clear:0537][reset][flag:0505][cmd:09][jump:00][jump:10][label:00][cmd:80][jump:10][label:10][event:2102][event:2926][portrait:0026]",
+    "town02_133_0064",
+    "[page]",
+    "town02_133_00D0",
+    "[page][reset][flag:0998][cmd:09][jump:99][portrait:0002]",
+    "town02_133_014E",
+    "[page][jump:99][label:99][sound:0011][portrait:0003]",
+    "town02_133_01F6",
+    "[page][cmd:03][cmd:04][cmd:92][cmd:05]"
+   ]
+  },
+  {
+   "number": 134,
+   "offset": 7196259,
+   "size": 516,
+   "packed": 340,
+   "ptr": 7174280,
+   "layout": [
+    "[reset][flag:0773][cmd:09][jump:01][jump:02][label:01][portrait:0002]",
+    "town02_134_002E",
+    "[page][set:1491][set:1756][sub:02][cmd:05][label:02]",
+    "town02_134_00A4",
+    "[page]",
+    "town02_134_0108",
+    "[page][portrait:0002]",
+    "town02_134_0172",
+    "[page][set:1491][set:1756][sub:02][cmd:05]"
+   ]
+  },
+  {
+   "number": 135,
+   "offset": 7196599,
+   "size": 0,
+   "packed": 2,
+   "ptr": 7174284,
+   "layout": []
+  }
+ ],
+ "entries": [
+  {
+   "id": "town02_100_00C2",
+   "offset": 194,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ここが[color:1]シャンチェン[color:7]？[n]なんだか、カスミがかってて、[n]ずいぶんシブイところね・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_017E",
+   "offset": 382,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]さあ、さっそく[n]カンロを捜しましょう！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_01CA",
+   "offset": 458,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あれ？　[color:1]ハイソヒルズ[color:7]ってこんなにさびれてないわよ？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_0238",
+   "offset": 568,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]もう！[name:A][name:B][name:C][name:D][name:E][name:F]ったら[n]しっかりしてよね！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_027C",
+   "offset": 636,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][speed:01]じゃあ、改めて、しゅっぱーつ！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_02E6",
+   "offset": 742,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねえ、[name:A][name:B][name:C][name:D][name:E][name:F]・・・[n]私もう、疲れちゃって[n]お家で眠りたいんだけど・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_0372",
+   "offset": 882,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][speed:01]それじゃあ、早くかえろ！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_03D4",
+   "offset": 980,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]～[n][speed:01]早く[color:1]ラフラン[color:7]に行こうよ～[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_100_0462",
+   "offset": 1122,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][speed:01]んもう、ダメ、離陸するわよ！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_0060",
+   "offset": 96,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]さあ、一刻も早く、空へ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_00D2",
+   "offset": 210,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッキー！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_0152",
+   "offset": 338,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]お兄さん[n]大変だ～！[wait]　小さな女の子が[n]僕のタプラーに乗って、[n]空に飛び出していったんだ～！[sound:0141]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_01C8",
+   "offset": 456,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロだわ！[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_01FE",
+   "offset": 510,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！！[n]急いで追いかけましょ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_0266",
+   "offset": 614,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッキー！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_02E2",
+   "offset": 738,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・さあ、とりあえず帰ろう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_0348",
+   "offset": 840,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ・・・[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_03B6",
+   "offset": 950,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふうっ・・・[n]もう、こんな時間だわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_0402",
+   "offset": 1026,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]残念だけど、レースのこともあるしとりあえず、一度[color:1]ウエルカンド[color:7]に[n]戻りましょう・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_047A",
+   "offset": 1146,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_04B4",
+   "offset": 1204,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロのことは気になるけれど[n]今の段階では、これ以上時間を[n]かけられないわ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_0528",
+   "offset": 1320,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]レース中に世界を周れば、[n]もっとカンロの手がかりも[n]見つかって来るかもしれないし、[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_0598",
+   "offset": 1432,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_101_05E8",
+   "offset": 1512,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]かわいそうだけど、[n]・・・さあ、とりあえず帰ろう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_102_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]！　早く空へ！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_102_0088",
+   "offset": 136,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さあ！[n]早くカンロを探しましょ！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_103_0046",
+   "offset": 70,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n]随分かっこいい浮空機に乗ってるな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_103_0074",
+   "offset": 116,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "まあ、それにしても今日は、[n]珍しくお客さんが[n]立て続けにやってくるなぁ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_103_00D2",
+   "offset": 210,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n]私たちパンダ族の村は、[n]あそこの竹林を抜けていくとすぐだよそ者は、迷わないように・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_103_016E",
+   "offset": 366,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n]たしか[color:2]北東[color:7]の空に飛んでいったよ。絶対、あの子一人じゃ危険だ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_103_01D6",
+   "offset": 470,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n]なんだ、なんだ、あの女の子は？[n]今、考えれば、いかにも操縦なんか出来そうにもないのに・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_103_023E",
+   "offset": 574,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "一生懸命、飛ぼうとしている姿を[n]見てたら、引き留めることが[n]出来なかった・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_104_003A",
+   "offset": 58,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]また、この[color:1]シャンチェン[color:7]に[n]訪れる事があろうとは・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_104_00B4",
+   "offset": 180,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さて、どうしようか、[n][name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_104_0122",
+   "offset": 290,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]エントリーに[n]間に合わなくなっちゃうから、[n]早く行きましょう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_105_002E",
+   "offset": 46,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n]随分かっこいい浮空機に、乗ってるじゃないか。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_105_0096",
+   "offset": 150,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n]あれ？　前の浮空機とは違うな。[n]まあ、それにしても可愛らしいパイロットさんだなァ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_105_0116",
+   "offset": 278,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n]どうしたんだい、あんたたち？[n]それにしても可愛らしいパイロットさんだなァ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_00AE",
+   "offset": 174,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]マスター[n]いらっしゃいなのね！[sound:0018]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_0146",
+   "offset": 326,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]何やってるの、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]早く、空に出てカンロを！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_01DA",
+   "offset": 474,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]お店は、閉店中か・・・[n]また昼間に出直すしかないわね。[voice:4][sound:0018]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_0280",
+   "offset": 640,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]マスター[n]悪いのね[n]もう、お店は閉店なのね。[n]また明日、来てなのね。[sound:0018]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_02F6",
+   "offset": 758,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]マスター[n]いらっしゃいなのね！[sound:0018]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_0348",
+   "offset": 840,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "・・あれ、あんたら、[n]そこの、おチビちゃんの[n][speed:03]・・・[speed:01]あれ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_0390",
+   "offset": 912,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "さっきまで、[n]そこに、居たなのね[n]・・・女の子が",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_03F2",
+   "offset": 1010,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]マスター[n]いらっしゃいなのね！[sound:0018]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_106_0420",
+   "offset": 1056,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "おや？　珍しい、旅の方なのね？[n]まさか魔物退治の旅！？[n]・・・なわけないなのね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_107_001E",
+   "offset": 30,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]お兄さん[n]大変だ～！[wait]　小さな女の子が[n]僕のタプラーに乗って、[n]空に飛び出していったんだ～！[sound:0141]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_107_0094",
+   "offset": 148,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロだわ！[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_107_00CA",
+   "offset": 202,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！！[n]急いで追いかけましょ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_108_0074",
+   "offset": 116,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]マスター[n]いらっしゃいなのね！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_108_00B0",
+   "offset": 176,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "おや、あんたら？[n]そういや、あの女の子どうしてる？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_108_00E4",
+   "offset": 228,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "また、おじさんのタプラーに[n]乗せてあげるって言っといてなのね",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_108_0194",
+   "offset": 404,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]マスター[n]悪いなのね。[n]もう、お店は閉店なのね。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_108_01CC",
+   "offset": 460,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "また明日、来てなのね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_109_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "[color:6]偉そうな子供[n]驚いたよ、こんな田舎からも[n]天空キャノンボールに出る奴が[n]いるんだって！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_109_007E",
+   "offset": 126,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "なんでもフェイっていう[n]浮空学校の優等生らしいんだけど[n]笹マンが大好物らしいよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_109_00E6",
+   "offset": 230,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "[color:6]偉そうな子供[n]ここの土地の住人は[n]なんか、おかしいね・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_109_0126",
+   "offset": 294,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "自分中心的とも見えるし[n]博愛主義者みたいな感じもするし[n]不思議な所だよ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_110_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]お兄さん[n]新しいタプラーを買ったんだ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_110_0038",
+   "offset": 56,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "あのタプラーで[n]女の子を、ナンパするんだ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_111_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "[color:6]偉そうな子供[n]この村から出るには、あの迷いの林を通らなきゃダメなんだよな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_111_005A",
+   "offset": 90,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "それを考えると、[n]もう一日、ここにいようと思って、そのまま、ズルズルと・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_112_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]お兄さん[n]へへへ、ついに手に入れたぞ！[n]ＳＵＶタプラー！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_112_004A",
+   "offset": 74,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "これなら、[n]さすがに、あのちびっこでも[n]一人で勝手には飛べまい！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_113_004A",
+   "offset": 74,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n][speed:05]ふわぁぁぁぁ・・・[n]なんだか寝覚めの悪い夢だったな。[speed:02]・・・ん？　お客さんかの？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_113_00DA",
+   "offset": 218,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n][speed:05]ふわぁぁぁぁ・・・[n]いい朝じゃのう。[n][speed:02]・・・ん？　お客さんかの？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_113_017A",
+   "offset": 378,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]おや、あの子は見つかったのかい。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_113_01E8",
+   "offset": 488,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]おや、またあんたたちか、[n]どうした？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_113_0248",
+   "offset": 584,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]いやいや、かわいい子だったのぅ[n]・・・ん？　お客さんかな？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_114_0054",
+   "offset": 84,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]すまんが、眠いのじゃ[n]ひきとってくれんか。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_115_0032",
+   "offset": 50,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n][speed:05]ふわぁぁぁぁ・・・[n]いい朝じゃのう。[n]・・・ん？　お客さんかの？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_115_00AA",
+   "offset": 170,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]さて、フェイも無事に[n]出発したようだし、[n]・・・ん？　お客さんかの？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0040",
+   "offset": 64,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]さあ！　はやく！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_007A",
+   "offset": 122,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]なに、カンロちゃんが空に！？[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_00A4",
+   "offset": 164,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "よしっ、それなら万が一に備えて[n]これを持っていきなさい。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_00DE",
+   "offset": 222,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:3]しょうげきだまＧＥＴ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0122",
+   "offset": 290,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]コレ、なんですか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0166",
+   "offset": 358,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]投げた相手にダメージを与える[n]特別なアイテムだよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_01A4",
+   "offset": 420,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "最近、この辺りの空も物騒だから[n]もしもの時の護身用に・・・[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_01E2",
+   "offset": 482,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "さあ、今すぐ、あの子を！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0208",
+   "offset": 520,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ありがとう！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0248",
+   "offset": 584,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]さあ！　はやく！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_02C8",
+   "offset": 712,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]しつこいな・・・[n]私はこの村の長老だ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_02FA",
+   "offset": 762,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "このあたりのことで、[n]知らないことなど[speed:03]・・・[speed:01]あっ！！[n]ひょっとして、あの子かな？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0358",
+   "offset": 856,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "いや～、あの子にはまいったよ！！おんぶ、だっこは当たり前。[n]しまいには、私に馬乗りになって[n]走れー！　だもの・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_03CC",
+   "offset": 972,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "私は、ウマじゃなくてパンダ[n]だっちゅうの！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_03F8",
+   "offset": 1016,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "でも、なんだか[n]あの子の喜ぶ顔を見ると[n]わしも嬉しくなって[n]つい無理を・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0450",
+   "offset": 1104,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]で、今はどこに？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0492",
+   "offset": 1170,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n][speed:04]はて・・・[n][speed:02]おそらくミルクハウスに[n]いるんじゃなかろうか？[sound:1033]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_051E",
+   "offset": 1310,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あの～、このあたりで、[n]カンロっていう、女の子を[n]見かけませんでしたか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0594",
+   "offset": 1428,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]カンロ？[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_05AA",
+   "offset": 1450,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "はて、そんな子供は、[n]この村では、見かけないなァ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_0602",
+   "offset": 1538,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]ミルクハウスに、[n]わしが連れていったんじゃ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_116_063A",
+   "offset": 1594,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "まだ、いるんじゃなかろうか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_117_0028",
+   "offset": 40,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]おや、あの時の・・・[n]どうだい、その後、[n]あの子は元気にやっとるかな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_117_007A",
+   "offset": 122,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "また、いつでも遊びにおいでと[n]伝えておくれ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_117_00BE",
+   "offset": 190,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]なんじゃい、あんたら・・・[n]ワシは、この村を取り仕切っておる長老じゃ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_117_0110",
+   "offset": 272,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "まったく、困ったもんじゃ[n]あの竹林に、ゴミを捨てて行く者が最近、増えておるんじゃ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_0032",
+   "offset": 50,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]何やってるの、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]一刻も早く、空へ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_00CE",
+   "offset": 206,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どうしたの、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]早く、ミルクハウスへ行こう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_0152",
+   "offset": 338,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]あっ！　思い出した！[n]ひょっとして、あの子かな？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_0198",
+   "offset": 408,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]そうよ、きっとその子よ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_01E2",
+   "offset": 482,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n]いや～、あの子にはまいったよ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_020C",
+   "offset": 524,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "おんぶ、だっこは当たり前。[n]しまいには、私に馬乗りになって[n]走れー！　だもの・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_0260",
+   "offset": 608,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "私は、ウマじゃなくて[n]パンダだっちゅうの！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_028C",
+   "offset": 652,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "でも、なんだか[n]あの子の喜ぶ顔を見ると[n]わしも嬉しくなって、つい無理を。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_02E0",
+   "offset": 736,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]で、今はどこに？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_0322",
+   "offset": 802,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n][speed:04]はて・・・[n][speed:02]おそらくミルクハウスに[n]いるんじゃなかろうか？[sound:1033]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_118_039C",
+   "offset": 924,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][name:A][name:B][name:C][name:D][name:E][name:F]、[n]行きましょう！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_119_0046",
+   "offset": 70,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふぅぅ・・・またこの林なのね。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_119_00AC",
+   "offset": 172,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふわぁぁ・・・すごい林ね。[n]迷わないうちに、出ましょう。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_002C",
+   "offset": 44,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ここがドックのおじさんが言ってた迷いの林ね・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0084",
+   "offset": 132,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]まあ、この私が迷うはずないわ。行きましょう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_012E",
+   "offset": 302,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]すごい竹林ね。[n]ほんとっ、迷いの林ってくらいだわ[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0204",
+   "offset": 516,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・うっきゃー！[n][voice:3][sound:0140]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_024A",
+   "offset": 586,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "進んでも、進んでも[n]竹ばっかり！　もう、いや！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0292",
+   "offset": 658,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:0][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキュィ～・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_02D4",
+   "offset": 724,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あ～あ、歩きすぎて[n]おなか空いちゃったなぁ・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_032C",
+   "offset": 812,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:1034]・・・誰っ！？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0378",
+   "offset": 888,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]どうちまちた？[n]道に迷ったでちゅか？[voice:5][sound:0140]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_03C6",
+   "offset": 966,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]よかった！　パンダ族の子でしょ[n][voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_040E",
+   "offset": 1038,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]どこか休める所まで案内してよ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0436",
+   "offset": 1078,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]なにか食事ができる様な所だと[n]とっても、うれしいんだけど・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0488",
+   "offset": 1160,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]いいでちゅよ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_04B0",
+   "offset": 1200,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "その前に、これ笹マン[speed:05]　[n][speed:05]たべれ[speed:02]。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_04F2",
+   "offset": 1266,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]でも、それはアナタの物でしょ[n]わるいわ・・（じゅるる、ごきゅ）[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0562",
+   "offset": 1378,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n][speed:04]アナタの物？[speed:05]　[speed:04]アナタの物？[n][speed:02]ううん、これ笹マン[speed:05]　[n][speed:05]たべれ[speed:02]。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_05E6",
+   "offset": 1510,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なに訳わかんない事言ってんの？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_062C",
+   "offset": 1580,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]それはアナタが食べるために[n]持って来たんだから、[n]アナタのものでしょ[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0684",
+   "offset": 1668,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]アナタの物、ちがう。[n]これ、笹マン[n]たべれ、たべれ[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_06D6",
+   "offset": 1750,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:04]・・・[speed:02]そうね、素直にもらうわね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_072A",
+   "offset": 1834,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]本当は、おなか、空いてたの[n]いただきま～す！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_076A",
+   "offset": 1898,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]おいしい？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0794",
+   "offset": 1940,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]うん！　とってもおいしいよ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_07EC",
+   "offset": 2028,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッキ～！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_081A",
+   "offset": 2074,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:3]ピキッ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_085E",
+   "offset": 2142,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あー！！　最後の一口がない！！[n][voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_08B0",
+   "offset": 2224,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[color:6]フェイ[n][voice:0]もぐもぐ[n]うん、おいちいでちゅ[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_08EE",
+   "offset": 2286,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょっと・・・[n]それ、私にくれたんでしょ！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_094A",
+   "offset": 2378,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]まだ、笹マンある。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_097C",
+   "offset": 2428,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]そーゆう問題じゃないでしょ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_09C0",
+   "offset": 2496,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:1][speed:01]私が、言ってるのは[n][speed:01]いまの笹マンは、[n][speed:01]私の物だったってことよ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0A24",
+   "offset": 2596,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]私の物？[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0A44",
+   "offset": 2628,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0]ちがいまちゅ！　笹マンでちゅ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0A76",
+   "offset": 2678,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わ、わかったわよ・・・笹マンね！[speed:05]そう、[speed:02]笹マンだわ、ええ笹マンよ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0AEA",
+   "offset": 2794,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]・・・もういいわ、行きましょ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0B1C",
+   "offset": 2844,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]もうひとちゅ、食べる？[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0B52",
+   "offset": 2898,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なんなの、一体？[n]もう、その手には乗らないわ。[n]いいわよ、じゃあね！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0BC8",
+   "offset": 3016,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]村まで、おくりまちゅ[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0BFE",
+   "offset": 3070,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なんなのかしら？[n]このパンダは・・・！？[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0D06",
+   "offset": 3334,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]ここを、ぬければ村に出れまちゅ[voice:2][sound:0140]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0D4E",
+   "offset": 3406,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]一応、お礼はいっとくわ[n]ありがとう・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0DA8",
+   "offset": 3496,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なに[speed:04]？　[speed:02]このペンダント欲しいの？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0E06",
+   "offset": 3590,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]うん、持って帰る。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0E38",
+   "offset": 3640,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]だめ、これはお母さんから[n]貰った大切なお守りなのよ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0E94",
+   "offset": 3732,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]いつも私のそばにいて、[n]守ってくれているのよ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0ED6",
+   "offset": 3798,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]ふ～ん、でもね、[n]僕のうちにいても、きっと[n]あなたを、守ってくれまちゅ[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0F32",
+   "offset": 3890,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0]それに、お守りに会いたくなったら僕のおうちに、遊びに来れば[n]いいのでちゅ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0F90",
+   "offset": 3984,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あのね・・・[n][voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_0FC6",
+   "offset": 4038,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]お守りは、私の物よ[n]あげるわけないでしょ[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_1002",
+   "offset": 4098,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:0][color:6]フェイ[n]私の物じゃないでちゅ[n]お守りでちゅ[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_1044",
+   "offset": 4164,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]いいかげんにして！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_10A8",
+   "offset": 4264,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]・・・ちょっと、はなしてよ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_10E2",
+   "offset": 4322,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]あっちいって！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_110E",
+   "offset": 4366,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:05]だ・か・ら！[n][speed:02]さっきから、私の物だって言ってるでしょッ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_117A",
+   "offset": 4474,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:1][speed:01]笹マンにしたってそうなの[n]一度くれた物は、私のなの！[n]くれた瞬間に、アナタの物じゃ[n]なくなるの！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_11F6",
+   "offset": 4598,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[voice:5][color:6]フェイ[n][speed:05]・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_121E",
+   "offset": 4638,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]私の物は、私の物！[n]アナタの物は、アナ・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_127C",
+   "offset": 4732,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[color:6]フェイ[n][speed:01][voice:1]ちがいましゅ！　ちがいましゅ！[n][voice:3]ちがいましゅ！　ちがいましゅ！[n][voice:1]ちがいましゅ！　ちがいましゅ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_12FE",
+   "offset": 4862,
+   "box": "dialogue",
+   "speaker": "0022",
+   "jp": "[sound:1034][voice:1][speed:01]私の物、ちがいましゅ！[n][voice:3]アナタの物、ちがいましゅ！[n][voice:1]ちが、あがアガガガガー！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_1376",
+   "offset": 4982,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:1][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]キャーッ！！[n]なんか、やばそう！？[n]逃げるわよッ！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_120_13F4",
+   "offset": 5108,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッキー！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_0026",
+   "offset": 38,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[n][color:3]＊＊＊＊＊今日の一面＊＊＊＊＊＊[color:3]　＜疑惑！　レース不正出場者？＞",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_0074",
+   "offset": 116,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]伝統的な由緒あるビッグレース、[n][color:3]「天空キャノンボール」において[n][color:3]主催者側と不正に取り引きをし、[n][color:3]出場権利を得た選手がいるという",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_0106",
+   "offset": 262,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]当初、レース出場が決まっていた、[color:3][name:A][name:B][name:C]リーノ・マリネ氏（仮名・[n][color:3]３５才・ロッパンド在住）から、[n][color:3]当新聞社に送られた手紙によれば",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_019E",
+   "offset": 414,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]突然、何者かに暗がりに連れ込まれ[color:3]暴行を受けた結果、全治１ヶ月の[n][color:3]負傷により、レース出場を止む無く[color:3]断念するという状況になった。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_022E",
+   "offset": 558,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]その後、彼が調査していった結果、[color:3]パンサーカンパニーによく出入りし[color:3]ていた、ウエルカンドの少年たちが[color:3]裏工作をしていたらしい事が判明",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_02C0",
+   "offset": 704,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]これに関する主催者側のコメントは[color:3]いっさい取れていない為、その真偽[color:3]は定かでないが、事実だとすれば、[color:3]大会始まって以来の大不祥事だ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_0352",
+   "offset": 850,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]未成年の為、その疑惑の少年の名は[color:3]紙面では明かせないが、某有名パイ[color:3]ロットの息子で、その父親に対する[color:3]コンプレックスが、今回の事件を",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_03E4",
+   "offset": 996,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]引き起こした要因として考える事も[color:3]出来るのではないだろうか。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_0472",
+   "offset": 1138,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと何なのよ、この記事！！[n]これって、ひょっとして私たちの事じゃないの！？[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_04E8",
+   "offset": 1256,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C]リーノ・マリネ氏（仮名）[n]って、確かあのときの・・・[n][voice:5][wait][voice:0]きっと自分がレースにでれなくなったから、そのはらいせに！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_121_0576",
+   "offset": 1398,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]しかも全然、仮名になってないじゃない！！[voice:3][wait][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、こんなの[n]気にする事ないわよっ！　フン！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_122_0040",
+   "offset": 64,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[n][color:3]＊＊＊＊＊ローカル新聞＊＊＊＊＊[color:3]　　＜竹林は、きれいに！＞",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_122_0088",
+   "offset": 136,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]シャンチェンのみなさん[n][color:3]最近の竹林は、やたらとゴミが増え[color:3]美観がそこなわれつつあります。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_122_00EE",
+   "offset": 238,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]家庭で出たゴミは、必ず決められた[color:3]場所に捨てるように心がけましょう[n][color:3]　　　　　　パンダ族　長老より",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_122_0186",
+   "offset": 390,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[n][color:3]＊＊＊＊＊ローカル新聞＊＊＊＊＊[color:3]　　＜もはや粗大ゴミさえも！＞",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_122_01D2",
+   "offset": 466,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]シャンチェンのみなさん[n][color:3]何度も言うように、竹林のゴミ問題[color:3]が深刻になりつつあります。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_122_0234",
+   "offset": 564,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[color:3]つい最近も、大きな浮空機の残骸が[color:3]放置されたままになっています。[n][color:3]粗大ゴミは、決められた方法で、[n][color:3]きちんと処理をするように",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_122_02C0",
+   "offset": 704,
+   "box": "choice",
+   "speaker": "",
+   "jp": "[n][color:3]　　　　　　　パンダ族　長老より",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_0060",
+   "offset": 96,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]お兄さん[n]大変だ～！[wait]　小さな女の子が[n]僕のタプラーに乗って、[n]空に飛び出していったんだ～！[sound:0141]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_00D6",
+   "offset": 214,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロだわ！[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_010C",
+   "offset": 268,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！！[n]急いで追いかけましょ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_017A",
+   "offset": 378,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふうっ・・・[n]もう、こんな時間だわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_01C6",
+   "offset": 454,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]残念だけど、レースのこともあるしとりあえず、一度[color:1]ウエルカンド[color:7]に[n]戻りましょう・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_023E",
+   "offset": 574,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_0278",
+   "offset": 632,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロのことは気になるけれど[n]今の段階では、これ以上時間を[n]かけられないわ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_02EC",
+   "offset": 748,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]レース中に世界を周れば、[n]もっとカンロの手がかりも[n]見つかって来るかもしれないし、[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_035C",
+   "offset": 860,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_123_039A",
+   "offset": 922,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]かわいそうだけど、[n]・・・さあ、とりあえず帰ろう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_124_0032",
+   "offset": 50,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふうっ・・・[n]もう、こんな時間だわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_124_007E",
+   "offset": 126,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]残念だけど、レースのこともあるしとりあえず、一度[color:1]ウエルカンド[color:7]に[n]戻りましょう・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_124_00F6",
+   "offset": 246,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_124_0130",
+   "offset": 304,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロのことは気になるけれど[n]今の段階では、これ以上時間を[n]かけられないわ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_124_01A4",
+   "offset": 420,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]レース中に世界を周れば、[n]もっとカンロの手がかりも[n]見つかって来るかもしれないし、[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_124_0214",
+   "offset": 532,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_124_0252",
+   "offset": 594,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]かわいそうだけど、[n]・・・さあ、とりあえず帰ろう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0080",
+   "offset": 128,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわ、あれ見て[name:A][name:B][name:C][name:D][name:E][name:F]！[n]あれは、まさしく・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_010C",
+   "offset": 268,
+   "box": "dialogue",
+   "speaker": "2100",
+   "jp": "[voice:0]カレンさんの浮空機！！[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_012E",
+   "offset": 302,
+   "box": "dialogue",
+   "speaker": "2100",
+   "jp": "[voice:0]彼女たち大丈夫かしら・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0166",
+   "offset": 358,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:3]ピキッ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_01CA",
+   "offset": 458,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]カレンさん！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0214",
+   "offset": 532,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n][voice:0]なんで、あなたたちが・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_024E",
+   "offset": 590,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どういうことなんですか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0298",
+   "offset": 664,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n][voice:4]・・・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_02B4",
+   "offset": 692,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0]・・・実は、誘拐されたなんて、[n]全部作り話なのよ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_02FA",
+   "offset": 762,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なんで、そんなことを？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0342",
+   "offset": 834,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n]私、このレースに優勝しないと、[n]親の決めた結婚をムリヤリにさせられてしまうの。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_03AC",
+   "offset": 940,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええ、そのことは、[n]お父さんから聞いてます。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_040A",
+   "offset": 1034,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n][voice:0]ところが、なかなか思うように[n]順位を上げられなくて・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0458",
+   "offset": 1112,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0]今までは、ギリギリで残れてたけど後半になると、さらに状況は厳しく優勝はおろか完浮空までも[n]危うくなってきて・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_04DC",
+   "offset": 1244,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]それで、作戦変更って訳ね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0528",
+   "offset": 1320,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n]ええ・・・誘拐されたとなれば、[n]レースをリタイヤしても、言い訳ができると思って、[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_058A",
+   "offset": 1418,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0]その上、危ない所をセイロンが助けてくれて、お金も取り戻したという事にすれば・・父もセイロンの事を見なおすと思ったのよ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_061E",
+   "offset": 1566,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン[n][voice:0]え～、そうだったの？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0654",
+   "offset": 1620,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n][voice:0]やだ！？[n]どうしてココがわかったの？[n]宿舎で待っててと言ったのに！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_06B6",
+   "offset": 1718,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン[n][voice:0]いや～、[n]どうも君の様子が変だから、[n]後から追いかけたんだ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_070A",
+   "offset": 1802,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[voice:0]途中で見失ったんだけど、[n]火柱が見えて・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_074A",
+   "offset": 1866,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]や～ね、知らなかったの？[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0796",
+   "offset": 1942,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:4][color:6]カレン[n]・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_07B8",
+   "offset": 1976,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]何で、カレンさんが貴方を[n]レースに参加させたのか[n]わかってないの？[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_082C",
+   "offset": 2092,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン[n][voice:0]う～ん、僕はただ、[n]浮空機に乗せてくれるって[n]カレンが言うから・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0892",
+   "offset": 2194,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]んもう！　煮え切らないわね！[n]あんたも男だったらさァ・・・[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_08FE",
+   "offset": 2302,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0][color:6]カレン[n]・・・もう、いいんです[n]すべてが裏目に出ました・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0952",
+   "offset": 2386,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン[n][speed:05]・・・・[n][wait][speed:02][voice:0]君は、なんでもそうやって、[n]せっかちに事を運ぶんだから[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_09B8",
+   "offset": 2488,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[voice:0]後先考えずに一人で勝手に行動して僕はいつも置いてきぼり。[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_09FC",
+   "offset": 2556,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[voice:0]僕だって、大切な女性の為だったらキチンとお父さんに挨拶ぐらいする[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0A46",
+   "offset": 2630,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[voice:0]こんな、姑息な事をしなくても、[n]正々堂々とね！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0A80",
+   "offset": 2688,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[speed:03][voice:0]カレンの事を大切に想う気持ちは、お父さんと同じなんだから・・・[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0AD8",
+   "offset": 2776,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:5][color:6]カレン[n]セイロン・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0B18",
+   "offset": 2840,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あ～あ、[n]もう付き合ってらんないわ[n]行きましょう、[name:A][name:B][name:C][name:D][name:E][name:F][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0B9E",
+   "offset": 2974,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:2][color:6]カレン[n]あは、ご免なさい！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0BC2",
+   "offset": 3010,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0]あなたたちには、[n]すっかりお世話になってしまって、[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0BFE",
+   "offset": 3070,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0]・・私たち、ここでリタイアするわ[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0C32",
+   "offset": 3122,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:3][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]えっ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0C68",
+   "offset": 3176,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0][color:6]カレン[n]これ以上、レースを続ける必要は、ないみたいだから・・・エヘヘ[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0CC4",
+   "offset": 3268,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ハハハ、それもそうですね！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0D10",
+   "offset": 3344,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n][voice:0]あっ、それから、そのお金[n]返してくれる？[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0D58",
+   "offset": 3416,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あ、そうだった！[n]このまま持ってっちゃったら、[n]大変な事になっちゃうわね・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0DCE",
+   "offset": 3534,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:1033][color:3]身代金カバンを渡した[color:7]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0E14",
+   "offset": 3604,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n][voice:0]代わりに、それなりのお礼をして[n]もらえるよう、父に言っておきますから・・・[voice:2][sound:1033]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0E88",
+   "offset": 3720,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:2]ピッキー！！[sound:0011]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0ECC",
+   "offset": 3788,
+   "box": "dialogue",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン[n][voice:0]いろいろ迷惑掛けてすまなかったね早速、帰って事情を話すよ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0F28",
+   "offset": 3880,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[color:6]カレン[n][voice:0]本当にありがとう、[n]レース頑張ってね！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0F64",
+   "offset": 3940,
+   "box": "dialogue",
+   "speaker": "0014",
+   "jp": "[voice:0]また[color:1]ヤプンヤ[color:7]に来ることがあったらうちに寄ってね、[n]歓迎するわ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_0FD2",
+   "offset": 4050,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]バイバイ！！[n]どうぞ、お幸せに！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_1030",
+   "offset": 4144,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:2]ピッキリキッ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_1078",
+   "offset": 4216,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]さてと、私たちも行きますか！！[n]・・・ねぇ、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_125_10E6",
+   "offset": 4326,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:1033][color:4]経験値　３００ＵＰ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_126_0072",
+   "offset": 114,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]たしか、あの機体が落ちたのは[n]この大陸のはずよ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_126_00CA",
+   "offset": 202,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]行ってみよう、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_0080",
+   "offset": 128,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]ＯＫ！[n][speed:01]じゃあ、しゅっぱーつ！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_0112",
+   "offset": 274,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][speed:01]ピッキー！！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_01B8",
+   "offset": 440,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]そうね、早く行きましょう。[n][speed:01]レースに出れなかったら[n][speed:01]どうしようもないもんね！[voice:2][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_0264",
+   "offset": 612,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッキー！！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_02B0",
+   "offset": 688,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]じゃあ、しゅっぱーつ！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_037E",
+   "offset": 894,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]そうね、[color:5]天空魚[color:7]も見つかった事だし[speed:01]早く行きましょう！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_0414",
+   "offset": 1044,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][speed:01]ピッキー！！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_047E",
+   "offset": 1150,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]早く[color:5]天空魚[color:7]を見つけなくちゃね！[n][speed:01]あ～、あせっちゃうわ・・・[voice:4][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_0506",
+   "offset": 1286,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][speed:01]こら、[name:M][name:N][name:O][name:P][name:Q][name:R][n][speed:01]ボケッとしないで行くわよ！！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_057E",
+   "offset": 1406,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][speed:01]ピギャァー！！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_05EA",
+   "offset": 1514,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]離陸準備ＯＫよ！[n][speed:01]さあ、早く行きましょう！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_0670",
+   "offset": 1648,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][speed:01]ピッキー！！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_06E4",
+   "offset": 1764,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]さあ、[color:1]ヤプンヤ[color:7]に戻って、[n][speed:01]社長さんに、たっぷりお礼をもらわなくちゃね！[voice:2][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_127_078C",
+   "offset": 1932,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][speed:01]ピッキー！！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0076",
+   "offset": 118,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ・・・留守かしら[n]こんな時間だし、もう寝ちゃってるのかもしれないわね。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_00FC",
+   "offset": 252,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:4]ピキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0170",
+   "offset": 368,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やっぱり誰も居ないのかしら・・・どうしよう、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_01EA",
+   "offset": 490,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『出直そう』[n]　『呼びかけてみよう』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0234",
+   "offset": 564,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうね、朝まで待つしかないかもね[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0298",
+   "offset": 664,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ごめんくださーい！！[n][voice:5][speed:10]・・・・[speed:01][voice:0]誰かいませんかー！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0304",
+   "offset": 772,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]ダメみたい・・・どうしよう？[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0336",
+   "offset": 822,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『出直そう』[n]　『もっと大きな声で』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0380",
+   "offset": 896,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][screen:1]ごめんくださーい！！[n][voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_03DA",
+   "offset": 986,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:3][screen:1]ピッキー！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_042C",
+   "offset": 1068,
+   "box": "dialogue",
+   "speaker": "0050",
+   "jp": "[color:6]長老[n][screen:1]うるさい、バカモノ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_045C",
+   "offset": 1116,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]きゃー！！　ごめんなさーい！！[voice:4][sound:1034]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_04DE",
+   "offset": 1246,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]また寝ちゃったみたいね・・・[n]どうしよう、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_128_0556",
+   "offset": 1366,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『出直そう』[n]　『呼びかけてみよう』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_002C",
+   "offset": 44,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]お兄さん[n]大変だ～！[wait]　小さな女の子が[n]僕のタプラーに乗って、[n]空に飛び出していったんだ～！[sound:0141]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_00A2",
+   "offset": 162,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロだわ！[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_00D8",
+   "offset": 216,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！！[n]急いで追いかけましょ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_0146",
+   "offset": 326,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふうっ・・・[n]もう、こんな時間だわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_0192",
+   "offset": 402,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]残念だけど、レースのこともあるしとりあえず、一度[color:1]ウエルカンド[color:7]に[n]戻りましょう・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_020A",
+   "offset": 522,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_0244",
+   "offset": 580,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロのことは気になるけれど[n]今の段階では、これ以上時間を[n]かけられないわ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_02B8",
+   "offset": 696,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]レース中に世界を周れば、[n]もっとカンロの手がかりも[n]見つかって来るかもしれないし、[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_0328",
+   "offset": 808,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_129_0366",
+   "offset": 870,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]かわいそうだけど、[n]・・・さあ、とりあえず帰ろう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]おや、また会いましたな。[n]ここの竹林は何度来ても[n]やっかいじゃ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0074",
+   "offset": 116,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "そろそろドックに出たいんじゃが[n]案内をたのめんじゃろうか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_00BA",
+   "offset": 186,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、どうする？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0112",
+   "offset": 274,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『そろそろ案内する』[n]　『あくまでことわる』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0164",
+   "offset": 356,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]そうか・・・お前さん達も[n]道に迷っておるんじゃったな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_01AE",
+   "offset": 430,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "ああ、なに、わしに[n]気をつかうこたァないよ[n]いつものことじゃからな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0214",
+   "offset": 532,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]ああ、そこのお若いの・・・[n]すまないが、ドックまで[n]案内してもらえんだろうか。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0276",
+   "offset": 630,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "ここの竹林は何度来ても[n]複雑怪奇じゃのぅ[n]おんなじ所を、ぐるぐる、[n]ぐるぐる、もーイヤじゃ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_02DE",
+   "offset": 734,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0336",
+   "offset": 822,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『案内する』[n]　『ことわる』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0378",
+   "offset": 888,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]わかったわ、おじさん[n]私たちに付いてきてちょうだい。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_03DE",
+   "offset": 990,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]お世話になりますじゃ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_0438",
+   "offset": 1080,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]ふむ、お前さんたちも[n]道に迷っておるんじゃな[n]仕方がない・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_130_048A",
+   "offset": 1162,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "自分でもう少し、[n]歩いてみるとするか。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_0014",
+   "offset": 20,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]おお、よかった。[n]やっと抜け出せたわい。[n]すまんな、恩に着るぞ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_0068",
+   "offset": 104,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "なにか、礼がしたいが、[n]わしに出来ることがあるかね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_00A8",
+   "offset": 168,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうねぇ・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_00DE",
+   "offset": 222,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]あっ、そうだ！[n]この辺で、三つ編みの[n]おさげをした小さな女の子を[n]見かけませんでしたか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_014A",
+   "offset": 330,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]ん、んん？[n]そんな子は見た記憶がないが、[n]そうじゃのう・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_019A",
+   "offset": 410,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "空で、昨日からずっと[n]なにやら観測しとる男がおった。[n]そやつなら、なにか[n]見たかもわからん。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_0202",
+   "offset": 514,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]その人は、どこにいるの？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_024C",
+   "offset": 588,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]今日はおそらく、[color:1]シャンチェン[color:7]の[n][color:2]北東[color:7]の空に、いるんじゃなかろか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_02BA",
+   "offset": 698,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ありがとう、おじさん[n]道中、気をつけてね！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_0316",
+   "offset": 790,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]竹細工の職人[n]お互いにな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_131_0340",
+   "offset": 832,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]さあ、[name:A][name:B][name:C][name:D][name:E][name:F][n]行くわよ！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0052",
+   "offset": 82,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]あ～あ、思い出すのう・・・[n]もう一度、あの頃に戻りたいのう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_00E6",
+   "offset": 230,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]おう、若いの！！[n]やっぱり話を聞きたくなったか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0134",
+   "offset": 308,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『聞きたくなった』[n]　『今はいいです』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0198",
+   "offset": 408,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]ややっ・・・もしや、お前さんたちあの大破した盗賊船を見つけたな？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_01F4",
+   "offset": 500,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]えっ！？　どうして分かるの？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0242",
+   "offset": 578,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]ふふふ・・・今、お前さんたちの背後に、ザップ様の姿が・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_02A6",
+   "offset": 678,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピギャッ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_02DC",
+   "offset": 732,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]いやだっ！！　ザップってたしか[n]死んでるんじゃなかったっけ？[n]・・・てことは。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_035C",
+   "offset": 860,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]カッカッカッ・・・冗談じゃよ。[n]気にするな、気にするな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_03A6",
+   "offset": 934,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "そうじゃ、お前たちに良い事を[n]教えてやろう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_03EA",
+   "offset": 1002,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]そうじゃ、お前たちに[n]もっと良い事を教えてやろう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0444",
+   "offset": 1092,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]また～？[n]話が長くなるんじゃないの？[n]どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_04BE",
+   "offset": 1214,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『聞いてみたい』[n]　『やめておく』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0536",
+   "offset": 1334,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]今は、ここまで。[n]つづきは、また今度じゃっ！！[n]カッカッカッ・・・ゴホッ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_05A8",
+   "offset": 1448,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]おう、若いの！！[n]ワシの話を聞きたくなったか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_05F4",
+   "offset": 1524,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『聞きたくなった』[n]　『今はいいです』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0640",
+   "offset": 1600,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]そうじゃろう、そうじゃろう！！[n]お前さんは、見込みがあるぞい。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0690",
+   "offset": 1680,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "実は何を隠そう、ワシはな・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_06B0",
+   "offset": 1712,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "かつて世界をまたにかける[n]大盗賊の首領、片目のザップ様と[n]一緒に仕事してた事があるんじゃ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_070C",
+   "offset": 1804,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "あの巨大な盗賊船にのりこみ、[n]世界中のお宝を、次々と手中に収めその勢いは誰も止められんかった。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_076C",
+   "offset": 1900,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "しかし・・・あの[color:1]アシェップカ[color:7]の[n]乱気流に突っ込んだばっかりに・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_07B6",
+   "offset": 1974,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "ワシたちの船は、無残にも大破してしまったのじゃよ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_07EE",
+   "offset": 2030,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "今でも、その盗賊船は[n]帰らぬ主人を待ちながら、[n]さみしく空に浮かんだままじゃろう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0860",
+   "offset": 2144,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]・・・・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_087E",
+   "offset": 2174,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "ふん、だったらお前たちも[n]とっとと出て行けぇー！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_08D2",
+   "offset": 2258,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]おう、若いの！！[n]ワシの話を聞きたいか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0916",
+   "offset": 2326,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "[color:6]偉そうな子供[n]やめときな、やめときな。[n]このおじいさん、話しはじめると[n]止まらなくなっちゃうんだから。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_098C",
+   "offset": 2444,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]失礼なことをぬかすなっ！！[n]お前なんかにゃ、死んでも話して[n]やるもんかい！　あっちいけ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0A00",
+   "offset": 2560,
+   "box": "dialogue",
+   "speaker": "0086",
+   "jp": "[color:6]偉そうな子供[n]はいはい・・・わかりましたよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0A3C",
+   "offset": 2620,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]今では、こんなジジイじゃが、[n]ワシの昔の武勇伝を聞いたら、[n]お前さんたち腰抜かすぞい！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0AAE",
+   "offset": 2734,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]あんまり長くなっても、[n]困るんだけど・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0B32",
+   "offset": 2866,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『話を聞く』[n]　『今はやめとく』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0B82",
+   "offset": 2946,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]おお、そうじゃろう！[n]お前なら、そうじゃろうと思った！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0BCA",
+   "offset": 3018,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "あの船には、たしか６枚の石板が[n]積み込んであったはずじゃ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0C06",
+   "offset": 3078,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "これは、ある建物の扉を開く時に[n]使うカギのようなものじゃ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0C42",
+   "offset": 3138,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "その中にある「ザラザラの石板」と「傷だらけの石板」の２枚を使えばその建物は開くようになっておる。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0CAE",
+   "offset": 3246,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]え～っ！！　そうなんだ！？[n]じゃあ、その建物って・・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0D0E",
+   "offset": 3342,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:1033][color:4]「カギの秘密」が[n][color:4]情報としてプールされました[color:7]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_132_0D7C",
+   "offset": 3452,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]やつれた男[n]なんじゃよ・・・[n]ワシがおどかしたから、[n]怒ってるのか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_133_0064",
+   "offset": 100,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]チェッカー[n][voice:0]はい、はーい！！　残念ですが、[n]チェックインタイムを[n]オーバーしてしまいました！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_133_00D0",
+   "offset": 208,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]チーム[n][name:S][name:T][name:U][name:V][name:W][name:X]号、[n]失格となりまーす！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_133_014E",
+   "offset": 334,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]うわーん！！　いやあー！！[n][voice:3][voice:1]バカバカバカ、[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]のバカぁ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_133_01F6",
+   "offset": 502,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:3][voice:0]ピギィ！　ピギィ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_134_002E",
+   "offset": 46,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]チェックインリミット、過ぎてるじゃない！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_134_00A4",
+   "offset": 164,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:0009][color:6]空からの声[n]えー、ただいまをもちまして、[n]「天空キャノンボール」は終了いたしました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_134_0108",
+   "offset": 264,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "繰り返します。[n][wait]ただいまをもちまして、[n]「天空キャノンボール」は終了いたしました。[sound:0010]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "town02_134_0172",
+   "offset": 370,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]えー！[n][voice:3][wait][voice:0]聞いた？[voice:3][speed:15]　[speed:01][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！[voice:3]",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

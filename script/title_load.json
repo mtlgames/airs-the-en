@@ -1,0 +1,108 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "le",
+ "offset": 690280,
+ "size": 792,
+ "data": [],
+ "entries": [
+  {
+   "id": "E0A8868_0000",
+   "offset": 0,
+   "box": "title_load",
+   "max": 72,
+   "jp": "エアーズのデータ、ないみたい・・・　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_0048",
+   "offset": 72,
+   "box": "title_load",
+   "max": 72,
+   "jp": "メモリーカードが差さってないのに　　どうロードしろっていうのよっ！！　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_0090",
+   "offset": 144,
+   "box": "title_load",
+   "max": 72,
+   "jp": "ゴメ～ン！ロード失敗しちゃったぁ　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_00D8",
+   "offset": 216,
+   "box": "title_load",
+   "max": 72,
+   "jp": "どれをロードすればいい？　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_0120",
+   "offset": 288,
+   "box": "title_load",
+   "max": 72,
+   "jp": "メモリーカード、チェック中で～す　　メモリーカードに触っちゃダメだよ　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_0168",
+   "offset": 360,
+   "box": "title_load",
+   "max": 72,
+   "jp": "データロード中・・・・・・・・・・　すぐ終わるから、そのまま待っててね！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_01B0",
+   "offset": 432,
+   "box": "title_load",
+   "max": 72,
+   "jp": "そんなファイルはないわよ　　　　　　おかしいわねぇ　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_01F8",
+   "offset": 504,
+   "box": "title_load",
+   "max": 72,
+   "jp": "ロード終了！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_0240",
+   "offset": 576,
+   "box": "title_load",
+   "max": 72,
+   "jp": "ロード中にメモリーカードを　　　　　　　　　　　　抜いちゃだめよ！！　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_0288",
+   "offset": 648,
+   "box": "title_load",
+   "max": 72,
+   "jp": "データが壊れているみたい・・・　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A8868_02D0",
+   "offset": 720,
+   "box": "title_load",
+   "max": 72,
+   "jp": "初期化されてないわよ！！　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

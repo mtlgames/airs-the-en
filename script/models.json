@@ -1,0 +1,41 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 647836,
+ "size": 20,
+ "data": [
+  [
+   18,
+   2
+  ]
+ ],
+ "entries": [
+  {
+   "id": "E09E29C_0000",
+   "offset": 0,
+   "box": "models",
+   "max": 6,
+   "jp": "エッジＳＰ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E29C_0006",
+   "offset": 6,
+   "box": "models",
+   "max": 6,
+   "jp": "リトルエッジ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E29C_000C",
+   "offset": 12,
+   "box": "models",
+   "max": 6,
+   "jp": "ラヴクトＳＰ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

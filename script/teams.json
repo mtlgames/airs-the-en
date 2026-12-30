@@ -1,0 +1,185 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 663188,
+ "size": 160,
+ "data": [
+  [
+   0,
+   8
+  ]
+ ],
+ "entries": [
+  {
+   "id": "E0A1E94_0008",
+   "offset": 8,
+   "box": "teams",
+   "max": 8,
+   "jp": "ドロゾフ チーム",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0010",
+   "offset": 16,
+   "box": "teams",
+   "max": 8,
+   "jp": "クエーサー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0018",
+   "offset": 24,
+   "box": "teams",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0020",
+   "offset": 32,
+   "box": "teams",
+   "max": 8,
+   "jp": "カララ／ロンパ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0028",
+   "offset": 40,
+   "box": "teams",
+   "max": 8,
+   "jp": "ワイルドボウイ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0030",
+   "offset": 48,
+   "box": "teams",
+   "max": 8,
+   "jp": "ゴウ チーム  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0038",
+   "offset": 56,
+   "box": "teams",
+   "max": 8,
+   "jp": "マチュ／プペ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0040",
+   "offset": 64,
+   "box": "teams",
+   "max": 8,
+   "jp": "カンタール   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0048",
+   "offset": 72,
+   "box": "teams",
+   "max": 8,
+   "jp": "フェイ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0050",
+   "offset": 80,
+   "box": "teams",
+   "max": 8,
+   "jp": "Ｄｒ．ＫＣ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0058",
+   "offset": 88,
+   "box": "teams",
+   "max": 8,
+   "jp": "ゲン チーム  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0060",
+   "offset": 96,
+   "box": "teams",
+   "max": 8,
+   "jp": "ムハーダ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0068",
+   "offset": 104,
+   "box": "teams",
+   "max": 8,
+   "jp": "ボルツ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0070",
+   "offset": 112,
+   "box": "teams",
+   "max": 8,
+   "jp": "シデン     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0078",
+   "offset": 120,
+   "box": "teams",
+   "max": 8,
+   "jp": "マッコイ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0080",
+   "offset": 128,
+   "box": "teams",
+   "max": 8,
+   "jp": "カレン／セイロン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0088",
+   "offset": 136,
+   "box": "teams",
+   "max": 8,
+   "jp": "イゾラ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0090",
+   "offset": 144,
+   "box": "teams",
+   "max": 8,
+   "jp": "ピーダーズ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A1E94_0098",
+   "offset": 152,
+   "box": "teams",
+   "max": 8,
+   "jp": "アミット    ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

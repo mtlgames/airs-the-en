@@ -1,0 +1,3390 @@
+{
+ "file": "CDIMG.BIN",
+ "encoding": "dialogue",
+ "limit": 4427776,
+ "scripts": [
+  {
+   "number": 100,
+   "offset": 4409344,
+   "size": 62,
+   "packed": 64,
+   "ptr": 4407296,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_100_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 101,
+   "offset": 4409408,
+   "size": 152,
+   "packed": 162,
+   "ptr": 4407300,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_101_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 102,
+   "offset": 4409570,
+   "size": 66,
+   "packed": 68,
+   "ptr": 4407304,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_102_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 103,
+   "offset": 4409638,
+   "size": 146,
+   "packed": 156,
+   "ptr": 4407308,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_103_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 104,
+   "offset": 4409794,
+   "size": 66,
+   "packed": 68,
+   "ptr": 4407312,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_104_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 105,
+   "offset": 4409862,
+   "size": 144,
+   "packed": 147,
+   "ptr": 4407316,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_105_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 106,
+   "offset": 4410009,
+   "size": 62,
+   "packed": 64,
+   "ptr": 4407320,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_106_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 107,
+   "offset": 4410073,
+   "size": 152,
+   "packed": 157,
+   "ptr": 4407324,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_107_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 108,
+   "offset": 4410230,
+   "size": 62,
+   "packed": 64,
+   "ptr": 4407328,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_108_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 109,
+   "offset": 4410294,
+   "size": 150,
+   "packed": 149,
+   "ptr": 4407332,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_109_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 110,
+   "offset": 4410443,
+   "size": 52,
+   "packed": 47,
+   "ptr": 4407336,
+   "layout": [
+    "[cmd:90][portrait:0023][choices]",
+    "museum_110_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 111,
+   "offset": 4410490,
+   "size": 146,
+   "packed": 152,
+   "ptr": 4407340,
+   "layout": [
+    "[cmd:90][portrait:0023]",
+    "museum_111_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 112,
+   "offset": 4410642,
+   "size": 52,
+   "packed": 48,
+   "ptr": 4407344,
+   "layout": [
+    "[cmd:90][portrait:0023][choices]",
+    "museum_112_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 113,
+   "offset": 4410690,
+   "size": 144,
+   "packed": 154,
+   "ptr": 4407348,
+   "layout": [
+    "[cmd:90][portrait:0023]",
+    "museum_113_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 114,
+   "offset": 4410844,
+   "size": 52,
+   "packed": 47,
+   "ptr": 4407352,
+   "layout": [
+    "[cmd:90][portrait:0023][choices]",
+    "museum_114_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 115,
+   "offset": 4410891,
+   "size": 136,
+   "packed": 140,
+   "ptr": 4407356,
+   "layout": [
+    "[cmd:90][portrait:0023]",
+    "museum_115_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 116,
+   "offset": 4411031,
+   "size": 66,
+   "packed": 63,
+   "ptr": 4407360,
+   "layout": [
+    "[cmd:90][portrait:0023][choices]",
+    "museum_116_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 117,
+   "offset": 4411094,
+   "size": 154,
+   "packed": 157,
+   "ptr": 4407364,
+   "layout": [
+    "[cmd:90][portrait:0023]",
+    "museum_117_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 118,
+   "offset": 4411251,
+   "size": 66,
+   "packed": 62,
+   "ptr": 4407368,
+   "layout": [
+    "[cmd:90][portrait:0023][choices]",
+    "museum_118_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 119,
+   "offset": 4411313,
+   "size": 160,
+   "packed": 165,
+   "ptr": 4407372,
+   "layout": [
+    "[cmd:90][portrait:0023]",
+    "museum_119_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 120,
+   "offset": 4411478,
+   "size": 58,
+   "packed": 63,
+   "ptr": 4407376,
+   "layout": [
+    "[cmd:90][portrait:0020][choices]",
+    "museum_120_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 121,
+   "offset": 4411541,
+   "size": 146,
+   "packed": 149,
+   "ptr": 4407380,
+   "layout": [
+    "[cmd:90][portrait:0020]",
+    "museum_121_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 122,
+   "offset": 4411690,
+   "size": 58,
+   "packed": 63,
+   "ptr": 4407384,
+   "layout": [
+    "[cmd:90][portrait:0020][choices]",
+    "museum_122_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 123,
+   "offset": 4411753,
+   "size": 140,
+   "packed": 147,
+   "ptr": 4407388,
+   "layout": [
+    "[cmd:90][portrait:0020]",
+    "museum_123_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 124,
+   "offset": 4411900,
+   "size": 58,
+   "packed": 63,
+   "ptr": 4407392,
+   "layout": [
+    "[cmd:90][portrait:0020][choices]",
+    "museum_124_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 125,
+   "offset": 4411963,
+   "size": 154,
+   "packed": 156,
+   "ptr": 4407396,
+   "layout": [
+    "[cmd:90][portrait:0020]",
+    "museum_125_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 126,
+   "offset": 4412119,
+   "size": 58,
+   "packed": 63,
+   "ptr": 4407400,
+   "layout": [
+    "[cmd:90][portrait:0020][choices]",
+    "museum_126_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 127,
+   "offset": 4412182,
+   "size": 154,
+   "packed": 161,
+   "ptr": 4407404,
+   "layout": [
+    "[cmd:90][portrait:0020]",
+    "museum_127_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 128,
+   "offset": 4412343,
+   "size": 58,
+   "packed": 63,
+   "ptr": 4407408,
+   "layout": [
+    "[cmd:90][portrait:0020][choices]",
+    "museum_128_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 129,
+   "offset": 4412406,
+   "size": 154,
+   "packed": 145,
+   "ptr": 4407412,
+   "layout": [
+    "[cmd:90][portrait:0020]",
+    "museum_129_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 130,
+   "offset": 4412551,
+   "size": 64,
+   "packed": 63,
+   "ptr": 4407416,
+   "layout": [
+    "[cmd:90][portrait:0027][choices]",
+    "museum_130_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 131,
+   "offset": 4412614,
+   "size": 168,
+   "packed": 166,
+   "ptr": 4407420,
+   "layout": [
+    "[cmd:90][portrait:0027]",
+    "museum_131_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 132,
+   "offset": 4412780,
+   "size": 64,
+   "packed": 63,
+   "ptr": 4407424,
+   "layout": [
+    "[cmd:90][portrait:0028][choices]",
+    "museum_132_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 133,
+   "offset": 4412843,
+   "size": 170,
+   "packed": 161,
+   "ptr": 4407428,
+   "layout": [
+    "[cmd:90][portrait:0028]",
+    "museum_133_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 134,
+   "offset": 4413004,
+   "size": 64,
+   "packed": 63,
+   "ptr": 4407432,
+   "layout": [
+    "[cmd:90][portrait:0027][choices]",
+    "museum_134_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 135,
+   "offset": 4413067,
+   "size": 158,
+   "packed": 154,
+   "ptr": 4407436,
+   "layout": [
+    "[cmd:90][portrait:0027]",
+    "museum_135_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 136,
+   "offset": 4413221,
+   "size": 64,
+   "packed": 63,
+   "ptr": 4407440,
+   "layout": [
+    "[cmd:90][portrait:0028][choices]",
+    "museum_136_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 137,
+   "offset": 4413284,
+   "size": 154,
+   "packed": 152,
+   "ptr": 4407444,
+   "layout": [
+    "[cmd:90][portrait:0028]",
+    "museum_137_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 138,
+   "offset": 4413436,
+   "size": 52,
+   "packed": 54,
+   "ptr": 4407448,
+   "layout": [
+    "[cmd:90][portrait:0021][choices]",
+    "museum_138_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 139,
+   "offset": 4413490,
+   "size": 162,
+   "packed": 152,
+   "ptr": 4407452,
+   "layout": [
+    "[cmd:90][portrait:0021]",
+    "museum_139_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 140,
+   "offset": 4413642,
+   "size": 54,
+   "packed": 56,
+   "ptr": 4407456,
+   "layout": [
+    "[cmd:90][portrait:0021][choices]",
+    "museum_140_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 141,
+   "offset": 4413698,
+   "size": 154,
+   "packed": 155,
+   "ptr": 4407460,
+   "layout": [
+    "[cmd:90][portrait:0021]",
+    "museum_141_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 142,
+   "offset": 4413853,
+   "size": 54,
+   "packed": 56,
+   "ptr": 4407464,
+   "layout": [
+    "[cmd:90][portrait:0021][choices]",
+    "museum_142_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 143,
+   "offset": 4413909,
+   "size": 154,
+   "packed": 147,
+   "ptr": 4407468,
+   "layout": [
+    "[cmd:90][portrait:0021]",
+    "museum_143_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 144,
+   "offset": 4414056,
+   "size": 54,
+   "packed": 56,
+   "ptr": 4407472,
+   "layout": [
+    "[cmd:90][portrait:0021][choices]",
+    "museum_144_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 145,
+   "offset": 4414112,
+   "size": 154,
+   "packed": 162,
+   "ptr": 4407476,
+   "layout": [
+    "[cmd:90][portrait:0021]",
+    "museum_145_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 146,
+   "offset": 4414274,
+   "size": 62,
+   "packed": 68,
+   "ptr": 4407480,
+   "layout": [
+    "[cmd:90][portrait:0011][choices]",
+    "museum_146_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 147,
+   "offset": 4414342,
+   "size": 146,
+   "packed": 151,
+   "ptr": 4407484,
+   "layout": [
+    "[cmd:90][portrait:0011]",
+    "museum_147_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 148,
+   "offset": 4414493,
+   "size": 80,
+   "packed": 76,
+   "ptr": 4407488,
+   "layout": [
+    "[cmd:90][portrait:0012][choices]",
+    "museum_148_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 149,
+   "offset": 4414569,
+   "size": 140,
+   "packed": 143,
+   "ptr": 4407492,
+   "layout": [
+    "[cmd:90][portrait:0012]",
+    "museum_149_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 150,
+   "offset": 4414712,
+   "size": 78,
+   "packed": 75,
+   "ptr": 4407496,
+   "layout": [
+    "[cmd:90][portrait:0011][choices]",
+    "museum_150_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 151,
+   "offset": 4414787,
+   "size": 140,
+   "packed": 145,
+   "ptr": 4407500,
+   "layout": [
+    "[cmd:90][portrait:0011]",
+    "museum_151_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 152,
+   "offset": 4414932,
+   "size": 78,
+   "packed": 75,
+   "ptr": 4407504,
+   "layout": [
+    "[cmd:90][portrait:0012][choices]",
+    "museum_152_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 153,
+   "offset": 4415007,
+   "size": 146,
+   "packed": 146,
+   "ptr": 4407508,
+   "layout": [
+    "[cmd:90][portrait:0012]",
+    "museum_153_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 154,
+   "offset": 4415153,
+   "size": 48,
+   "packed": 50,
+   "ptr": 4407512,
+   "layout": [
+    "[cmd:90][portrait:0019][choices]",
+    "museum_154_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 155,
+   "offset": 4415203,
+   "size": 146,
+   "packed": 146,
+   "ptr": 4407516,
+   "layout": [
+    "[cmd:90][portrait:0019]",
+    "museum_155_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 156,
+   "offset": 4415349,
+   "size": 46,
+   "packed": 49,
+   "ptr": 4407520,
+   "layout": [
+    "[cmd:90][portrait:0019][choices]",
+    "museum_156_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 157,
+   "offset": 4415398,
+   "size": 152,
+   "packed": 152,
+   "ptr": 4407524,
+   "layout": [
+    "[cmd:90][portrait:0019]",
+    "museum_157_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 158,
+   "offset": 4415550,
+   "size": 40,
+   "packed": 43,
+   "ptr": 4407528,
+   "layout": [
+    "[cmd:90][portrait:0019][choices]",
+    "museum_158_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 159,
+   "offset": 4415593,
+   "size": 152,
+   "packed": 157,
+   "ptr": 4407532,
+   "layout": [
+    "[cmd:90][portrait:0019]",
+    "museum_159_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 160,
+   "offset": 4415750,
+   "size": 42,
+   "packed": 45,
+   "ptr": 4407536,
+   "layout": [
+    "[cmd:90][portrait:0019][choices]",
+    "museum_160_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 161,
+   "offset": 4415795,
+   "size": 154,
+   "packed": 154,
+   "ptr": 4407540,
+   "layout": [
+    "[cmd:90][portrait:0019]",
+    "museum_161_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 162,
+   "offset": 4415949,
+   "size": 48,
+   "packed": 52,
+   "ptr": 4407544,
+   "layout": [
+    "[cmd:90][portrait:0019][choices]",
+    "museum_162_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 163,
+   "offset": 4416001,
+   "size": 142,
+   "packed": 143,
+   "ptr": 4407548,
+   "layout": [
+    "[cmd:90][portrait:0019]",
+    "museum_163_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 164,
+   "offset": 4416144,
+   "size": 56,
+   "packed": 59,
+   "ptr": 4407552,
+   "layout": [
+    "[cmd:90][portrait:0016][choices]",
+    "museum_164_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 165,
+   "offset": 4416203,
+   "size": 146,
+   "packed": 144,
+   "ptr": 4407556,
+   "layout": [
+    "[cmd:90][portrait:0016]",
+    "museum_165_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 166,
+   "offset": 4416347,
+   "size": 58,
+   "packed": 62,
+   "ptr": 4407560,
+   "layout": [
+    "[cmd:90][portrait:0016][choices]",
+    "museum_166_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 167,
+   "offset": 4416409,
+   "size": 140,
+   "packed": 127,
+   "ptr": 4407564,
+   "layout": [
+    "[cmd:90][portrait:0016]",
+    "museum_167_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 168,
+   "offset": 4416536,
+   "size": 58,
+   "packed": 62,
+   "ptr": 4407568,
+   "layout": [
+    "[cmd:90][portrait:0016][choices]",
+    "museum_168_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 169,
+   "offset": 4416598,
+   "size": 152,
+   "packed": 157,
+   "ptr": 4407572,
+   "layout": [
+    "[cmd:90][portrait:0016]",
+    "museum_169_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 170,
+   "offset": 4416755,
+   "size": 58,
+   "packed": 62,
+   "ptr": 4407576,
+   "layout": [
+    "[cmd:90][portrait:0016][choices]",
+    "museum_170_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 171,
+   "offset": 4416817,
+   "size": 160,
+   "packed": 160,
+   "ptr": 4407580,
+   "layout": [
+    "[cmd:90][portrait:0016]",
+    "museum_171_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 172,
+   "offset": 4416977,
+   "size": 40,
+   "packed": 45,
+   "ptr": 4407584,
+   "layout": [
+    "[cmd:90][portrait:0022][choices]",
+    "museum_172_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 173,
+   "offset": 4417022,
+   "size": 146,
+   "packed": 143,
+   "ptr": 4407588,
+   "layout": [
+    "[cmd:90][portrait:0022]",
+    "museum_173_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 174,
+   "offset": 4417165,
+   "size": 42,
+   "packed": 47,
+   "ptr": 4407592,
+   "layout": [
+    "[cmd:90][portrait:0022][choices]",
+    "museum_174_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 175,
+   "offset": 4417212,
+   "size": 150,
+   "packed": 147,
+   "ptr": 4407596,
+   "layout": [
+    "[cmd:90][portrait:0022]",
+    "museum_175_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 176,
+   "offset": 4417359,
+   "size": 42,
+   "packed": 47,
+   "ptr": 4407600,
+   "layout": [
+    "[cmd:90][portrait:0022][choices]",
+    "museum_176_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 177,
+   "offset": 4417406,
+   "size": 150,
+   "packed": 145,
+   "ptr": 4407604,
+   "layout": [
+    "[cmd:90][portrait:0022]",
+    "museum_177_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 178,
+   "offset": 4417551,
+   "size": 46,
+   "packed": 52,
+   "ptr": 4407608,
+   "layout": [
+    "[cmd:90][portrait:0022][choices]",
+    "museum_178_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 179,
+   "offset": 4417603,
+   "size": 154,
+   "packed": 136,
+   "ptr": 4407612,
+   "layout": [
+    "[cmd:90][portrait:0022]",
+    "museum_179_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 180,
+   "offset": 4417739,
+   "size": 44,
+   "packed": 49,
+   "ptr": 4407616,
+   "layout": [
+    "[cmd:90][portrait:0022][choices]",
+    "museum_180_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 181,
+   "offset": 4417788,
+   "size": 142,
+   "packed": 135,
+   "ptr": 4407620,
+   "layout": [
+    "[cmd:90][portrait:0022]",
+    "museum_181_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 182,
+   "offset": 4417923,
+   "size": 46,
+   "packed": 50,
+   "ptr": 4407624,
+   "layout": [
+    "[cmd:90][portrait:0030][choices]",
+    "museum_182_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 183,
+   "offset": 4417973,
+   "size": 146,
+   "packed": 151,
+   "ptr": 4407628,
+   "layout": [
+    "[cmd:90][portrait:0030]",
+    "museum_183_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 184,
+   "offset": 4418124,
+   "size": 44,
+   "packed": 49,
+   "ptr": 4407632,
+   "layout": [
+    "[cmd:90][portrait:0030][choices]",
+    "museum_184_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 185,
+   "offset": 4418173,
+   "size": 160,
+   "packed": 165,
+   "ptr": 4407636,
+   "layout": [
+    "[cmd:90][portrait:0030]",
+    "museum_185_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 186,
+   "offset": 4418338,
+   "size": 46,
+   "packed": 50,
+   "ptr": 4407640,
+   "layout": [
+    "[cmd:90][portrait:0030][choices]",
+    "museum_186_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 187,
+   "offset": 4418388,
+   "size": 150,
+   "packed": 156,
+   "ptr": 4407644,
+   "layout": [
+    "[cmd:90][portrait:0030]",
+    "museum_187_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 188,
+   "offset": 4418544,
+   "size": 46,
+   "packed": 47,
+   "ptr": 4407648,
+   "layout": [
+    "[cmd:90][portrait:0030][choices]",
+    "museum_188_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 189,
+   "offset": 4418591,
+   "size": 154,
+   "packed": 163,
+   "ptr": 4407652,
+   "layout": [
+    "[cmd:90][portrait:0030]",
+    "museum_189_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 190,
+   "offset": 4418754,
+   "size": 46,
+   "packed": 47,
+   "ptr": 4407656,
+   "layout": [
+    "[cmd:90][portrait:0030][choices]",
+    "museum_190_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 191,
+   "offset": 4418801,
+   "size": 150,
+   "packed": 161,
+   "ptr": 4407660,
+   "layout": [
+    "[cmd:90][portrait:0030]",
+    "museum_191_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 192,
+   "offset": 4418962,
+   "size": 60,
+   "packed": 64,
+   "ptr": 4407664,
+   "layout": [
+    "[cmd:90][portrait:0015][choices]",
+    "museum_192_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 193,
+   "offset": 4419026,
+   "size": 156,
+   "packed": 151,
+   "ptr": 4407668,
+   "layout": [
+    "[cmd:90][portrait:0015]",
+    "museum_193_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 194,
+   "offset": 4419177,
+   "size": 60,
+   "packed": 64,
+   "ptr": 4407672,
+   "layout": [
+    "[cmd:90][portrait:0015][choices]",
+    "museum_194_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 195,
+   "offset": 4419241,
+   "size": 160,
+   "packed": 147,
+   "ptr": 4407676,
+   "layout": [
+    "[cmd:90][portrait:0015]",
+    "museum_195_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 196,
+   "offset": 4419388,
+   "size": 60,
+   "packed": 64,
+   "ptr": 4407680,
+   "layout": [
+    "[cmd:90][portrait:0014][choices]",
+    "museum_196_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 197,
+   "offset": 4419452,
+   "size": 154,
+   "packed": 156,
+   "ptr": 4407684,
+   "layout": [
+    "[cmd:90][portrait:0014]",
+    "museum_197_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 198,
+   "offset": 4419608,
+   "size": 60,
+   "packed": 64,
+   "ptr": 4407688,
+   "layout": [
+    "[cmd:90][portrait:0015][choices]",
+    "museum_198_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 199,
+   "offset": 4419672,
+   "size": 154,
+   "packed": 157,
+   "ptr": 4407692,
+   "layout": [
+    "[cmd:90][portrait:0015]",
+    "museum_199_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 200,
+   "offset": 4419829,
+   "size": 76,
+   "packed": 75,
+   "ptr": 4407696,
+   "layout": [
+    "[cmd:90][portrait:0006][choices]",
+    "museum_200_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 201,
+   "offset": 4419904,
+   "size": 154,
+   "packed": 160,
+   "ptr": 4407700,
+   "layout": [
+    "[cmd:90][portrait:0006]",
+    "museum_201_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 202,
+   "offset": 4420064,
+   "size": 78,
+   "packed": 81,
+   "ptr": 4407704,
+   "layout": [
+    "[cmd:90][portrait:0010][choices]",
+    "museum_202_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 203,
+   "offset": 4420145,
+   "size": 142,
+   "packed": 145,
+   "ptr": 4407708,
+   "layout": [
+    "[cmd:90][portrait:0010]",
+    "museum_203_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 204,
+   "offset": 4420290,
+   "size": 78,
+   "packed": 79,
+   "ptr": 4407712,
+   "layout": [
+    "[cmd:90][portrait:0009][choices]",
+    "museum_204_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 205,
+   "offset": 4420369,
+   "size": 154,
+   "packed": 152,
+   "ptr": 4407716,
+   "layout": [
+    "[cmd:90][portrait:0009]",
+    "museum_205_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 206,
+   "offset": 4420521,
+   "size": 70,
+   "packed": 70,
+   "ptr": 4407720,
+   "layout": [
+    "[cmd:90][portrait:0006][choices]",
+    "museum_206_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 207,
+   "offset": 4420591,
+   "size": 146,
+   "packed": 149,
+   "ptr": 4407724,
+   "layout": [
+    "[cmd:90][portrait:0006]",
+    "museum_207_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 208,
+   "offset": 4420740,
+   "size": 76,
+   "packed": 76,
+   "ptr": 4407728,
+   "layout": [
+    "[cmd:90][portrait:0006][choices]",
+    "museum_208_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 209,
+   "offset": 4420816,
+   "size": 146,
+   "packed": 142,
+   "ptr": 4407732,
+   "layout": [
+    "[cmd:90][portrait:0006]",
+    "museum_209_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 210,
+   "offset": 4420958,
+   "size": 52,
+   "packed": 57,
+   "ptr": 4407736,
+   "layout": [
+    "[cmd:90][portrait:0013][choices]",
+    "museum_210_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 211,
+   "offset": 4421015,
+   "size": 146,
+   "packed": 162,
+   "ptr": 4407740,
+   "layout": [
+    "[cmd:90][portrait:0013]",
+    "museum_211_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 212,
+   "offset": 4421177,
+   "size": 52,
+   "packed": 58,
+   "ptr": 4407744,
+   "layout": [
+    "[cmd:90][portrait:0013][choices]",
+    "museum_212_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 213,
+   "offset": 4421235,
+   "size": 146,
+   "packed": 145,
+   "ptr": 4407748,
+   "layout": [
+    "[cmd:90][portrait:0013]",
+    "museum_213_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 214,
+   "offset": 4421380,
+   "size": 52,
+   "packed": 58,
+   "ptr": 4407752,
+   "layout": [
+    "[cmd:90][portrait:0013][choices]",
+    "museum_214_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 215,
+   "offset": 4421438,
+   "size": 146,
+   "packed": 155,
+   "ptr": 4407756,
+   "layout": [
+    "[cmd:90][portrait:0013]",
+    "museum_215_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 216,
+   "offset": 4421593,
+   "size": 52,
+   "packed": 58,
+   "ptr": 4407760,
+   "layout": [
+    "[cmd:90][portrait:0013][choices]",
+    "museum_216_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 217,
+   "offset": 4421651,
+   "size": 146,
+   "packed": 160,
+   "ptr": 4407764,
+   "layout": [
+    "[cmd:90][portrait:0013]",
+    "museum_217_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 218,
+   "offset": 4421811,
+   "size": 52,
+   "packed": 58,
+   "ptr": 4407768,
+   "layout": [
+    "[cmd:90][portrait:0013][choices]",
+    "museum_218_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 219,
+   "offset": 4421869,
+   "size": 140,
+   "packed": 152,
+   "ptr": 4407772,
+   "layout": [
+    "[cmd:90][portrait:0013]",
+    "museum_219_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 220,
+   "offset": 4422021,
+   "size": 68,
+   "packed": 72,
+   "ptr": 4407776,
+   "layout": [
+    "[cmd:90][portrait:0026][choices]",
+    "museum_220_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 221,
+   "offset": 4422093,
+   "size": 146,
+   "packed": 149,
+   "ptr": 4407780,
+   "layout": [
+    "[cmd:90][portrait:0026]",
+    "museum_221_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 222,
+   "offset": 4422242,
+   "size": 66,
+   "packed": 66,
+   "ptr": 4407784,
+   "layout": [
+    "[cmd:90][portrait:0026][choices]",
+    "museum_222_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 223,
+   "offset": 4422308,
+   "size": 146,
+   "packed": 161,
+   "ptr": 4407788,
+   "layout": [
+    "[cmd:90][portrait:0026]",
+    "museum_223_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 224,
+   "offset": 4422469,
+   "size": 64,
+   "packed": 62,
+   "ptr": 4407792,
+   "layout": [
+    "[cmd:90][portrait:0026][choices]",
+    "museum_224_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 225,
+   "offset": 4422531,
+   "size": 146,
+   "packed": 155,
+   "ptr": 4407796,
+   "layout": [
+    "[cmd:90][portrait:0026]",
+    "museum_225_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 226,
+   "offset": 4422686,
+   "size": 62,
+   "packed": 67,
+   "ptr": 4407800,
+   "layout": [
+    "[cmd:90][portrait:0026][choices]",
+    "museum_226_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 227,
+   "offset": 4422753,
+   "size": 154,
+   "packed": 151,
+   "ptr": 4407804,
+   "layout": [
+    "[cmd:90][portrait:0026]",
+    "museum_227_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 228,
+   "offset": 4422904,
+   "size": 66,
+   "packed": 71,
+   "ptr": 4407808,
+   "layout": [
+    "[cmd:90][portrait:0026][choices]",
+    "museum_228_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 229,
+   "offset": 4422975,
+   "size": 146,
+   "packed": 153,
+   "ptr": 4407812,
+   "layout": [
+    "[cmd:90][portrait:0026]",
+    "museum_229_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 230,
+   "offset": 4423128,
+   "size": 66,
+   "packed": 63,
+   "ptr": 4407816,
+   "layout": [
+    "[cmd:90][portrait:0026][choices]",
+    "museum_230_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 231,
+   "offset": 4423191,
+   "size": 156,
+   "packed": 158,
+   "ptr": 4407820,
+   "layout": [
+    "[cmd:90][portrait:0026]",
+    "museum_231_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 232,
+   "offset": 4423349,
+   "size": 50,
+   "packed": 55,
+   "ptr": 4407824,
+   "layout": [
+    "[cmd:90][portrait:0093][choices]",
+    "museum_232_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 233,
+   "offset": 4423404,
+   "size": 144,
+   "packed": 155,
+   "ptr": 4407828,
+   "layout": [
+    "[cmd:90][portrait:0093]",
+    "museum_233_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 234,
+   "offset": 4423559,
+   "size": 62,
+   "packed": 68,
+   "ptr": 4407832,
+   "layout": [
+    "[cmd:90][portrait:0078][choices]",
+    "museum_234_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 235,
+   "offset": 4423627,
+   "size": 140,
+   "packed": 152,
+   "ptr": 4407836,
+   "layout": [
+    "[cmd:90][portrait:0078]",
+    "museum_235_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 236,
+   "offset": 4423779,
+   "size": 72,
+   "packed": 67,
+   "ptr": 4407840,
+   "layout": [
+    "[cmd:90][portrait:0100][choices]",
+    "museum_236_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 237,
+   "offset": 4423846,
+   "size": 146,
+   "packed": 156,
+   "ptr": 4407844,
+   "layout": [
+    "[cmd:90][portrait:0100]",
+    "museum_237_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 238,
+   "offset": 4424002,
+   "size": 64,
+   "packed": 67,
+   "ptr": 4407848,
+   "layout": [
+    "[cmd:90][portrait:0088][choices]",
+    "museum_238_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 239,
+   "offset": 4424069,
+   "size": 162,
+   "packed": 171,
+   "ptr": 4407852,
+   "layout": [
+    "[cmd:90][portrait:0088]",
+    "museum_239_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 240,
+   "offset": 4424240,
+   "size": 72,
+   "packed": 79,
+   "ptr": 4407856,
+   "layout": [
+    "[cmd:90][portrait:0097][choices]",
+    "museum_240_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 241,
+   "offset": 4424319,
+   "size": 142,
+   "packed": 152,
+   "ptr": 4407860,
+   "layout": [
+    "[cmd:90][portrait:0097]",
+    "museum_241_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 242,
+   "offset": 4424471,
+   "size": 46,
+   "packed": 50,
+   "ptr": 4407864,
+   "layout": [
+    "[cmd:90][portrait:0063][choices]",
+    "museum_242_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 243,
+   "offset": 4424521,
+   "size": 146,
+   "packed": 144,
+   "ptr": 4407868,
+   "layout": [
+    "[cmd:90][portrait:0063]",
+    "museum_243_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 244,
+   "offset": 4424665,
+   "size": 46,
+   "packed": 52,
+   "ptr": 4407872,
+   "layout": [
+    "[cmd:90][portrait:0035][choices]",
+    "museum_244_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 245,
+   "offset": 4424717,
+   "size": 146,
+   "packed": 151,
+   "ptr": 4407876,
+   "layout": [
+    "[cmd:90][portrait:0035]",
+    "museum_245_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 246,
+   "offset": 4424868,
+   "size": 48,
+   "packed": 52,
+   "ptr": 4407880,
+   "layout": [
+    "[cmd:90][portrait:0076][choices]",
+    "museum_246_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 247,
+   "offset": 4424920,
+   "size": 144,
+   "packed": 143,
+   "ptr": 4407884,
+   "layout": [
+    "[cmd:90][portrait:0076]",
+    "museum_247_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 248,
+   "offset": 4425063,
+   "size": 46,
+   "packed": 52,
+   "ptr": 4407888,
+   "layout": [
+    "[cmd:90][portrait:0029][choices]",
+    "museum_248_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 249,
+   "offset": 4425115,
+   "size": 150,
+   "packed": 158,
+   "ptr": 4407892,
+   "layout": [
+    "[cmd:90][portrait:0029]",
+    "museum_249_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 250,
+   "offset": 4425273,
+   "size": 58,
+   "packed": 59,
+   "ptr": 4407896,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_250_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 251,
+   "offset": 4425332,
+   "size": 144,
+   "packed": 153,
+   "ptr": 4407900,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_251_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 252,
+   "offset": 4425485,
+   "size": 62,
+   "packed": 64,
+   "ptr": 4407904,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_252_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 253,
+   "offset": 4425549,
+   "size": 146,
+   "packed": 156,
+   "ptr": 4407908,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_253_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 254,
+   "offset": 4425705,
+   "size": 62,
+   "packed": 64,
+   "ptr": 4407912,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_254_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 255,
+   "offset": 4425769,
+   "size": 146,
+   "packed": 149,
+   "ptr": 4407916,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_255_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 256,
+   "offset": 4425918,
+   "size": 58,
+   "packed": 59,
+   "ptr": 4407920,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_256_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 257,
+   "offset": 4425977,
+   "size": 146,
+   "packed": 152,
+   "ptr": 4407924,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_257_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 258,
+   "offset": 4426129,
+   "size": 58,
+   "packed": 59,
+   "ptr": 4407928,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_258_0012",
+    "[end]"
+   ]
+  },
+  {
+   "number": 259,
+   "offset": 4426188,
+   "size": 142,
+   "packed": 142,
+   "ptr": 4407932,
+   "layout": [
+    "[cmd:90][portrait:0005]",
+    "museum_259_0010",
+    "[end]"
+   ]
+  },
+  {
+   "number": 260,
+   "offset": 4426330,
+   "size": 58,
+   "packed": 59,
+   "ptr": 4407936,
+   "layout": [
+    "[cmd:90][portrait:0005][choices]",
+    "museum_260_0012",
+    "[end]"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "id": "museum_100_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ１[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_101_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "これが前回の[color:3]天空キャノンボール[color:7]で優勝したときの機体だ。軽いボディにシンプルな１枚翼、そして４発のレシプロ。今でも十分に現役だ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_102_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ１．２[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_103_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "基本設計が素晴らしい機体だから、他の浮空機のように大きくデザインを変えたりしない。機動性を高めるためにボディ下に小翼を加えた。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_104_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ１．３[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_105_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "さすがに、みな速くなってきて、[n]馬力不足が深刻になってきた。[n]そこでエンジンを６気筒に増やし、３枚ペラに改良したのがこれだ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_106_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ２[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_107_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "大馬力のエンジンを１基乗せるより２基で同等のパワーを得たほうが　はるかにバランスがいいことがわかった。[color:6]ラウル[color:7]の受け売りだがな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_108_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "[color:6]クエーサー[n]ブルーリザード　Ｖｅｒ３[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_109_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "やりたくはなかったが、複葉だ。[n]別に[color:6]アザトス[color:7]に憧れていたわけではないからな。ただ単に高速安定性を得るためにこうしただけだ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_110_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n]ドロゾフ４０００[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_111_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "ガッハッハ！　見よ！　世界に１台しかないこのスーパーマシンを！[n]新型エンジンの開発が遅れたので、とりあえず８気筒のレシプロだ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_112_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n]ドロゾフ４０００改",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_113_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "新型エンジンの試作ができあがったので、両翼と垂直尾翼のプロペラに装着してみた。こりゃ、速い！！[n]さすがパンサーカンパニーだ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_114_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n]ドロゾフ５０００[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_115_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "見よ！　この最新空力理論から生まれた美しい翼を！　しかもコイツは横からの攻撃からキャノピーを守る役割もしているのだ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_116_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n]ドロゾフ７０００タービンモデル[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_117_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "いつまでも庶民と同じレシプロエンジンなど使ってられん！　…これがついに完成した「[color:1]反重鉄タービン[color:7]」エンジンだぁ！！　驚いたかっ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_118_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n]ドロゾフ９０００ツインタービン[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_119_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0023",
+   "jp": "ガハハハハ！　つねに進化し続けるパンサーカンパニーの技術の粋を集めて開発されたのが、この「[color:1]反重力[color:7][color:1]タービン[color:7]」ロケットだぁっ！！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_120_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "[color:6]ムハーダ[n]イエローキャブ　１号車[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_121_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "タクシーで大切なことは航続距離。だから私は、天然ガスで動くエンジンを積んだ、このタクシーで参加しました。父のかたみなんです・・[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_122_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "[color:6]ムハーダ[n]イエローキャブ　２号車[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_123_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "エンジンをちょっと改良しました。あと、冷却用のエアインテークを上に向けたので、長時間、全開浮空ができるようになりました。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_124_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "[color:6]ムハーダ[n]イエローキャブ　３号車[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_125_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "ご承知の通り、わたし、重いので、機動性を上げるために、翼を大きくしてみました。[color:6]パロパロ[color:7]さんも「カッコええ」って言ってくれました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_126_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "[color:6]ムハーダ[n]イエローキャブ　４号車[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_127_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "父の口癖だった「いつかは４気筒エンジンに・・」の夢が叶いました。[color:1]ビアラ[color:7]のからだ屋さんでこれを見つけたときは、鼻が震えましたよ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_128_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "[color:6]ムハーダ[n]イエローキャブ　回送車[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_129_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0020",
+   "jp": "父さん、父さんのタクシー、こんなにしちゃってごめんなさい・・・[n]でも、[color:6]パロパロ[color:7]さんが「このほうがかっこええでぇ」って言うんだ・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_130_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0027",
+   "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム１号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_131_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0027",
+   "jp": "これがボクとプぺプぺの乗る[color:4]ラブラ[color:7][color:4]ブ[color:7]浮空機「[color:5]ジュテーム号[color:7]」さ！[n]結婚祝いにってボクの勤める旅行代理店のみんなが贈ってくれたんだ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_132_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0028",
+   "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム２号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_133_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0028",
+   "jp": "私とマチュマチュのラブラブさをもっとみんなに知って欲しくて、[color:4]ハー[color:7][color:4]ト[color:7]を増やしたの！　ポイントは上から見ると見える大きな[color:4]ハート[color:7]よ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_134_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0027",
+   "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム３号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_135_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0027",
+   "jp": "[color:4]ハート[color:7]のパーツが有名になっちゃって、行く先々でいろんな人がパーツをくれるんだ！　全部つけたんだけど、[color:4]ラブラブ[color:7]さは伝わるかい？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_136_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0028",
+   "jp": "[color:6]マチュマチュ・プぺプぺ[n]ジュテーム４号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_137_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0028",
+   "jp": "とうとうエンジンまでもらっちゃった！　８枚の[color:4]ハート[color:7]が回転するさまは、まるでマチュマチュの愛のささやきのようにクラクラきちゃう！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_138_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "[color:6]カンタール[n]初代マタドール[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_139_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "どう？　このアタイのように美しいボディ！　たくましい男の力強さと[color:4]バラ[color:7]のようにトゲのある[color:5]妖しい美しさ[color:7]の融合・・・あぁ、うっとり・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_140_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "[color:6]カンタール[n]２代目マタドール[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_141_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "アタイったら大事なことを忘れていただわさ・・女性の美しさは脚よ、[color:4]ア・シ[color:7]！　この脚があれば、男達はもうアタイから逃げれないだわさ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_142_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "[color:6]カンタール[n]３代目マタドール[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_143_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "強い男性の象徴といえば・・・・　そうよ！　[color:4]大きなシンボル[color:7]だわさ！・・この大きく立派な２本のシンボルを見ていると・・もう、バカ・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_144_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "[color:6]カンタール[n]４代目マタドール[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_145_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0021",
+   "jp": "男はなんと言っても[color:4]パワー[color:7]だわさ！アタイのことを、この力強いプロペラのように力一杯抱きしめてくれる男、どこかにいないかしら？・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_146_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0011",
+   "jp": "[color:6]カララキラ・ロンパルタン[n]まだ未完成[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_147_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0011",
+   "jp": "レースに、なんとか間に合わせたのがこの機体さ。これ、じつはエンジンついてないから、手で漕いでたんだ・・２人共ぐったりだったよ・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_148_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0012",
+   "jp": "[color:6]カララキラ・ロンパルタン[n]カーラカラロンパルンパ１号機[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_149_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0012",
+   "jp": "やっと念願だったエンジンを搭載！気球の塗装も終わってるね！[n]それに、やっとボクのトレードマークの「しっぽ」もついたしね！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_150_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0011",
+   "jp": "[color:6]カララキラ・ロンパルタン[n]カーラカラロンパルンパ２号機",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_151_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0011",
+   "jp": "これ、どういう仕組みかというと、気球内で熱膨張した空気を圧縮して両脇から噴射して進むんだ。[n]あんまり速くないんだけどね・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_152_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0012",
+   "jp": "[color:6]カララキラ・ロンパルタン[n]カーラカラロンパルンパ３号機",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_153_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0012",
+   "jp": "ボクらのことバカにしてた魔法学校のみんなが、カンパしてこのエンジンを買ってくれた。・・だからボクらは学校を救うために戻ったんだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_154_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "[color:6]パロパロ[n]まだ仮住まい[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_155_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "なんや、今見るとごっつみすぼらしい浮空機やなぁ。まさにカゴの中の鳥やん。あ～あ、レース始まる前にカジノ寄るんやなかったわ～・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_156_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "[color:6]パロパロ[n]住居建設中[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_157_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "地道に笛売って、資金ができたんで改築中なのがこれや。・・ここだけの話しやけどな、少し[color:6]ドロゾフ[color:7]はんから借金したんやけどな・・・[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_158_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "パロパロ[n]宮殿１号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_159_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "完成したでぇっ！　見てみぃ！[n]めっちゃ豪華やろ！　それもこれも[color:6]ドロゾフ[color:7]はんのアドバイスのおかげや！　ワシも金持ちの仲間入りや！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_160_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "[color:6]パロパロ[n]宮殿２号",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_161_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "ガッハッハッ！　ビアラの情報屋でボロ儲け！　さすがは[color:6]ドロゾフ[color:7]はんの情報や。みんな高値で売れまくりやったわ！　おかげでこの通りや！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_162_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "[color:6]パロパロ[n]成金大宮殿号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_163_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0019",
+   "jp": "金ってのは、あるとこに集まるもんや。どや、この黄金のコブラ！[n]まったく、趣味がええっちゅうのはこういうことを言うんやなぁ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_164_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_165_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "なんだよ！　別に金がなくてこんな機体なんじゃないからな！　まだ使えるのにみんな捨てちゃうから使ってるだけさ。俺ら「エコ兄弟」さ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_166_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル２号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_167_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "だからさぁ・・そんな目で見るなよ・・・そりゃあ確かに金ないよ・・・・でもなぁ、金なんかなくたって何とかなるもんなんだよ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_168_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル３号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_169_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "言っとくけどなぁ、ただデタラメに部品をつけてるんじゃないんだぞ！弟の天才[color:6]テツ[color:7]が、ちゃーんと計算して組み上げてるんだからなっ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_170_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "[color:6]ゲン・テツ・マサ[n]リサイクル４号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_171_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0016",
+   "jp": "へへっ！　見てみろいっ！　金なんか無くたって、[color:1]ツインエンジン＋タ[color:7][color:1]ービン[color:7]のスーパーマシンだぜ！[n]勝ち残ってるのがスゴさの証さ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_172_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "[color:6]フェイ[n]人民１号",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_173_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "コレ、全部竹でできてまちゅ。スゴく軽いんでちゅよ。だから自転車の動力だけで十分速いでちゅよ。でも疲れたら、花火に点火するでちゅ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_174_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "[color:6]フェイ[n]人民２号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_175_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "みんなすごく速いでちゅねぇ。[n]負けちゃうから、[color:1]サウスアイランド[color:7]の木切ってプロペラ作ってつけたでちゅ。速くなったでちゅかね？[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_176_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "[color:6]フェイ[n]人民３号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_177_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "この傘[color:1]ビアラ[color:7]のおみやげ屋さんで見つけたでちゅ。さっそくつけてみたでちゅ。鉄でできてるから弾とか、はじき返しちゃうでちゅよ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_178_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "[color:6]フェイ[n]人民大銀河号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_179_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "[color:1]ヤプンヤ[color:7]の花火屋さん行ったら、[n]大きな花火見つけたでちゅ。花火はボクの故郷のものでちゅ。ヤプンヤのもの違うでちゅ。アガガガガー！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_180_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "[color:6]フェイ[n]人民の夢号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_181_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0022",
+   "jp": "村長さんから新型ロケット贈ってもらったでちゅ！　つけるとこなかったので傘とって、刺したでちゅ。[n]上昇が早くなったでちゅよ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_182_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "[color:6]ボルツ[n]ピロシキ１号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_183_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "知っての通り、オレの国では物資が不足している。ボディのほとんどは職業柄、木を切って自分で作った。あとは軍の払い下げを使っている。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_184_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "[color:6]ボルツ[n]ピロシキ２号",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_185_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "軍の関係者から、旧型だが中型[color:1]ボイ[color:7][color:1]ラーエンジン[color:7]２基を譲り受けた。[n]これで、馬力倍増ってわけだが・・それにしても燃費が悪い・・・[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_186_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "[color:6]ボルツ[n]ピロシキ３号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_187_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "ついに、我がスターシア軍が全面的にバックについた。旧式だが大型の[color:1]ボイラーエンジン[color:7]、そして戦闘機用の主翼を提供してもらった。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_188_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "[color:6]ボルツ[n]ボルシチ１号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_189_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "見ろ！　我がスターシア軍がその技術力でボイラーに手を加え、なんと[color:1]ジェットエンジン[color:7]に作りかえた！[n]速いんだが、やはり燃費が・・・[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_190_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "[color:6]ボルツ[n]ボルシチ２号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_191_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0030",
+   "jp": "もう燃費がどうこう言ってられん！新型の[color:1]ボイラージェット[color:7]を４基装備した！　燃料に少しだけウォッカを混ぜるとこれがまた速いっ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_192_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン・カレン[n]ハイブリッド１型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_193_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0015",
+   "jp": "この浮空機は、[color:6]カレン[color:7]の父親の会社飛交易公司が作ってくれたものなんだ。上半分が[color:6]カレン[color:7]、下半分がボクをイメージしたんだって。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_194_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン・カレン[n]ハイブリッド２型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_195_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0015",
+   "jp": "[color:6]カレン[color:7]には内緒で、飛交易公司の人達が改造してくれた。[color:6]カレン[color:7]には、ボクがやったって言ってある。[n]もしバレたら・・・コワイ・・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_196_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0014",
+   "jp": "[color:6]セイロン・カレン[n]ハイブリッド３型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_197_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0014",
+   "jp": "[color:6]セイロン[color:7]って見た目と違って優秀なのよ！　だってこんなにスゴイ浮空機考えちゃうんだもの。でもよく[n]一晩で改造できちゃうわねぇ・・[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_198_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0015",
+   "jp": "[color:6]セイロン・カレン[n]ハイブリッド４型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_199_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0015",
+   "jp": "[color:1]ヤプンヤ[color:7]で、今までボクが改造してたっていうウソがバレちゃって・・怒り爆発の彼女がデザインしたのがコレ・・コワイでしょ、グゥゥ・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_200_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0006",
+   "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの星号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_201_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0006",
+   "jp": "ウエルカンドでも言ったけど、天才[color:6]スイ[color:7]が設計したスーパー浮空機さ！前が重そうに見えるけど、反重鉄をタップリ使ってるから平気なのさ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_202_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0010",
+   "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの流星号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_203_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0010",
+   "jp": "あんたら結構やるじゃんか。[n]でもね、いつまでもガキ相手に勝負してらんないのサ。ガキはガキらしく、小さなプロペラで飛んでな！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_204_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0009",
+   "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの太陽号[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_205_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0009",
+   "jp": "ムニャムニャ、ボクは一人で浮空学を勉強したんだ。[color:6]ゴウ[color:7]が遊んでるときもずーっと勉強してた・・だからちょっとの改造で速くなるんだ・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_206_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0006",
+   "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]アムルの明星号",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_207_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0006",
+   "jp": "仲間がどんどん減っていく・・・[n]今までみんなで操作していたから、抜けたメンバー分の機動性を補うために大幅にパワーアップしたのさ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_208_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0006",
+   "jp": "[color:6]ゴウ・シキ・ジュウ・スイ・セン[n]ウエルカンドの希望号",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_209_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0006",
+   "jp": "なんで顔が怒ってるか、わかるよな・・そうさ、みんな親が見つかって俺やレースのことなんて忘れちまってるんだ！！　どうせ俺には・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_210_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "[color:6]ワイルドボウイ[n]Ａ―０８型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_211_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "ご覧の通り、弾丸特急だ。鉄道からの払い下げじゃないぞ、特注品さ。このボディを見るたび、故郷の大地や残してきた妹を想い出すぜ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_212_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "[color:6]ワイルドボウイ[n]Ａ―２１型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_213_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "なにせ蒸気機関だからな、コイツは・・つまり燃料は石炭だ。長距離を飛ぶためにはたくさんの石炭が必要だ。だから石炭車をつけたわけだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_214_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "[color:6]ワイルドボウイ[n]Ｂ―４９型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_215_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "知っての通り俺は悪役レスラーだ。最近、一部で「いい人」みたいな噂が流れていて迷惑している。そこでこのギロチンウイングを装着した。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_216_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "[color:6]ワイルドボウイ[n]Ｃ―６２型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_217_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "客車に見立てた回転砲と、より悪役感を出すために先端にドリルを取り付けた。「アイツは危険だ」って[n]みんな言っている。効果は抜群だ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_218_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "[color:6]ワイルドボウイ[n]Ｄ―５１型[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_219_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0013",
+   "jp": "最終型がこれだ。テーマは「威嚇」じつを言うと、動力はもう蒸気じゃないのさ。・・ナニかは言えんが、石炭車はただのダミーだ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_220_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "[color:6]パンサーカンパニー所属[n]ドロゾフスピーダー[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_221_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "パンサーカンパニーが最も多く所有する浮空機がこのスピーダーだ。[n]コンパクトなエンジンと９ｍｍ機銃一基を装備。旋回性能が自慢だ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_222_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "[color:6]パンサーカンパニー所属[n]ドロゾフ２０００[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_223_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "２つのボディに双発エンジンを持つコイツには、向かって右に操縦士、左に機銃手が乗り込む。我がカンパニー機の中で一番の機動性を誇る。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_224_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "[color:6]パンサーカンパニー所属[n]パンサー爆撃機[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_225_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "重量級の爆撃機、それがこれだ。[n]２０ｍｍ機銃２門（回転式）と特殊武器を６つ装着することができる。小型機なら背中に着艦もできるぞ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_226_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "[color:6]パンサーカンパニー所属[n]浮空キャノン[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_227_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "ここだけの話しだけど、カッコ悪くない？　・・これって[color:6]ドロゾフ[color:7]様のデザインなんだよ・・でも特殊武器ならなんでも発射できるんだぜ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_228_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "[color:6]パンサーカンパニー所属[n]小型フリゲート艦[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_229_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "我がカンパニーで、最大を誇る戦艦だ。装備する武器は・・言い切れないから省略する。・・でもさ、みんな古いから老朽化が激しくて・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_230_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "[color:6]パンサーカンパニー所属[n]パンサーステルス[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_231_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0026",
+   "jp": "秘密なのだが、これが次世代機として開発中の実験機だ。…難しいことはわからんが、エンジンが[color:1]反重イオ[color:7][color:1]ン[color:7]ってので動いてるらしい。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_232_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0093",
+   "jp": "[color:6]Ｋ規格浮空機[n]タプラーＫ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_233_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0093",
+   "jp": "これはね、私たち主婦が買い物とかによく使う一番安いタプラーよ。だから、遅いし、もちろん攻撃なんか受けたらひとたまりもないわね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_234_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0078",
+   "jp": "[color:6]ライトクロカン浮空機[n]タプラーＳＵＶ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_235_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0078",
+   "jp": "まずトルクが違うよね、そこいらの浮空機とは。おまけにこの独創的なプロペラの配置！　これで縦横無尽に飛ぶことができるのさ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_236_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0100",
+   "jp": "[color:6]・・・いつかはＳクラス・・・[n]タプラーＳクラス[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_237_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0100",
+   "jp": "数あるタプラーの中で、最高級機がこのＳクラスじゃ。本皮シートなどの豪華装備やパワー、静寂性、どれをとっても最高級な１台じゃよ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_238_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0088",
+   "jp": "[color:6]カッ飛び野郎の憧れ・・・[n]タプラーＴＸ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_239_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0088",
+   "jp": "[color:6]土屋[color:7]がＳクラスをベースにチューンしたハンドメイドモデルがこれさ。軽量化の為硬度は低いが、サイドにある赤い”[color:1]Ｒ[color:7]”が高性能の証だ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_240_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0097",
+   "jp": "[color:6]大空で自由に暮らしたいなら・・[n]パワータプラー[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_241_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0097",
+   "jp": "住みながらにして、そのまま世界中を旅行できる浮空機が、これだ。[n]基本的に家だから、耐久性は問題ないんだが、何しろ重くて・・[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_242_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0063",
+   "jp": "[color:6]ハヤテ[n]シンデン零式[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_243_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0063",
+   "jp": "父上、あなたの背中、忘れません。母上、おにぎりおいしゅうございました。弟よ妹よ、あとは頼んだぞ。欲しがりません、勝つまでは・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_244_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0035",
+   "jp": "[color:6]ライネス[n]ハストロン号",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_245_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0035",
+   "jp": "どうだ？　代々受け継がれてきた[n]この船の印象は？　この大きな船にあの方と２人きりで乗った夜もあった・・そして、最初で最後の・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_246_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0076",
+   "jp": "[color:6]ボートピープル[n]漂流機[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_247_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0076",
+   "jp": "なんじゃい！　その汚いものを見るような目はっ！　空にはまぁだまだ使えるゴミが落ちとるんじゃ！[n]ホレ！　さっさと拾ってこんかい！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_248_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0029",
+   "jp": "[color:6]アルフレッド[n]報道機[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_249_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0029",
+   "jp": "ハーイ！　これが[color:1]フローティア[color:7]局が誇る最新型の中継機でーす！[n]前には１キロ先のタプラーＫも写せる望遠カメラを装備していまーす！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_250_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ１[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_251_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "これが前回の天空キャノンボールで優勝したときの機体だ。軽いボディにシンプルな１枚翼、そして４発のレシプロ。今でも十分に現役だ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_252_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ１．２[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_253_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "基本設計が素晴らしい機体だから、他の浮空機のように大きくデザインを変えたりしない。機動性を高めるためにボディ下に小翼を加えた。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_254_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ１．３[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_255_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "さすがに、みな速くなってきて、[n]馬力不足が否定できくなってきた。そこでエンジンを６気筒に増やし、３枚ペラに改良したのがこれだ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_256_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ２[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_257_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "大馬力のエンジンを１機乗せるより２機で同等のパワーを得たほうが　はるかにバランスがいいことがわかった。ラウルの受け売りだがな。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_258_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ３[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_259_0010",
+   "offset": 16,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "やりたくはなかったが、複葉だ。[n]別にアザトスに憧れていたわけではないからな。ただ単に高速安定性を得るためにこうしただけだ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "museum_260_0012",
+   "offset": 18,
+   "box": "museum",
+   "speaker": "0005",
+   "jp": "クエーサー[n]ブルーリザード　Ｖｅｒ１[n]",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

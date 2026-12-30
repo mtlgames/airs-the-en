@@ -1,0 +1,346 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 729532,
+ "size": 360,
+ "data": [
+  [
+   117,
+   3
+  ],
+  [
+   237,
+   3
+  ],
+  [
+   357,
+   3
+  ]
+ ],
+ "entries": [
+  {
+   "id": "E0B21BC_0000",
+   "offset": 0,
+   "box": "keys",
+   "max": 10,
+   "jp": "アイウエオァィゥェォ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_000A",
+   "offset": 10,
+   "box": "keys",
+   "max": 10,
+   "jp": "カキクケコガギグゲゴ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0014",
+   "offset": 20,
+   "box": "keys",
+   "max": 10,
+   "jp": "サシスセソザジズゼゾ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_001E",
+   "offset": 30,
+   "box": "keys",
+   "max": 10,
+   "jp": "タチツテトダヂヅデド",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0028",
+   "offset": 40,
+   "box": "keys",
+   "max": 10,
+   "jp": "ナニヌネノ  ッ  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0032",
+   "offset": 50,
+   "box": "keys",
+   "max": 10,
+   "jp": "ハヒフヘホバビブベボ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_003C",
+   "offset": 60,
+   "box": "keys",
+   "max": 10,
+   "jp": "マミムメモパピプペポ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0046",
+   "offset": 70,
+   "box": "keys",
+   "max": 10,
+   "jp": "ヤ ユ ヨャ ュ ョ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0050",
+   "offset": 80,
+   "box": "keys",
+   "max": 10,
+   "jp": "ラリルレロ     ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_005A",
+   "offset": 90,
+   "box": "keys",
+   "max": 10,
+   "jp": "ワ ヲ ンヴ    ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0064",
+   "offset": 100,
+   "box": "tabs_left",
+   "max": 7,
+   "jp": "       ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_006B",
+   "offset": 107,
+   "box": "tabs_right",
+   "max": 10,
+   "jp": "   ひらがなＲ１[F8]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B21BC_0078",
+   "offset": 120,
+   "box": "keys",
+   "max": 10,
+   "jp": "あいうえおぁぃぅぇぉ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0082",
+   "offset": 130,
+   "box": "keys",
+   "max": 10,
+   "jp": "かきくけこがぎぐげご",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_008C",
+   "offset": 140,
+   "box": "keys",
+   "max": 10,
+   "jp": "さしすせそざじずぜぞ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0096",
+   "offset": 150,
+   "box": "keys",
+   "max": 10,
+   "jp": "たちつてとだぢづでど",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00A0",
+   "offset": 160,
+   "box": "keys",
+   "max": 10,
+   "jp": "なにぬねの  っ  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00AA",
+   "offset": 170,
+   "box": "keys",
+   "max": 10,
+   "jp": "はひふへほばびぶべぼ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00B4",
+   "offset": 180,
+   "box": "keys",
+   "max": 10,
+   "jp": "まみむめもぱぴぷぺぽ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00BE",
+   "offset": 190,
+   "box": "keys",
+   "max": 10,
+   "jp": "や ゆ よゃ ゅ ょ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00C8",
+   "offset": 200,
+   "box": "keys",
+   "max": 10,
+   "jp": "らりるれろ     ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00D2",
+   "offset": 210,
+   "box": "keys",
+   "max": 10,
+   "jp": "わ を ん     ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00DC",
+   "offset": 220,
+   "box": "tabs_left",
+   "max": 7,
+   "jp": "←Ｌ１カタカナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B21BC_00E3",
+   "offset": 227,
+   "box": "tabs_right",
+   "max": 10,
+   "jp": "アルファベットＲ１[F8]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B21BC_00F0",
+   "offset": 240,
+   "box": "keys",
+   "max": 10,
+   "jp": "ＡＢＣＤＥａｂｃｄｅ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_00FA",
+   "offset": 250,
+   "box": "keys",
+   "max": 10,
+   "jp": "ＦＧＨＩＪｆｇｈｉｊ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0104",
+   "offset": 260,
+   "box": "keys",
+   "max": 10,
+   "jp": "ＫＬＭＮＯｋｌｍｎｏ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_010E",
+   "offset": 270,
+   "box": "keys",
+   "max": 10,
+   "jp": "ＰＱＲＳＴｐｑｒｓｔ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0118",
+   "offset": 280,
+   "box": "keys",
+   "max": 10,
+   "jp": "ＵＶＷＸＹｕｖｗｘｙ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0122",
+   "offset": 290,
+   "box": "keys",
+   "max": 10,
+   "jp": "Ｚ    ｚ    ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_012C",
+   "offset": 300,
+   "box": "keys",
+   "max": 10,
+   "jp": "０１２３４ー～！？・",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0136",
+   "offset": 310,
+   "box": "keys",
+   "max": 10,
+   "jp": "５６７８９／＜＞（）",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0140",
+   "offset": 320,
+   "box": "keys",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_014A",
+   "offset": 330,
+   "box": "keys",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0B21BC_0154",
+   "offset": 340,
+   "box": "tabs_left",
+   "max": 7,
+   "jp": "←Ｌ１ひらがな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0B21BC_015B",
+   "offset": 347,
+   "box": "tabs_right",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

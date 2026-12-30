@@ -1,0 +1,2313 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 661156,
+ "size": 2032,
+ "data": [],
+ "entries": [
+  {
+   "id": "E0A16A4_0000",
+   "offset": 0,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0008",
+   "offset": 8,
+   "box": "npc",
+   "max": 8,
+   "jp": "ゴウたち    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0010",
+   "offset": 16,
+   "box": "npc",
+   "max": 8,
+   "jp": "ワイルドボウイ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0018",
+   "offset": 24,
+   "box": "npc",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0020",
+   "offset": 32,
+   "box": "npc",
+   "max": 8,
+   "jp": "ムハーダ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0028",
+   "offset": 40,
+   "box": "npc",
+   "max": 8,
+   "jp": "フェイ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0030",
+   "offset": 48,
+   "box": "npc",
+   "max": 8,
+   "jp": "ボルツ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0038",
+   "offset": 56,
+   "box": "npc",
+   "max": 8,
+   "jp": "サワラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0040",
+   "offset": 64,
+   "box": "npc",
+   "max": 8,
+   "jp": "ドリポリー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0048",
+   "offset": 72,
+   "box": "npc",
+   "max": 8,
+   "jp": "カンロ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0050",
+   "offset": 80,
+   "box": "npc",
+   "max": 8,
+   "jp": "ラウル     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0058",
+   "offset": 88,
+   "box": "npc",
+   "max": 8,
+   "jp": "エッジ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0060",
+   "offset": 96,
+   "box": "npc",
+   "max": 8,
+   "jp": "アムルえんちょう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0068",
+   "offset": 104,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0070",
+   "offset": 112,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0078",
+   "offset": 120,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0080",
+   "offset": 128,
+   "box": "npc",
+   "max": 8,
+   "jp": "バカラッチ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0088",
+   "offset": 136,
+   "box": "npc",
+   "max": 8,
+   "jp": "ショップてんいん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0090",
+   "offset": 144,
+   "box": "npc",
+   "max": 8,
+   "jp": "クラスメイト  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0098",
+   "offset": 152,
+   "box": "npc",
+   "max": 8,
+   "jp": "シキとセン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00A0",
+   "offset": 160,
+   "box": "npc",
+   "max": 8,
+   "jp": "ジュウとスイ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00A8",
+   "offset": 168,
+   "box": "npc",
+   "max": 8,
+   "jp": "ゴウ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00B0",
+   "offset": 176,
+   "box": "npc",
+   "max": 8,
+   "jp": "クラスメイトＤ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00B8",
+   "offset": 184,
+   "box": "npc",
+   "max": 8,
+   "jp": "おとこのこ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00C0",
+   "offset": 192,
+   "box": "npc",
+   "max": 8,
+   "jp": "おんなのこ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00C8",
+   "offset": 200,
+   "box": "npc",
+   "max": 8,
+   "jp": "こどもＣ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00D0",
+   "offset": 208,
+   "box": "npc",
+   "max": 8,
+   "jp": "こどもＤ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00D8",
+   "offset": 216,
+   "box": "npc",
+   "max": 8,
+   "jp": "やくしょのオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00E0",
+   "offset": 224,
+   "box": "npc",
+   "max": 8,
+   "jp": "マヌケなオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00E8",
+   "offset": 232,
+   "box": "npc",
+   "max": 8,
+   "jp": "おだやかなオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00F0",
+   "offset": 240,
+   "box": "npc",
+   "max": 8,
+   "jp": "まじめなオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_00F8",
+   "offset": 248,
+   "box": "npc",
+   "max": 8,
+   "jp": "うかれたオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0100",
+   "offset": 256,
+   "box": "npc",
+   "max": 8,
+   "jp": "ノッポのオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0108",
+   "offset": 264,
+   "box": "npc",
+   "max": 8,
+   "jp": "ノリのいいオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0110",
+   "offset": 272,
+   "box": "npc",
+   "max": 8,
+   "jp": "げんきなジイさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0118",
+   "offset": 280,
+   "box": "npc",
+   "max": 8,
+   "jp": "あかるいバアさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0120",
+   "offset": 288,
+   "box": "npc",
+   "max": 8,
+   "jp": "マニアなオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0128",
+   "offset": 296,
+   "box": "npc",
+   "max": 8,
+   "jp": "ふらちなオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0130",
+   "offset": 304,
+   "box": "npc",
+   "max": 8,
+   "jp": "かいものオバさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0138",
+   "offset": 312,
+   "box": "npc",
+   "max": 8,
+   "jp": "イキのいいオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0140",
+   "offset": 320,
+   "box": "npc",
+   "max": 8,
+   "jp": "マスター    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0148",
+   "offset": 328,
+   "box": "npc",
+   "max": 8,
+   "jp": "おしゃれなオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0150",
+   "offset": 336,
+   "box": "npc",
+   "max": 8,
+   "jp": "ものしりジイさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0158",
+   "offset": 344,
+   "box": "npc",
+   "max": 8,
+   "jp": "のんきなオジさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0160",
+   "offset": 352,
+   "box": "npc",
+   "max": 8,
+   "jp": "ミーハーなオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0168",
+   "offset": 360,
+   "box": "npc",
+   "max": 8,
+   "jp": "うるさいオバさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0170",
+   "offset": 368,
+   "box": "npc",
+   "max": 8,
+   "jp": "きれいなオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0178",
+   "offset": 376,
+   "box": "npc",
+   "max": 8,
+   "jp": "ガラわるいオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0180",
+   "offset": 384,
+   "box": "npc",
+   "max": 8,
+   "jp": "わるよいのオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0188",
+   "offset": 392,
+   "box": "npc",
+   "max": 8,
+   "jp": "クルーサポート ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0190",
+   "offset": 400,
+   "box": "npc",
+   "max": 8,
+   "jp": "オフィシャル  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0198",
+   "offset": 408,
+   "box": "npc",
+   "max": 8,
+   "jp": "めしつかい   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01A0",
+   "offset": 416,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01A8",
+   "offset": 424,
+   "box": "npc",
+   "max": 8,
+   "jp": "ゴウたち    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01B0",
+   "offset": 432,
+   "box": "npc",
+   "max": 8,
+   "jp": "ワイルドボウイ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01B8",
+   "offset": 440,
+   "box": "npc",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01C0",
+   "offset": 448,
+   "box": "npc",
+   "max": 8,
+   "jp": "ムハーダ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01C8",
+   "offset": 456,
+   "box": "npc",
+   "max": 8,
+   "jp": "ドロゾフ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01D0",
+   "offset": 464,
+   "box": "npc",
+   "max": 8,
+   "jp": "レオポルド   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01D8",
+   "offset": 472,
+   "box": "npc",
+   "max": 8,
+   "jp": "アポード    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01E0",
+   "offset": 480,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01E8",
+   "offset": 488,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01F0",
+   "offset": 496,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_01F8",
+   "offset": 504,
+   "box": "npc",
+   "max": 8,
+   "jp": "マルベール   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0200",
+   "offset": 512,
+   "box": "npc",
+   "max": 8,
+   "jp": "めしつかい   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0208",
+   "offset": 520,
+   "box": "npc",
+   "max": 8,
+   "jp": "めしつかいＡ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0210",
+   "offset": 528,
+   "box": "npc",
+   "max": 8,
+   "jp": "めしつかいＢ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0218",
+   "offset": 536,
+   "box": "npc",
+   "max": 8,
+   "jp": "ギャンブラー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0220",
+   "offset": 544,
+   "box": "npc",
+   "max": 8,
+   "jp": "ギャンブラーＡ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0228",
+   "offset": 552,
+   "box": "npc",
+   "max": 8,
+   "jp": "ギャンブラーＢ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0230",
+   "offset": 560,
+   "box": "npc",
+   "max": 8,
+   "jp": "みおろすオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0238",
+   "offset": 568,
+   "box": "npc",
+   "max": 8,
+   "jp": "おねえさん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0240",
+   "offset": 576,
+   "box": "npc",
+   "max": 8,
+   "jp": "おおがらなオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0248",
+   "offset": 584,
+   "box": "npc",
+   "max": 8,
+   "jp": "めでたいオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0250",
+   "offset": 592,
+   "box": "npc",
+   "max": 8,
+   "jp": "あたたかいオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0258",
+   "offset": 600,
+   "box": "npc",
+   "max": 8,
+   "jp": "かかりいん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0260",
+   "offset": 608,
+   "box": "npc",
+   "max": 8,
+   "jp": "イベントスタッフ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0268",
+   "offset": 616,
+   "box": "npc",
+   "max": 8,
+   "jp": "おちつかぬオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0270",
+   "offset": 624,
+   "box": "npc",
+   "max": 8,
+   "jp": "あがりめのオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0278",
+   "offset": 632,
+   "box": "npc",
+   "max": 8,
+   "jp": "チンピラ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0280",
+   "offset": 640,
+   "box": "npc",
+   "max": 8,
+   "jp": "クールなオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0288",
+   "offset": 648,
+   "box": "npc",
+   "max": 8,
+   "jp": "つかれたオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0290",
+   "offset": 656,
+   "box": "npc",
+   "max": 8,
+   "jp": "ゆめみるオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0298",
+   "offset": 664,
+   "box": "npc",
+   "max": 8,
+   "jp": "グチるオトコ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02A0",
+   "offset": 672,
+   "box": "npc",
+   "max": 8,
+   "jp": "マスター    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02A8",
+   "offset": 680,
+   "box": "npc",
+   "max": 8,
+   "jp": "こどもＡ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02B0",
+   "offset": 688,
+   "box": "npc",
+   "max": 8,
+   "jp": "こどもＢ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02B8",
+   "offset": 696,
+   "box": "npc",
+   "max": 8,
+   "jp": "こどもＣ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02C0",
+   "offset": 704,
+   "box": "npc",
+   "max": 8,
+   "jp": "あやしげなオヤジ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02C8",
+   "offset": 712,
+   "box": "npc",
+   "max": 8,
+   "jp": "はなせるオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02D0",
+   "offset": 720,
+   "box": "npc",
+   "max": 8,
+   "jp": "ほそみのオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02D8",
+   "offset": 728,
+   "box": "npc",
+   "max": 8,
+   "jp": "ゆかいなジイさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02E0",
+   "offset": 736,
+   "box": "npc",
+   "max": 8,
+   "jp": "ごくらくバアさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02E8",
+   "offset": 744,
+   "box": "npc",
+   "max": 8,
+   "jp": "おにいさん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02F0",
+   "offset": 752,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_02F8",
+   "offset": 760,
+   "box": "npc",
+   "max": 8,
+   "jp": "ピッキー    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0300",
+   "offset": 768,
+   "box": "npc",
+   "max": 8,
+   "jp": "フェイ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0308",
+   "offset": 776,
+   "box": "npc",
+   "max": 8,
+   "jp": "ちょうろう   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0310",
+   "offset": 784,
+   "box": "npc",
+   "max": 8,
+   "jp": "さぎょういん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0318",
+   "offset": 792,
+   "box": "npc",
+   "max": 8,
+   "jp": "えらそうなコドモ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0320",
+   "offset": 800,
+   "box": "npc",
+   "max": 8,
+   "jp": "おにいさん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0328",
+   "offset": 808,
+   "box": "npc",
+   "max": 8,
+   "jp": "やつれたオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0330",
+   "offset": 816,
+   "box": "npc",
+   "max": 8,
+   "jp": "セイロン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0338",
+   "offset": 824,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0340",
+   "offset": 832,
+   "box": "npc",
+   "max": 8,
+   "jp": "ワイルドボウイ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0348",
+   "offset": 840,
+   "box": "npc",
+   "max": 8,
+   "jp": "カレン／セイロン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0350",
+   "offset": 848,
+   "box": "npc",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0358",
+   "offset": 856,
+   "box": "npc",
+   "max": 8,
+   "jp": "ムハーダ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0360",
+   "offset": 864,
+   "box": "npc",
+   "max": 8,
+   "jp": "カンタール   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0368",
+   "offset": 872,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0370",
+   "offset": 880,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0378",
+   "offset": 888,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0380",
+   "offset": 896,
+   "box": "npc",
+   "max": 8,
+   "jp": "デパートガール ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0388",
+   "offset": 904,
+   "box": "npc",
+   "max": 8,
+   "jp": "かかりいん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0390",
+   "offset": 912,
+   "box": "npc",
+   "max": 8,
+   "jp": "わらうおにいさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0398",
+   "offset": 920,
+   "box": "npc",
+   "max": 8,
+   "jp": "かんがえるオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03A0",
+   "offset": 928,
+   "box": "npc",
+   "max": 8,
+   "jp": "イラつくオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03A8",
+   "offset": 936,
+   "box": "npc",
+   "max": 8,
+   "jp": "おねえさんたち ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03B0",
+   "offset": 944,
+   "box": "npc",
+   "max": 8,
+   "jp": "おやこづれ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03B8",
+   "offset": 952,
+   "box": "npc",
+   "max": 8,
+   "jp": "ボーイさん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03C0",
+   "offset": 960,
+   "box": "npc",
+   "max": 8,
+   "jp": "イケイケなオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03C8",
+   "offset": 968,
+   "box": "npc",
+   "max": 8,
+   "jp": "ヨコシマなオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03D0",
+   "offset": 976,
+   "box": "npc",
+   "max": 8,
+   "jp": "オフィシャル  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03D8",
+   "offset": 984,
+   "box": "npc",
+   "max": 8,
+   "jp": "アルバイト   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03E0",
+   "offset": 992,
+   "box": "npc",
+   "max": 8,
+   "jp": "アルバイトＡ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03E8",
+   "offset": 1000,
+   "box": "npc",
+   "max": 8,
+   "jp": "アルバイトＢ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03F0",
+   "offset": 1008,
+   "box": "npc",
+   "max": 8,
+   "jp": "うるさいオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_03F8",
+   "offset": 1016,
+   "box": "npc",
+   "max": 8,
+   "jp": "ふあんげなオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0400",
+   "offset": 1024,
+   "box": "npc",
+   "max": 8,
+   "jp": "さわぐオンナ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0408",
+   "offset": 1032,
+   "box": "npc",
+   "max": 8,
+   "jp": "ビューロー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0410",
+   "offset": 1040,
+   "box": "npc",
+   "max": 8,
+   "jp": "えいぎょうマン ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0418",
+   "offset": 1048,
+   "box": "npc",
+   "max": 8,
+   "jp": "おんなのこ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0420",
+   "offset": 1056,
+   "box": "npc",
+   "max": 8,
+   "jp": "もてあそぶオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0428",
+   "offset": 1064,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0430",
+   "offset": 1072,
+   "box": "npc",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0438",
+   "offset": 1080,
+   "box": "npc",
+   "max": 8,
+   "jp": "しらべてるオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0440",
+   "offset": 1088,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0448",
+   "offset": 1096,
+   "box": "npc",
+   "max": 8,
+   "jp": "ボルツ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0450",
+   "offset": 1104,
+   "box": "npc",
+   "max": 8,
+   "jp": "ジェニファー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0458",
+   "offset": 1112,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0460",
+   "offset": 1120,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0468",
+   "offset": 1128,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0470",
+   "offset": 1136,
+   "box": "npc",
+   "max": 8,
+   "jp": "デパートガール ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0478",
+   "offset": 1144,
+   "box": "npc",
+   "max": 8,
+   "jp": "ベールボップ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0480",
+   "offset": 1152,
+   "box": "npc",
+   "max": 8,
+   "jp": "ロジャー    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0488",
+   "offset": 1160,
+   "box": "npc",
+   "max": 8,
+   "jp": "おもながのオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0490",
+   "offset": 1168,
+   "box": "npc",
+   "max": 8,
+   "jp": "のぼせるオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0498",
+   "offset": 1176,
+   "box": "npc",
+   "max": 8,
+   "jp": "チェッカー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04A0",
+   "offset": 1184,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04A8",
+   "offset": 1192,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04B0",
+   "offset": 1200,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04B8",
+   "offset": 1208,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04C0",
+   "offset": 1216,
+   "box": "npc",
+   "max": 8,
+   "jp": "デパートガール ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04C8",
+   "offset": 1224,
+   "box": "npc",
+   "max": 8,
+   "jp": "チェッカー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04D0",
+   "offset": 1232,
+   "box": "npc",
+   "max": 8,
+   "jp": "しはいにん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04D8",
+   "offset": 1240,
+   "box": "npc",
+   "max": 8,
+   "jp": "よったオトコ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04E0",
+   "offset": 1248,
+   "box": "npc",
+   "max": 8,
+   "jp": "おんなのこ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04E8",
+   "offset": 1256,
+   "box": "npc",
+   "max": 8,
+   "jp": "オバさん    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04F0",
+   "offset": 1264,
+   "box": "npc",
+   "max": 8,
+   "jp": "かぜひきオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_04F8",
+   "offset": 1272,
+   "box": "npc",
+   "max": 8,
+   "jp": "ツウなオトコ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0500",
+   "offset": 1280,
+   "box": "npc",
+   "max": 8,
+   "jp": "おねえさん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0508",
+   "offset": 1288,
+   "box": "npc",
+   "max": 8,
+   "jp": "わかいオトコ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0510",
+   "offset": 1296,
+   "box": "npc",
+   "max": 8,
+   "jp": "へんなオジサン ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0518",
+   "offset": 1304,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0520",
+   "offset": 1312,
+   "box": "npc",
+   "max": 8,
+   "jp": "カレン     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0528",
+   "offset": 1320,
+   "box": "npc",
+   "max": 8,
+   "jp": "セイロン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0530",
+   "offset": 1328,
+   "box": "npc",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0538",
+   "offset": 1336,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0540",
+   "offset": 1344,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0548",
+   "offset": 1352,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0550",
+   "offset": 1360,
+   "box": "npc",
+   "max": 8,
+   "jp": "うらないし   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0558",
+   "offset": 1368,
+   "box": "npc",
+   "max": 8,
+   "jp": "デパートガール ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0560",
+   "offset": 1376,
+   "box": "npc",
+   "max": 8,
+   "jp": "チェッカー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0568",
+   "offset": 1384,
+   "box": "npc",
+   "max": 8,
+   "jp": "ローウェイ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0570",
+   "offset": 1392,
+   "box": "npc",
+   "max": 8,
+   "jp": "しゃちょう   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0578",
+   "offset": 1400,
+   "box": "npc",
+   "max": 8,
+   "jp": "ひしょ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0580",
+   "offset": 1408,
+   "box": "npc",
+   "max": 8,
+   "jp": "しゃいん    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0588",
+   "offset": 1416,
+   "box": "npc",
+   "max": 8,
+   "jp": "てんいん    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0590",
+   "offset": 1424,
+   "box": "npc",
+   "max": 8,
+   "jp": "こぶん１    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0598",
+   "offset": 1432,
+   "box": "npc",
+   "max": 8,
+   "jp": "こぶん２    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05A0",
+   "offset": 1440,
+   "box": "npc",
+   "max": 8,
+   "jp": "こぶん３    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05A8",
+   "offset": 1448,
+   "box": "npc",
+   "max": 8,
+   "jp": "こぶん４    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05B0",
+   "offset": 1456,
+   "box": "npc",
+   "max": 8,
+   "jp": "こぶん５    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05B8",
+   "offset": 1464,
+   "box": "npc",
+   "max": 8,
+   "jp": "わらうオトコ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05C0",
+   "offset": 1472,
+   "box": "npc",
+   "max": 8,
+   "jp": "いつものオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05C8",
+   "offset": 1480,
+   "box": "npc",
+   "max": 8,
+   "jp": "おきゃくさん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05D0",
+   "offset": 1488,
+   "box": "npc",
+   "max": 8,
+   "jp": "なまいきなコドモ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05D8",
+   "offset": 1496,
+   "box": "npc",
+   "max": 8,
+   "jp": "じもとのコドモ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05E0",
+   "offset": 1504,
+   "box": "npc",
+   "max": 8,
+   "jp": "げんきないオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05E8",
+   "offset": 1512,
+   "box": "npc",
+   "max": 8,
+   "jp": "りっぱなオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05F0",
+   "offset": 1520,
+   "box": "npc",
+   "max": 8,
+   "jp": "じょうれんオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_05F8",
+   "offset": 1528,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0600",
+   "offset": 1536,
+   "box": "npc",
+   "max": 8,
+   "jp": "カララ／ロンパ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0608",
+   "offset": 1544,
+   "box": "npc",
+   "max": 8,
+   "jp": "アッサム    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0610",
+   "offset": 1552,
+   "box": "npc",
+   "max": 8,
+   "jp": "チャナ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0618",
+   "offset": 1560,
+   "box": "npc",
+   "max": 8,
+   "jp": "こうちょう   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0620",
+   "offset": 1568,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0628",
+   "offset": 1576,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0630",
+   "offset": 1584,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0638",
+   "offset": 1592,
+   "box": "npc",
+   "max": 8,
+   "jp": "うらないし   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0640",
+   "offset": 1600,
+   "box": "npc",
+   "max": 8,
+   "jp": "デパートガール ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0648",
+   "offset": 1608,
+   "box": "npc",
+   "max": 8,
+   "jp": "ぶらつくオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0650",
+   "offset": 1616,
+   "box": "npc",
+   "max": 8,
+   "jp": "しずかなオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0658",
+   "offset": 1624,
+   "box": "npc",
+   "max": 8,
+   "jp": "じもとのオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0660",
+   "offset": 1632,
+   "box": "npc",
+   "max": 8,
+   "jp": "さすらうオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0668",
+   "offset": 1640,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0670",
+   "offset": 1648,
+   "box": "npc",
+   "max": 8,
+   "jp": "ザジ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0678",
+   "offset": 1656,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0680",
+   "offset": 1664,
+   "box": "npc",
+   "max": 8,
+   "jp": "ワイルドボウイ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0688",
+   "offset": 1672,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0690",
+   "offset": 1680,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0698",
+   "offset": 1688,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06A0",
+   "offset": 1696,
+   "box": "npc",
+   "max": 8,
+   "jp": "うらないし   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06A8",
+   "offset": 1704,
+   "box": "npc",
+   "max": 8,
+   "jp": "チェッカー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06B0",
+   "offset": 1712,
+   "box": "npc",
+   "max": 8,
+   "jp": "ムーチャス   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06B8",
+   "offset": 1720,
+   "box": "npc",
+   "max": 8,
+   "jp": "めしつかい   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06C0",
+   "offset": 1728,
+   "box": "npc",
+   "max": 8,
+   "jp": "めしつかいＡ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06C8",
+   "offset": 1736,
+   "box": "npc",
+   "max": 8,
+   "jp": "めしつかいＢ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06D0",
+   "offset": 1744,
+   "box": "npc",
+   "max": 8,
+   "jp": "はたらくオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06D8",
+   "offset": 1752,
+   "box": "npc",
+   "max": 8,
+   "jp": "かわぐつのオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06E0",
+   "offset": 1760,
+   "box": "npc",
+   "max": 8,
+   "jp": "こぶとりのオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06E8",
+   "offset": 1768,
+   "box": "npc",
+   "max": 8,
+   "jp": "まだらのオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06F0",
+   "offset": 1776,
+   "box": "npc",
+   "max": 8,
+   "jp": "なぞのオンナ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_06F8",
+   "offset": 1784,
+   "box": "npc",
+   "max": 8,
+   "jp": "ジイさん    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0700",
+   "offset": 1792,
+   "box": "npc",
+   "max": 8,
+   "jp": "バアさん    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0708",
+   "offset": 1800,
+   "box": "npc",
+   "max": 8,
+   "jp": "ひねくれたオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0710",
+   "offset": 1808,
+   "box": "npc",
+   "max": 8,
+   "jp": "ブル      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0718",
+   "offset": 1816,
+   "box": "npc",
+   "max": 8,
+   "jp": "はたらくアニキ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0720",
+   "offset": 1824,
+   "box": "npc",
+   "max": 8,
+   "jp": "くるしむオンナ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0728",
+   "offset": 1832,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0730",
+   "offset": 1840,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0738",
+   "offset": 1848,
+   "box": "npc",
+   "max": 8,
+   "jp": "ピッキー    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0740",
+   "offset": 1856,
+   "box": "npc",
+   "max": 8,
+   "jp": "クェーサー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0748",
+   "offset": 1864,
+   "box": "npc",
+   "max": 8,
+   "jp": "ゴウ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0750",
+   "offset": 1872,
+   "box": "npc",
+   "max": 8,
+   "jp": "ワイルドボウイ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0758",
+   "offset": 1880,
+   "box": "npc",
+   "max": 8,
+   "jp": "パロパロ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0760",
+   "offset": 1888,
+   "box": "npc",
+   "max": 8,
+   "jp": "ムハーダ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0768",
+   "offset": 1896,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0770",
+   "offset": 1904,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0778",
+   "offset": 1912,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0780",
+   "offset": 1920,
+   "box": "npc",
+   "max": 8,
+   "jp": "さむがりのオンナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0788",
+   "offset": 1928,
+   "box": "npc",
+   "max": 8,
+   "jp": "なげきのジイさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0790",
+   "offset": 1936,
+   "box": "npc",
+   "max": 8,
+   "jp": "あやしげなオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_0798",
+   "offset": 1944,
+   "box": "npc",
+   "max": 8,
+   "jp": "あぶれたオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07A0",
+   "offset": 1952,
+   "box": "npc",
+   "max": 8,
+   "jp": "じもとのオトコ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07A8",
+   "offset": 1960,
+   "box": "npc",
+   "max": 8,
+   "jp": "まいごのコドモ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07B0",
+   "offset": 1968,
+   "box": "npc",
+   "max": 8,
+   "jp": "しばられたオトコ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07B8",
+   "offset": 1976,
+   "box": "npc",
+   "max": 8,
+   "jp": "あそんでるコドモ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07C0",
+   "offset": 1984,
+   "box": "npc",
+   "max": 8,
+   "jp": "アイラン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07C8",
+   "offset": 1992,
+   "box": "npc",
+   "max": 8,
+   "jp": "シマのオトコ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07D0",
+   "offset": 2000,
+   "box": "npc",
+   "max": 8,
+   "jp": "つちや     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07D8",
+   "offset": 2008,
+   "box": "npc",
+   "max": 8,
+   "jp": "からだや    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07E0",
+   "offset": 2016,
+   "box": "npc",
+   "max": 8,
+   "jp": "あんこくや   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0A16A4_07E8",
+   "offset": 2024,
+   "box": "npc",
+   "max": 8,
+   "jp": "コーザンばば  ",
+   "en": "",
+   "status": "todo"
+  }
+ ],
+ "town_offsets": [
+  0,
+  416,
+  752,
+  824,
+  1064,
+  1088,
+  1184,
+  1304,
+  1528,
+  1640,
+  1656,
+  1832,
+  1840,
+  1984,
+  0,
+  0
+ ]
+}

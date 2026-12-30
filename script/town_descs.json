@@ -1,0 +1,720 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "le",
+ "offset": 648464,
+ "size": 2528,
+ "data": [],
+ "entries": [
+  {
+   "id": "E09E510_0000",
+   "offset": 0,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機の改造をします　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0020",
+   "offset": 32,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "話をします　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0040",
+   "offset": 64,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "戻ります　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0060",
+   "offset": 96,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機で島の外へ出ます　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0080",
+   "offset": 128,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "外へ出ます　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_00A0",
+   "offset": 160,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "睡眠を取ります　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_00C0",
+   "offset": 192,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "順位表を見ます　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_00E0",
+   "offset": 224,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "０７　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0100",
+   "offset": 256,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "０８　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0120",
+   "offset": 288,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "パーツをチューンします　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0140",
+   "offset": 320,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "新聞を読みます　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0160",
+   "offset": 352,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "思い出を書き留めます　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0180",
+   "offset": 384,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "アイテムを売ります　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_01A0",
+   "offset": 416,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "買い物をします　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_01C0",
+   "offset": 448,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "過去を振り返ってみます　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_01E0",
+   "offset": 480,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "賞金情報一覧を見ます　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0200",
+   "offset": 512,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１０　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0220",
+   "offset": 544,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１１　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0240",
+   "offset": 576,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１２　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0260",
+   "offset": 608,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "自分の部屋へ行きます　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0280",
+   "offset": 640,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１４　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_02A0",
+   "offset": 672,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１５　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_02C0",
+   "offset": 704,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１６　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_02E0",
+   "offset": 736,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１７　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0300",
+   "offset": 768,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１８　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0320",
+   "offset": 800,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "占いのお店　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0340",
+   "offset": 832,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機のチューンナップショップ　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0360",
+   "offset": 864,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機のパーツショップ　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0380",
+   "offset": 896,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機の武装ショップ　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_03A0",
+   "offset": 928,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１Ｄ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_03C0",
+   "offset": 960,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１Ｅ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_03E0",
+   "offset": 992,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "１Ｆ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0400",
+   "offset": 1024,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２０　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0420",
+   "offset": 1056,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２１　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0440",
+   "offset": 1088,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２２　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0460",
+   "offset": 1120,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２３　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0480",
+   "offset": 1152,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２４　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_04A0",
+   "offset": 1184,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "ＶＩＰルームへ行きます　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_04C0",
+   "offset": 1216,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２６　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_04E0",
+   "offset": 1248,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２７　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0500",
+   "offset": 1280,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２８　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0520",
+   "offset": 1312,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２９　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0540",
+   "offset": 1344,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２Ａ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0560",
+   "offset": 1376,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２Ｂ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0580",
+   "offset": 1408,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２Ｃ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_05A0",
+   "offset": 1440,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２Ｄ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_05C0",
+   "offset": 1472,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "隠し部屋へ行きます　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_05E0",
+   "offset": 1504,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "２Ｆ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0600",
+   "offset": 1536,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３０　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0620",
+   "offset": 1568,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３１　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0640",
+   "offset": 1600,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３２　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0660",
+   "offset": 1632,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "自分の部屋へ行きます　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0680",
+   "offset": 1664,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３４　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_06A0",
+   "offset": 1696,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３５　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_06C0",
+   "offset": 1728,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３６　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_06E0",
+   "offset": 1760,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３７　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0700",
+   "offset": 1792,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３８　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0720",
+   "offset": 1824,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "占いの館　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0740",
+   "offset": 1856,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機のチューンナップショップ　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0760",
+   "offset": 1888,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機のパーツショップ　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0780",
+   "offset": 1920,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "浮空機の武装パーツショップ　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_07A0",
+   "offset": 1952,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "３Ｄ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_07C0",
+   "offset": 1984,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "楽器屋へ行く　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_07E0",
+   "offset": 2016,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "大会施設に行く　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0800",
+   "offset": 2048,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４０　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0820",
+   "offset": 2080,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４１　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0840",
+   "offset": 2112,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４２　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0860",
+   "offset": 2144,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４３　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0880",
+   "offset": 2176,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４４　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_08A0",
+   "offset": 2208,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "豪華な部屋へ行きます　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_08C0",
+   "offset": 2240,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４６　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_08E0",
+   "offset": 2272,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４７　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0900",
+   "offset": 2304,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４８　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0920",
+   "offset": 2336,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４９　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0940",
+   "offset": 2368,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４Ａ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0960",
+   "offset": 2400,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４Ｂ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_0980",
+   "offset": 2432,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４Ｃ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_09A0",
+   "offset": 2464,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "４Ｄ　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09E510_09C0",
+   "offset": 2496,
+   "box": "town_descs",
+   "max": 32,
+   "jp": "隠し部屋へ行きます　　　　　　　",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

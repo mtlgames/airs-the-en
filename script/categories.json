@@ -1,0 +1,189 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 655092,
+ "size": 160,
+ "data": [],
+ "entries": [
+  {
+   "id": "E09FEF4_0000",
+   "offset": 0,
+   "box": "categories",
+   "max": 8,
+   "jp": "キャノピー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0008",
+   "offset": 8,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントパーツ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0010",
+   "offset": 16,
+   "box": "categories",
+   "max": 8,
+   "jp": "リヤパーツ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0018",
+   "offset": 24,
+   "box": "categories",
+   "max": 8,
+   "jp": "エンジン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0020",
+   "offset": 32,
+   "box": "categories",
+   "max": 8,
+   "jp": "アイテム    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0028",
+   "offset": 40,
+   "box": "categories",
+   "max": 8,
+   "jp": "もちもの    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0030",
+   "offset": 48,
+   "box": "categories",
+   "max": 8,
+   "jp": "アイテム    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0038",
+   "offset": 56,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントレフト ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0040",
+   "offset": 64,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントライト ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0048",
+   "offset": 72,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントアンダー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0050",
+   "offset": 80,
+   "box": "categories",
+   "max": 8,
+   "jp": "リヤバック   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0058",
+   "offset": 88,
+   "box": "categories",
+   "max": 8,
+   "jp": "アイテム    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0060",
+   "offset": 96,
+   "box": "categories",
+   "max": 8,
+   "jp": "キャノピー   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0068",
+   "offset": 104,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントパーツ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0070",
+   "offset": 112,
+   "box": "categories",
+   "max": 8,
+   "jp": "リヤパーツ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0078",
+   "offset": 120,
+   "box": "categories",
+   "max": 8,
+   "jp": "エンジン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0080",
+   "offset": 128,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントレフト ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0088",
+   "offset": 136,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントライト ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0090",
+   "offset": 144,
+   "box": "categories",
+   "max": 8,
+   "jp": "フロントアンダー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09FEF4_0098",
+   "offset": 152,
+   "box": "categories",
+   "max": 8,
+   "jp": "リヤバック   ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

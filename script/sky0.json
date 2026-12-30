@@ -1,0 +1,6458 @@
+{
+ "file": "CDIMG.BIN",
+ "encoding": "dialogue",
+ "limit": 18419712,
+ "scripts": [
+  {
+   "number": 100,
+   "offset": 18384896,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382848,
+   "layout": [
+    "sky0_100_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 101,
+   "offset": 18384921,
+   "size": 742,
+   "packed": 464,
+   "ptr": 18382852,
+   "layout": [
+    "[reset][flag:1007][cmd:09][jump:01][jump:03][label:01][portrait:0025]",
+    "sky0_101_002E",
+    "[page]",
+    "sky0_101_0056",
+    "[page][portrait:0002]",
+    "sky0_101_00B8",
+    "[page][portrait:0023]",
+    "sky0_101_0108",
+    "[page]",
+    "sky0_101_014C",
+    "[page][portrait:0025]",
+    "sky0_101_0188",
+    "[page][portrait:0002]",
+    "sky0_101_01C8",
+    "[page][set:1007][cmd:05][label:03][portrait:0025]",
+    "sky0_101_0214",
+    "[page][portrait:0023]",
+    "sky0_101_0250",
+    "[page][portrait:0002]",
+    "sky0_101_02A0",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 102,
+   "offset": 18385385,
+   "size": 402,
+   "packed": 247,
+   "ptr": 18382856,
+   "layout": [
+    "[portrait:0020]",
+    "sky0_102_000A",
+    "[reset][time:0800Ⅲ1859][cmd:09][jump:01]",
+    "sky0_102_003A",
+    "[page]",
+    "sky0_102_0080",
+    "[page][cmd:05][label:01]",
+    "sky0_102_00CA",
+    "[page]",
+    "sky0_102_0110",
+    "[page]",
+    "sky0_102_014E",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 103,
+   "offset": 18385632,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382860,
+   "layout": [
+    "sky0_103_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 104,
+   "offset": 18385657,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382864,
+   "layout": [
+    "sky0_104_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 105,
+   "offset": 18385682,
+   "size": 22,
+   "packed": 23,
+   "ptr": 18382868,
+   "layout": [
+    "sky0_105_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 106,
+   "offset": 18385705,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382872,
+   "layout": [
+    "sky0_106_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 107,
+   "offset": 18385730,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382876,
+   "layout": [
+    "sky0_107_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 108,
+   "offset": 18385755,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382880,
+   "layout": [
+    "sky0_108_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 109,
+   "offset": 18385780,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382884,
+   "layout": [
+    "sky0_109_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 110,
+   "offset": 18385805,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382888,
+   "layout": [
+    "sky0_110_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 111,
+   "offset": 18385830,
+   "size": 22,
+   "packed": 23,
+   "ptr": 18382892,
+   "layout": [
+    "sky0_111_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 112,
+   "offset": 18385853,
+   "size": 22,
+   "packed": 25,
+   "ptr": 18382896,
+   "layout": [
+    "sky0_112_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 113,
+   "offset": 18385878,
+   "size": 3708,
+   "packed": 1894,
+   "ptr": 18382900,
+   "layout": [
+    "[reset][flag:1545][cmd:09][jump:01][reset][flag:0324][cmd:09][jump:02][reset][flag:0394][cmd:09][jump:90][reset][flag:0395][cmd:09][jump:03][reset][flag:1550][cmd:09][jump:90][jump:04][label:90][portrait:0026]",
+    "sky0_113_008E",
+    "[page]",
+    "sky0_113_00E4",
+    "[page]",
+    "sky0_113_0126",
+    "[page]",
+    "sky0_113_016C",
+    "[page][portrait:0002]",
+    "sky0_113_01CC",
+    "[page][cmd:05][label:04][portrait:0026]",
+    "sky0_113_0226",
+    "[page][portrait:0002]",
+    "sky0_113_027E",
+    "[page][portrait:0026]",
+    "sky0_113_02F6",
+    "[page]",
+    "sky0_113_0338",
+    "[page]",
+    "sky0_113_0370",
+    "[page]",
+    "sky0_113_03C0",
+    "[page][portrait:0002]",
+    "sky0_113_03FE",
+    "[page][portrait:0001][choices]",
+    "sky0_113_0464",
+    "[choose:3][jump:05][jump:06][jump:07][label:05][portrait:0002]",
+    "sky0_113_04E4",
+    "[page][portrait:0026]",
+    "sky0_113_056A",
+    "[page]",
+    "sky0_113_05D6",
+    "[page][portrait:0001][choices]",
+    "sky0_113_060A",
+    "[choose:4][jump:08][jump:08][jump:08][jump:09][label:08][portrait:0002]",
+    "sky0_113_06A4",
+    "[page][fame:-002][jump:09][label:09][portrait:0026]",
+    "sky0_113_0734",
+    "[page][cmd:05][label:06][portrait:0002]",
+    "sky0_113_0788",
+    "[page]",
+    "sky0_113_07E8",
+    "[page][portrait:0026]",
+    "sky0_113_0852",
+    "[page][portrait:0002]",
+    "sky0_113_08BC",
+    "[page][cmd:05][label:07][portrait:0002]",
+    "sky0_113_091A",
+    "[page]",
+    "sky0_113_094A",
+    "[page][portrait:0026]",
+    "sky0_113_09AA",
+    "[page][cmd:05][label:03][set:1550][portrait:0002]",
+    "sky0_113_09F8",
+    "[page][portrait:0026]",
+    "sky0_113_0A68",
+    "[page][cmd:05][label:02][portrait:0026]",
+    "sky0_113_0AE4",
+    "[page][portrait:0002]",
+    "sky0_113_0B34",
+    "[page][portrait:0026]",
+    "sky0_113_0BA6",
+    "[page]",
+    "sky0_113_0BF0",
+    "[page][portrait:0002]",
+    "sky0_113_0C62",
+    "[page][cmd:05][label:01][set:1545][portrait:0026]",
+    "sky0_113_0CCA",
+    "[page]",
+    "sky0_113_0D30",
+    "[page]",
+    "sky0_113_0D6A",
+    "[page]",
+    "sky0_113_0D8E",
+    "[page][portrait:0002]",
+    "sky0_113_0DDE",
+    "[page]",
+    "sky0_113_0E38",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 114,
+   "offset": 18387772,
+   "size": 1248,
+   "packed": 757,
+   "ptr": 18382904,
+   "layout": [
+    "[reset][flag:1546][cmd:09][jump:01][reset][flag:0417][cmd:09][jump:02][portrait:0026]",
+    "sky0_114_003A",
+    "[page]",
+    "sky0_114_0086",
+    "[page]",
+    "sky0_114_00C8",
+    "[page][portrait:0002]",
+    "sky0_114_0142",
+    "[page][portrait:0026]",
+    "sky0_114_0198",
+    "[page][portrait:0002]",
+    "sky0_114_0212",
+    "[page][cmd:05][label:02][portrait:0026]",
+    "sky0_114_0270",
+    "[page]",
+    "sky0_114_02B8",
+    "[page][portrait:0002]",
+    "sky0_114_02F6",
+    "[page][cmd:05][label:01][set:1546][portrait:0002]",
+    "sky0_114_0372",
+    "[page][portrait:0003]",
+    "sky0_114_03DA",
+    "[page][portrait:0026]",
+    "sky0_114_0426",
+    "[page]",
+    "sky0_114_046C",
+    "[page]",
+    "sky0_114_0496",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 115,
+   "offset": 18388529,
+   "size": 296,
+   "packed": 235,
+   "ptr": 18382908,
+   "layout": [
+    "[reset][flag:1317][cmd:09][jump:01][reset][flag:1318][cmd:09][jump:02][chain:0156][label:02][set:1318][chain:0146][label:01][set:1317][portrait:0002]",
+    "sky0_115_006E",
+    "[page][portrait:0026]",
+    "sky0_115_00C2",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 116,
+   "offset": 18388764,
+   "size": 288,
+   "packed": 230,
+   "ptr": 18382912,
+   "layout": [
+    "[portrait:0026]",
+    "sky0_116_000A",
+    "[page][portrait:0002]",
+    "sky0_116_0076",
+    "[page]",
+    "sky0_116_00C6",
+    "[page][portrait:0026]",
+    "sky0_116_00F6",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 117,
+   "offset": 18388994,
+   "size": 306,
+   "packed": 275,
+   "ptr": 18382916,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_117_000A",
+    "[page][portrait:0026]",
+    "sky0_117_0076",
+    "[page]",
+    "sky0_117_00CC",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 118,
+   "offset": 18389269,
+   "size": 324,
+   "packed": 280,
+   "ptr": 18382920,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_118_000A",
+    "[page][portrait:0026]",
+    "sky0_118_0070",
+    "[page]",
+    "sky0_118_00B4",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_118_0112",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 119,
+   "offset": 18389549,
+   "size": 800,
+   "packed": 437,
+   "ptr": 18382924,
+   "layout": [
+    "[reset][flag:1319][cmd:09][jump:10][reset][flag:1320][cmd:09][jump:11][reset][flag:1321][cmd:09][jump:12][reset][flag:1322][cmd:09][jump:13][reset][flag:1323][cmd:09][jump:14][reset][flag:1324][cmd:09][jump:15][reset][flag:1325][cmd:09][jump:16][reset][flag:1326][cmd:09][jump:17][reset][flag:1327][cmd:09][jump:18][reset][flag:1328][cmd:09][jump:19][reset][flag:1329][cmd:09][jump:20][clear:1319][clear:1320][clear:1321][clear:1322][clear:1323][clear:1324][clear:1325][clear:1326][clear:1327][clear:1328][clear:1329][chain:0177][label:10][set:1319][portrait:0090]",
+    "sky0_119_019A",
+    "[page]",
+    "sky0_119_0202",
+    "[page]",
+    "sky0_119_0246",
+    "[page][cmd:05][label:11][chain:0177][label:12][chain:0178][label:13][chain:0180][label:14][chain:0182][label:15][chain:0185][label:16][chain:0187][label:17][chain:0188][label:18][chain:0148][label:19][chain:0150][label:20][chain:0154]"
+   ]
+  },
+  {
+   "number": 120,
+   "offset": 18389986,
+   "size": 830,
+   "packed": 533,
+   "ptr": 18382928,
+   "layout": [
+    "[reset][flag:1335][cmd:09][jump:15][reset][flag:1336][cmd:09][jump:11][reset][flag:1337][cmd:09][jump:12][reset][flag:1338][cmd:09][jump:13][reset][flag:1340][cmd:09][jump:10][reset][flag:1341][cmd:09][jump:16][reset][flag:1342][cmd:09][jump:17][clear:1336][clear:1337][clear:1338][clear:1340][clear:1341][clear:1342][chain:0181][label:15][set:1335][chain:0181][label:11][set:1336][chain:0174][label:12][set:1337][chain:0176][label:13][set:1338][chain:0121][label:10][set:1340][portrait:0090]",
+    "sky0_120_0170",
+    "[page]",
+    "sky0_120_01D2",
+    "[page][portrait:0002]",
+    "sky0_120_021C",
+    "[page][portrait:0090]",
+    "sky0_120_028C",
+    "[page]",
+    "sky0_120_02D2",
+    "[page][cmd:05][label:16][set:1341][chain:0184][label:17][set:1342][chain:0152]"
+   ]
+  },
+  {
+   "number": 121,
+   "offset": 18390519,
+   "size": 392,
+   "packed": 272,
+   "ptr": 18382932,
+   "layout": [
+    "[reset][flag:1343][cmd:09][jump:10][reset][flag:1344][cmd:09][jump:11][reset][flag:1345][cmd:09][jump:12][reset][flag:1011][cmd:09][jump:13][clear:1344][clear:1345][clear:1011][jump:10][label:11][set:1344][chain:0179][label:12][set:1345][chain:0183][label:13][set:1011][chain:0147][label:10][set:1343][portrait:0069]",
+    "sky0_121_00EC",
+    "[page]",
+    "sky0_121_0148",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 122,
+   "offset": 18390791,
+   "size": 726,
+   "packed": 414,
+   "ptr": 18382936,
+   "layout": [
+    "[reset][flag:0417][cmd:09][jump:01][reset][flag:1630][cmd:09][jump:02][reset][flag:1631][cmd:09][jump:03][reset][flag:1632][cmd:09][jump:04][clear:1630][clear:1631][clear:1632][chain:0151][label:01][portrait:0078]",
+    "sky0_122_0098",
+    "[page][reset][flag:0324][cmd:09][jump:05]",
+    "sky0_122_00FA",
+    "[page][portrait:0002]",
+    "sky0_122_0140",
+    "[page][portrait:0003]",
+    "sky0_122_01CA",
+    "[page][cmd:05][label:05]",
+    "sky0_122_0218",
+    "[page][portrait:0002]",
+    "sky0_122_025E",
+    "[page][cmd:05][label:02][chain:0151][label:03][chain:0153][label:04][chain:0155]"
+   ]
+  },
+  {
+   "number": 123,
+   "offset": 18391205,
+   "size": 630,
+   "packed": 433,
+   "ptr": 18382940,
+   "layout": [
+    "[reset][flag:1348][cmd:09][jump:01][reset][flag:1349][cmd:09][jump:02][reset][flag:1633][cmd:09][jump:03][clear:1348][clear:1349][clear:1633][jump:01][label:02][set:1349][chain:0149][label:03][set:1633][chain:0157][label:01][reset][time:0000Ⅲ0359][time:1900Ⅲ2359][cmd:09][jump:10][set:1348][portrait:0087]",
+    "sky0_123_00F0",
+    "[page][portrait:0079]",
+    "sky0_123_0116",
+    "[page][portrait:0087]",
+    "sky0_123_0134",
+    "[page][portrait:0079]",
+    "sky0_123_0172",
+    "[page]",
+    "sky0_123_018C",
+    "[page][cmd:05][label:10][set:1348][portrait:0077]",
+    "sky0_123_01DE",
+    "[page]",
+    "sky0_123_022E",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 124,
+   "offset": 18391638,
+   "size": 22,
+   "packed": 26,
+   "ptr": 18382944,
+   "layout": [
+    "sky0_124_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 125,
+   "offset": 18391664,
+   "size": 22,
+   "packed": 26,
+   "ptr": 18382948,
+   "layout": [
+    "sky0_125_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 126,
+   "offset": 18391690,
+   "size": 22,
+   "packed": 26,
+   "ptr": 18382952,
+   "layout": [
+    "sky0_126_0000",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 127,
+   "offset": 18391716,
+   "size": 102,
+   "packed": 107,
+   "ptr": 18382956,
+   "layout": [
+    "[portrait:0029]",
+    "sky0_127_000A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 128,
+   "offset": 18391823,
+   "size": 1072,
+   "packed": 460,
+   "ptr": 18382960,
+   "layout": [
+    "[clear:3000][cmd:02][reset][flag:0324][cmd:09][jump:01][reset][flag:0323][cmd:09][jump:02][reset][flag:0394][cmd:09][jump:03][reset][flag:0423][cmd:09][jump:04][reset][flag:0417][cmd:09][jump:05][jump:00][label:00][portrait:0002]",
+    "sky0_128_009E",
+    "[cmd:90][cmd:03][cmd:05][label:01][portrait:0002]",
+    "sky0_128_013A",
+    "[cmd:90][cmd:03][cmd:05][label:02][portrait:0002]",
+    "sky0_128_01EA",
+    "[cmd:90][cmd:03][cmd:05][label:03][portrait:0002]",
+    "sky0_128_0276",
+    "[cmd:90][cmd:03][cmd:05][label:04][reset][flag:0417][cmd:09][jump:11][jump:00][label:11][portrait:0002]",
+    "sky0_128_0336",
+    "[cmd:90][cmd:03][cmd:05][label:05][portrait:0002]",
+    "sky0_128_03C4",
+    "[cmd:90][cmd:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 129,
+   "offset": 18392283,
+   "size": 756,
+   "packed": 354,
+   "ptr": 18382964,
+   "layout": [
+    "[reset][flag:3000][cmd:09][jump:03][reset][flag:1018][cmd:09][jump:01][portrait:0002][cmd:02]",
+    "sky0_129_0040",
+    "[clear:1018][clear:3000][cmd:30][cmd:03][cmd:05][label:01][portrait:0002][cmd:02]",
+    "sky0_129_00E2",
+    "[cmd:90][set:1018][clear:3000][cmd:30][cmd:03][cmd:05][label:03][reset][flag:1019][cmd:09][jump:04][portrait:0002][cmd:02]",
+    "sky0_129_01B4",
+    "[cmd:90][clear:1019][cmd:30][cmd:03][cmd:05][label:04][portrait:0002][cmd:02]",
+    "sky0_129_0258",
+    "[cmd:90][set:1019][cmd:30][cmd:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 130,
+   "offset": 18392637,
+   "size": 130,
+   "packed": 109,
+   "ptr": 18382968,
+   "layout": [
+    "[clear:3000][cmd:02][portrait:0002]",
+    "sky0_130_001A",
+    "[cmd:90][cmd:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 131,
+   "offset": 18392746,
+   "size": 154,
+   "packed": 135,
+   "ptr": 18382972,
+   "layout": [
+    "[cmd:02][portrait:0002]",
+    "sky0_131_0010",
+    "[cmd:90][cmd:30][cmd:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 132,
+   "offset": 18392881,
+   "size": 220,
+   "packed": 175,
+   "ptr": 18382976,
+   "layout": [
+    "[cmd:99][cmd:27][cmd:02][portrait:0088]",
+    "sky0_132_001C",
+    "[cmd:90]",
+    "sky0_132_006C",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 133,
+   "offset": 18393056,
+   "size": 182,
+   "packed": 165,
+   "ptr": 18382980,
+   "layout": [
+    "[set:1660][cmd:99][cmd:27][cmd:02][portrait:0026]",
+    "sky0_133_0026",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 134,
+   "offset": 18393221,
+   "size": 198,
+   "packed": 179,
+   "ptr": 18382984,
+   "layout": [
+    "[set:2504][set:1662][cmd:99][cmd:27][cmd:02][portrait:0092]",
+    "sky0_134_0030",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 135,
+   "offset": 18393400,
+   "size": 196,
+   "packed": 176,
+   "ptr": 18382988,
+   "layout": [
+    "[set:2506][set:1663][cmd:99][cmd:27][cmd:02][portrait:0026]",
+    "sky0_135_0030",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 136,
+   "offset": 18393576,
+   "size": 438,
+   "packed": 269,
+   "ptr": 18382992,
+   "layout": [
+    "[reset][flag:2505][cmd:09][jump:01][set:2505][set:1664][cmd:99][cmd:27][cmd:02][portrait:0002]",
+    "sky0_136_0048",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:01][set:2505][set:1664][cmd:99][cmd:27][cmd:02][portrait:0002]",
+    "sky0_136_0118",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 137,
+   "offset": 18393845,
+   "size": 200,
+   "packed": 185,
+   "ptr": 18382996,
+   "layout": [
+    "[cmd:02][set:1665][set:2507][cmd:99][cmd:27][portrait:0026]",
+    "sky0_137_0030",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 138,
+   "offset": 18394030,
+   "size": 180,
+   "packed": 161,
+   "ptr": 18383000,
+   "layout": [
+    "[cmd:02][set:2508][set:1666][cmd:99][cmd:27][portrait:0083]",
+    "sky0_138_0030",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 139,
+   "offset": 18394191,
+   "size": 194,
+   "packed": 172,
+   "ptr": 18383004,
+   "layout": [
+    "[cmd:02][set:2509][set:1667][cmd:99][cmd:27][portrait:0091]",
+    "sky0_139_0030",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 140,
+   "offset": 18394363,
+   "size": 374,
+   "packed": 243,
+   "ptr": 18383008,
+   "layout": [
+    "[set:2510][set:1668][cmd:99][cmd:27][cmd:02][reset][flag:0695][cmd:09][jump:01][portrait:0002]",
+    "sky0_140_0048",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:01][portrait:0002]",
+    "sky0_140_00F4",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 141,
+   "offset": 18394606,
+   "size": 528,
+   "packed": 340,
+   "ptr": 18383012,
+   "layout": [
+    "[set:2511][set:1669][cmd:99][cmd:27][cmd:02][reset][flag:0672][cmd:09][jump:01][portrait:0002]",
+    "sky0_141_0048",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:01][reset][flag:0676][cmd:09][jump:02][portrait:0064]",
+    "sky0_141_010A",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:02][portrait:0064]",
+    "sky0_141_0192",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 142,
+   "offset": 18394946,
+   "size": 186,
+   "packed": 179,
+   "ptr": 18383016,
+   "layout": [
+    "[set:2512][set:1670][cmd:99][cmd:27][cmd:02][portrait:0075]",
+    "sky0_142_0030",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 143,
+   "offset": 18395125,
+   "size": 502,
+   "packed": 278,
+   "ptr": 18383020,
+   "layout": [
+    "[cmd:02][set:1671][cmd:99][cmd:27][reset][flag:2513][cmd:09][jump:01][portrait:0002]",
+    "sky0_143_003E",
+    "[cmd:90][sound:0011][portrait:0003]",
+    "sky0_143_00B0",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:01][set:2513][portrait:0002]",
+    "sky0_143_011C",
+    "[cmd:90][sound:0011][portrait:0003]",
+    "sky0_143_01A4",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 144,
+   "offset": 18395403,
+   "size": 768,
+   "packed": 414,
+   "ptr": 18383024,
+   "layout": [
+    "[set:2514][set:1673][cmd:99][cmd:27][cmd:02][reset][flag:0998][cmd:09][jump:01][reset][flag:0762][cmd:09][jump:02][reset][flag:0766][cmd:09][jump:03][portrait:0002]",
+    "sky0_144_0078",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:02][portrait:0002]",
+    "sky0_144_0126",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:01][sound:0011][portrait:0003]",
+    "sky0_144_01D2",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:03][portrait:0002]",
+    "sky0_144_0268",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 145,
+   "offset": 18395817,
+   "size": 368,
+   "packed": 270,
+   "ptr": 18383028,
+   "layout": [
+    "[cmd:02][set:2515][set:1673][cmd:99][cmd:27][reset][flag:0832][cmd:09][jump:01][portrait:0002]",
+    "sky0_145_0048",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:01][portrait:0032]",
+    "sky0_145_00EE",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 146,
+   "offset": 18396087,
+   "size": 564,
+   "packed": 430,
+   "ptr": 18383032,
+   "layout": [
+    "[portrait:0026]",
+    "sky0_146_000A",
+    "[reset][time:0800Ⅲ1859][cmd:09][jump:01]",
+    "sky0_146_0040",
+    "[page][portrait:0002]",
+    "sky0_146_00A0",
+    "[page]",
+    "sky0_146_00FA",
+    "[page][portrait:0003]",
+    "sky0_146_0146",
+    "[page][cmd:05][label:01]",
+    "sky0_146_019E",
+    "[page]",
+    "sky0_146_01EC",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 147,
+   "offset": 18396517,
+   "size": 112,
+   "packed": 107,
+   "ptr": 18383036,
+   "layout": [
+    "[portrait:0069]",
+    "sky0_147_000A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 148,
+   "offset": 18396624,
+   "size": 254,
+   "packed": 205,
+   "ptr": 18383040,
+   "layout": [
+    "[portrait:0085]",
+    "sky0_148_000A",
+    "[reset][time:1000Ⅲ1659][cmd:09][jump:01]",
+    "sky0_148_0042",
+    "[page][jump:02][label:01]",
+    "sky0_148_0062",
+    "[page][jump:02][label:02]",
+    "sky0_148_0082",
+    "[page]",
+    "sky0_148_00B4",
+    "[page][set:1327][cmd:05]"
+   ]
+  },
+  {
+   "number": 149,
+   "offset": 18396829,
+   "size": 454,
+   "packed": 340,
+   "ptr": 18383044,
+   "layout": [
+    "[portrait:0090]",
+    "sky0_149_000A",
+    "[page][portrait:0002]",
+    "sky0_149_003A",
+    "[page][portrait:0090]",
+    "sky0_149_009E",
+    "[page]",
+    "sky0_149_00E8",
+    "[page][portrait:0002]",
+    "sky0_149_0126",
+    "[page]",
+    "sky0_149_0180",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 150,
+   "offset": 18397169,
+   "size": 212,
+   "packed": 196,
+   "ptr": 18383048,
+   "layout": [
+    "[portrait:0094]",
+    "sky0_150_000A",
+    "[page]",
+    "sky0_150_0062",
+    "[page][set:1328][cmd:05]"
+   ]
+  },
+  {
+   "number": 151,
+   "offset": 18397365,
+   "size": 264,
+   "packed": 252,
+   "ptr": 18383052,
+   "layout": [
+    "[portrait:0078]",
+    "sky0_151_000A",
+    "[page]",
+    "sky0_151_0064",
+    "[page][portrait:0002]",
+    "sky0_151_00AA",
+    "[page][set:1630][cmd:05]"
+   ]
+  },
+  {
+   "number": 152,
+   "offset": 18397617,
+   "size": 772,
+   "packed": 565,
+   "ptr": 18383056,
+   "layout": [
+    "[reset][flag:0395][cmd:09][jump:01][portrait:0083]",
+    "sky0_152_0022",
+    "[page]",
+    "sky0_152_0052",
+    "[page][portrait:0002]",
+    "sky0_152_00A6",
+    "[page][portrait:0083]",
+    "sky0_152_0136",
+    "[page]",
+    "sky0_152_0188",
+    "[page][portrait:0002]",
+    "sky0_152_01E0",
+    "[page][cmd:05][label:01][portrait:0083]",
+    "sky0_152_0232",
+    "[page]",
+    "sky0_152_0288",
+    "[page]",
+    "sky0_152_02D4",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 153,
+   "offset": 18398182,
+   "size": 852,
+   "packed": 525,
+   "ptr": 18383060,
+   "layout": [
+    "[portrait:0088]",
+    "sky0_153_000A",
+    "[page]",
+    "sky0_153_002A",
+    "[page][portrait:0002]",
+    "sky0_153_008A",
+    "[page][portrait:0001][choices]",
+    "sky0_153_00F4",
+    "[choose:4][jump:01][jump:02][jump:02][jump:02][label:01][portrait:0088]",
+    "sky0_153_0156",
+    "[page]",
+    "sky0_153_0192",
+    "[page][set:1631][fame:0005][reset][cmd:14][jump:11][jump:11][jump:11][jump:12][jump:12][jump:12][label:11][set:0447][clear:0448][facility:0020][cmd:05][label:12][set:0448][clear:0447][facility:0020][cmd:05][label:02][portrait:0088]",
+    "sky0_153_0258",
+    "[page]",
+    "sky0_153_028A",
+    "[page]",
+    "sky0_153_02B8",
+    "[page][set:1631][fame:-005][reset][cmd:14][jump:21][jump:21][jump:21][jump:22][jump:22][jump:22][label:21][set:0447][clear:0448][cmd:05][label:22][set:0448][clear:0447][cmd:05]"
+   ]
+  },
+  {
+   "number": 154,
+   "offset": 18398707,
+   "size": 260,
+   "packed": 212,
+   "ptr": 18383064,
+   "layout": [
+    "[portrait:0071]",
+    "sky0_154_000A",
+    "[reset][flag:0324][cmd:09][jump:01]",
+    "sky0_154_002E",
+    "[page]",
+    "sky0_154_005C",
+    "[page][set:1329][cmd:05][label:01]",
+    "sky0_154_00BC",
+    "[page][set:1329][cmd:05]"
+   ]
+  },
+  {
+   "number": 155,
+   "offset": 18398919,
+   "size": 166,
+   "packed": 164,
+   "ptr": 18383068,
+   "layout": [
+    "[portrait:0079]",
+    "sky0_155_000A",
+    "[page]",
+    "sky0_155_006E",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 156,
+   "offset": 18399083,
+   "size": 2130,
+   "packed": 1204,
+   "ptr": 18383072,
+   "layout": [
+    "[reset][flag:0417][cmd:09][jump:01][reset][flag:1548][cmd:09][jump:05][reset][flag:1549][cmd:09][jump:06][portrait:0026]",
+    "sky0_156_0052",
+    "[page]",
+    "sky0_156_0096",
+    "[page]",
+    "sky0_156_00CC",
+    "[page][cmd:05][label:06][set:1549][portrait:0026]",
+    "sky0_156_0126",
+    "[page]",
+    "sky0_156_0184",
+    "[page]",
+    "sky0_156_01B2",
+    "[page][portrait:0002]",
+    "sky0_156_01EA",
+    "[page]",
+    "sky0_156_0244",
+    "[page][cmd:05][label:05][set:1548][portrait:0026]",
+    "sky0_156_02B6",
+    "[page][portrait:0002]",
+    "sky0_156_02F4",
+    "[page][portrait:0026]",
+    "sky0_156_033C",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_156_03AE",
+    "[page][portrait:0026]",
+    "sky0_156_03E8",
+    "[page][cmd:05][label:01][reset][time:0800Ⅲ1859][cmd:09][jump:03][reset][flag:1547][cmd:09][jump:02][portrait:0026]",
+    "sky0_156_048E",
+    "[page]",
+    "sky0_156_04E4",
+    "[page][portrait:0002]",
+    "sky0_156_0524",
+    "[page][portrait:0026]",
+    "sky0_156_0572",
+    "[page][portrait:0002]",
+    "sky0_156_05CE",
+    "[page][cmd:05][label:02][set:1547][portrait:0026]",
+    "sky0_156_0644",
+    "[page]",
+    "sky0_156_0674",
+    "[page][cmd:05][label:03][reset][time:1900Ⅲ2359][cmd:09][jump:04][portrait:0026]",
+    "sky0_156_0700",
+    "[page]",
+    "sky0_156_072C",
+    "[page][cmd:05][label:04][portrait:0026]",
+    "sky0_156_07B0",
+    "[page]",
+    "sky0_156_07F0",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 157,
+   "offset": 18400287,
+   "size": 456,
+   "packed": 400,
+   "ptr": 18383076,
+   "layout": [
+    "[reset][flag:0417][cmd:09][jump:01][portrait:0082]",
+    "sky0_157_0022",
+    "[page]",
+    "sky0_157_0068",
+    "[page]",
+    "sky0_157_00C4",
+    "[page][cmd:05][label:01][portrait:0082]",
+    "sky0_157_0108",
+    "[page]",
+    "sky0_157_0150",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 158,
+   "offset": 18400687,
+   "size": 386,
+   "packed": 315,
+   "ptr": 18383080,
+   "layout": [
+    "[portrait:0099]",
+    "sky0_158_000A",
+    "[page][portrait:0002]",
+    "sky0_158_004A",
+    "[page][portrait:0099]",
+    "sky0_158_0090",
+    "[page]",
+    "sky0_158_00CE",
+    "[page][reset][flag:0186][cmd:09][jump:00][cmd:05][label:00]",
+    "sky0_158_0126",
+    "[page][set:0186][cmd:05]"
+   ]
+  },
+  {
+   "number": 159,
+   "offset": 18401002,
+   "size": 212,
+   "packed": 183,
+   "ptr": 18383084,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_159_000A",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_159_0096",
+    "[page][set:1157][cmd:05]"
+   ]
+  },
+  {
+   "number": 160,
+   "offset": 18401185,
+   "size": 1966,
+   "packed": 1300,
+   "ptr": 18383088,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_160_000A",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_160_0074",
+    "[page][portrait:0002]",
+    "sky0_160_00BA",
+    "[page]",
+    "sky0_160_0132",
+    "[page]",
+    "sky0_160_01A2",
+    "[page]",
+    "sky0_160_0236",
+    "[page][portrait:0002]",
+    "sky0_160_02B8",
+    "[page]",
+    "sky0_160_0310",
+    "[page]",
+    "sky0_160_03A0",
+    "[page]",
+    "sky0_160_0414",
+    "[page]",
+    "sky0_160_04A0",
+    "[page]",
+    "sky0_160_050E",
+    "[page]",
+    "sky0_160_0566",
+    "[page]",
+    "sky0_160_05EE",
+    "[page]",
+    "sky0_160_0658",
+    "[page]",
+    "sky0_160_06C4",
+    "[page]",
+    "sky0_160_0754",
+    "[page][set:0129][set:0162][set:0143][set:1039][cmd:05]"
+   ]
+  },
+  {
+   "number": 161,
+   "offset": 18402485,
+   "size": 1048,
+   "packed": 588,
+   "ptr": 18383092,
+   "layout": [
+    "[reset][time:1200Ⅲ1359][cmd:09][jump:01][portrait:0002]",
+    "sky0_161_002C",
+    "[page]",
+    "sky0_161_0094",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_161_00FA",
+    "[page][set:1035][cmd:05][label:01][reset][time:1500Ⅲ1659][cmd:09][jump:02][portrait:0002]",
+    "sky0_161_016C",
+    "[page]",
+    "sky0_161_01D0",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_161_020C",
+    "[page][set:1036][cmd:05][label:02][portrait:0002]",
+    "sky0_161_0258",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_161_02EE",
+    "[page][cmd:99][cmd:02][cmd:64][cmd:53][portrait:0002]",
+    "sky0_161_0344",
+    "[cmd:90]",
+    "sky0_161_03A8",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 162,
+   "offset": 18403073,
+   "size": 96,
+   "packed": 95,
+   "ptr": 18383096,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_162_000A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 163,
+   "offset": 18403168,
+   "size": 246,
+   "packed": 214,
+   "ptr": 18383100,
+   "layout": [
+    "[cmd:99][cmd:02][cmd:64][cmd:50][portrait:0002]",
+    "sky0_163_0022",
+    "[cmd:90]",
+    "sky0_163_007E",
+    "[set:1250][speed:30]　[speed:01][cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 164,
+   "offset": 18403382,
+   "size": 224,
+   "packed": 202,
+   "ptr": 18383104,
+   "layout": [
+    "[cmd:02][cmd:99][cmd:64][cmd:51][portrait:0002]",
+    "sky0_164_0022",
+    "[set:1023][speed:30]　[speed:01][cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 165,
+   "offset": 18403584,
+   "size": 210,
+   "packed": 189,
+   "ptr": 18383108,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_165_000A",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_165_00A2",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 166,
+   "offset": 18403773,
+   "size": 224,
+   "packed": 202,
+   "ptr": 18383112,
+   "layout": [
+    "[cmd:02][cmd:99][cmd:64][cmd:51][portrait:0002]",
+    "sky0_166_0022",
+    "[set:1022][speed:30]　[speed:01][cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 167,
+   "offset": 18403975,
+   "size": 1008,
+   "packed": 530,
+   "ptr": 18383116,
+   "layout": [
+    "[reset][flag:0430][cmd:09][jump:01][portrait:0002]",
+    "sky0_167_0022",
+    "[page][cmd:02][cmd:99][cmd:64][cmd:50]",
+    "sky0_167_00A4",
+    "[cmd:30][cmd:90][cmd:03][cmd:28][cmd:05][label:01][portrait:0002]",
+    "sky0_167_013C",
+    "[page]",
+    "sky0_167_0188",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_167_01FA",
+    "[page][portrait:0002]",
+    "sky0_167_0234",
+    "[page]",
+    "sky0_167_02AC",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_167_0314",
+    "[page][cmd:02][cmd:99][cmd:64][cmd:50][portrait:0002]",
+    "sky0_167_036A",
+    "[set:0430][speed:30]　[speed:01][cmd:30][cmd:90][cmd:03][cmd:28][cmd:05]"
+   ]
+  },
+  {
+   "number": 168,
+   "offset": 18404505,
+   "size": 1072,
+   "packed": 779,
+   "ptr": 18383120,
+   "layout": [
+    "[portrait:0089]",
+    "sky0_168_000A",
+    "[page]",
+    "sky0_168_0046",
+    "[page]",
+    "sky0_168_007A",
+    "[page]",
+    "sky0_168_00EA",
+    "[page]",
+    "sky0_168_0144",
+    "[page]",
+    "sky0_168_0196",
+    "[page][portrait:0002]",
+    "sky0_168_020A",
+    "[page][portrait:0089]",
+    "sky0_168_026E",
+    "[page]",
+    "sky0_168_02C2",
+    "[page]",
+    "sky0_168_0300",
+    "[page]",
+    "sky0_168_033A",
+    "[page][portrait:0002]",
+    "sky0_168_03BC",
+    "[page][set:1251][cmd:05]"
+   ]
+  },
+  {
+   "number": 169,
+   "offset": 18405284,
+   "size": 218,
+   "packed": 196,
+   "ptr": 18383124,
+   "layout": [
+    "[sound:0005][portrait:0002]",
+    "sky0_169_0014",
+    "[page]",
+    "sky0_169_0064",
+    "[page][sound:0142][set:1041][cmd:05]"
+   ]
+  },
+  {
+   "number": 170,
+   "offset": 18405480,
+   "size": 558,
+   "packed": 314,
+   "ptr": 18383128,
+   "layout": [
+    "[reset][flag:1044][cmd:09][jump:01][set:1043][clear:1044][reset][flag:1040][cmd:09][jump:02][jump:03][label:01][set:1044][clear:1043][reset][flag:1040][cmd:09][jump:02][jump:03][label:02][cmd:02][sound:0075][portrait:0002]",
+    "sky0_170_00A2",
+    "[page]",
+    "sky0_170_00EC",
+    "[cmd:90][sound:0172][set:1040][cmd:03][cmd:05][label:03][cmd:02][sound:0075][portrait:0002]",
+    "sky0_170_0198",
+    "[cmd:90][sound:0172][cmd:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 171,
+   "offset": 18405794,
+   "size": 230,
+   "packed": 214,
+   "ptr": 18383132,
+   "layout": [
+    "[portrait:0076]",
+    "sky0_171_000A",
+    "[page]",
+    "sky0_171_004E",
+    "[page]",
+    "sky0_171_00B8",
+    "[page][set:1155][cmd:05]"
+   ]
+  },
+  {
+   "number": 172,
+   "offset": 18406008,
+   "size": 810,
+   "packed": 565,
+   "ptr": 18383136,
+   "layout": [
+    "[portrait:0006]",
+    "sky0_172_000A",
+    "[page][portrait:0002]",
+    "sky0_172_0064",
+    "[page][portrait:0008]",
+    "sky0_172_00BE",
+    "[page][portrait:0007]",
+    "sky0_172_0106",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_172_0156",
+    "[page][portrait:0010]",
+    "sky0_172_0192",
+    "[page]",
+    "sky0_172_01E8",
+    "[page][portrait:0006]",
+    "sky0_172_0230",
+    "[page][portrait:0002]",
+    "sky0_172_029E",
+    "[page][portrait:0007]",
+    "sky0_172_02F0",
+    "[page][set:1006][cmd:05]"
+   ]
+  },
+  {
+   "number": 173,
+   "offset": 18406573,
+   "size": 7094,
+   "packed": 2144,
+   "ptr": 18383140,
+   "layout": [
+    "[reset][flag:0470][cmd:09][jump:01][jump:10][label:01][reset][flag:1012][cmd:09][jump:02][jump:03][label:02][portrait:0002]",
+    "sky0_173_0052",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_173_00C6",
+    "[page][portrait:0002]",
+    "sky0_173_0104",
+    "[page]",
+    "sky0_173_014C",
+    "[air:000100][page][portrait:0002]",
+    "sky0_173_018C",
+    "[page]",
+    "sky0_173_01D4",
+    "[page][set:1002][set:1012][cmd:05][label:03][reset][flag:1013][cmd:09][jump:04][jump:05][label:04][portrait:0002]",
+    "sky0_173_0264",
+    "[page][portrait:0003]",
+    "sky0_173_02CA",
+    "[page][portrait:0002]",
+    "sky0_173_0302",
+    "[page][set:1013][reset][flag:0477][cmd:09][cmd:05][jump:05][label:05][sound:0011][portrait:0003]",
+    "sky0_173_0398",
+    "[page][reset][flag:1171][cmd:09][jump:50][portrait:0002]",
+    "sky0_173_03EA",
+    "[page][portrait:0001][choices]",
+    "sky0_173_0474",
+    "[choose:2][jump:49][cmd:05][label:49][portrait:0002]",
+    "sky0_173_04BE",
+    "[page][set:1163][clear:1164][clear:1165][clear:1166][clear:1167][clear:1168][clear:1169][clear:1170][clear:1174][clear:1175][clear:1176][clear:1177][clear:1178][clear:1179][sound:0011][portrait:0003]",
+    "sky0_173_05C6",
+    "[page][portrait:0002]",
+    "sky0_173_05F8",
+    "[page][jump:07][label:50][portrait:0002]",
+    "sky0_173_0664",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_173_06F6",
+    "[page][reset][flag:0477][cmd:09][jump:09][reset][flag:0970][cmd:09][jump:06][portrait:0002]",
+    "sky0_173_0762",
+    "[page]",
+    "sky0_173_07C2",
+    "[set:1163][page][jump:07][label:06][portrait:0002]",
+    "sky0_173_084E",
+    "[page]",
+    "sky0_173_08B2",
+    "[page]",
+    "sky0_173_08FC",
+    "[set:1163][page][jump:07][label:90][reset][flag:1165][cmd:09][jump:91][jump:31][label:91][reset][flag:1166][cmd:09][jump:92][jump:32][label:92][reset][flag:1167][cmd:09][jump:93][jump:33][label:93][reset][flag:1168][cmd:09][jump:94][jump:35][label:94][reset][flag:1169][cmd:09][jump:95][jump:36][label:95][reset][flag:1170][cmd:09][jump:30][jump:37][label:07][reset][flag:1163][cmd:09][jump:08][clear:1163][set:1164][portrait:0001][choices]",
+    "sky0_173_0A7A",
+    "[choose:4][jump:11][jump:12][jump:13][jump:08][label:08][reset][flag:1164][cmd:09][jump:07][clear:1164][set:1163][portrait:0001][choices]",
+    "sky0_173_0B28",
+    "[choose:4][jump:14][jump:15][jump:16][jump:07][label:09][reset][flag:1013][cmd:09][jump:06][jump:80][label:80][portrait:0002]",
+    "sky0_173_0BCC",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_173_0C3E",
+    "[page][portrait:0002]",
+    "sky0_173_0C7A",
+    "[page][cmd:05][label:10][portrait:0002]",
+    "sky0_173_0D16",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_173_0D7E",
+    "[page][portrait:0002]",
+    "sky0_173_0DBA",
+    "[page][cmd:05][label:11][set:1165][set:1172][portrait:0002]",
+    "sky0_173_0E32",
+    "[page][jump:90][label:12][set:1166][set:1172][portrait:0002]",
+    "sky0_173_0EA0",
+    "[page][jump:90][label:13][set:1167][set:1172][portrait:0002]",
+    "sky0_173_0F0E",
+    "[page][jump:90][label:14][set:1168][set:1172][portrait:0002]",
+    "sky0_173_0F7C",
+    "[page][jump:90][label:15][set:1169][set:1172][portrait:0002]",
+    "sky0_173_0FEA",
+    "[page][jump:90][label:16][set:1170][set:1172][portrait:0002]",
+    "sky0_173_1058",
+    "[page][jump:90][label:30][reset][flag:1172][cmd:09][jump:34][set:1173][clear:1172][portrait:0001][choices]",
+    "sky0_173_10E0",
+    "[choose:4][jump:41][jump:42][jump:43][jump:90][label:31][reset][flag:1172][cmd:09][jump:34][set:1173][clear:1172][portrait:0001][choices]",
+    "sky0_173_118E",
+    "[choose:3][jump:42][jump:43][jump:90][label:32][reset][flag:1172][cmd:09][jump:34][set:1173][clear:1172][portrait:0001][choices]",
+    "sky0_173_1224",
+    "[choose:3][jump:41][jump:43][jump:90][label:33][reset][flag:1172][cmd:09][jump:34][set:1173][clear:1172][portrait:0001][choices]",
+    "sky0_173_12B8",
+    "[choose:3][jump:41][jump:42][jump:90][label:34][reset][flag:1173][cmd:09][jump:30][clear:1173][set:1172][portrait:0001][choices]",
+    "sky0_173_134C",
+    "[choose:4][jump:44][jump:45][jump:46][jump:90][label:35][reset][flag:1173][cmd:09][jump:30][clear:1173][set:1172][portrait:0001][choices]",
+    "sky0_173_13FA",
+    "[choose:3][jump:45][jump:46][jump:90][label:36][reset][flag:1173][cmd:09][jump:30][clear:1173][set:1172][portrait:0001][choices]",
+    "sky0_173_1490",
+    "[choose:3][jump:44][jump:46][jump:90][label:37][reset][flag:1173][cmd:09][jump:30][clear:1173][set:1172][portrait:0001][choices]",
+    "sky0_173_1524",
+    "[choose:3][jump:44][jump:45][jump:90][label:41][set:1165][portrait:0002]",
+    "sky0_173_1594",
+    "[jump:47][label:42][set:1166][portrait:0002]",
+    "sky0_173_15E0",
+    "[jump:47][label:43][set:1167][portrait:0002]",
+    "sky0_173_162C",
+    "[jump:47][label:44][set:1168][portrait:0002]",
+    "sky0_173_1678",
+    "[jump:47][label:45][set:1169][portrait:0002]",
+    "sky0_173_16C4",
+    "[jump:47][label:46][set:1170][portrait:0002]",
+    "sky0_173_1710",
+    "[jump:47][label:47][reset][flag:1165][cmd:09][jump:48]",
+    "sky0_173_1760",
+    "[set:1174][jump:52][label:48][reset][flag:1166][cmd:09][jump:61]",
+    "sky0_173_17A2",
+    "[set:1175][jump:52][label:61][reset][flag:1167][cmd:09][jump:60]",
+    "sky0_173_17E6",
+    "[set:1176][jump:02][label:60][reset][flag:1168][cmd:09][jump:51]",
+    "sky0_173_182A",
+    "[set:1177][jump:52][label:51]",
+    "sky0_173_1854",
+    "[set:1178][jump:52][label:52][reset][flag:1166][cmd:09][jump:53][reset][flag:1175][cmd:09][jump:62][jump:53][label:62]",
+    "sky0_173_18BC",
+    "[page][jump:57][label:53][reset][flag:1167][cmd:09][jump:54][reset][flag:1176][cmd:09][jump:63][jump:54][label:63]",
+    "sky0_173_1924",
+    "[page][jump:57][label:54][reset][flag:1168][cmd:09][jump:55][reset][flag:1177][cmd:09][jump:64][jump:55][label:64]",
+    "sky0_173_198C",
+    "[page][jump:57][label:55][reset][flag:1169][cmd:09][jump:56][reset][flag:1178][cmd:09][jump:65][jump:56][label:65]",
+    "sky0_173_19F2",
+    "[page][jump:57][label:56]",
+    "sky0_173_1A1E",
+    "[page][jump:57][label:57][portrait:0001][choices]",
+    "sky0_173_1A56",
+    "[choose:2][jump:98][jump:49][label:98][portrait:0002]",
+    "sky0_173_1AA0",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_173_1AFC",
+    "[page]",
+    "sky0_173_1B2E",
+    "[page][reset][flag:1171][cmd:09][jump:99][cmd:05][label:99][set:1171]",
+    "sky0_173_1B80",
+    "[page][facility:0025][cmd:05]"
+   ]
+  },
+  {
+   "number": 174,
+   "offset": 18408717,
+   "size": 360,
+   "packed": 313,
+   "ptr": 18383144,
+   "layout": [
+    "[portrait:0093]",
+    "sky0_174_000A",
+    "[page][portrait:0002]",
+    "sky0_174_0054",
+    "[page][portrait:0093]",
+    "sky0_174_00A0",
+    "[page]",
+    "sky0_174_00FA",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 175,
+   "offset": 18409030,
+   "size": 270,
+   "packed": 192,
+   "ptr": 18383148,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_175_000A",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_175_0056",
+    "[page][portrait:0002]",
+    "sky0_175_0090",
+    "[page][set:1008][cmd:05]"
+   ]
+  },
+  {
+   "number": 176,
+   "offset": 18409222,
+   "size": 604,
+   "packed": 477,
+   "ptr": 18383152,
+   "layout": [
+    "[portrait:0088]",
+    "sky0_176_000A",
+    "[reset][time:0800Ⅲ1859][cmd:09][jump:01]",
+    "sky0_176_0040",
+    "[page]",
+    "sky0_176_0088",
+    "[page]",
+    "sky0_176_00C4",
+    "[page]",
+    "sky0_176_0116",
+    "[page][cmd:05][label:01]",
+    "sky0_176_0144",
+    "[page]",
+    "sky0_176_0166",
+    "[page]",
+    "sky0_176_01C0",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_176_022A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 177,
+   "offset": 18409699,
+   "size": 656,
+   "packed": 368,
+   "ptr": 18383156,
+   "layout": [
+    "[reset][time:0800Ⅲ1859][cmd:09][jump:01][portrait:0098]",
+    "sky0_177_002C",
+    "[page]",
+    "sky0_177_0094",
+    "[page]",
+    "sky0_177_00E6",
+    "[page][set:1320][cmd:05][label:01][portrait:0098]",
+    "sky0_177_0162",
+    "[page]",
+    "sky0_177_01D2",
+    "[page]",
+    "sky0_177_0224",
+    "[page][set:1320][cmd:05]"
+   ]
+  },
+  {
+   "number": 178,
+   "offset": 18410067,
+   "size": 296,
+   "packed": 239,
+   "ptr": 18383160,
+   "layout": [
+    "[portrait:0097]",
+    "sky0_178_000A",
+    "[page]",
+    "sky0_178_003E",
+    "[page]",
+    "sky0_178_0050",
+    "[page]",
+    "sky0_178_0090",
+    "[page][portrait:0002]",
+    "sky0_178_00B2",
+    "[page][portrait:0097]",
+    "sky0_178_00FA",
+    "[page][set:1321][cmd:05]"
+   ]
+  },
+  {
+   "number": 179,
+   "offset": 18410306,
+   "size": 536,
+   "packed": 382,
+   "ptr": 18383164,
+   "layout": [
+    "[reset][flag:0395][cmd:09][jump:01][reset][flag:0405][cmd:09][jump:02][portrait:0082]",
+    "sky0_179_003A",
+    "[page]",
+    "sky0_179_0086",
+    "[page][cmd:05][label:01][reset][flag:0394][cmd:09][jump:02][portrait:0082]",
+    "sky0_179_00D2",
+    "[page]",
+    "sky0_179_0110",
+    "[page]",
+    "sky0_179_014A",
+    "[page]",
+    "sky0_179_0188",
+    "[page][cmd:05][label:02][portrait:0082]",
+    "sky0_179_01CE",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 180,
+   "offset": 18410688,
+   "size": 960,
+   "packed": 648,
+   "ptr": 18383168,
+   "layout": [
+    "[set:1322][reset][flag:0395][cmd:09][jump:01][portrait:0092]",
+    "sky0_180_002C",
+    "[page][portrait:0002]",
+    "sky0_180_005E",
+    "[page][portrait:0092]",
+    "sky0_180_00C6",
+    "[page]",
+    "sky0_180_011A",
+    "[page][cmd:05][label:01][reset][flag:0394][cmd:09][jump:02][portrait:0092]",
+    "sky0_180_019C",
+    "[page]",
+    "sky0_180_01C4",
+    "[page]",
+    "sky0_180_021E",
+    "[page][cmd:05][label:02][portrait:0092]",
+    "sky0_180_0274",
+    "[page][reset][flag:0324][cmd:09][cmd:05][portrait:0002]",
+    "sky0_180_0300",
+    "[page][portrait:0092]",
+    "sky0_180_034A",
+    "[page]",
+    "sky0_180_0382",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 181,
+   "offset": 18411336,
+   "size": 1736,
+   "packed": 860,
+   "ptr": 18383172,
+   "layout": [
+    "[portrait:0094]",
+    "sky0_181_000A",
+    "[page]",
+    "sky0_181_0056",
+    "[page]",
+    "sky0_181_00C0",
+    "[page][jump:00][label:00][reset][flag:0417][cmd:09][jump:01][portrait:0001][choices]",
+    "sky0_181_0144",
+    "[choose:4][jump:02][jump:03][jump:04][jump:05][label:01][portrait:0001][choices]",
+    "sky0_181_01DC",
+    "[choose:4][jump:02][jump:03][jump:04][jump:07][label:02][portrait:0094]",
+    "sky0_181_026C",
+    "[page]",
+    "sky0_181_02BA",
+    "[page][jump:06][label:03][portrait:0094]",
+    "sky0_181_031C",
+    "[page]",
+    "sky0_181_0366",
+    "[page][jump:06][label:04][portrait:0094]",
+    "sky0_181_0402",
+    "[page]",
+    "sky0_181_0454",
+    "[page][jump:06][label:05][portrait:0094]",
+    "sky0_181_04EE",
+    "[page]",
+    "sky0_181_053E",
+    "[page]",
+    "sky0_181_05AA",
+    "[page][jump:06][label:06]",
+    "sky0_181_0616",
+    "[page][portrait:0001][choices]",
+    "sky0_181_0644",
+    "[choose:2][jump:00][jump:07][label:07][portrait:0094]",
+    "sky0_181_0688",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 182,
+   "offset": 18412196,
+   "size": 270,
+   "packed": 223,
+   "ptr": 18383176,
+   "layout": [
+    "[portrait:0065]",
+    "sky0_182_000A",
+    "[page]",
+    "sky0_182_0052",
+    "[page]",
+    "sky0_182_0090",
+    "[page][set:1323][cmd:05]"
+   ]
+  },
+  {
+   "number": 183,
+   "offset": 18412419,
+   "size": 688,
+   "packed": 567,
+   "ptr": 18383180,
+   "layout": [
+    "[portrait:0032]",
+    "sky0_183_000A",
+    "[reset][flag:0395][cmd:09][jump:01]",
+    "sky0_183_0030",
+    "[page]",
+    "sky0_183_0062",
+    "[page][cmd:05][label:01][reset][flag:0423][cmd:09][jump:02]",
+    "sky0_183_00D0",
+    "[page]",
+    "sky0_183_0112",
+    "[page][cmd:05][label:02]",
+    "sky0_183_014C",
+    "[page]",
+    "sky0_183_018A",
+    "[page]",
+    "sky0_183_01DC",
+    "[page]",
+    "sky0_183_024A",
+    "[page]",
+    "sky0_183_0264",
+    "[page]",
+    "sky0_183_028A",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 184,
+   "offset": 18412986,
+   "size": 608,
+   "packed": 488,
+   "ptr": 18383184,
+   "layout": [
+    "[reset][flag:0395][cmd:09][jump:01][portrait:0078]",
+    "sky0_184_0022",
+    "[page]",
+    "sky0_184_005E",
+    "[page][cmd:05][label:01][reset][flag:0394][cmd:09][jump:02][portrait:0081]",
+    "sky0_184_00CA",
+    "[page][cmd:05][label:02][portrait:0078]",
+    "sky0_184_013E",
+    "[page]",
+    "sky0_184_01AA",
+    "[page][portrait:0002]",
+    "sky0_184_01EA",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 185,
+   "offset": 18413474,
+   "size": 448,
+   "packed": 347,
+   "ptr": 18383188,
+   "layout": [
+    "[reset][time:0800Ⅲ1559][cmd:09][jump:01][portrait:0093]",
+    "sky0_185_002C",
+    "[page]",
+    "sky0_185_0088",
+    "[page][set:1324][cmd:05][label:01][portrait:0087]",
+    "sky0_185_00E2",
+    "[page][portrait:0098]",
+    "sky0_185_0124",
+    "[page][portrait:0087]",
+    "sky0_185_0152",
+    "[page][portrait:0098]",
+    "sky0_185_018E",
+    "[page][set:1324][cmd:05]"
+   ]
+  },
+  {
+   "number": 186,
+   "offset": 18413821,
+   "size": 526,
+   "packed": 379,
+   "ptr": 18383192,
+   "layout": [
+    "[cmd:02][portrait:0002]",
+    "sky0_186_0010",
+    "[page][portrait:0101]",
+    "sky0_186_004C",
+    "[page][portrait:0002]",
+    "sky0_186_0080",
+    "[page]",
+    "sky0_186_00D2",
+    "[page][portrait:0101]",
+    "sky0_186_0114",
+    "[page][clear:0423][set:0405][clock][clock][clock][clock][cmd:99][cmd:64][cmd:50][portrait:0002]",
+    "sky0_186_0178",
+    "[cmd:30][cmd:90][cmd:28][cmd:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 187,
+   "offset": 18414200,
+   "size": 760,
+   "packed": 506,
+   "ptr": 18383196,
+   "layout": [
+    "[reset][flag:0395][cmd:09][jump:01][portrait:0075]",
+    "sky0_187_0022",
+    "[page]",
+    "sky0_187_0074",
+    "[page][portrait:0002]",
+    "sky0_187_00B0",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_187_013C",
+    "[page][set:1325][cmd:05][label:01][reset][flag:0394][cmd:09][jump:02][portrait:0075]",
+    "sky0_187_019C",
+    "[page][set:1325][cmd:05][label:02][reset][time:0700Ⅲ1759][cmd:09][jump:03][portrait:0075]",
+    "sky0_187_0230",
+    "[page][set:1325][cmd:05][label:03][portrait:0075]",
+    "sky0_187_02A2",
+    "[page][set:1325][cmd:05]"
+   ]
+  },
+  {
+   "number": 188,
+   "offset": 18414706,
+   "size": 1876,
+   "packed": 1267,
+   "ptr": 18383200,
+   "layout": [
+    "[reset][flag:0395][cmd:09][jump:01][reset][time:0800Ⅲ1859][cmd:09][jump:03][portrait:0084]",
+    "sky0_188_0044",
+    "[page]",
+    "sky0_188_0090",
+    "[page][set:1326][cmd:05][label:03][portrait:0084]",
+    "sky0_188_010E",
+    "[page]",
+    "sky0_188_016A",
+    "[page][portrait:0002]",
+    "sky0_188_01F0",
+    "[page][portrait:0084]",
+    "sky0_188_026C",
+    "[page]",
+    "sky0_188_02B4",
+    "[page][set:1326][cmd:05][label:01][reset][flag:0394][cmd:09][jump:02][portrait:0084]",
+    "sky0_188_02F8",
+    "[page]",
+    "sky0_188_0346",
+    "[page][set:1326][cmd:05][label:02][portrait:0084]",
+    "sky0_188_03C0",
+    "[page][portrait:0002]",
+    "sky0_188_0434",
+    "[page][portrait:0003]",
+    "sky0_188_049E",
+    "[page][portrait:0084]",
+    "sky0_188_04DC",
+    "[page]",
+    "sky0_188_0504",
+    "[page]",
+    "sky0_188_055A",
+    "[page]",
+    "sky0_188_0590",
+    "[page]",
+    "sky0_188_05E0",
+    "[page]",
+    "sky0_188_0616",
+    "[page]",
+    "sky0_188_066E",
+    "[page]",
+    "sky0_188_06C8",
+    "[page][sound:0011][portrait:0003]",
+    "sky0_188_0718",
+    "[page][set:1326][cmd:05]"
+   ]
+  },
+  {
+   "number": 189,
+   "offset": 18415973,
+   "size": 220,
+   "packed": 199,
+   "ptr": 18383204,
+   "layout": [
+    "[portrait:0002]",
+    "sky0_189_000A",
+    "[page]",
+    "sky0_189_006E",
+    "[page][set:1246][cmd:05]"
+   ]
+  },
+  {
+   "number": 190,
+   "offset": 18416172,
+   "size": 0,
+   "packed": 2,
+   "ptr": 18383208,
+   "layout": []
+  }
+ ],
+ "entries": [
+  {
+   "id": "sky0_100_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１００ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_002E",
+   "offset": 46,
+   "box": "dialogue",
+   "speaker": "0025",
+   "jp": "[color:6]アポード[n][voice:0]どーけどけぇい！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_0056",
+   "offset": 86,
+   "box": "dialogue",
+   "speaker": "0025",
+   "jp": "[voice:0]パンサーカンパニー１１３代目会長ドロゾフ・Ｐ・マッキンタイア様のお通りだド～！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_00B8",
+   "offset": 184,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわ～、すごい高そうな浮空機。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_0108",
+   "offset": 264,
+   "box": "dialogue",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n][voice:0]グッハッハ、どうだ！！[n]うらやましいだろう？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_014C",
+   "offset": 332,
+   "box": "dialogue",
+   "speaker": "0023",
+   "jp": "[voice:0]庶民どもには、[n]一生働いても手が出まい。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_0188",
+   "offset": 392,
+   "box": "dialogue",
+   "speaker": "0025",
+   "jp": "[color:6]アポード[n][voice:0]ホラ、小汚いガキどもめ、どけ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_01C8",
+   "offset": 456,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:3]むかッ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_0214",
+   "offset": 532,
+   "box": "dialogue",
+   "speaker": "0025",
+   "jp": "[color:6]アポード[n][voice:0]ジャマだド、ジャマだド～！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_0250",
+   "offset": 592,
+   "box": "dialogue",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n][voice:2]うわっはっはっはっはァ！[n][voice:0]飛ばせ飛ばせ～！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_101_02A0",
+   "offset": 672,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なんなのよ、あの連中は？[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_102_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0020",
+   "jp": "[color:6]ムハーダ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_102_003A",
+   "offset": 58,
+   "box": "dialogue",
+   "speaker": "0020",
+   "jp": "[voice:0]どうもぅ・・・[n]私はタクシー業を営む、ムハーダと申しますぅ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_102_0080",
+   "offset": 128,
+   "box": "dialogue",
+   "speaker": "0020",
+   "jp": "[voice:0]おでかけの際は、ぜひとも私の浮空機をご利用ください。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_102_00CA",
+   "offset": 202,
+   "box": "dialogue",
+   "speaker": "0020",
+   "jp": "[voice:0]どうもぅ・・・[n]私はタクシー業を営む、ムハーダと申しますぅ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_102_0110",
+   "offset": 272,
+   "box": "dialogue",
+   "speaker": "0020",
+   "jp": "[voice:0]おでかけの際は、ぜひとも私の浮空機をご利用ください。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_102_014E",
+   "offset": 334,
+   "box": "dialogue",
+   "speaker": "0020",
+   "jp": "[voice:0]たとえ深夜でも、割増し料金は、[n]いただきませんから。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_103_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１０３ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_104_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１０４ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_105_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１０５ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_106_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１０６ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_107_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１０７ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_108_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１０８ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_109_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１０９ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_110_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１１０ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_111_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１１１ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_112_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１１２ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_008E",
+   "offset": 142,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]レミット[n]ふう～っ、レースの開催告知イベントを成功させたと思ったら・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_00E4",
+   "offset": 228,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]次は、[color:1]ラフラン[color:7]でスタート準備か。しんどいな・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0126",
+   "offset": 294,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]だが、ヘタをしてドロゾフ様の顔をつぶしてはオオゴトだからな。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_016C",
+   "offset": 364,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]・・・んっ、なんだ、おまえらは？浮空初心者か、むこうに行きな！[n][voice:3]しっしっ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_01CC",
+   "offset": 460,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]むっ！！　失礼しちゃうわね！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0226",
+   "offset": 550,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ニミット[n]なあ、なあ、兄ちゃん達。[n]ドロゾフグッズ買わないかい？[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_027E",
+   "offset": 638,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]いらないわよ！[n]パンサーカンパニーって、訪問販売みたいな事もするのね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_02F6",
+   "offset": 758,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ニミット[n]それがさ～、友達と勝負して負けちまってよ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0338",
+   "offset": 824,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]そいつの分のノルマをこなさないとダメなんだ。[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0370",
+   "offset": 880,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]・・・あ～ぁ、あそこで変なガキに会いさえしなかったら・・・[n]・・んっ？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_03C0",
+   "offset": 960,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]お前らさあ、[n]どっかで会った事なかったか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_03FE",
+   "offset": 1022,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]えっ、えっ？[n][name:A][name:B][name:C][name:D][name:E][name:F]、覚えてる？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0464",
+   "offset": 1124,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n]　『ほら、カンロ探してるとき』[n]　『う～ん？・・・・・』[n]　『覚えているけど、知らない』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_04E4",
+   "offset": 1252,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あぁー！！　あの時の！！[n]そういえば、職場の友達と勝負中、みたいな事を言ってたわね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_056A",
+   "offset": 1386,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ニミット[n]やっぱり、あの時のガキか！[n]お前たちに、呼び止められたせいで間に合わなかったんだぞ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_05D6",
+   "offset": 1494,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]オワビとして、なんか買ってけ！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_060A",
+   "offset": 1546,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『ドロゾフ人形焼・５０エア』[n]　『ドロゾフまん・・５０エア』[n]　『ドロゾフケーキ・５０エア』[n]　『いらない』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_06A4",
+   "offset": 1700,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やめましょうよ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]そんなの買うこと無いわよ！！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0734",
+   "offset": 1844,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ニミット[n]ちぇ！　もういいや。[n]さっさと行けよ！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0788",
+   "offset": 1928,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]やっぱり、[name:A][name:B][name:C][name:D][name:E][name:F]も、[n]知らないでしょ？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_07E8",
+   "offset": 2024,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]・・っていうか、あなたたち、[n]みんな同じ顔じゃない！！[n]覚えてるとかの次元じゃないわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0852",
+   "offset": 2130,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ニミット[n]何を言うか！！[n]よく見ると、毛並みとか、腕の太さとか、微妙に違うのだ！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_08BC",
+   "offset": 2236,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]そんなの、解るわけないでしょう！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_091A",
+   "offset": 2330,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・えっ、何？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_094A",
+   "offset": 2378,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]ご、ごめんなさ～い。[n]私たち、[color:1]ラフラン[color:7]に行かないといけないから・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_09AA",
+   "offset": 2474,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ニミット[n]あ、ちょっと、おい！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_09F8",
+   "offset": 2552,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]すみませ～ん！[n]ここら辺で、小さな女の子を見ませんでしたか～？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0A68",
+   "offset": 2664,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ニミット[n]いや～？　見てないな。[n]悪いね、急いでるんだ！[n]今、職場の友達と勝負しててね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0AE4",
+   "offset": 2788,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ムミット[n]おっとっと・・あぶねぇ。[n]ぶつかってねーよな？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0B34",
+   "offset": 2868,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょっと～、あぶないじゃない！[n]私たち、まだ慣れてないんだから。[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0BA6",
+   "offset": 2982,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ムミット[n]ハハハ、悪い、悪い。[n]おわびに、いいこと教えよう。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0BF0",
+   "offset": 3056,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]今夜[color:3]７時[color:7]に、[color:1]ハイソヒルズ[color:7]で、[n]イベントがあるから行ってみな！[n]おもしれ～ぞぉ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0C62",
+   "offset": 3170,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ヘヘェ、今から行くとこだモ～ン。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0CCA",
+   "offset": 3274,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]コヨミット[n]よう、ガキども！[n]ふう～っ、やっぱ、いいね～、[n]空を飛びながら一服するのは。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0D30",
+   "offset": 3376,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]まっ、お前らガキどもには、[n]まだ早すぎるがな。[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0D6A",
+   "offset": 3434,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]おっと、配送の途中だった。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0D8E",
+   "offset": 3470,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]おれの運ぶ荷物はすごいぞ。[n]なんたって天使の結晶石だからな。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0DDE",
+   "offset": 3550,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]うっわ～！　いいな～！[n]とってもキレイなのよね～。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_113_0E38",
+   "offset": 3640,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]いいな～、ほし～な～、[n][name:A][name:B][name:C][name:D][name:E][name:F]～。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_003A",
+   "offset": 58,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ヒミット[n]まったく、レース実行委員なんか、やるもんじゃねぇな。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0086",
+   "offset": 134,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:1]ラフラン[color:7]いったり、他の大陸の応援に行ったり・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_00C8",
+   "offset": 200,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]あんた、[name:A][name:B][name:C][name:D][name:E][name:F]選手だろ？[n]さっさと、[color:1]ラフラン[color:7]に行って、[n]エントリーしてきな！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0142",
+   "offset": 322,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]はぁ～い！[n]オジサンもガンバってね！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0198",
+   "offset": 408,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ヒミット[n]へっ！　ナマ言ってんじゃ・・・[n]ちょっと待て！　誰がオジサンだ！おれはまだ、１８歳だ！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0212",
+   "offset": 530,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:2][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・・・・[wait][voice:0]ウッソだ～！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0270",
+   "offset": 624,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]マサミット[n]こら、あぶないだろ！[n]ちゃんと機間距離をとれ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_02B8",
+   "offset": 696,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]まったく・・・[n]これだからシロートは困る。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_02F6",
+   "offset": 758,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・おじさんのソウジュウが、[n]ヘタなだけじゃない？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0372",
+   "offset": 882,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]きゃっ！！　あっ、あ、あぶっ、[n]あぶないじゃないの！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_03DA",
+   "offset": 986,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[sound:0011][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッピキッ、ピィー！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0426",
+   "offset": 1062,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]マサミット[n]なんだとっ！！[n]それは、こっちのセリフだ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_046C",
+   "offset": 1132,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]ちゃんと、機間距離をとりやがれ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_114_0496",
+   "offset": 1174,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]まったく、ドロゾフ様への贈り物に傷がついたら、どうすんだ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_115_006E",
+   "offset": 110,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわ～っ！！[n]でっかい、浮空機！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_115_00C2",
+   "offset": 194,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ルリミット[n][voice:0]フハハハハハ！[n]あまり近づくと、風にまかれて、[n]そうじゅうミスするぞ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_116_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ヤミット[n][voice:0]おおっ、どいてくれ！[n]この浮空機は、バランスを取るのがむずかしいんだぁ～。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_116_0076",
+   "offset": 118,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なにあれー！！[n]あんな浮空機もあるんだ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_116_00C6",
+   "offset": 198,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]それにしても、趣味悪い～！！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_116_00F6",
+   "offset": 246,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ヤミット[n][voice:0]ほっとけ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_117_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うひゃっ、すごいのねぇ！！[n]浮かんでるのが不思議なぐらい。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_117_0076",
+   "offset": 118,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]モミット[n][voice:0]あっはっは！！[n]お嬢さんたちの素朴な疑問に、[n]お答えしよう！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_117_00CC",
+   "offset": 204,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]とても大きな浮力がはたらく物を、大量に積み込んでいるからさ。[n]わかるかな・・・フフフ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_118_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわっ、なんだか怪しげな浮空機。なんなのかしら・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_118_0070",
+   "offset": 112,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]スミット[n][voice:0]ん・・しまった。[n]今は、まだ実験段階なのだ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_118_00B4",
+   "offset": 180,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]あまり、民間機を刺激するなと、[n]レオポルドさんに言われてたのに。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_118_0112",
+   "offset": 274,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリ？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_119_019A",
+   "offset": 410,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "[color:6]おしゃべりな事情通[n]ねっねっねっ、[n]あのハイエナ族のやつら知ってる？やっぱり、あの連中は怪しい・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_119_0202",
+   "offset": 514,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "このところ、毎晩、[color:1]ハイソヒルズ[color:7]になにかを運び込んでるんだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_119_0246",
+   "offset": 582,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "きっと、なにか良からぬ事を企んでいるにちがいない。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_120_0170",
+   "offset": 368,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "[color:6]事情通[n]なあ、なあ、なあ、なあ！[n][color:1]ハイソヒルズ[color:7]って、実は人工の大陸だって知ってたか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_120_01D2",
+   "offset": 466,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "大陸ごと移動可能だから、ときどき上の層に行ってる時もあるんだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_120_021C",
+   "offset": 540,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]へぇ～、それじゃあ大陸そのものがおっきい浮空機って事なのかな？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_120_028C",
+   "offset": 652,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "[color:6]事情通[n]相当の財力と反重鉄がないと、[n]そんな芸当は出来やしない。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_120_02D2",
+   "offset": 722,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "さすがは、巨大企業パンサーカンパニーだよな・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_121_00EC",
+   "offset": 236,
+   "box": "dialogue",
+   "speaker": "0069",
+   "jp": "[color:6]バイヤー[n]あぶねぇーなー、初心者か？[n]絶対ぶつけるなよ！！[n]こちとら反重鉄の輸送・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_121_0148",
+   "offset": 328,
+   "box": "dialogue",
+   "speaker": "0069",
+   "jp": "おっとっと、ワハハハハ・・・[n]聞かなかった事にしてくれ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_122_0098",
+   "offset": 152,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]熱烈なファン[n]あ～ぁ、はやく始まんないかな～、天空キャノンボール！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_122_00FA",
+   "offset": 250,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "オレさぁ、クェーサーさんのファンなんだ！　カッコイイよね！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_122_0140",
+   "offset": 320,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ホント、カッコイイよねェ。[n]でも、[name:A][name:B][name:C][name:D][name:E][name:F]って選手も、[n]カッコイイわよ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_122_01CA",
+   "offset": 458,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[sound:0011][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピッキィーッ！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_122_0218",
+   "offset": 536,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "オレさぁ、クェーサーさんのファンなんだ！　カッコイイよね！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_122_025E",
+   "offset": 606,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ホント、カッコイイよねェ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_123_00F0",
+   "offset": 240,
+   "box": "dialogue",
+   "speaker": "0087",
+   "jp": "[color:6]男[n]すてきな星空だね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_123_0116",
+   "offset": 278,
+   "box": "dialogue",
+   "speaker": "0079",
+   "jp": "[color:6]女[n]ええ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_123_0134",
+   "offset": 308,
+   "box": "dialogue",
+   "speaker": "0087",
+   "jp": "[color:6]男[n]手にとって、君にプレゼントしたいくらいさ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_123_0172",
+   "offset": 370,
+   "box": "dialogue",
+   "speaker": "0079",
+   "jp": "[color:6]女[n]すてきだわ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_123_018C",
+   "offset": 396,
+   "box": "dialogue",
+   "speaker": "0079",
+   "jp": "でも、どうせなら、[n]天使の結晶石のほうがいいわ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_123_01DE",
+   "offset": 478,
+   "box": "dialogue",
+   "speaker": "0077",
+   "jp": "[color:6]散歩中のおばあさん[n]これこれ、お若いの。[n]そんなに近寄るとあぶないじゃろ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_123_022E",
+   "offset": 558,
+   "box": "dialogue",
+   "speaker": "0077",
+   "jp": "いくら自由な空とはいえ、勝手気ままに浮空すると、ケガをするぞぃ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_124_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１２４ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_125_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１２５ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_126_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "０１２６ダミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_127_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0029",
+   "jp": "[color:6]アルフレッド[n][voice:0]ア～、ア～、マイクのテスト中！[n]大丈夫かな、聞こえますね？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_128_009E",
+   "offset": 158,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]！[n][speed:01]こっちに、何か近づいて来るッ！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_128_013A",
+   "offset": 314,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]・・んもう、誰なの？[n][speed:01]せっかくの楽しいフライトデートを[speed:01]ジャマすんのは！！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_128_01EA",
+   "offset": 490,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]うん、もうっ！！[n][speed:01]早く家に帰りたいのにっ！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_128_0276",
+   "offset": 630,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]・・・ん？　何なのかしら？[n][speed:01]こっちに向かって・・うわっ！！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_128_0336",
+   "offset": 822,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]あれ？　誰か近づいてくる！[n][speed:01]もしや、カンロ？[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_128_03C4",
+   "offset": 964,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]もうっ！　急いでるっていうのに！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_129_0040",
+   "offset": 64,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]あ～もう！　なんで逃げちゃうの？[speed:01]時間のムダじゃない！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_129_00E2",
+   "offset": 226,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]弱虫ぃ！　逃げ回ってるうちにも[n][speed:01]時間はどんどん過ぎちゃうのよ！[voice:3][speed:10]　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_129_01B4",
+   "offset": 436,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]さあ、[name:A][name:B][name:C][name:D][name:E][name:F][n][speed:01]先を急ぎましょう！[voice:2][speed:10]　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_129_0258",
+   "offset": 600,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]グズグズしてられないわ！[n][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]、全速力よ！[n][voice:3][speed:10]　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_130_001A",
+   "offset": 26,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:01][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]こっちに、誰か来るっ！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_131_0010",
+   "offset": 16,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]さあ、[name:A][name:B][name:C][name:D][name:E][name:F][n][speed:01]先を急ぎましょう！[voice:2][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_132_001C",
+   "offset": 28,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "[color:6]クルーサポート[n][speed:01]ここは[color:1]ウエルカンド[color:7]です。[n][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_132_006C",
+   "offset": 108,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "[speed:01]おお、[name:A][name:B][name:C][name:D][name:E][name:F]じゃないか。[n][speed:01]おかえり！！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_133_0026",
+   "offset": 38,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ダミット[n][speed:01]ようこそ[color:1]ハイソヒルズ[color:7]へ！[n][speed:01]こころゆくまで、お楽しみ下さい！[voice:2][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_134_0030",
+   "offset": 48,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]作業員[n][speed:01]ここは[color:1]シャンチェン[color:7]だ。[n][speed:01]竹林の奥にはパンダ族の小さな村が[speed:01]あるんだよ。[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_135_0030",
+   "offset": 48,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ヤミット[n][speed:01]ここは[color:1]ラフラン[color:7]でございます。[n][speed:01]オシャレでかわいい街が評判です。[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_136_0048",
+   "offset": 72,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]ここは[color:1]アシェップカ[color:7]よ。[n][speed:01]相変わらず、ひどい乱気流ね。[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_136_0118",
+   "offset": 280,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]ふわあ・・・この大陸は、いったい[speed:01]どうなっちゃってるのかしら・・・[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_137_0030",
+   "offset": 48,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]チェッカー[n][voice:0][speed:01]ここは、[color:1]サウスアイランド[color:7]です。[n][speed:01]ハイコーンの出荷高は世界一だよ。[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_138_0030",
+   "offset": 48,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "[color:6]ビアラの男[n][speed:01]ようこそ[color:1]ビアラ[color:7]へ。[n][speed:01]上空には情報マーケットもあるよ。[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_139_0030",
+   "offset": 48,
+   "box": "dialogue",
+   "speaker": "0091",
+   "jp": "[color:6]ヤプンヤの役人[n][speed:01]謝々！　ここは[color:1]ヤプンヤ[color:7]アルヨ。[n][speed:01]タイガーマフィアには、要注意！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_140_0048",
+   "offset": 72,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]ここは幻の島[color:1]クラウシア[color:7]よ。[n][speed:01]それじゃあ着陸しましょう！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_140_00F4",
+   "offset": 244,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]うっわ！[n][speed:01]ここって、もしかして・・・[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_141_0048",
+   "offset": 72,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]ちょっと、[name:A][name:B][name:C][name:D][name:E][name:F]！[n][speed:01]また捕まっちゃうわよ！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_141_010A",
+   "offset": 266,
+   "box": "dialogue",
+   "speaker": "0064",
+   "jp": "[color:6]要塞島の男[n][speed:01]おお、よく来たな。[n][speed:01]ライネス様がお待ちかねだぞ。[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_141_0192",
+   "offset": 402,
+   "box": "dialogue",
+   "speaker": "0064",
+   "jp": "[color:6]要塞島の男[n][speed:01]なんだ、お前らッ！！[n][speed:01]ここはカタギの来る所じゃないぞ！[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_142_0030",
+   "offset": 48,
+   "box": "dialogue",
+   "speaker": "0075",
+   "jp": "[color:6]労働牛[n][speed:01]ここは[color:1]ロッパンド[color:7]だよ。[n]今でも奴隷制度が、民衆を苦しめているのです。[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_143_003E",
+   "offset": 62,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]ここは[color:1]アンナセンド[color:7]よ。[voice:5][speed:20]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_143_00B0",
+   "offset": 176,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ！[speed:20]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_143_011C",
+   "offset": 284,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]なんなの、この大陸は。[n][speed:01]ヤケに暗い感じしない？[voice:4][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_143_01A4",
+   "offset": 420,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ！[speed:20]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_144_0078",
+   "offset": 120,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]もうこんな所来たくなかったのに！[speed:01][name:A][name:B][name:C][name:D][name:E][name:F]のバカ！[voice:4][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_144_0126",
+   "offset": 294,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]なに、この大陸！　家が、逆さ！？[speed:01]どうなってるのォ！？[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_144_01D2",
+   "offset": 466,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:3][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][speed:01]ピキャッ、ピキピキ、[n][speed:01]ピキリキィーッ！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_144_0268",
+   "offset": 616,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]また、この大陸に着陸するの！？[n][speed:01]頭に血がのぼっちゃいそう！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_145_0048",
+   "offset": 72,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:01]すごい爆発だったけど・・・・[n][speed:01]どうなっちゃったのかしら。[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_145_00EE",
+   "offset": 238,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "[color:6]スターシア兵士[n][speed:01]ここは、[color:1]スターシア[color:7]だ。[n]お前たち、いったい何の用だ？[speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_146_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]準備委員会の男[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_146_0040",
+   "offset": 64,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]あー、やばいやばい。[n]大会の準備があるっていうのに、[n]すっかり遅れちまった！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_146_00A0",
+   "offset": 160,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あら、あら、大変ですね！[n]がんばってくださいね～。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_146_00FA",
+   "offset": 250,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]私たちは、のんびり気ままな、[n]フライトデートだもんね～。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_146_0146",
+   "offset": 326,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[sound:0011][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピィッキッ！　ピィッキッ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_146_019E",
+   "offset": 414,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:0]ひぃ～！！[n]大会の準備があるっていうのに、[n]大事な物を忘れちまった！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_146_01EC",
+   "offset": 492,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:0]いそがねえと、レオポルドさんに、ま～た怒鳴られるちまう。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_147_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0069",
+   "jp": "[color:6]バイヤー[n]なんだよ、おまえら？[n]空は、みんなのもんだろう？[n]ジャマなんだよ、どきやがれッ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_148_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0085",
+   "jp": "[color:6]落ち着いている女[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_148_0042",
+   "offset": 66,
+   "box": "dialogue",
+   "speaker": "0085",
+   "jp": "あら、こんにちは。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_148_0062",
+   "offset": 98,
+   "box": "dialogue",
+   "speaker": "0085",
+   "jp": "あら、こんばんは。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_148_0082",
+   "offset": 130,
+   "box": "dialogue",
+   "speaker": "0085",
+   "jp": "この広い空を眺めていると、[n]心が落ち着くの・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_148_00B4",
+   "offset": 180,
+   "box": "dialogue",
+   "speaker": "0085",
+   "jp": "あ、こんなことしてられない！[n]早くお店に戻らなくっちゃ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_149_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "[color:6]自己中心的な男[n]それ、ポイッと！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_149_003A",
+   "offset": 58,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ、あのタヌキ！[n]今、浮空機からゴミを捨てたわ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_149_009E",
+   "offset": 158,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "[color:6]自己中心的な男[n]なんだよ、文句あるかよ？[n]空は、こんなに広いんだぞ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_149_00E8",
+   "offset": 232,
+   "box": "dialogue",
+   "speaker": "0090",
+   "jp": "オレひとりが捨てるゴミなんて、[n]たかがしれてるさ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_149_0126",
+   "offset": 294,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]広かろうが、狭かろうが、[n]ゴミを投げ捨てちゃダメ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_149_0180",
+   "offset": 384,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]そんなこと、ウチのおちびちゃん達だって知ってるわよ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_150_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:6]ミルクハウスの女[n]えーっと・・・[n]アレも買ったし・・・[n]コレも買ったし・・・ＯＫ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_150_0062",
+   "offset": 98,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "さあ、いそいで店に戻らなきゃ。[n]今日は、オールナイトでお祭り騒ぎだって、マスター言ってたからね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_151_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]熱烈なファン[n]うわー！　ワクワクするなァ。[n]いよいよ、天空キャノンボールの[n]開幕だ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_151_0064",
+   "offset": 100,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "君たちは、誰の応援に来たの？[n]僕は、もちろんクェーサーさ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_151_00AA",
+   "offset": 170,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ふふん！[n]私たちは出場するんだも～ん。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "[color:6]マイペースな男[n]なあ、なあ、聞いてくれよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_0052",
+   "offset": 82,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "みんな、レース、レースって浮かれてるけど、あんなモノのどこが楽しいのさ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_00A6",
+   "offset": 166,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そうねぇ、より速く浮空する為に、互いのウデを競い合い、かこくなシレンに立ち向かうってとこかな。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_0136",
+   "offset": 310,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "[color:6]マイペースな男[n]いや！　より速く浮空するなんて、ナンセンスだと思わないのか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_0188",
+   "offset": 392,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "空は、こんなにも美しいというのにそれを楽しむゆとり、というものがまるでない。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_01E0",
+   "offset": 480,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]そんなもんかなぁ～？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_0232",
+   "offset": 562,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "[color:6]マイペースな男[n]う～ん・・・[n]やっぱり、空は美しい・・・[n]君たちもそう思うだろ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_0288",
+   "offset": 648,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "だけど近頃、この美しい空に、[n]平気でゴミを捨てていく者が増えているそうだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_152_02D4",
+   "offset": 724,
+   "box": "dialogue",
+   "speaker": "0083",
+   "jp": "君たちも、そんなのマネしちゃダメだぞ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "[color:6]困ってる男[n]すいませーん。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_002A",
+   "offset": 42,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "空に迷っちゃったみたいなんです。[color:1]ウエルカンド[color:7]って、どっちの方角かわかります？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_008A",
+   "offset": 138,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ああ、それなら・・・[n]ねえ、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_00F4",
+   "offset": 244,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『東です』[n]　『西です』[n]　『北です』[n]　『南です』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_0156",
+   "offset": 342,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "[color:6]困ってる男[n]そうですか。[n]どうも御親切に、ありがとう！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_0192",
+   "offset": 402,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "[sound:1033][color:4]経験値　２０ＵＰ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_0258",
+   "offset": 600,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "[color:6]困ってる男[n]今、そっちから来たんだけど・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_028A",
+   "offset": 650,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "・・・もしかして、あなたたちも、迷ってます？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_153_02B8",
+   "offset": 696,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "まあ、いいや、ありがとう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_154_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0071",
+   "jp": "[color:6]ダフ屋[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_154_002E",
+   "offset": 46,
+   "box": "dialogue",
+   "speaker": "0071",
+   "jp": "ハイハイ！[n]あるひと買うよ、ないひと売るよ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_154_005C",
+   "offset": 92,
+   "box": "dialogue",
+   "speaker": "0071",
+   "jp": "天空キャノンボールのスタート観戦チケットは、かなりプレミアがついてるよ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_154_00BC",
+   "offset": 188,
+   "box": "dialogue",
+   "speaker": "0071",
+   "jp": "もうすぐ、天空キャノンボールか。ひともうけ、できるな！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_155_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0079",
+   "jp": "[color:6]セールスレディ[n]旅のことなら何でもおまかせ。[n]世界の観光スポットをご紹介する、ナイトトラベル！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_155_006E",
+   "offset": 110,
+   "box": "dialogue",
+   "speaker": "0079",
+   "jp": "ナイトトラベルで、あなたもステキな思い出作りを！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0052",
+   "offset": 82,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]へミット[n]おっと、悪いね、おチビちゃん達。・・・おや？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0096",
+   "offset": 150,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]お前ら、確か・・・[n]キャノンボールに出るんだろ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_00CC",
+   "offset": 204,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]さっさと行かないと、[n]エントリーできなくなるぜ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0126",
+   "offset": 294,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]モミット[n]ああっ！　あんた、確か・・・[n][name:A][name:B][name:C][name:D][name:E][name:F]・ラヴクトだろ？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0184",
+   "offset": 388,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]親父さんが、あのすげェ浮空機乗りだった。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_01B2",
+   "offset": 434,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "おれ、憧れてたんだ！[n]おまえも、がんばれよ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_01EA",
+   "offset": 490,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]へェ～、さすがアザトスおじさん。超有名人じゃない！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0244",
+   "offset": 580,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]も、同じ事を、[n]言われるくらいになんないとね～。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_02B6",
+   "offset": 694,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ナミット[n][voice:0]んっ？　お前たちは確か・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_02F4",
+   "offset": 756,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]えっ？　何か用ですか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_033C",
+   "offset": 828,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ナミット[n][voice:0]いや、なんでもない。[n]ほらほら、急がないとエントリーに間に合わないゾ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_03AE",
+   "offset": 942,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピキリ？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_03E8",
+   "offset": 1000,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ナミット[n][voice:0]しかし、なんでまたこんな子供を？会長は、何をお考えなんだろう？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_048E",
+   "offset": 1166,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ガミット[n]ふぅ、今日は[color:2]高空層[color:7]の[color:1]ヤプンヤ[color:7]から・・・んんっ！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_04E4",
+   "offset": 1252,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]やばい！　ここら辺のエリアは、[n]確か・・・・[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0524",
+   "offset": 1316,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]・・・？[n]どうしたんですか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0572",
+   "offset": 1394,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0][color:6]ガミット[n]ん？　なんだ、お前たちは。[n]ジャマだ、さっさとどいてくれ。[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_05CE",
+   "offset": 1486,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]なによ、そんな言い方しなくたっていいじゃない！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0644",
+   "offset": 1604,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ガミット[n][voice:0]おや？　なんだお前らは？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0674",
+   "offset": 1652,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]おれは、レーススタートまでの間、毎日こうして、各地の視察に出かけてるんだ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_0700",
+   "offset": 1792,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ガミット[n][voice:0]はァ～、疲れたなァ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_072C",
+   "offset": 1836,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[voice:0]おや？　なんだお前らは？[n]こっちは、一日中、フローティアを飛び回ってたんで、お尻が痛くなっちまった。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_07B0",
+   "offset": 1968,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "[color:6]ルミット[n][voice:0]オイッ！[n]こんな時間に、何やってるんだ？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_156_07F0",
+   "offset": 2032,
+   "box": "dialogue",
+   "speaker": "0026",
+   "jp": "私は、[color:1]ハイソヒルズ[color:7]の警備隊だ。[n]不審な者は、たとえ子供だろうと、撃ち落とすぞ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_157_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "[color:6]ラフランの住民[n]ほら、ジャマだよ！[n]まったく、まいっちゃうなァ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_157_0068",
+   "offset": 104,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "ただでさえ、ラフランの近空は、[n]いつも観光客で混雑してるってのに今日は一段と混んでやがる。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_157_00C4",
+   "offset": 196,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "せめて貨物専用のドックを、[n]作れってんだよ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_157_0108",
+   "offset": 264,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "[color:6]貨物運送の男[n]おっと、あぶない。[n]なんだか、浮空機が混んでるなあ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_157_0150",
+   "offset": 336,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "・・・・ああっ！[n]今年は、キャノンボールの年か。[n]レースは、おもしろそうだけど、[n]観光客が邪魔で仕事にならんよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_158_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0099",
+   "jp": "[color:6]看護婦[n]ここは浮空病院です。[n]どうなさいました？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_158_004A",
+   "offset": 74,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あ、いえ、別に・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_158_0090",
+   "offset": 144,
+   "box": "dialogue",
+   "speaker": "0099",
+   "jp": "[color:6]看護婦[n]当院は、２４時間受け付けの、[n]救急浮空病院です。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_158_00CE",
+   "offset": 206,
+   "box": "dialogue",
+   "speaker": "0099",
+   "jp": "ケガ人や病人が出たら、[n]すぐにいらしてくださいね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_158_0126",
+   "offset": 294,
+   "box": "dialogue",
+   "speaker": "0099",
+   "jp": "[sound:1033][color:4]「年中無休！浮空病院」が[n][color:4]情報としてプールされました[color:7]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_159_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！！[n]こんなところでモタモタしてる場合じゃないでしょ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_159_0096",
+   "offset": 150,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:3]ピキリッ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やったー！！[n]ついにファーストフライト成功！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0074",
+   "offset": 116,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:0][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキッ、ピッキー！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_00BA",
+   "offset": 186,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ、そういえばね、さっきエッジから預かったメモがあるのよ・・・見てみるでしょ？[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0132",
+   "offset": 306,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:0003]＜基本的な操縦方法＞[n]　　上昇・・・方向キー下[n]　　下降・・・方向キー上[n]左右旋回・・・方向キー左右",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_01A2",
+   "offset": 418,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:0003]＜エンジン部スロットル＞[n]加速・・・[color:1]◎[color:7]ボタンを押しつづける減速・・・[color:2]×[color:7]ボタンを押しつづける何も押さない時は現状速度キープ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0236",
+   "offset": 566,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:0003]＜その他＞[n]視点切り替え・・・Ｒ１ボタン[n]メニュー見る・・・　[color:6]△[color:7]ボタン[n]　　　　　　以上、エッジより",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_02B8",
+   "offset": 696,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なるほどね・・・[n]エッジったら気が利くじゃない。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0310",
+   "offset": 784,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]あら、こんなのもあるわ・・・[n][color:3]「大陸ナビシステムについて」[color:7][n]ですって・・・[voice:5][wait][voice:0]ラウルからだわ！[n]こっちも読んでみるわね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_03A0",
+   "offset": 928,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:3]浮空中、近くに大陸や浮遊物がある場合、右下のマップ上に示されている自機用ポインタが反応し点滅を始める。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0414",
+   "offset": 1044,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:3]また、その対象物との高度差がある場合には、上下３段階の矢印が、自動的に表示されるので、矢印が消える高さまで機体をあわせること。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_04A0",
+   "offset": 1184,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:7][voice:0]・・・まったくラウルの説明はどうしていつも堅苦しいのかしら・・・元軍曹だったからだよね、きっと。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_050E",
+   "offset": 1294,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]要するに・・・[n]マップ上のポインタがチカチカしたら、近くに何かあるってことね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0566",
+   "offset": 1382,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]で、その「何か」と浮空機に高度差がある場合、三角形のマーカーが表示されるので、そのマーカーの方向に上昇下降させればいいわけね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_05EE",
+   "offset": 1518,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]ポインタが消えたら、高度があったということだから、あとはグルーッと周りを見れば必ず見つかるハズ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0658",
+   "offset": 1624,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、わかった？[n]チカチカしたら、マーカーの方向に高度をあわせてグルーッ、よ！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_06C4",
+   "offset": 1732,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]じゃあ、とりあえず情報と一緒に[n]プールしとくから、見たくなったら【[color:6]△[color:7]ボタン】でメニューを開いて、【情報】コマンドで確認してね。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_160_0754",
+   "offset": 1876,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:1033][color:4]情報としてプールしました[color:7]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_002C",
+   "offset": 44,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あら、もうこんな時間だわ。[n]頑張って、[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_0094",
+   "offset": 148,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]うふふ、ワクワクしちゃうわね。[n][color:1]ラフラン[color:7]ってどんな所かしら・・・[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_00FA",
+   "offset": 250,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:2][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッキー！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_016C",
+   "offset": 364,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ～、もうこんな時間よ。[n]エントリーに間に合うのかしら。[n][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_01D0",
+   "offset": 464,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]なんだか、あせっちゃうぅぅ！！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_020C",
+   "offset": 524,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピギャー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_0258",
+   "offset": 600,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]早くしないと、レースに出れなく[n]なっちゃうんだってば！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_02EE",
+   "offset": 750,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:3][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリャッキ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_0344",
+   "offset": 836,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んもう、じれったいんだから。[n]代わって！！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_161_03A8",
+   "offset": 936,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]さあ、しっかりつかまってて。[n]フルスロットルでとばすわよ！！[voice:2][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_162_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ここには何もないわ。[n]早く行きましょう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_163_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もう～、[name:A][name:B][name:C][name:D][name:E][name:F]！！[n][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_163_007E",
+   "offset": 126,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "私、ねむたくなっちゃった。[n]早く[color:1]ウエルカンド[color:7]に帰ろ～。[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_164_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もう～、[name:A][name:B][name:C][name:D][name:E][name:F]！！[n]どこ飛んでんのよ！！[n]さっさと[color:1]ハイソヒルズ[color:7]に行こう！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_165_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！！[n][color:1]ラフラン[color:7]は、そっちじゃないわよ。早く進路を変えてっ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_165_00A2",
+   "offset": 162,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピギャァ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_166_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もう～、[name:A][name:B][name:C][name:D][name:E][name:F]！！[n]どこ飛んでんのよ！！[n]さっさと[color:1]ハイソヒルズ[color:7]に行こう！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ねぇ・・・[name:A][name:B][name:C][name:D][name:E][name:F]。[n]もう、こんな時間だってば！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_00A4",
+   "offset": 164,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]残念だけど、レースの事もあるし、とりあえず、[color:1]ウエルカンド[color:7]に戻りましょう・・・[voice:4][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_013C",
+   "offset": 316,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふうっ・・・[n]もう、こんな時間だわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_0188",
+   "offset": 392,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]残念だけど、レースの事もあるし、とりあえず、[color:1]ウエルカンド[color:7]に戻りましょう・・・[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_01FA",
+   "offset": 506,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:4][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_0234",
+   "offset": 564,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロのことは気になるけれど、[n]今の段階では、これ以上時間を、[n]かけられないわ。[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_02AC",
+   "offset": 684,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]レース中に世界を周れば、[n]もっとカンロの手がかりが見つかるかもしれないし。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_0314",
+   "offset": 788,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[voice:5][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリキィ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_167_036A",
+   "offset": 874,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]かわいそうだけど・・・[n]とりあえず帰ろう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "[color:6]気象予報士[n]ううむ・・・[n]やっぱりおかしいのですねぇ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_0046",
+   "offset": 70,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "君たちは、[color:3]「遮断風」[color:7]って聞いた事あります？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_007A",
+   "offset": 122,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "[color:3]「遮断風」[color:7]とはですねぇ、[n][color:3]低空層[color:7]と[color:6]中空層[color:7]のあいだを、[n]さえぎるように吹く、強い風です。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_00EA",
+   "offset": 234,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "学会じゃ、もうこんなの常識です。あと３年くらいしたら、[n]君らの教科書にも載ると思います。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_0144",
+   "offset": 324,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "一般的には、そうですねぇ・・・[n]あと一ヶ月くらい止まないのが、[n]普通なんですが。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_0196",
+   "offset": 406,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "どうしたんでしょうねぇ・・・[n]もう、明日の朝ごろから、風が止みそうなんですよ。[n]異常気象なのかなぁ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_020A",
+   "offset": 522,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あのォ、そろそろ・・・[n]私たちも話していいですか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_026E",
+   "offset": 622,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "[color:6]気象予報士[n]はいはい、何でしょう？[n]天気のことなら、なんでも聞いてくださいね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_02C2",
+   "offset": 706,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "ええっ、違うの？[n]私に天気以外のことを、質問するかなぁ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_0300",
+   "offset": 768,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "三つ編みのおさげをした女の子？[n]う～ん、そういえば・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_033A",
+   "offset": 826,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "・・・[color:1]シャンチェン[color:7]の竹林に、[n]落ちるように着陸したような・・・パンダ族の長老の家の前あたりじゃなかったかなあ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_168_03BC",
+   "offset": 956,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]わかったわ、ありがとう！[n][name:A][name:B][name:C][name:D][name:E][name:F]、行こう！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_169_0014",
+   "offset": 20,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわあっ！！[n]ものすごい暗雲に電磁波！！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_169_0064",
+   "offset": 100,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！[n]これ以上高度を下げるのは危険よ。早く高度をあげてっ！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_170_00A2",
+   "offset": 162,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]きゃああっ！！[n]ものすごい風ね！！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_170_00EC",
+   "offset": 236,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]これが、例の[color:3]「遮断風」[color:7]ってやつ？風が止むまでは、上の層にあがれないのね。[voice:4][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_170_0198",
+   "offset": 408,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]きゃああっ！　[color:3]「遮断風」[color:7]よ！！[n]これ以上は、上昇できないわよ！[voice:4][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_171_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "[color:6]古株[n]すまんが、いま手が離せんのじゃ。また後で来てくれんかの？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_171_004E",
+   "offset": 78,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "・・・まったく、[n]レースが始まったら始まったで、[n]観戦に来た連中がゴミを散らして[n]行くんじゃろうなァ・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_171_00B8",
+   "offset": 184,
+   "box": "dialogue",
+   "speaker": "0076",
+   "jp": "まったく、なげかわしいのう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0006",
+   "jp": "[color:6]ゴウ[n][voice:0]よう、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]お前らの浮空機は、それか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_0064",
+   "offset": 100,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]すごーい！[n]それが、あなたたちの浮空機？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_00BE",
+   "offset": 190,
+   "box": "dialogue",
+   "speaker": "0008",
+   "jp": "[color:6]ジュウ[n][voice:0]どうだぁい？[n]全部スイがやったんだぅあ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_0106",
+   "offset": 262,
+   "box": "dialogue",
+   "speaker": "0007",
+   "jp": "[color:6]シキ[n][voice:0]えヘヘッ！[n]逃げ出すなら、今のうちだぞ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_0156",
+   "offset": 342,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピキリッ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_0192",
+   "offset": 402,
+   "box": "dialogue",
+   "speaker": "0010",
+   "jp": "[color:6]セン[n][voice:0]ま、同じ[color:1]ウエルカンド[color:7]出身者として恥ずかしくないように・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_01E8",
+   "offset": 488,
+   "box": "dialogue",
+   "speaker": "0010",
+   "jp": "[voice:0]第１チェックポイントぐらいまではたどり着いてよねッ。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_0230",
+   "offset": 560,
+   "box": "dialogue",
+   "speaker": "0006",
+   "jp": "[color:6]ゴウ[n][voice:0]いやー、スタートにさえ、ちゃんと間に合うかどうかって感じだろ？[n]アハハハハッ！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_029E",
+   "offset": 670,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]くやしー！　覚えてらっしゃいッ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_172_02F0",
+   "offset": 752,
+   "box": "dialogue",
+   "speaker": "0007",
+   "jp": "[color:6]シキ[n][voice:0]じゃあな、お先にー！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0052",
+   "offset": 82,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわぁ・・ひどい状態ね。[n]一体、どうしちゃったのかしら？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_00C6",
+   "offset": 198,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピキィ・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0104",
+   "offset": 260,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あっ、あんなところにお金がっ！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_014C",
+   "offset": 332,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[sound:1033][color:3]１００エアＧＥＴ！！[color:7]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_018C",
+   "offset": 396,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やった！　他にも何かありそうね。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_01D4",
+   "offset": 468,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]ぐるりと、ひとまわりして、[n]いろいろ調べてみましょう！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0264",
+   "offset": 612,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なんか、積み荷とか機体の一部とかぶちまけられてるわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_02CA",
+   "offset": 714,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピキィ[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0302",
+   "offset": 770,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]何か役に立ちそうなものは、[n]ないかしら・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0398",
+   "offset": 920,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキリャッキ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_03EA",
+   "offset": 1002,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]、[n]残り４枚の石板があるわよ。[n]やっぱり別の石板と取り換える？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0474",
+   "offset": 1140,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『取り換えよう』[n]　『取り換えない』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_04BE",
+   "offset": 1214,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]わかったわ。[n]じゃあ、今持ってる石板は、[n]一度、もとに戻すわね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_05C6",
+   "offset": 1478,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキィ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_05F8",
+   "offset": 1528,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]じゃあ、改めてどれを持って行くか選びましょう！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0664",
+   "offset": 1636,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねえ、[name:A][name:B][name:C][name:D][name:E][name:F]、これ見て！[n]石でできた、いろんなプレートが[n]あるわよ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_06F6",
+   "offset": 1782,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピッキー！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0762",
+   "offset": 1890,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、あのおじさんが言ってたのはこれのことじゃないの！？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_07C2",
+   "offset": 1986,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]・・・ってことは。[n]どれか、２枚を持って行けば、[n]いいって話だったわよね？[n]どれを持って行こうか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_084E",
+   "offset": 2126,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]これって、何かに使えないかしら？とりあえず、持って行こうよ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_08B2",
+   "offset": 2226,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]え～と・・・[n]１枚・・２枚、３枚・・・[n]うん、全部で６枚あるわ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_08FC",
+   "offset": 2300,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]でも、結構大きいから、[n]持って行けるのは２枚が限界ね。[n]どれを持って行こうか？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0A7A",
+   "offset": 2682,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『ふるびた石板』[n]　『ピカピカの石板』[n]　『ザラザラの石板』[n]　（他の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0B28",
+   "offset": 2856,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『ぶあつい石板』[n]　『傷だらけの石板』[n]　『ペラペラの石板』[n]　（前の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0BCC",
+   "offset": 3020,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あとは、これといって、[n]たいした物はないみたいね・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0C3E",
+   "offset": 3134,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピキリッキ[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0C7A",
+   "offset": 3194,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]とりあえず、他に行きましょう。[n][name:A][name:B][name:C][name:D][name:E][name:F]が来たくなったら、[n]また来ればいいし。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0D16",
+   "offset": 3350,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]他に、役に立ちそうなものは、[n]ないみたいね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0D7E",
+   "offset": 3454,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピキリッキ[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0DBA",
+   "offset": 3514,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]行きましょう、[name:A][name:B][name:C][name:D][name:E][name:F][voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0E32",
+   "offset": 3634,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ＯＫ！[n]じゃあ、もう１枚はどうする？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0EA0",
+   "offset": 3744,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ＯＫ！[n]じゃあ、もう１枚はどうする？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0F0E",
+   "offset": 3854,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ＯＫ！[n]じゃあ、もう１枚はどうする？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0F7C",
+   "offset": 3964,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ＯＫ！[n]じゃあ、もう１枚はどうする？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_0FEA",
+   "offset": 4074,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ＯＫ！[n]じゃあ、もう１枚はどうする？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1058",
+   "offset": 4184,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ＯＫ！[n]じゃあ、もう１枚はどうする？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_10E0",
+   "offset": 4320,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『ふるびた石板』[n]　『ピカピカの石板』[n]　『ザラザラの石板』[n]　（他の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_118E",
+   "offset": 4494,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n]　『ピカピカの石板』[n]　『ザラザラの石板』[n]　（他の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1224",
+   "offset": 4644,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n]　『ふるびた石板』[n]　『ザラザラの石板』[n]　（他の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_12B8",
+   "offset": 4792,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n]　『ふるびた石板』[n]　『ピカピカの石板』[n]　（他の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_134C",
+   "offset": 4940,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『ぶあつい石板』[n]　『傷だらけの石板』[n]　『ペラペラの石板』[n]　（前の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_13FA",
+   "offset": 5114,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n]　『傷だらけの石板』[n]　『ペラペラの石板』[n]　（前の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1490",
+   "offset": 5264,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n]　『ぶあつい石板』[n]　『ペラペラの石板』[n]　（前の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1524",
+   "offset": 5412,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n]　『ぶあつい石板』[n]　『傷だらけの石板』[n]　（前の３枚を見る）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1594",
+   "offset": 5524,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わかったわ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_15E0",
+   "offset": 5600,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わかったわ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_162C",
+   "offset": 5676,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わかったわ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1678",
+   "offset": 5752,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わかったわ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_16C4",
+   "offset": 5828,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わかったわ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1710",
+   "offset": 5904,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わかったわ！[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1760",
+   "offset": 5984,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ふるびた石板』と[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_17A2",
+   "offset": 6050,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ピカピカの石板』と[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_17E6",
+   "offset": 6118,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ザラザラの石板』と[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_182A",
+   "offset": 6186,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ぶあつい石板』と[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1854",
+   "offset": 6228,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『傷だらけの石板』と[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_18BC",
+   "offset": 6332,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ピカピカの石板』でいいのね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1924",
+   "offset": 6436,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ザラザラの石板』でいいのね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_198C",
+   "offset": 6540,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ぶあつい石板』でいいのね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_19F2",
+   "offset": 6642,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『傷だらけの石板』でいいのね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1A1E",
+   "offset": 6686,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "『ペラペラの石板』でいいのね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1A56",
+   "offset": 6742,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『いいよ！』[n]　『もう一度選び直す』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1AA0",
+   "offset": 6816,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]それじゃあ、持って行きましょう！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1AFC",
+   "offset": 6908,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピッキー！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1B2E",
+   "offset": 6958,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[sound:1033][color:3]石板を２枚ＧＥＴ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_173_1B80",
+   "offset": 7040,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[sound:1033][color:4]経験値　２５ＵＰ！[color:7]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_174_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0093",
+   "jp": "[color:6]主婦[n]ちょっと、危ないじゃない！[n]いきなり飛び出してきて。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_174_0054",
+   "offset": 84,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]いきなりなのは、どっちよ！[voice:3]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_174_00A0",
+   "offset": 160,
+   "box": "dialogue",
+   "speaker": "0093",
+   "jp": "[color:6]主婦[n]うるさいわね！[n]おばちゃんパイロットだからって、バカにすると承知しないわよッ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_174_00FA",
+   "offset": 250,
+   "box": "dialogue",
+   "speaker": "0093",
+   "jp": "自慢じゃないけど、一回も着陸に、成功した事ないんだから。[n]命が惜しかったら、そばに来ない方が身の為よ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_175_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ん？　何かしら？[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_175_0056",
+   "offset": 86,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピキッ！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_175_0090",
+   "offset": 144,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]今の、[name:A][name:B][name:C][name:D][name:E][name:F]見なかった？[n]何かがピカッて光ったのよ。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "[color:6]つぶらな瞳の男[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_0040",
+   "offset": 64,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "おいおい聞いてくれよ！[n]この前、この辺りでさぁ、でっかい浮空機が・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_0088",
+   "offset": 136,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "いや、あれは浮空機っていうよりも大陸そのものみたいな・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_00C4",
+   "offset": 196,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "とにかくすんごいのを見たんだ！！誰も、信じちゃくれないが・・・[n]本当に見たんだ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_0116",
+   "offset": 278,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "あれは、いったい何だったんだろ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_0144",
+   "offset": 324,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "もう一回、現れたりしないかなァ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_0166",
+   "offset": 358,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "俺は、この目で見たんだ。[n]まるで大陸みたいなでかい浮空機をあれは絶対夢なんかじゃないッ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_01C0",
+   "offset": 448,
+   "box": "dialogue",
+   "speaker": "0088",
+   "jp": "だけど、スゥーっと現れて、[n]またスゥーっと消えていくなんて、まるで幽霊みたいだ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_176_022A",
+   "offset": 554,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキーキャ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_177_002C",
+   "offset": 44,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "[color:6]キャンペーンガール[n]こんにちは、みなさん。[n]お買い物は、飛交易公司グループのショッピングモールで！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_177_0094",
+   "offset": 148,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "[color:1]ヤプンヤ[color:7]に本店を持つ、我が社の加盟店は、フローティアの各地にございます。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_177_00E6",
+   "offset": 230,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "お客様のニーズにお答えする、[n]飛交易公司！[n]飛交易公司を、どうぞよろしくお願いいたします！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_177_0162",
+   "offset": 354,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "[color:6]キャンペーンガール[n]みなさん、遅くまでご苦労様です。お買い物は、飛交易公司グループのショッピングモールで！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_177_01D2",
+   "offset": 466,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "[color:1]ヤプンヤ[color:7]に本店を持つ、我が社の加盟店は、フローティアの各地にございます。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_177_0224",
+   "offset": 548,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "お客様のニーズにお答えする、[n]飛交易公司！[n]飛交易公司を、どうぞよろしくお願いいたします！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_178_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0097",
+   "jp": "[color:6]浮遊詩人[n]おやおや、[n]かわいいパイロットだな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_178_003E",
+   "offset": 62,
+   "box": "dialogue",
+   "speaker": "0097",
+   "jp": "お近づきに一句。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_178_0050",
+   "offset": 80,
+   "box": "dialogue",
+   "speaker": "0097",
+   "jp": "[speed:04]空に昼と夜があるように、[n][speed:04]人にも光と闇がある・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_178_0090",
+   "offset": 144,
+   "box": "dialogue",
+   "speaker": "0097",
+   "jp": "[speed:02]なんてね、どう？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_178_00B2",
+   "offset": 178,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]う～ん・・・いまいち。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_178_00FA",
+   "offset": 250,
+   "box": "dialogue",
+   "speaker": "0097",
+   "jp": "[color:6]浮遊詩人[n]おやおや・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_179_003A",
+   "offset": 58,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "[color:6]慎重な男[n]あ、あんたら・・・[n]えっ、[color:1]シャンチェン[color:7]に行ってきた？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_179_0086",
+   "offset": 134,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "よく生きて帰って来れたなァ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_179_00D2",
+   "offset": 210,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "[color:6]慎重な男[n]パンダに連れられた女の子？[n]ああ、知ってるよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_179_0110",
+   "offset": 272,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "たしか、[color:1]シャンチェン[color:7]に向かって、飛んでいったぜ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_179_014A",
+   "offset": 330,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "・・・だけど、気をつけな、[n]あいつら、ちょっと変わってんだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_179_0188",
+   "offset": 392,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "かわいい顔して、[n]けっこう大胆なんだよな・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_179_01CE",
+   "offset": 462,
+   "box": "dialogue",
+   "speaker": "0082",
+   "jp": "[color:6]慎重な男[n][color:1]ハイソヒルズ[color:7]のカジノで、[n]ひと稼ぎするかな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_002C",
+   "offset": 44,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]シャンチェンの男[n]どうも、どうも。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_005E",
+   "offset": 94,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]げ！　パンダ族！[n][name:A][name:B][name:C][name:D][name:E][name:F]、逃げよう！[voice:4]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_00C6",
+   "offset": 198,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]シャンチェンの男[n]私たち、パンダ族のことを、[n]みなさん、なにか勘違いしている。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_011A",
+   "offset": 282,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:1]シャンチェン[color:7]は、のんびりとした、とても良い所・・・[n]一度行ってみて下さい。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_019C",
+   "offset": 412,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]シャンチェンの男[n]どうも、どうも。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_01C4",
+   "offset": 452,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "いや～、さっきは危なかった～。[n]あの浮空機、もう少しで正面衝突をするところだったよ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_021E",
+   "offset": 542,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "あんなにフラフラして、昼間っから酒でも飲んでるんじゃないのか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_0274",
+   "offset": 628,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]シャンチェンの男[n]これから、[color:1]ハイソヒルズ[color:7]へ、[n]天空キャノンボールの開催告知を、見に行くんだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_0300",
+   "offset": 768,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あら？　もう終わっちゃったわよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_034A",
+   "offset": 842,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "[color:6]シャンチェンの男[n]えっ？　うっそ～！　マジでェ～！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_180_0382",
+   "offset": 898,
+   "box": "dialogue",
+   "speaker": "0092",
+   "jp": "・・・まっ、いいか。[n]カジノに行って、遊んで帰ろっと。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:6]旅なれた女[n]あら可愛い坊やたち、こんにちは。楽しい空の旅をしてますか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0056",
+   "offset": 86,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "私みたいに、いろんなところを旅してまわっていると、もう普通の観光ツアーでは飽き足らなくなっちゃうのよね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_00C0",
+   "offset": 192,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "羽すり合うも何かの縁よ。[n]もし、わからない事があれば、[n]なんでも聞いてちょうだい？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0144",
+   "offset": 324,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『ウエルカンドはどこ？』[n]　『ハイソヒルズはどこ？』[n]　『シャンチェンはどこ？』[n]　『ラフランはどこ？』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_01DC",
+   "offset": 476,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "　『ウエルカンドはどこ？』[n]　『ハイソヒルズはどこ？』[n]　『シャンチェンはどこ？』[n]　『とくにない』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_026C",
+   "offset": 620,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:6]旅なれた女[n]ああ、のんびりと平和な大陸、[n][color:1]ウエルカンド[color:7]のことね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_02BA",
+   "offset": 698,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "それなら、[color:3]低空層[color:7]のド真ん中、[n][color:2]中央エリア[color:7]に浮かんでるわよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_031C",
+   "offset": 796,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:6]旅なれた女[n]ああ、人工リゾート大陸の、[n][color:1]ハイソヒルズ[color:7]のこと？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0366",
+   "offset": 870,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "それなら、[color:3]低空層[color:7]にあるんだけど、・・そうね、ちょうど[color:1]ウエルカンド[color:7]からみて、[color:2]南東[color:7]の方角に浮かんでるのがそうよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0402",
+   "offset": 1026,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:6]旅なれた女[n]ああ、パンダ族の小さな村がある、[color:1]シャンチェン[color:7]のことよね？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0454",
+   "offset": 1108,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "それなら、[color:3]低空層[color:7]にあるんだけど、・・そうね、ちょうど[color:1]ウエルカンド[color:7]からみて、[color:2]北[color:7]の方角に浮かんでるのがそうよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_04EE",
+   "offset": 1262,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:6]旅なれた女[n]ああ、キャノンボールのスタート地[color:1]ラフラン[color:7]のことかしら？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_053E",
+   "offset": 1342,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "それなら、[color:6]中空層[color:7]にあるんだけど、・・そうね、ちょうど[color:1]ウエルカンド[color:7]から行くとするならば・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_05AA",
+   "offset": 1450,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:2]西[color:7]の方角に浮空して、[n]ひとつ層を上がれば、そこに浮かぶ小さな大陸が[color:1]ラフラン[color:7]よ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0616",
+   "offset": 1558,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "他にも聞きたい事は、あるかしら？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0644",
+   "offset": 1604,
+   "box": "choice",
+   "speaker": "0001",
+   "jp": "[n][n]　『あります』[n]　『とくにない』",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_181_0688",
+   "offset": 1672,
+   "box": "dialogue",
+   "speaker": "0094",
+   "jp": "[color:6]旅なれた女[n]それじゃ、快適な空の旅を！[n]じゃあね！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_182_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0065",
+   "jp": "[color:6]隠居人[n]ひょっひょっひょっ、これはこれはお若い浮空機乗りじゃのう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_182_0052",
+   "offset": 82,
+   "box": "dialogue",
+   "speaker": "0065",
+   "jp": "ここでな、ずーっと世界を見渡しておると、ワシは思うんじゃよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_182_0090",
+   "offset": 144,
+   "box": "dialogue",
+   "speaker": "0065",
+   "jp": "ああ、やっぱり世界には、時間が流れておるんじゃなあ・・・[n]ワシも、ちゃんと生きておるんじゃなあ・・・ってな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "[color:6]軍服の男[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_0030",
+   "offset": 48,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "天空キャノンボールが、[n]いよいよ始まるらしいな。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_0062",
+   "offset": 98,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "我らが[color:1]スターシア[color:7]から出場する、[n]ボルツさんの応援に行きたいなァ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_00D0",
+   "offset": 208,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "どうしよう・・・あんな子供が、[n]一人で操縦なんかできる訳がない！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_0112",
+   "offset": 274,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "早く何とかしないと、いつかきっと墜落するぞ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_014C",
+   "offset": 332,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "やあ、こりゃまたずいぶんと、[n]若いパイロットさんだねぇ・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_018A",
+   "offset": 394,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "もしかして、あんた、[n]まだ浮空して日が浅いでしょ？[n]わかりますよ、プロですから。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_01DC",
+   "offset": 476,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "誰にでも、最初というものは、[n]必ずあるんですから。[n]私も、最初のころは、それはそれはヘタクソな操縦でしたよ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_024A",
+   "offset": 586,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "頑張ってくださいね・・・",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_0264",
+   "offset": 612,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "あっ、そうだ、[n]若いパイロットさん。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_183_028A",
+   "offset": 650,
+   "box": "dialogue",
+   "speaker": "0032",
+   "jp": "フローティアの空へようこそ！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_184_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]おにいさん[n]いやー、いつぞやは、[n]マイッタ、マイッタ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_184_005E",
+   "offset": 94,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "もう二度と浮空機を盗まれない様にちゃんと、ロックしておこう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_184_00CA",
+   "offset": 202,
+   "box": "dialogue",
+   "speaker": "0081",
+   "jp": "[color:6]女の子[n]ねえ、私のお兄ちゃん知らない？[n]おっかしいな～？[n]いつもこの辺を飛んでんだけど。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_184_013E",
+   "offset": 318,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "[color:6]おにいさん[n]さ～て、これから[color:1]シャンチェン[color:7]の、[n]ミルクハウスにある笹マンでも、[n]食いに行くかな？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_184_01AA",
+   "offset": 426,
+   "box": "dialogue",
+   "speaker": "0078",
+   "jp": "あんたらも、行くことがあったら、食べてみるといいよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_184_01EA",
+   "offset": 490,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]へぇ～、笹マンねぇ。[n]ね、[name:A][name:B][name:C][name:D][name:E][name:F]、[n]今度行ってみよう。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_185_002C",
+   "offset": 44,
+   "box": "dialogue",
+   "speaker": "0093",
+   "jp": "[color:6]主婦[n]ほら、ほら、どくザマス。[n]今日は[color:1]ヤプンヤ[color:7]で特売ザマスッ！[n]急ぐザマス！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_185_0088",
+   "offset": 136,
+   "box": "dialogue",
+   "speaker": "0093",
+   "jp": "新聞のチラシだと、[n]確か[color:3]ＰＭ５：００[color:7]までザマス。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_185_00E2",
+   "offset": 226,
+   "box": "dialogue",
+   "speaker": "0087",
+   "jp": "[color:6]男[n]こうして空のデートをするのは、[n]何回目だろう？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_185_0124",
+   "offset": 292,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "[color:6]女[n]私・・・初めてなんだけど。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_185_0152",
+   "offset": 338,
+   "box": "dialogue",
+   "speaker": "0087",
+   "jp": "[color:6]男[n]えっ？[n]・・・そ、そうだったね、ハハハ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_185_018E",
+   "offset": 398,
+   "box": "dialogue",
+   "speaker": "0098",
+   "jp": "[color:6]女[n]・・・（コノ男は・・・）",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_186_0010",
+   "offset": 16,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]カンロ！！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_186_004C",
+   "offset": 76,
+   "box": "dialogue",
+   "speaker": "0101",
+   "jp": "[color:6]カンロ[n]うわ～ん！　こわかったよ～。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_186_0080",
+   "offset": 128,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]もう、大丈夫よ。[n]今、助けてあげるからね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_186_00D2",
+   "offset": 210,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]だけど、カンロ、もう勝手な真似はしちゃダメよ！[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_186_0114",
+   "offset": 276,
+   "box": "dialogue",
+   "speaker": "0101",
+   "jp": "[color:6]カンロ[n]びぇ～ん！[n]ごめんなしゃい～！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_186_0178",
+   "offset": 376,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]さあ、浮空機は持ち主に返して、[n]早く[color:1]ウエルカンド[color:7]に帰りましょう。[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_187_0022",
+   "offset": 34,
+   "box": "dialogue",
+   "speaker": "0075",
+   "jp": "[color:6]散歩中の男[n]いやー、[color:1]ラフラン[color:7]は相変わらず、[n]観光客でにぎわってるよ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_187_0074",
+   "offset": 116,
+   "box": "dialogue",
+   "speaker": "0075",
+   "jp": "天空キャノンボールが始まれば、[n]なおさらだろう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_187_00B0",
+   "offset": 176,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んふふふふふ・・・[n]そのキャノンボールに出るんだからはっきりいって、主役よね！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_187_013C",
+   "offset": 316,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキイ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_187_019C",
+   "offset": 412,
+   "box": "dialogue",
+   "speaker": "0075",
+   "jp": "[color:6]散歩中の男[n]小さな女の子？　知らないなァ。[n]俺、あまりこの辺を飛ばないから。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_187_0230",
+   "offset": 560,
+   "box": "dialogue",
+   "speaker": "0075",
+   "jp": "[color:6]散歩中の男[n]やあ！　今日も、いい天気ですね。散歩浮空には、もってこいですね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_187_02A2",
+   "offset": 674,
+   "box": "dialogue",
+   "speaker": "0075",
+   "jp": "[color:6]散歩中の男[n]やあ！　今夜も、いい月夜だ。[n]明日も、いい天気だな！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0044",
+   "offset": 68,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]生活のある男[n]う～む、私の浮空機では、[n]この層を飛び回るので精一杯だ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0090",
+   "offset": 144,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "もっと上の層にも行くには、改造して浮空機をパワーアップしないと。君たちの浮空機は大丈夫かい？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_010E",
+   "offset": 270,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]生活のある男[n]いかん、もうこんな時間だ・・・[n]空賊に襲われないように、とっとと帰ろう。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_016A",
+   "offset": 362,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "きみたちも、早く帰った方がいい。空賊といって、貿易機はもちろん、一般市民の私らにもおそいかかって金品をうばっていくらしい。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_01F0",
+   "offset": 496,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]フ～ン、空賊ね～。[n]でも、うちのパイロットは腕がいいから大丈夫、大丈夫ね。[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_026C",
+   "offset": 620,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]生活のある男[n]ハハハ、そうだな．。[n]まっ、いちおう気をつけなさい。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_02B4",
+   "offset": 692,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "それじゃ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_02F8",
+   "offset": 760,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]生活のある男[n]どうしたんだい？[n]そんなに急いで？[n]えっ？　小さい女の子？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0346",
+   "offset": 838,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "う～ん・・・あっ、そういえば、[n][color:1]シャンチェン[color:7]のパンダ族と一緒にいた子のことかな？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_03C0",
+   "offset": 960,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]浮空歴の浅い男[n]あ、あの初めまして・・・[n]ぼく、最近パスポート取ったばかりで、操縦に慣れてないんだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0434",
+   "offset": 1076,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あはっ！　[name:A][name:B][name:C][name:D][name:E][name:F]と、[n]同じじゃない！！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_049E",
+   "offset": 1182,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[sound:0011][color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピキャ[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_04DC",
+   "offset": 1244,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "[color:6]浮空歴の浅い男[n]えっ、そうなんだ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0504",
+   "offset": 1284,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "じゃあ、もしかして、[n]上昇するときに上ボタンを押して、下降しちゃったりしたことない？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_055A",
+   "offset": 1370,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "えっ？　おれだけ？[n]あ、そうかい？・・じゃ、あれだ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0590",
+   "offset": 1424,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "視点切り替えを、やりすぎて、[n]自分がどっちに飛んでるかわからなくなったりとか。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_05E0",
+   "offset": 1504,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "えっ？　まだ１度も？[n]ふ～ん、そうか・・・やるなあ。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0616",
+   "offset": 1558,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "でも、あれは便利だよね、[n]大陸とか、浮遊物の近くに行くと、その方向を示してくれる矢印。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_066E",
+   "offset": 1646,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "マップにのってない物でも、[n]反応する時があるから、意外な物を発見することがあるんだよね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_06C8",
+   "offset": 1736,
+   "box": "dialogue",
+   "speaker": "0084",
+   "jp": "さあて、そろそろ行かなくちゃ。[n]じゃあ、みなさん、またね！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_188_0718",
+   "offset": 1816,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n]ピッキー！！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_189_000A",
+   "offset": 10,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あら、ここが世界の果てなのかしらこれ以上は上昇できないわね。[voice:5]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "sky0_189_006E",
+   "offset": 110,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0]機体の性能のせいなのか・・・[n]それにしても、本当にこの上には、何もないのかしら・・・[voice:5]",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

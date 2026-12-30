@@ -1,0 +1,2098 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "le",
+ "offset": 637740,
+ "size": 16240,
+ "packed": 4169,
+ "data": [],
+ "entries": [
+  {
+   "id": "E09BB2C_0000",
+   "offset": 0,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "他の島へ浮空することができる許可証、１３才になると許可がおりる。　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0046",
+   "offset": 70,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アザトスから息子へあてたてがみ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_008C",
+   "offset": 140,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アザトスからライネスあてのてがみ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_00D2",
+   "offset": 210,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アザトスからクエーサーあてのてがみ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0118",
+   "offset": 280,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アザトスの手記の断片１。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_015E",
+   "offset": 350,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アザトスの手記の断片２。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_01A4",
+   "offset": 420,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アザトスの手記の断片３。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_01EA",
+   "offset": 490,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アザトスの手記の断片４。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0230",
+   "offset": 560,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "サウスアイランドのつち。乾いているので、まるで砂のよう。　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0276",
+   "offset": 630,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ラヴクト家の秘密について書かれた書物。　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_02BC",
+   "offset": 700,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "石が欠けているペンダント。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0302",
+   "offset": 770,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "メスの天空魚、詳しいことは、分かってはいない。　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0348",
+   "offset": 840,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "空賊からもらったリングゲートのカギ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_038E",
+   "offset": 910,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "挫傷機（ざしょうき）で見つけたカギ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_03D4",
+   "offset": 980,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ほうどう用の、フィルム。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_041A",
+   "offset": 1050,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "古びたカメラ。　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0460",
+   "offset": 1120,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "テツの使っていた７つ道具。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_04A6",
+   "offset": 1190,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "身の代金のはいったかばん。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_04EC",
+   "offset": 1260,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "パロパロの使う笛、どこか不思議な音色を奏でる。　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0532",
+   "offset": 1330,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "あやしげなこづつみ、機械の音がする。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0578",
+   "offset": 1400,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "モモンガの人形ピッキーに似ている。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_05BE",
+   "offset": 1470,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "空に投げ捨てられているゴミ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0604",
+   "offset": 1540,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "流星の写真。ほしい人には、高く売れるかもしれない。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_064A",
+   "offset": 1610,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "古びたオルゴール。音は、聞くことができるけど。　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0690",
+   "offset": 1680,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "天空魚。チェックインに必要なアイテムである売る事は出来ない。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_06D6",
+   "offset": 1750,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "１つのパーツのＨＰを少しだけ回復できるアイテム。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_071C",
+   "offset": 1820,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "１つのパーツのＨＰを全回復することができるアイテム。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0762",
+   "offset": 1890,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "全てのパーツのＨＰを回復することができるアイテム。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_07A8",
+   "offset": 1960,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "愛のビンタとおなじ効果があるリーフ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_07EE",
+   "offset": 2030,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "気絶、脳異常によるステータス異常をを回復するリーフ。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0834",
+   "offset": 2100,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "頭痛、はきけ、マヒによるステータス異常を回復するリーフ。　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_087A",
+   "offset": 2170,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "近視を回復する効果があるリーフ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_08C0",
+   "offset": 2240,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "寒気、悪寒、しもやけに凍傷、冷凍を回復するリーフ。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0906",
+   "offset": 2310,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "睡魔、熟睡を回復するリーフ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_094C",
+   "offset": 2380,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ゴッドスキルポイントを少しだけ回復する効果があるリーフ。　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0992",
+   "offset": 2450,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ゴッドスキルポイントを全回復する効果があるリーフ。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_09D8",
+   "offset": 2520,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "悲鳴と同じ効果をもつホーン。１００％の確率で成功する。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0A1E",
+   "offset": 2590,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "悪口と同じ効果をもつホーン。１００％の確率で成功する。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0A64",
+   "offset": 2660,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "罵声と同じ効果をもつホーン。１００％の確率で成功する。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0AAA",
+   "offset": 2730,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "投げキッスと同じ効果をもつホーン。１００％の確率で成功する。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0AF0",
+   "offset": 2800,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "恋のつぶやきと同じ効果をもつコロン。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0B36",
+   "offset": 2870,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "愛のささやきと同じ効果をもつコロン。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0B7C",
+   "offset": 2940,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "機銃暴走が５０％の確率でおきる効果のあるコロン。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0BC2",
+   "offset": 3010,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "装填手伝いと同じ効果をもつオイル。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0C08",
+   "offset": 3080,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "高速装填と同じ効果をもつオイル。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0C4E",
+   "offset": 3150,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ハイパー装填と同じ効果をもつオイル。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0C94",
+   "offset": 3220,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "装填完了と同じ効果をもつオイル。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0CDA",
+   "offset": 3290,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "敵機の出現率を５０％ＵＰする効果をもつオイル。　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0D20",
+   "offset": 3360,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "プラズマエナジーの攻撃効果を持つ玉。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0D66",
+   "offset": 3430,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "フリーズショットの攻撃効果がある結晶。　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0DAC",
+   "offset": 3500,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "フレアキャノンの攻撃効果を持つミサイル。　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0DF2",
+   "offset": 3570,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ソニックヴームの攻撃効果がある玉。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0E38",
+   "offset": 3640,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ブラインドボムの攻撃効果があるカプセル。　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0E7E",
+   "offset": 3710,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "空魚、売ることができる。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0EC4",
+   "offset": 3780,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "空魚、売ることができる。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0F0A",
+   "offset": 3850,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "空魚、売ることができる。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0F50",
+   "offset": 3920,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "空魚、売ることが出来る。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0F96",
+   "offset": 3990,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "俊敏度をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_0FDC",
+   "offset": 4060,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "熟練度をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1022",
+   "offset": 4130,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "精神力をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1068",
+   "offset": 4200,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "直感力をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_10AE",
+   "offset": 4270,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "運をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_10F4",
+   "offset": 4340,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "覚醒度をあげる効果があるアロマ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_113A",
+   "offset": 4410,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_1180",
+   "offset": 4480,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "自家用タプラーなどに使われている標準的なキャノピー。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_11C6",
+   "offset": 4550,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンアップしたタイニーシェル。ＨＰと硬度が特に高められている。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_120C",
+   "offset": 4620,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "高性能キャノピー。一般向けではなくレース用に使われる。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1252",
+   "offset": 4690,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ブレードシェルのチューンアップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1298",
+   "offset": 4760,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "最強のキャノピー。天空魚のウロコを使っているといううわさもある。　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_12DE",
+   "offset": 4830,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンアップしたエアーズシェル。もはや最強のキャノピーである。　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1324",
+   "offset": 4900,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "お子様用タプラーのシェル。Ｋテトラカイトの中古パーツを流用している。　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_136A",
+   "offset": 4970,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "テトラカイトのシェルをエッジがチューンしたもの。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_13B0",
+   "offset": 5040,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "汎用・クラス１フロントパーツ（Ｆパーツ）１万超の生産数でまさに標準。　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_13F6",
+   "offset": 5110,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "テトラカイトＦのチューンアップ版。コストパフォーマンスに優れている。　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_143C",
+   "offset": 5180,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "美しい翼が特徴の汎用・クラス２Ｆパーツ。　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1482",
+   "offset": 5250,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンアップしたスパロービークＦ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_14C8",
+   "offset": 5320,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "その名の通り大気を切り裂く雷のような、汎用クラス３Ｆパーツ。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_150E",
+   "offset": 5390,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたライガＦ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1554",
+   "offset": 5460,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "スタンダード最高クラスのＦパーツ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_159A",
+   "offset": 5530,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたイーグルアローＦ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_15E0",
+   "offset": 5600,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_1626",
+   "offset": 5670,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "遺跡汎用パーツ（クラスＸ）のＦパーツ。詳しい事は分かっていない。　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_166C",
+   "offset": 5740,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲系最下クラスの定番Ｆパーツ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_16B2",
+   "offset": 5810,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたアインファントＦ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_16F8",
+   "offset": 5880,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ダブルフロートが特徴の重装甲クラス２のＦパーツ。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_173E",
+   "offset": 5950,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガルフアンカーＦ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1784",
+   "offset": 6020,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "勇猛なツインペラをもつ重装甲クラス３のＦパーツ。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_17CA",
+   "offset": 6090,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガンリュウＦ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1810",
+   "offset": 6160,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "もはやその装甲を打ち抜く術はない。重装甲・クラス４Ｆパーツ。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1856",
+   "offset": 6230,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたジオガイドＦ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_189C",
+   "offset": 6300,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_18E2",
+   "offset": 6370,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲・クラスＸのＦパーツ。詳しい事は分かっていない。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1928",
+   "offset": 6440,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "高機動・クラス１のＦパーツ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_196E",
+   "offset": 6510,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたレイディバードＦ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_19B4",
+   "offset": 6580,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "２枚のフロントウイングが特徴の高機動・クラス２Ｆパーツ。　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_19FA",
+   "offset": 6650,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガーベルハンガーＦ。　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1A40",
+   "offset": 6720,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "トップクラスの美しさを持つ。高機動・クラス３Ｆパーツ。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1A86",
+   "offset": 6790,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたデンコウ・カイＦ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1ACC",
+   "offset": 6860,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "高機動・クラス４のＦパーツ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1B12",
+   "offset": 6930,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガルグライドＦ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1B58",
+   "offset": 7000,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_1B9E",
+   "offset": 7070,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "高機動・クラスＸのＦパーツ。詳しい事は分かっていない。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1BE4",
+   "offset": 7140,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "テトラカイトの中古を使ったしたフロントパーツ。　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1C2A",
+   "offset": 7210,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "エッジが自分の手でチューンしたＦパーツ。軽量化が図られているのだ。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1C70",
+   "offset": 7280,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "愛らしいテイルで親しまれている汎用・クラス１Ｒパーツ。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1CB6",
+   "offset": 7350,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたテトラカイトＲ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1CFC",
+   "offset": 7420,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "汎用・クラス２のＲパーツ。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1D42",
+   "offset": 7490,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたスパロービークＲ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1D88",
+   "offset": 7560,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "長く伸びたアンダーテイルが特徴の高機動・クラス３のＲパーツ。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1DCE",
+   "offset": 7630,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたライガＲ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1E14",
+   "offset": 7700,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "最高のバランスを持っている、汎用・クラス４のＲパーツ。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1E5A",
+   "offset": 7770,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたイーグルアローＲ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1EA0",
+   "offset": 7840,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_1EE6",
+   "offset": 7910,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "クラスＸのＲパーツ。その形状から、汎用に分類されている。　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1F2C",
+   "offset": 7980,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲・クラス１Ｒパーツ。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1F72",
+   "offset": 8050,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたアインファントＲ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1FB8",
+   "offset": 8120,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "力強く開いた大尾翼を持つ、重装甲・クラス２のＲパーツ。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_1FFE",
+   "offset": 8190,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガルフアンカーＲ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2044",
+   "offset": 8260,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲・クラス３のＲパーツ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_208A",
+   "offset": 8330,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガンリュウＲ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_20D0",
+   "offset": 8400,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "空の要塞との異名を持つ、重装甲・クラス４のＲパーツ。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2116",
+   "offset": 8470,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたジオガイドＲ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_215C",
+   "offset": 8540,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_21A2",
+   "offset": 8610,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "クラスＸのＲパーツ。その形状から重装甲に分類されている。　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_21E8",
+   "offset": 8680,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "スリムなシェルを持つ高機動・クラス１のＲパーツ。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_222E",
+   "offset": 8750,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたレイディバードＲ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2274",
+   "offset": 8820,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "高機動・クラス２のＲパーツ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_22BA",
+   "offset": 8890,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガーベルハンガーＲ。　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2300",
+   "offset": 8960,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "Ｘタイプの尾翼を持つっている高機動クラス３のＲパーツ。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2346",
+   "offset": 9030,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたデンコウカイＲ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_238C",
+   "offset": 9100,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ペンシルテイルの傑作と唄われる、高機動・クラス４のＲパーツ。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_23D2",
+   "offset": 9170,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたガルグライドＲ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2418",
+   "offset": 9240,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_245E",
+   "offset": 9310,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "クラスＸのＲパーツ。高機動に分類される。詳細不明。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_24A4",
+   "offset": 9380,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "スクラップを修理したパーツ。硬度は極端に低い。　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_24EA",
+   "offset": 9450,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "エッジがチューンしたパーツ。信頼性はとても低い。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2530",
+   "offset": 9520,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "汎用・クラス１のエンジン。まさにスタンダードといえる。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2576",
+   "offset": 9590,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＲＭＥ１ｓｔ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_25BC",
+   "offset": 9660,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "汎用・クラス２エンジン。　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2602",
+   "offset": 9730,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＲＭＥ２ｎｄ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2648",
+   "offset": 9800,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "汎用・クラス３のエンジン。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_268E",
+   "offset": 9870,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＲＭＥ３ｒｄ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_26D4",
+   "offset": 9940,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "最もバランスが良いと言われる汎用・クラス４エンジン。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_271A",
+   "offset": 10010,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＲＭＥ４ｔｈ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2760",
+   "offset": 10080,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_27A6",
+   "offset": 10150,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "クラスＸのエンジン。出力のバランスがとても良く汎用に分類されている。　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_27EC",
+   "offset": 10220,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲タイプ、クラス１エンジン。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2832",
+   "offset": 10290,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＨＴＣＥ。　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2878",
+   "offset": 10360,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲タイプ、クラス２のエンジン。安価ながら高出力。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_28BE",
+   "offset": 10430,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＨ－ＨＴＣエンジン。　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2904",
+   "offset": 10500,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲タイプ、クラス３のエンジン。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_294A",
+   "offset": 10570,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＳ－ＨＴＣエンジン。　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2990",
+   "offset": 10640,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "重装甲タイプ、クラス４のエンジン。出力は他を圧倒する。　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_29D6",
+   "offset": 10710,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＥＳ－ＨＴＣ。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2A1C",
+   "offset": 10780,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_2A62",
+   "offset": 10850,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "クラスＸのエンジン。重装甲タイプに分類されている。詳細不明。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2AA8",
+   "offset": 10920,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "軽量な可変リンクを持つ高機動クラス１エンジン。　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2AEE",
+   "offset": 10990,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＶＤＬＥＣ－Ｅ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2B34",
+   "offset": 11060,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "高機動・クラス２エンジン。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2B7A",
+   "offset": 11130,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＶＤＬＥＣ－Ｓ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2BC0",
+   "offset": 11200,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "クラス最軽量の高機動・クラス３エンジン。　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2C06",
+   "offset": 11270,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＶＤＬＥＣ－ＳＩ。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2C4C",
+   "offset": 11340,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "軽量化より出力を重視した、高機動・クラス４エンジン。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2C92",
+   "offset": 11410,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたＶＤＬＥＣ－Ｒ。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2CD8",
+   "offset": 11480,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_2D1E",
+   "offset": 11550,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "クラスＸのエンジン。高機動に分類される。詳細不明。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2D64",
+   "offset": 11620,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "浮空機用とは、とても言えないくらい非力なエンジン。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2DAA",
+   "offset": 11690,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "エッジ御自慢のエンジン。本人が言うほど速くない。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2DF0",
+   "offset": 11760,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "電気属性の武器スパーク放電で敵にダメージを与える。　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2E36",
+   "offset": 11830,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "スパークエナジーのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2E7C",
+   "offset": 11900,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "電気属性クラス２の武器。大放電で敵にダメージをあたえる。　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2EC2",
+   "offset": 11970,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "サンダーエナジーのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2F08",
+   "offset": 12040,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "電気属性、クラス３の武器。エクストラ放電で大ダメージは必至。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2F4E",
+   "offset": 12110,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "プラズマエナジーのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2F94",
+   "offset": 12180,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "電気属性クラス４の武器。プラズマが分裂しててきにダメージを与える。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_2FDA",
+   "offset": 12250,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "プラズマワイドのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3020",
+   "offset": 12320,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "電気属性クラス最高の武器。分裂したプラズマが再び敵にダメージを与える。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3066",
+   "offset": 12390,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "チューンナップしたプラズマリターン。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_30AC",
+   "offset": 12460,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "衝撃波属性クラス１の武器。音速の衝撃が敵にダメージを与える。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_30F2",
+   "offset": 12530,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ソニックウェーヴのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3138",
+   "offset": 12600,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "衝撃波属性クラス２の武器。音速の２倍の衝撃が敵にダメージを与える。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_317E",
+   "offset": 12670,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ソニックプレスのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_31C4",
+   "offset": 12740,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "衝撃波属性クラス３の武器。巨大な衝撃波が敵を包みダメージを与える。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_320A",
+   "offset": 12810,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ソニックヴームのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3250",
+   "offset": 12880,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "衝撃波属性クラス４の武器。断続的な閃光と３本のリングが特徴。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3296",
+   "offset": 12950,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ノヴァのチューンナップ版。　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_32DC",
+   "offset": 13020,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "衝撃波属性クラス５の武器。巨大化する大小のリングが大ダメージを与える。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3322",
+   "offset": 13090,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "パワーノヴァのチューンナップ版。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3368",
+   "offset": 13160,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "冷気属性クラス１の武器。ダイヤモンドダストが敵を包みダメージを与える。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_33AE",
+   "offset": 13230,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "コールドショットのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_33F4",
+   "offset": 13300,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "冷気属性クラス２の武器。大気の水分を結晶化させ敵に当てるダメージは大。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_343A",
+   "offset": 13370,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アイスショットのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3480",
+   "offset": 13440,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "冷気属性クラス３の武器。巨大な氷塊が砕け敵に大ダメージを与える。　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_34C6",
+   "offset": 13510,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "フリーズショットのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_350C",
+   "offset": 13580,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "冷気属性クラス４の武器。巨大な氷のドリルでダメージを与える。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3552",
+   "offset": 13650,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アイスドリルのチューンナップ版。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3598",
+   "offset": 13720,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "冷気属性クラス最高の武器。冷気、氷粒、氷塊で全ての敵を圧倒する武器。　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_35DE",
+   "offset": 13790,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "アイスストームのチュンナップ版。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3624",
+   "offset": 13860,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ガス属性クラス１の武器。紫のガスが敵機体を包みダメージを与える。　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_366A",
+   "offset": 13930,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "スリープボムのチューンナップ版。　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_36B0",
+   "offset": 14000,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ガス属性クラス２の武器。高濃度ガスが敵機を包む。大ダメージは必至。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_36F6",
+   "offset": 14070,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ネオスリープボムのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_373C",
+   "offset": 14140,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ガス属性クラス３の武器。黒色ガスが敵機に大ダメージを与える。　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3782",
+   "offset": 14210,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ブラインドボムのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_37C8",
+   "offset": 14280,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ガス属性クラス４の武器。爆風とガスが敵を混乱させる。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_380E",
+   "offset": 14350,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "パラリシスボムのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3854",
+   "offset": 14420,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ガス属性クラス最高の武器。強力な爆風とガスで大ダメージを与える。　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_389A",
+   "offset": 14490,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "バイオボムをチューンナップした武器。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_38E0",
+   "offset": 14560,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "無属性のクラス１の武器。爆発によりダメージを与える。　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3926",
+   "offset": 14630,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ファイアキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_396C",
+   "offset": 14700,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "無属性のクラス２の武器。弾道が弧を描くのが特徴。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_39B2",
+   "offset": 14770,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "フレイムキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_39F8",
+   "offset": 14840,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "無属性のクラス３の武器。強力な爆風が敵機を襲う。　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3A3E",
+   "offset": 14910,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "フレアキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3A84",
+   "offset": 14980,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "無属性のクラス４の武器。分裂したキャノンで敵機にダメージを与える。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3ACA",
+   "offset": 15050,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ブレイクキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3B10",
+   "offset": 15120,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "無属性クラス最高の武器。その強力な爆発を上回る武器はもはや存在しない。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3B56",
+   "offset": 15190,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "マキシキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3B9C",
+   "offset": 15260,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "常識を無視した理論で実現不可能といわれた武器。威力は未確認である。　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3BE2",
+   "offset": 15330,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ラストキャノンのチューンナップ版。　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3C28",
+   "offset": 15400,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3C6E",
+   "offset": 15470,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3CB4",
+   "offset": 15540,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3CFA",
+   "offset": 15610,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3D40",
+   "offset": 15680,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3D86",
+   "offset": 15750,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "ダミー　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09BB2C_3DCC",
+   "offset": 15820,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_3E12",
+   "offset": 15890,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_3E58",
+   "offset": 15960,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_3E9E",
+   "offset": 16030,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_3EE4",
+   "offset": 16100,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09BB2C_3F2A",
+   "offset": 16170,
+   "box": "item_descs",
+   "max": 70,
+   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "data"
+  }
+ ]
+}

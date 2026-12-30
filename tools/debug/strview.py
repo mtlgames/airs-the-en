@@ -24,48 +24,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import lzss  # noqa: E402
+from textcodec import COMMANDS, control_size  # noqa: E402
 
 EXE_BASE = 0x8000F800
 CDIMG_LBA = 265044
-
-# Control code lengths in BE-SJIS dialogue scripts (from docs/re/text.md, verified across all 2,532 scripts)
-CTRL_LEN: dict[int, int] = {
-    0x814F: 10,  # ＾ portrait (keep safe? strip or keep)
-    0x8159: 10,  # 〆 event/camera
-    0x815E: 10,  # ／ chain script
-    0x8162: 6,   # ｜ engine cmd
-    0x818F: 2,   # ￥ newline
-    0x8191: 4,   # ￠ screen/movie
-    0x8194: 4,   # ＃ text color
-    0x8197: 2,   # ＠ page wait + clear
-    0x8199: 2,   # ☆ button wait
-    0x819A: 4,   # ★ name char
-    0x819B: 6,   # ○ typing delay
-    0x819C: 4,   # ● mode byte
-    0x819E: 6,   # ◎ subcmd
-    0x819F: 10,  # ◆ SFX/BGM
-    0x81A0: 10,  # □ give/remove item
-    0x81A6: 10,  # ※ shop/battle
-    0x81A7: 4,   # 〒 voice/blip
-    0x83BF: 6,   # α label
-    0x83C0: 6,   # β goto
-    0x83C1: 4,   # γ choice
-    0x83C2: 2,   # δ cond load
-    0x83C3: 2,   # ε end
-    0x83C6: 2,   # θ cond load
-    0x83CA: 2,   # μ advance clock
-    0x83CE: 2,   # π begin choice
-    0x8754: 2,   # Ⅰ reset cond / blank
-    0x8755: 10,  # Ⅱ check flag
-    0x8756: 20,  # Ⅲ check time
-    0x8757: 14,  # Ⅳ check money
-    0x8758: 10,  # Ⅴ set flag on
-    0x8759: 10,  # Ⅵ set flag off
-    0x875A: 10,  # Ⅶ fame
-    0x875B: 14,  # Ⅷ money
-    0x875C: 10,  # Ⅸ day
-    0x875D: 10,  # Ⅹ check item
-}
 
 # Codes safe to keep when previewing dialogue text inside the string viewer (no side effects or jumps)
 KEEP_CODES = {
@@ -128,8 +90,8 @@ def strip_script_for_viewer(raw: bytes, max_pages: int | None = None) -> bytes:
     pages = 0
     while i + 1 < n:
         code = (raw[i] << 8) | raw[i + 1]
-        clen = CTRL_LEN.get(code)
-        if clen is not None:
+        if code in COMMANDS:
+            clen = control_size(code, raw, i)
             if code in KEEP_CODES:
                 if code == 0x8197:  # ＠
                     if has_text:

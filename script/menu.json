@@ -1,0 +1,2592 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 616404,
+ "size": 2864,
+ "data": [
+  [
+   2330,
+   2
+  ],
+  [
+   2362,
+   2
+  ]
+ ],
+ "entries": [
+  {
+   "id": "E0967D4_0000",
+   "offset": 0,
+   "box": "item_names",
+   "max": 10,
+   "jp": "パスポート     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_000A",
+   "offset": 10,
+   "box": "item_names",
+   "max": 10,
+   "jp": "てがみ１      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0014",
+   "offset": 20,
+   "box": "item_names",
+   "max": 10,
+   "jp": "てがみ２      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_001E",
+   "offset": 30,
+   "box": "item_names",
+   "max": 10,
+   "jp": "てがみ３      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0028",
+   "offset": 40,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅきのきれはし１ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0032",
+   "offset": 50,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅきのきれはし２ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_003C",
+   "offset": 60,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅきのきれはし３ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0046",
+   "offset": 70,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅきのきれはし４ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0050",
+   "offset": 80,
+   "box": "item_names",
+   "max": 10,
+   "jp": "はたけのつち    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_005A",
+   "offset": 90,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ラヴクトのしょ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0064",
+   "offset": 100,
+   "box": "item_names",
+   "max": 10,
+   "jp": "かけたペンダント  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_006E",
+   "offset": 110,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エンジェルサスラ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0078",
+   "offset": 120,
+   "box": "item_names",
+   "max": 10,
+   "jp": "くうぞくのつめ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0082",
+   "offset": 130,
+   "box": "item_names",
+   "max": 10,
+   "jp": "あやしげなカギ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_008C",
+   "offset": 140,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フィルム      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0096",
+   "offset": 150,
+   "box": "item_names",
+   "max": 10,
+   "jp": "カメラ       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00A0",
+   "offset": 160,
+   "box": "item_names",
+   "max": 10,
+   "jp": "７つどうぐ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00AA",
+   "offset": 170,
+   "box": "item_names",
+   "max": 10,
+   "jp": "かわのかばん    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00B4",
+   "offset": 180,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しあわせのふえ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00BE",
+   "offset": 190,
+   "box": "item_names",
+   "max": 10,
+   "jp": "こづつみ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00C8",
+   "offset": 200,
+   "box": "item_names",
+   "max": 10,
+   "jp": "モモンガにんぎょう ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00D2",
+   "offset": 210,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ふゆうゴミ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00DC",
+   "offset": 220,
+   "box": "item_names",
+   "max": 10,
+   "jp": "リュウセイのしゃしん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00E6",
+   "offset": 230,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ふるいオルゴール  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00F0",
+   "offset": 240,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フェルル      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_00FA",
+   "offset": 250,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅうりざい    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0104",
+   "offset": 260,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅうりざいＳ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_010E",
+   "offset": 270,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅうりざいＡＬＬ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0118",
+   "offset": 280,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ラヴリーフ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0122",
+   "offset": 290,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ショックリーフ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_012C",
+   "offset": 300,
+   "box": "item_names",
+   "max": 10,
+   "jp": "オキシリーフ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0136",
+   "offset": 310,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アクアリーフ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0140",
+   "offset": 320,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ウォームリーフ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_014A",
+   "offset": 330,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ウェイクリーフ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0154",
+   "offset": 340,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ジーザスリーフ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_015E",
+   "offset": 350,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ヘブンズリーフ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0168",
+   "offset": 360,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スクリームホーン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0172",
+   "offset": 370,
+   "box": "item_names",
+   "max": 10,
+   "jp": "わるぐちホーン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_017C",
+   "offset": 380,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ばせいホーン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0186",
+   "offset": 390,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ゆうわくホーン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0190",
+   "offset": 400,
+   "box": "item_names",
+   "max": 10,
+   "jp": "みわくのコロン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_019A",
+   "offset": 410,
+   "box": "item_names",
+   "max": 10,
+   "jp": "あいのコロン    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01A4",
+   "offset": 420,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しゅうちゅうコロン ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01AE",
+   "offset": 430,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スピードオイル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01B8",
+   "offset": 440,
+   "box": "item_names",
+   "max": 10,
+   "jp": "クイックオイル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01C2",
+   "offset": 450,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ハイパーオイル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01CC",
+   "offset": 460,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スペシャルオイル  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01D6",
+   "offset": 470,
+   "box": "item_names",
+   "max": 10,
+   "jp": "まちぶせオイル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01E0",
+   "offset": 480,
+   "box": "item_names",
+   "max": 10,
+   "jp": "かみなりだま    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01EA",
+   "offset": 490,
+   "box": "item_names",
+   "max": 10,
+   "jp": "こおりだま     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01F4",
+   "offset": 500,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ひのたま      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_01FE",
+   "offset": 510,
+   "box": "item_names",
+   "max": 10,
+   "jp": "しょうげきだま   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0208",
+   "offset": 520,
+   "box": "item_names",
+   "max": 10,
+   "jp": "においだま     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0212",
+   "offset": 530,
+   "box": "item_names",
+   "max": 10,
+   "jp": "タブリス      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_021C",
+   "offset": 540,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダラ        ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0226",
+   "offset": 550,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アカイア      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0230",
+   "offset": 560,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ライラ       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_023A",
+   "offset": 570,
+   "box": "item_names",
+   "max": 10,
+   "jp": "クイックアロマ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0244",
+   "offset": 580,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スキルアロマ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_024E",
+   "offset": 590,
+   "box": "item_names",
+   "max": 10,
+   "jp": "マインドアロマ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0258",
+   "offset": 600,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フィールアロマ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0262",
+   "offset": 610,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ラッキーアロマ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_026C",
+   "offset": 620,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ニューアロマ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0276",
+   "offset": 630,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミー       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0280",
+   "offset": 640,
+   "box": "item_names",
+   "max": 10,
+   "jp": "タイニーシェル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_028A",
+   "offset": 650,
+   "box": "item_names",
+   "max": 10,
+   "jp": "タイニーシェル〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0294",
+   "offset": 660,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ブレードシェル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_029E",
+   "offset": 670,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ブレードシェル〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02A8",
+   "offset": 680,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エアーズシェル   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02B2",
+   "offset": 690,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エアーズシェル〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02BC",
+   "offset": 700,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スクラップシェル  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02C6",
+   "offset": 710,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エッジチューン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02D0",
+   "offset": 720,
+   "box": "item_names",
+   "max": 10,
+   "jp": "テトラカイトＦ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02DA",
+   "offset": 730,
+   "box": "item_names",
+   "max": 10,
+   "jp": "テトラカイトＦ〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02E4",
+   "offset": 740,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スパロービークＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02EE",
+   "offset": 750,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スパロービークＦ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_02F8",
+   "offset": 760,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ライガＦ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0302",
+   "offset": 770,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ライガＦ〕     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_030C",
+   "offset": 780,
+   "box": "item_names",
+   "max": 10,
+   "jp": "イーグルアローＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0316",
+   "offset": 790,
+   "box": "item_names",
+   "max": 10,
+   "jp": "イーグルアローＦ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0320",
+   "offset": 800,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミーづら     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_032A",
+   "offset": 810,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ヘカトンエインＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0334",
+   "offset": 820,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アインファントＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_033E",
+   "offset": 830,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アインファントＦ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0348",
+   "offset": 840,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルフアンカーＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0352",
+   "offset": 850,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルフアンカーＦ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_035C",
+   "offset": 860,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガンリュウＦ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0366",
+   "offset": 870,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガンリュウＦ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0370",
+   "offset": 880,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ジオガイドＦ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_037A",
+   "offset": 890,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ジオガイドＦ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0384",
+   "offset": 900,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミー       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_038E",
+   "offset": 910,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ホーゲルエインＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0398",
+   "offset": 920,
+   "box": "item_names",
+   "max": 10,
+   "jp": "レイディーバードＦ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03A2",
+   "offset": 930,
+   "box": "item_names",
+   "max": 10,
+   "jp": "レイディーバードＦ〕",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03AC",
+   "offset": 940,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガーベルハンガーＦ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03B6",
+   "offset": 950,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガーベルハンガーＦ〕",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03C0",
+   "offset": 960,
+   "box": "item_names",
+   "max": 10,
+   "jp": "デンコウ・カイＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03CA",
+   "offset": 970,
+   "box": "item_names",
+   "max": 10,
+   "jp": "デンコウ・カイＦ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03D4",
+   "offset": 980,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルグライドＦ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03DE",
+   "offset": 990,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルグライドＦ〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03E8",
+   "offset": 1000,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミー       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03F2",
+   "offset": 1010,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エインホッパーＦ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_03FC",
+   "offset": 1020,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スクラップ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0406",
+   "offset": 1030,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エッジチューン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0410",
+   "offset": 1040,
+   "box": "item_names",
+   "max": 10,
+   "jp": "テトラカイトＲ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_041A",
+   "offset": 1050,
+   "box": "item_names",
+   "max": 10,
+   "jp": "テトラカイトＲ〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0424",
+   "offset": 1060,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スパロービークＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_042E",
+   "offset": 1070,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スパロービークＲ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0438",
+   "offset": 1080,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ライガＲ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0442",
+   "offset": 1090,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ライガＲ〕     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_044C",
+   "offset": 1100,
+   "box": "item_names",
+   "max": 10,
+   "jp": "イーグルアローＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0456",
+   "offset": 1110,
+   "box": "item_names",
+   "max": 10,
+   "jp": "イーグルアローＲ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0460",
+   "offset": 1120,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミー       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_046A",
+   "offset": 1130,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ヘカトンエインＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0474",
+   "offset": 1140,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アインファントＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_047E",
+   "offset": 1150,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アインファントＲ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0488",
+   "offset": 1160,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルフアンカーＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0492",
+   "offset": 1170,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルフアンカーＲ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_049C",
+   "offset": 1180,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガンリュウＲ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04A6",
+   "offset": 1190,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガンリュウＲ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04B0",
+   "offset": 1200,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ジオガイドＲ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04BA",
+   "offset": 1210,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ジオガイドＲ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04C4",
+   "offset": 1220,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミーづら     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04CE",
+   "offset": 1230,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ホーゲルエインＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04D8",
+   "offset": 1240,
+   "box": "item_names",
+   "max": 10,
+   "jp": "レイディーバードＲ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04E2",
+   "offset": 1250,
+   "box": "item_names",
+   "max": 10,
+   "jp": "レイディーバードＲ〕",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04EC",
+   "offset": 1260,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガーベルハンガーＲ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_04F6",
+   "offset": 1270,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガーベルハンガーＲ〕",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0500",
+   "offset": 1280,
+   "box": "item_names",
+   "max": 10,
+   "jp": "デンコウ・カイＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_050A",
+   "offset": 1290,
+   "box": "item_names",
+   "max": 10,
+   "jp": "デンコウ・カイＲ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0514",
+   "offset": 1300,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルグライドＲ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_051E",
+   "offset": 1310,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ガルグライドＲ〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0528",
+   "offset": 1320,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミーづら     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0532",
+   "offset": 1330,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エインホッパーＲ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_053C",
+   "offset": 1340,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スクラップ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0546",
+   "offset": 1350,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エッジチューン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0550",
+   "offset": 1360,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ１ｓｔ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_055A",
+   "offset": 1370,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ１ｓｔ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0564",
+   "offset": 1380,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ２ｎｄ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_056E",
+   "offset": 1390,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ２ｎｄ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0578",
+   "offset": 1400,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ３ｒｄ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0582",
+   "offset": 1410,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ３ｒｄ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_058C",
+   "offset": 1420,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ４ｔｈ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0596",
+   "offset": 1430,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＲＭＥ４ｔｈ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05A0",
+   "offset": 1440,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミーづら     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05AA",
+   "offset": 1450,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エインファストーＭ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05B4",
+   "offset": 1460,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＨＴＣＥ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05BE",
+   "offset": 1470,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＨＴＣＥ〕     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05C8",
+   "offset": 1480,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＨーＨＴＣ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05D2",
+   "offset": 1490,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＨーＨＴＣ〕    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05DC",
+   "offset": 1500,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＳーＨＴＣ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05E6",
+   "offset": 1510,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＳーＨＴＣ〕    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05F0",
+   "offset": 1520,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＥＳーＨＴＣ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_05FA",
+   "offset": 1530,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＥＳーＨＴＣ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0604",
+   "offset": 1540,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミーづら     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_060E",
+   "offset": 1550,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エインファストーＨ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0618",
+   "offset": 1560,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＥ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0622",
+   "offset": 1570,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＥ〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_062C",
+   "offset": 1580,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＳ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0636",
+   "offset": 1590,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＳ〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0640",
+   "offset": 1600,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＳＩ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_064A",
+   "offset": 1610,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＳＩ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0654",
+   "offset": 1620,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＲ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_065E",
+   "offset": 1630,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ＶＤＬＥＣーＲ〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0668",
+   "offset": 1640,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ダミーづら     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0672",
+   "offset": 1650,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エインファストーＥ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_067C",
+   "offset": 1660,
+   "box": "item_names",
+   "max": 10,
+   "jp": "クズＲＭＥ     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0686",
+   "offset": 1670,
+   "box": "item_names",
+   "max": 10,
+   "jp": "エッジチューン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0690",
+   "offset": 1680,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スパークエナジー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_069A",
+   "offset": 1690,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スパークエナジー〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06A4",
+   "offset": 1700,
+   "box": "item_names",
+   "max": 10,
+   "jp": "サンダーエナジー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06AE",
+   "offset": 1710,
+   "box": "item_names",
+   "max": 10,
+   "jp": "サンダーエナジー〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06B8",
+   "offset": 1720,
+   "box": "item_names",
+   "max": 10,
+   "jp": "プラズマエナジー  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06C2",
+   "offset": 1730,
+   "box": "item_names",
+   "max": 10,
+   "jp": "プラズマエナジー〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06CC",
+   "offset": 1740,
+   "box": "item_names",
+   "max": 10,
+   "jp": "プラズマワイド   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06D6",
+   "offset": 1750,
+   "box": "item_names",
+   "max": 10,
+   "jp": "プラズマワイド〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06E0",
+   "offset": 1760,
+   "box": "item_names",
+   "max": 10,
+   "jp": "プラズマリターン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06EA",
+   "offset": 1770,
+   "box": "item_names",
+   "max": 10,
+   "jp": "プラズマリターン〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06F4",
+   "offset": 1780,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ソニックウエーヴ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_06FE",
+   "offset": 1790,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ソニックウエーヴ〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0708",
+   "offset": 1800,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ソニックプレス   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0712",
+   "offset": 1810,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ソニックプレス〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_071C",
+   "offset": 1820,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ソニックヴーム   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0726",
+   "offset": 1830,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ソニックヴーム〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0730",
+   "offset": 1840,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ノヴァ       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_073A",
+   "offset": 1850,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ノヴァ〕      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0744",
+   "offset": 1860,
+   "box": "item_names",
+   "max": 10,
+   "jp": "パワーノヴァ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_074E",
+   "offset": 1870,
+   "box": "item_names",
+   "max": 10,
+   "jp": "パワーノヴァ〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0758",
+   "offset": 1880,
+   "box": "item_names",
+   "max": 10,
+   "jp": "コールドショット  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0762",
+   "offset": 1890,
+   "box": "item_names",
+   "max": 10,
+   "jp": "コールドショット〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_076C",
+   "offset": 1900,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アイスショット   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0776",
+   "offset": 1910,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アイスショット〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0780",
+   "offset": 1920,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フリーズショット  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_078A",
+   "offset": 1930,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フリーズショット〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0794",
+   "offset": 1940,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アイスドリル    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_079E",
+   "offset": 1950,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アイスドリル〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07A8",
+   "offset": 1960,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アイスストーム   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07B2",
+   "offset": 1970,
+   "box": "item_names",
+   "max": 10,
+   "jp": "アイスストーム〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07BC",
+   "offset": 1980,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スリープボム    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07C6",
+   "offset": 1990,
+   "box": "item_names",
+   "max": 10,
+   "jp": "スリープボム〕   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07D0",
+   "offset": 2000,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ネオスリープボム  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07DA",
+   "offset": 2010,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ネオスリープボム〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07E4",
+   "offset": 2020,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ブラインドボム   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07EE",
+   "offset": 2030,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ブラインドボム〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_07F8",
+   "offset": 2040,
+   "box": "item_names",
+   "max": 10,
+   "jp": "パラリシスボム   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0802",
+   "offset": 2050,
+   "box": "item_names",
+   "max": 10,
+   "jp": "パラリシスボム〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_080C",
+   "offset": 2060,
+   "box": "item_names",
+   "max": 10,
+   "jp": "バイオボム     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0816",
+   "offset": 2070,
+   "box": "item_names",
+   "max": 10,
+   "jp": "バイオボム〕    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0820",
+   "offset": 2080,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ファイアキャノン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_082A",
+   "offset": 2090,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ファイアキャノン〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0834",
+   "offset": 2100,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フレイムキャノン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_083E",
+   "offset": 2110,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フレイムキャノン〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0848",
+   "offset": 2120,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フレアキャノン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0852",
+   "offset": 2130,
+   "box": "item_names",
+   "max": 10,
+   "jp": "フレアキャノン〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_085C",
+   "offset": 2140,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ブレイクキャノン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0866",
+   "offset": 2150,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ブレイクキャノン〕 ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0870",
+   "offset": 2160,
+   "box": "item_names",
+   "max": 10,
+   "jp": "マキシキャノン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_087A",
+   "offset": 2170,
+   "box": "item_names",
+   "max": 10,
+   "jp": "マキシキャノン〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0884",
+   "offset": 2180,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ラストキャノン   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_088E",
+   "offset": 2190,
+   "box": "item_names",
+   "max": 10,
+   "jp": "ラストキャノン〕  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0898",
+   "offset": 2200,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08A2",
+   "offset": 2210,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08AC",
+   "offset": 2220,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08B6",
+   "offset": 2230,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08C0",
+   "offset": 2240,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08CA",
+   "offset": 2250,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08D4",
+   "offset": 2260,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08DE",
+   "offset": 2270,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08E8",
+   "offset": 2280,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_08F2",
+   "offset": 2290,
+   "box": "item_names",
+   "max": 10,
+   "jp": "なにもありません  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_08FC",
+   "offset": 2300,
+   "box": "item_names",
+   "max": 10,
+   "jp": "          ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E0967D4_0906",
+   "offset": 2310,
+   "box": "item_names",
+   "max": 10,
+   "jp": "なにもありません  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0910",
+   "offset": 2320,
+   "box": "exit",
+   "max": 10,
+   "jp": "ＥＸＩＴ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_091C",
+   "offset": 2332,
+   "box": "tune",
+   "max": 10,
+   "jp": "ノーマルパーツ   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0926",
+   "offset": 2342,
+   "box": "tune",
+   "max": 10,
+   "jp": "Ｌｖ．２チューン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0930",
+   "offset": 2352,
+   "box": "tune",
+   "max": 10,
+   "jp": "チューンＭＡＸです ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_093C",
+   "offset": 2364,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "りだつ１      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0946",
+   "offset": 2374,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "せっきんふくう１  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0950",
+   "offset": 2384,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "こうげきかいひ１  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_095A",
+   "offset": 2394,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "りだつ２      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0964",
+   "offset": 2404,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "こうげきかいひ２  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_096E",
+   "offset": 2414,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "しゅうちゅうほうか ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0978",
+   "offset": 2424,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "かいてんそうしゃ１ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0982",
+   "offset": 2434,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "りだつ３      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_098C",
+   "offset": 2444,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "せっきんふくう２  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0996",
+   "offset": 2454,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "こうげきかいひ３  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09A0",
+   "offset": 2464,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "しゅうちゅうほうか２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09AA",
+   "offset": 2474,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "かいてんそうしゃ２ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09B4",
+   "offset": 2484,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "かいてんそうしゃ２ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09BE",
+   "offset": 2494,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "かいてんそうしゃ２ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09C8",
+   "offset": 2504,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "かいてんそうしゃ２ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09D2",
+   "offset": 2514,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "かいてんそうしゃ２ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09DC",
+   "offset": 2524,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "しんこきゅう    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09E6",
+   "offset": 2534,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ひめい       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09F0",
+   "offset": 2544,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "らんしゃ      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_09FA",
+   "offset": 2554,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "わるぐち      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A04",
+   "offset": 2564,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "おおきくしんこきゅう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A0E",
+   "offset": 2574,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "こいのつぶやき   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A18",
+   "offset": 2584,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ばせい       ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A22",
+   "offset": 2594,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "きょうらんしゃ！  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A2C",
+   "offset": 2604,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "あいのビンタ    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A36",
+   "offset": 2614,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "なげキッス     ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A40",
+   "offset": 2624,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "あいのささやき   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A4A",
+   "offset": 2634,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "いかりの２れんぱつ ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A54",
+   "offset": 2644,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ごくらんしゃ！！  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A5E",
+   "offset": 2654,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "オールファイア！  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A68",
+   "offset": 2664,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "オールファイア！  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A72",
+   "offset": 2674,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "オールファイア！  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A7C",
+   "offset": 2684,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "しゅうり      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A86",
+   "offset": 2694,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "そうてんてつだい  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A90",
+   "offset": 2704,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "こうそくそうてん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0A9A",
+   "offset": 2714,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ひっかき      ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AA4",
+   "offset": 2724,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ぜんぶしゅうり   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AAE",
+   "offset": 2734,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "だいしゅうり    ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AB8",
+   "offset": 2744,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "きじゅうせいび   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AC2",
+   "offset": 2754,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ハイパーそうてん  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0ACC",
+   "offset": 2764,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "かんぜんしゅうり  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AD6",
+   "offset": 2774,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ぜんぶそうてん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AE0",
+   "offset": 2784,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "そうてんかんりょう！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AEA",
+   "offset": 2794,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ぜんぶだいしゅうり ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AF4",
+   "offset": 2804,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ぜんぶだいしゅうり ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0AFE",
+   "offset": 2814,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ぜんぶだいしゅうり ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0B08",
+   "offset": 2824,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ぜんぶだいしゅうり ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0B12",
+   "offset": 2834,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "ツインそうてん   ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0B1C",
+   "offset": 2844,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "  ？？？？？？  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0967D4_0B26",
+   "offset": 2854,
+   "box": "menu_skills",
+   "max": 10,
+   "jp": "   ナシ     ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

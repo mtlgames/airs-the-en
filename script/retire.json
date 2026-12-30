@@ -1,0 +1,18 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 849808,
+ "size": 4,
+ "data": [],
+ "entries": [
+  {
+   "id": "E0CF790_0000",
+   "offset": 0,
+   "box": "retire",
+   "max": 4,
+   "jp": "リタイア",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

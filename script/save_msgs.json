@@ -1,0 +1,208 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "le",
+ "offset": 635940,
+ "size": 2376,
+ "packed": 649,
+ "data": [],
+ "entries": [
+  {
+   "id": "E09B424_0000",
+   "offset": 0,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "メモリーカード、チェック中・・・・　メモリーカードに触っちゃダメよん　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_006C",
+   "offset": 108,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "どこにセーブするか教えて　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_00D8",
+   "offset": 216,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "メモリーカードが差さってないよ・・・これでどうやってセーブすればいいの？　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0144",
+   "offset": 324,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "あのね、このメモリーカード・・・・　壊れてるみたい・・・　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_01B0",
+   "offset": 432,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "あのね、このメモリーカード・・・・　初期化されてないみたい・・・　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_021C",
+   "offset": 540,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "メモリーカード、初期化していい？　　　　　　　　　　　　　　　　　　　　　　「いいよ」　　　　　　「いやだ」",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0288",
+   "offset": 648,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "初期化できないよ～　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_02F4",
+   "offset": 756,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "空きブロックが足りないよぉ～　　　　別のメモリーカードを差すか、　　　　データを消してからまた来てね　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0360",
+   "offset": 864,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "前のデータ消えちゃうけど、　　　　　ほんとにセーブしちゃっていいの？　　　　「いいよ」　　　　　　「ダメ」　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_03CC",
+   "offset": 972,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "セーブ中で～す　　　　　　　　　　　メモリーカードを抜いたり、　　　　　電源を切ったりしちゃダメだよ！　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0438",
+   "offset": 1080,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "セーブ、失敗しちゃった～　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_04A4",
+   "offset": 1188,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "セーブ終了～！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0510",
+   "offset": 1296,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "メモリーカードチェック中だよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_057C",
+   "offset": 1404,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "初期化中だよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_05E8",
+   "offset": 1512,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "セーブ中にカード抜いちゃだめだよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0654",
+   "offset": 1620,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "通信エラーだよ　　　　　　　　　　　　カードを確かめてね　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_06C0",
+   "offset": 1728,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "セーブ中にカードを交換しちゃダメ！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_072C",
+   "offset": 1836,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "データがいっぱいなのです　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0798",
+   "offset": 1944,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "あれれ？　　　　　　　　　　　　　　同じファイルがあるよ！　　　　　　　もう一度やり直してみて・・・　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0804",
+   "offset": 2052,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "あれれ？　　　　　　　　　　　　　　ファイルが見つからないよ　　　　　　もう一度やり直してみて・・・　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_0870",
+   "offset": 2160,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "初期化成功！！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E09B424_08DC",
+   "offset": 2268,
+   "box": "save_msgs",
+   "max": 108,
+   "jp": "初期化中にカード抜いちゃダメよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

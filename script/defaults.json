@@ -1,0 +1,45 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 621052,
+ "size": 24,
+ "data": [],
+ "entries": [
+  {
+   "id": "E0979FC_0000",
+   "offset": 0,
+   "box": "defaults",
+   "max": 6,
+   "jp": "ティガロ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0979FC_0006",
+   "offset": 6,
+   "box": "defaults",
+   "max": 6,
+   "jp": "アイラン  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0979FC_000C",
+   "offset": 12,
+   "box": "defaults",
+   "max": 6,
+   "jp": "ピッキィ  ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "E0979FC_0012",
+   "offset": 18,
+   "box": "defaults",
+   "max": 6,
+   "jp": "タプラーＪｒ",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

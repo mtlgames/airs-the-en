@@ -1,0 +1,18 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "be",
+ "offset": 693472,
+ "size": 64,
+ "data": [],
+ "entries": [
+  {
+   "id": "E0A94E0_0000",
+   "offset": 0,
+   "box": "card_title",
+   "max": 64,
+   "jp": "エアーズ　？？？？？？　データ０００の月００日ａｍ００：００Ｃ０",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

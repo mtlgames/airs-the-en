@@ -1,0 +1,1488 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "dialogue",
+ "limit": 626252,
+ "scripts": [
+  {
+   "number": 0,
+   "offset": 623380,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626252,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 1,
+   "offset": 623389,
+   "size": 800,
+   "packed": 443,
+   "ptr": 626256,
+   "layout": [
+    "[cmd:20][cmd:09][jump:80][jump:00][jump:70][label:00][portrait:0089]",
+    "res_001_002E",
+    "[cmd:15][reset][reset][reset][reset][reset][reset]",
+    "res_001_005E",
+    "[page][label:10][label:20][cmd:22][cmd:21][cmd:09][jump:60][jump:30][jump:40][jump:50][label:30][speed:00][color:4][cmd:08][reset][reset][reset][reset][reset][reset][reset][reset][reset][reset]",
+    "res_001_00D2",
+    "[page][cmd:23][jump:10][label:40][speed:00][color:4][cmd:08][reset][reset][reset][reset][reset][reset][reset][reset][reset][reset]",
+    "res_001_016C",
+    "[page][cmd:14][jump:10][label:50][speed:00][color:4][cmd:08][reset][reset][reset][reset][reset][reset][reset][reset][reset][reset]",
+    "res_001_0204",
+    "[page][cmd:23][jump:10][label:60]",
+    "res_001_0252",
+    "[page][jump:99][label:70][portrait:0089]",
+    "res_001_0290",
+    "[page][jump:99][label:80][portrait:0089]",
+    "res_001_02D6",
+    "[label:99]",
+    "res_001_02F6",
+    "[page][cmd:24][cmd:05]"
+   ]
+  },
+  {
+   "number": 2,
+   "offset": 623832,
+   "size": 156,
+   "packed": 151,
+   "ptr": 626260,
+   "layout": [
+    "res_002_0000",
+    "[choices]",
+    "res_002_0038",
+    "[choose:2][jump:00][jump:02][label:00][label:02]",
+    "res_002_007E",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 3,
+   "offset": 623983,
+   "size": 2,
+   "packed": 4,
+   "ptr": 626264,
+   "layout": [
+    "　"
+   ]
+  },
+  {
+   "number": 4,
+   "offset": 623987,
+   "size": 2,
+   "packed": 4,
+   "ptr": 626268,
+   "layout": [
+    "　"
+   ]
+  },
+  {
+   "number": 5,
+   "offset": 623991,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626272,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 6,
+   "offset": 624000,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626276,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 7,
+   "offset": 624009,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626280,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 8,
+   "offset": 624018,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626284,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 9,
+   "offset": 624027,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626288,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 10,
+   "offset": 624036,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626292,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 11,
+   "offset": 624045,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626296,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 12,
+   "offset": 624054,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626300,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 13,
+   "offset": 624063,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626304,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 14,
+   "offset": 624072,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626308,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 15,
+   "offset": 624081,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626312,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 16,
+   "offset": 624090,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626316,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 17,
+   "offset": 624099,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626320,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 18,
+   "offset": 624108,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626324,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 19,
+   "offset": 624117,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626328,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 20,
+   "offset": 624126,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626332,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 21,
+   "offset": 624135,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626336,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 22,
+   "offset": 624144,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626340,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 23,
+   "offset": 624153,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626344,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 24,
+   "offset": 624162,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626348,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 25,
+   "offset": 624171,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626352,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 26,
+   "offset": 624180,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626356,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 27,
+   "offset": 624189,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626360,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 28,
+   "offset": 624198,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626364,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 29,
+   "offset": 624207,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626368,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 30,
+   "offset": 624216,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626372,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 31,
+   "offset": 624225,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626376,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 32,
+   "offset": 624234,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626380,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 33,
+   "offset": 624243,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626384,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 34,
+   "offset": 624252,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626388,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 35,
+   "offset": 624261,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626392,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 36,
+   "offset": 624270,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626396,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 37,
+   "offset": 624279,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626400,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 38,
+   "offset": 624288,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626404,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 39,
+   "offset": 624297,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626408,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 40,
+   "offset": 624306,
+   "size": 2,
+   "packed": 4,
+   "ptr": 626412,
+   "layout": [
+    "　"
+   ]
+  },
+  {
+   "number": 41,
+   "offset": 624310,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626416,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 42,
+   "offset": 624319,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626420,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 43,
+   "offset": 624328,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626424,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 44,
+   "offset": 624337,
+   "size": 438,
+   "packed": 226,
+   "ptr": 626428,
+   "layout": [
+    "[reset][time:0000Ⅲ0759][cmd:09][jump:01][reset][time:0800Ⅲ1559][cmd:09][jump:02][portrait:0002]",
+    "res_044_004E",
+    "[page][cmd:05][label:01][portrait:0023]",
+    "res_044_00D0",
+    "[page][cmd:05][label:02][portrait:0002]",
+    "res_044_0148",
+    "[page][cmd:05]"
+   ]
+  },
+  {
+   "number": 45,
+   "offset": 624563,
+   "size": 1258,
+   "packed": 532,
+   "ptr": 626432,
+   "layout": [
+    "[reset][flag:0998][cmd:09][jump:03][reset][flag:3000][cmd:09][jump:04][reset][flag:1720][cmd:09][jump:00][jump:02][label:00][reset][flag:1018][cmd:09][jump:01][cmd:02][portrait:0002]",
+    "res_045_007C",
+    "[cmd:90][clear:1018][clear:3000][cmd:30][cmd:03][cmd:05][label:03][sound:0011][cmd:02][portrait:0003]",
+    "res_045_013C",
+    "[cmd:90][clear:3000][clear:1720][cmd:30][cmd:03][cmd:05][label:01][portrait:0002][cmd:02]",
+    "res_045_01CE",
+    "[cmd:90]",
+    "res_045_024E",
+    "[cmd:90][set:1018][clear:3000][cmd:30][cmd:03][cmd:05][label:02][portrait:0002][cmd:02]",
+    "res_045_02C8",
+    "[cmd:90][clear:1720][clear:3000][cmd:30][cmd:03][cmd:05][label:04][reset][flag:1019][cmd:09][jump:05][portrait:0002][cmd:02]",
+    "res_045_03A0",
+    "[cmd:90][clear:1019][cmd:30][cmd:03][cmd:05][label:05][portrait:0002][cmd:02]",
+    "res_045_044A",
+    "[cmd:90][set:1019][cmd:30][cmd:03][cmd:05]"
+   ]
+  },
+  {
+   "number": 46,
+   "offset": 625095,
+   "size": 2,
+   "packed": 4,
+   "ptr": 626436,
+   "layout": [
+    "　"
+   ]
+  },
+  {
+   "number": 47,
+   "offset": 625099,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626440,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 48,
+   "offset": 625108,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626444,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 49,
+   "offset": 625117,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626448,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 50,
+   "offset": 625126,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626452,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 51,
+   "offset": 625135,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626456,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 52,
+   "offset": 625144,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626460,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 53,
+   "offset": 625153,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626464,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 54,
+   "offset": 625162,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626468,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 55,
+   "offset": 625171,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626472,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 56,
+   "offset": 625180,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626476,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 57,
+   "offset": 625189,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626480,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 58,
+   "offset": 625198,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626484,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 59,
+   "offset": 625207,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626488,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 60,
+   "offset": 625216,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626492,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 61,
+   "offset": 625225,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626496,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 62,
+   "offset": 625234,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626500,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 63,
+   "offset": 625243,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626504,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 64,
+   "offset": 625252,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626508,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 65,
+   "offset": 625261,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626512,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 66,
+   "offset": 625270,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626516,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 67,
+   "offset": 625279,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626520,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 68,
+   "offset": 625288,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626524,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 69,
+   "offset": 625297,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626528,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 70,
+   "offset": 625306,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626532,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 71,
+   "offset": 625315,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626536,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 72,
+   "offset": 625324,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626540,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 73,
+   "offset": 625333,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626544,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 74,
+   "offset": 625342,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626548,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 75,
+   "offset": 625351,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626552,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 76,
+   "offset": 625360,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626556,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 77,
+   "offset": 625369,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626560,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 78,
+   "offset": 625378,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626564,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 79,
+   "offset": 625387,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626568,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 80,
+   "offset": 625396,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626572,
+   "layout": [
+    "[chain:0132]"
+   ]
+  },
+  {
+   "number": 81,
+   "offset": 625409,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626576,
+   "layout": [
+    "[chain:0133]"
+   ]
+  },
+  {
+   "number": 82,
+   "offset": 625422,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626580,
+   "layout": [
+    "[chain:0134]"
+   ]
+  },
+  {
+   "number": 83,
+   "offset": 625435,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626584,
+   "layout": [
+    "[chain:0135]"
+   ]
+  },
+  {
+   "number": 84,
+   "offset": 625448,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626588,
+   "layout": [
+    "[chain:0136]"
+   ]
+  },
+  {
+   "number": 85,
+   "offset": 625461,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626592,
+   "layout": [
+    "[chain:0137]"
+   ]
+  },
+  {
+   "number": 86,
+   "offset": 625474,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626596,
+   "layout": [
+    "[chain:0138]"
+   ]
+  },
+  {
+   "number": 87,
+   "offset": 625487,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626600,
+   "layout": [
+    "[chain:0139]"
+   ]
+  },
+  {
+   "number": 88,
+   "offset": 625500,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626604,
+   "layout": [
+    "[chain:0143]"
+   ]
+  },
+  {
+   "number": 89,
+   "offset": 625513,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626608,
+   "layout": [
+    "[chain:0140]"
+   ]
+  },
+  {
+   "number": 90,
+   "offset": 625526,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626612,
+   "layout": [
+    "[chain:0142]"
+   ]
+  },
+  {
+   "number": 91,
+   "offset": 625539,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626616,
+   "layout": [
+    "[chain:0144]"
+   ]
+  },
+  {
+   "number": 92,
+   "offset": 625552,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626620,
+   "layout": [
+    "[chain:0145]"
+   ]
+  },
+  {
+   "number": 93,
+   "offset": 625565,
+   "size": 10,
+   "packed": 13,
+   "ptr": 626624,
+   "layout": [
+    "[chain:0141]"
+   ]
+  },
+  {
+   "number": 94,
+   "offset": 625578,
+   "size": 0,
+   "packed": 2,
+   "ptr": 626628,
+   "layout": []
+  },
+  {
+   "number": 95,
+   "offset": 625580,
+   "size": 0,
+   "packed": 2,
+   "ptr": 626632,
+   "layout": []
+  },
+  {
+   "number": 96,
+   "offset": 625582,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626636,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 97,
+   "offset": 625591,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626640,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 98,
+   "offset": 625600,
+   "size": 6,
+   "packed": 9,
+   "ptr": 626644,
+   "layout": [
+    "[cmd:05]"
+   ]
+  },
+  {
+   "number": 99,
+   "offset": 625609,
+   "size": 1580,
+   "packed": 643,
+   "ptr": 626648,
+   "layout": [
+    "[n][item:0001]",
+    "res_099_000C",
+    "[choose:2][jump:90][jump:99][label:99][choices]",
+    "res_099_003E",
+    "[choose:4][jump:00][jump:01][jump:02][jump:03][label:00][cmd:02][voice:2][cmd:50]",
+    "res_099_00A6",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:90][cmd:02][cmd:40][cmd:25][portrait:0002]",
+    "res_099_00F4",
+    "[cmd:90][portrait:0002]",
+    "res_099_0174",
+    "[cmd:30][cmd:03][cmd:26][cmd:05][label:01][cmd:02][cmd:51]",
+    "res_099_01D4",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:02][cmd:02][cmd:52]",
+    "res_099_0214",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:03][choices]",
+    "res_099_0248",
+    "[choose:4][jump:04][jump:05][jump:06][jump:07][label:07][choices]",
+    "res_099_02A2",
+    "[choose:4][jump:08][jump:09][jump:10][jump:11][label:04][cmd:02][cmd:53]",
+    "res_099_02FC",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:05][cmd:02][cmd:54]",
+    "res_099_0336",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:06][cmd:02][cmd:55]",
+    "res_099_0374",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:08][cmd:02][cmd:56]",
+    "res_099_03B6",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:09][cmd:02][cmd:57]",
+    "res_099_03EE",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:10][cmd:02][cmd:58]",
+    "res_099_0428",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:11][choices]",
+    "res_099_045C",
+    "[choose:4][jump:12][jump:13][jump:14][jump:15][label:12][cmd:02][cmd:59]",
+    "res_099_04BA",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:13][cmd:02][cmd:60]",
+    "res_099_04F6",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:14][cmd:02][cmd:61]",
+    "res_099_0532",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:15][choices]",
+    "res_099_0564",
+    "[choose:4][jump:16][jump:17][jump:90][jump:99][label:16][cmd:02][cmd:62]",
+    "res_099_05BA",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][label:17][cmd:02][cmd:63]",
+    "res_099_05F6",
+    "[cmd:30][cmd:03][cmd:28][cmd:05][screen:8][label:07][cmd:05]"
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "id": "res_001_002E",
+   "offset": 46,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "どれどれ、賞金情報は[color:3][speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_005E",
+   "offset": 94,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "[speed:02][color:7]つだね。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_00D2",
+   "offset": 210,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "[color:7][speed:02]ですか。[n]これはすごい、[n]いい仕事をしましたね。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_016C",
+   "offset": 364,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "[color:7][speed:02]ですか。[n]さすが[name:0][name:1][name:2][name:3][name:4][name:5]さん。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_0204",
+   "offset": 516,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "[color:7][speed:02]ですか。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_0252",
+   "offset": 594,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "本日は[n]御利用ありがとうございました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_0290",
+   "offset": 656,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "何も持ってないですね。[n][wait]がんばってください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_02D6",
+   "offset": 726,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "今は、何もないんですよ。[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_001_02F6",
+   "offset": 758,
+   "box": "dialogue",
+   "speaker": "0089",
+   "jp": "また、よろしくお願いします。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_002_0000",
+   "offset": 0,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "エンフラいろいろチェック[n]上下で選択してボタンで決定[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_002_0038",
+   "offset": 56,
+   "box": "choice",
+   "speaker": "",
+   "jp": "　トークキャラテスト[n]　背景キャラテスト[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_002_007E",
+   "offset": 126,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "工事中です[n]すみません",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_044_004E",
+   "offset": 78,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ごめんね・・・。[n]セーブは、製品版『エアーズ』を[n]買ってからしてね！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_044_00D0",
+   "offset": 208,
+   "box": "dialogue",
+   "speaker": "0023",
+   "jp": "[color:6]ドロゾフ[n][voice:0]すまんなあ・・・。[n]セーブは、製品版『エアーズ』を[n]買わないとできんのだ！[voice:2]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_044_0148",
+   "offset": 328,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ごめんね・・・。[n]セーブは、製品版『エアーズ』を[n]買ってからしてね！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_045_007C",
+   "offset": 124,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]あ～もう！　なんで逃げちゃうの？[speed:01]時間のムダじゃない！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_045_013C",
+   "offset": 316,
+   "box": "dialogue",
+   "speaker": "0003",
+   "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0][speed:01]ピキリャッキ、ピキィ！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_045_01CE",
+   "offset": 462,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]ちょっと、待ちなさいよ！[n][speed:01]なんか、とっても頭にきちゃう！！[voice:5][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_045_024E",
+   "offset": 590,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][speed:01]むぅぅぅ・・・ちくしょっ！！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_045_02C8",
+   "offset": 712,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]弱虫ぃ！　逃げ回ってるうちにも[n][speed:01]時間はどんどん過ぎちゃうのよ！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_045_03A0",
+   "offset": 928,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]さあ、[name:A][name:B][name:C][name:D][name:E][name:F][n][speed:01]先を急ぎましょう！[voice:2][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_045_044A",
+   "offset": 1098,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]グズグズしてられないわ！[n][speed:01][name:A][name:B][name:C][name:D][name:E][name:F]、全速力よ！[voice:3][speed:30]　[speed:01]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_000C",
+   "offset": 12,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "　浮空[n]　ショートカット[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_003E",
+   "offset": 62,
+   "box": "choice",
+   "speaker": "",
+   "jp": "　ウエルカンド[n]　ハイソヒルズ[n]　シャンチェン[n]　次[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_00A6",
+   "offset": 166,
+   "box": "dialogue",
+   "speaker": "",
+   "jp": "[speed:05]ウエルカンド[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_00F4",
+   "offset": 244,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L]：[n][voice:0][speed:08]・[speed:07]・[speed:06]・[speed:05]・[speed:03]よし[speed:02]っ[speed:03]と[speed:01]・・・　　　",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0174",
+   "offset": 372,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[voice:0][speed:05]それじゃぁ！[n][voice:2][speed:06]いって[speed:04]きま～す",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_01D4",
+   "offset": 468,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]ハイソヒルズ[n][n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0214",
+   "offset": 532,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]シャンチェン[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0248",
+   "offset": 584,
+   "box": "choice",
+   "speaker": "0002",
+   "jp": "　ラフラン[n]　アシェップカ[n]　サウスアイランド[n]　次[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_02A2",
+   "offset": 674,
+   "box": "choice",
+   "speaker": "0002",
+   "jp": "　ビアラ[n]　ヤプンヤ[n]　アンナセンド[n]　次[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_02FC",
+   "offset": 764,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]ラフラン[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0336",
+   "offset": 822,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]アシェップカ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0374",
+   "offset": 884,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]サウスアイランド[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_03B6",
+   "offset": 950,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]ビアラ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_03EE",
+   "offset": 1006,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]ヤプンヤ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0428",
+   "offset": 1064,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]アンナセンド[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_045C",
+   "offset": 1116,
+   "box": "choice",
+   "speaker": "0002",
+   "jp": "　クラウシア[n]　ロッパンド[n]　ハリアンナ[n]　次[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_04BA",
+   "offset": 1210,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:03]クラウシア[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_04F6",
+   "offset": 1270,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:04]ロッパンド[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0532",
+   "offset": 1330,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]ハリアンナ[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_0564",
+   "offset": 1380,
+   "box": "choice",
+   "speaker": "0002",
+   "jp": "　スターシア[n]　要塞島[n]　浮空[n]　戻る[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_05BA",
+   "offset": 1466,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:05]スターシア[n]",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "res_099_05F6",
+   "offset": 1526,
+   "box": "dialogue",
+   "speaker": "0002",
+   "jp": "[speed:04]要塞島[n]",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}
