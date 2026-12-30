@@ -2,14 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (in progress). The current disc is a diagnostic marker build.
-- **Phase 6 workflow:** `tools/batches.py` (split/check/merge/lint) over `tools/corpus.py` (translator form of the script),
-  `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box, extra
-  pages by itself) and `tools/insert.py` (bank sizes: `python -X utf8 tools/insert.py`). Batches b001-b121 in `work/tl/`.
-  Reference docs: `docs/translator-brief.md`, `docs/style-reference.md`, `docs/synopsis.md` + `docs/synopsis/`, `glossary.md`,
-  speaker labels `tbl/speakers.tsv`. Phase 6 is done when `lint` passes, reviews have no Critical/Important, every story chapter has
-  a verdict, and all 29 textures of `docs/re/graphics.md` are redrawn.
-- **For phase 7:** a 566-byte LZSS dictionary preset took the pilot from 1.10x to 0.93x of the original size (tested, not built).
+- **Phase:** 7. Insert, fit, check (next). Phase 6 is done. The current disc is still a diagnostic marker build.
+- **Translation workflow:** `tools/batches.py` (split/check/merge/fix/lint) over `tools/corpus.py` (translator form of the
+  script), `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box,
+  extra pages by itself) and `tools/insert.py` (bank sizes). Reference docs: `docs/translator-brief.md`,
+  `docs/style-reference.md`, `docs/synopsis.md` + `docs/synopsis/`, `glossary.md`, speaker labels `tbl/speakers.tsv`. After any
+  text change: `lint`, `chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then
+  `tools/review.py story` for each chapter that lost its verdict.
 - **Done:**
   - Phase 0: template filled in, dump pinned in `rom.sha1`, pre-commit hook + guard hook wired, PCSX-Redux QA fork +
     SCPH-5500 BIOS + mkpsxiso, armips, xdelta3 fetched into `tools/`, selfcheck & boot smoke pass.
@@ -64,17 +63,27 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `python -X utf8 tools/check.py` passed 21 tests including identity and 55,684 fixed bytes.
     Three new save-slot strings and 14 runtime-only NPC placeholders bring the editable corpus
     to 24,487 IDs in 43 JSON files. See `work/qa/marker/text.tsv`, `banks.tsv` and `shots/`.
-- **Next:** phase 6. Follow the skill's translation and graphics references. Configure the batch
-  check, glossary, translation and independent Codex review passes, including story and graphics.
+  - Phase 6 (2026-12-30): 24,486 entries in English, `batches.py lint` 0 problems. Codex reviewed every batch and all 64
+    story chapters; every Critical and Important is applied and each chapter has a current `ok`. All 29 textures
+    are drawn in English (`gfx/*.tsv`, `tools/gfx.py`). The phase-1 survey missed Japanese text burned into six movies: replaced
+    by `tools/movies.py` from `tbl/movies.tsv` (`docs/re/movies.md`), opening and prologue watched in the emulator.
+- **Next:** phase 7.
+  - Build the 566-byte LZSS dictionary preset first: English is 5-11% over the banks without it, and the preset took the pilot
+    from 1.10x to 0.93x of the original size (tested, not built). Each script has 10,240 bytes and each bank a hard limit.
+  - Put script, tables, textures (`tools/gfx.py`) and movies (`movies.install(OUT)` after `disc.repack`, about 40 s) into
+    `tools/build.py`.
   - Use `docs/boxes.tsv`, `docs/re/font.md` and `docs/re/text.md`. Account for the 16-cell automatic
     wrap, explicit breaks, page arrow, odd runs, runtime names, fixed-row padding, battle graphics
     and variable-length FF fields. Keep the original source operands in JSON. Apply the two
     out-of-range name fixes on insertion. Preserve the card writer's dynamic fields and tab arrows.
-  - Trial-compress real English early. Each script has 10,240 bytes and each bank has a hard
-    exclusive limit. The repetitive marker fits do not predict the compression of English.
-    Check the short shop category backing strip with actual translations and graphics.
+  - Widen the cut-out rectangles behind the abbreviations in `docs/re/graphics.md` where possible (D4). Check the short shop
+    category backing strip with the real text.
+  - `docs/polish.md` holds the reviewers' deferred Minors. Do that pass before phase 8's first sheet review: each change
+    takes its chapter's verdict away.
 - **Open bugs:** none.
 - **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
-  manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, FMV audio
-  tracks (`ALLMOV.STR`, `S1..S6_2`) for spoken Japanese (check in Phase 6).
-- **Waiting on the user:** nothing.
+  manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, the
+  movies S3, S4, S6_1 and S6_2 with English subtitles in the emulator (only decoded with ffmpeg so far).
+- **Waiting on the user** (not blocking, defaults in use):
+  - D11: the opening movie's Japanese title art stays, with English captions under it. Redraw the art instead?
+  - D10: remarks on the 13-year-olds' bodies and the groping gags are toned down. Keep it so?

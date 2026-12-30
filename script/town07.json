@@ -14578,7 +14578,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]誰のおかげで[color:5]天空魚[color:7]が・・・[n]いや、世界が繁栄（はんえい）していると思っているんだ！！[voice:3]",
-   "en": "Who do they think they've got to thank for the [color:5]sky fish[color:7] thriving... I mean, for the whole WORLD thriving!?",
+   "en": "Who do they think they've got to thank for the [color:5]sky fish[color:7]... I mean, for the whole WORLD thriving!?",
    "status": "done"
   },
   {
@@ -16711,7 +16711,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:0]どや、俺とクイズやらんか？[n]正解したら、その手記やるわ[n]そのかわり・・・[voice:5]",
-   "en": "So how about a little quiz with me? Get it right, and the memoir's yours. But in exchange...",
+   "en": "So how about a little quiz with me? Get it right, and the memoir's yours. But if you lose...",
    "status": "done"
   },
   {
@@ -16720,7 +16720,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:4][voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ひぃー、またや！[n]そのかわり何やの？[n][voice:4]",
-   "en": "Eeek, here we go again! In exchange, whaddaya want, boss?",
+   "en": "Eeek, here we go again! Whaddaya mean, \"if we lose,\" boss?",
    "status": "done"
   },
   {

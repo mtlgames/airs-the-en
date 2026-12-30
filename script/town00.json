@@ -11717,7 +11717,7 @@
    "box": "dialogue",
    "speaker": "0010",
    "jp": "[color:6]セン[n]負けた方が、子分になって。一生、言うことを効くってのはどう？",
-   "en": "How about the losers become our lackeys? Whoever wins gets to boss 'em around for life!",
+   "en": "How 'bout the losers become the winners' lackeys? Gotta do whatever they say for life!",
    "status": "done"
   },
   {
@@ -15380,7 +15380,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]しかし、これをお前が読んでいるということは、父さんのイヤな予感が当たってしまったという事になる。非常に残念でならない・・・",
-   "en": "But if you are reading this, I fear my worst suspicions have been confirmed. I am more sorry than I can say...",
+   "en": "But if you are reading this, it means my worst fears have come true. I am more sorry than I can say...",
    "status": "done"
   },
   {

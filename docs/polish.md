@@ -1,0 +1,306 @@
+- [ ] town00_100_0F02 | Too formal for {girl} | Okay, {hero}, you're up!
+- [ ] town00_102_002E | Capitalize Gou's recurring nickname | Yo, Sleepyhead {hero}!
+- [ ] town00_109_045A | Match Gou's nickname in the callback | I won't let anybody call you Sleepyhead {hero} anymore!
+- [ ] town00_117_07D4 | Letter signature runs into the farewell | I know you'll grow up strong and brave.[n][n]From Azathos
+- [ ] town00_120_01AA | Awkward shift into an unmarked quotation | He asked me to give it to you on your 13th birthday... That's why he left it with me.
+- [ ] town00_131_02CC | Raoul's contraction is hard to read | Head to the plaza after [color:3]PM 0:00[color:7], and the fellow from town hall will give ya one.
+- [ ] town00_138_0A60 | Apology ends abruptly without punctuation | Oh, {hero}. I'm sorry about the Cannonball.
+- [ ] town00_149_018C | Kanro loses her childish pronunciation | "Woh Sky"... [speed:02]What's that?
+- [ ] town00_149_0612 | Kanro pronounces the unfamiliar place name too perfectly | "Haiso Hiwws"... [speed:02]Whewe's that?
+- [ ] town00_151_02DE | Gou's nickname capitalization differs from his passport taunt | Hmph, speak o' the devil and whatever. Oi, Sleepyhead {hero}!
+- [ ] town00_177_0072 | Asks for the winner when the bet is on second place | Say, {hero}. Gimme a tip for tomorrow's race.
+- [ ] town00_214_03EE | Vague wording obscures the Tapler upgrade | Huh, really? That's amazing! Raoul and Edge are going to tune up the Tapler for us, too?
+- [ ] town00_229_0026 | Headline loses the propeller's matchmaking joke | ****** Sky Journal ****** <The Propeller That Played Cupid>
+- [ ] town00_249_0146 | Added "we" implies the rival racers lack a craft | ...Without even a skycraft... Mumble, mumble...
+- [ ] town00_254_01EA | Same vague Tapler wording as the earlier branch | Huh, really? That's amazing! Raoul and Edge are going to tune up the Tapler for us, too?
+- [ ] town00_257_05A0 | Formal phrasing weakens her hesitant confession | Sorry if that bugs you. It's just... I've got high hopes for you, {hero}.
+- [ ] town01_105_004E | Sumit's sudden rudeness sounds bureaucratic | Whoa, hold it right there, you lot. This place is for grown-ups only.
+- [ ] town01_127_0C10 | Curiosity sounds overly formal | What IS this feeling...?
+- [ ] town01_127_1056 | Awkward phrasing dulls his excitement | Huh, what is it? Ohhh! Is it the paperwork for the race? [speed:01]Sure, sure! Lead the way!
+- [ ] town01_127_1262 | Lost hint of karmic payback | It's no use, {hero}. Sad but true, we didn't make it.. Maybe we should've behaved ourselves better.
+- [ ] town01_139_0044 | Race terminology weakens the ominous recollection | Like that accident that killed Azathos. He was in the lead, just short of the finish line... Seems they still don't know what caused it, either...
+- [ ] town01_145_00D4 | Repeated "just" blunts the next punchline | A kid like you, out playing around this late at night. Honestly, you're...
+- [ ] town01_182_00C4 | Awkward explanation of gravite | Like the name says, it's a kind of iron that repels gravity. These floating continents can't do without it, and there's only so much to go around.
+- [ ] town01_213_05F6 | Anger diluted by awkward phrasing | Hey, what's with this article!! Are they talking about US!?
+- [ ] town01_214_0446 | Telegram's reminder is hard to parse | CONGRATULATIONS ON YOUR VICTORY STOP [wait]BY THE WAY HAVE YOU [wait]FORGOTTEN AN IMPORTANT TASK STOP [wait]RAINES
+- [ ] town01_218_0260 | British phrasing and repetitive construction | Grand ceremonies are planned, including a victory party at the finish in Haiso Hills and victory flyovers around the world. It'll be a while yet
+- [ ] town01_238_09FC | Stiff wording weakens affectionate reunion | Seeing how much you've grown, {hero}... What a relief.
+- [ ] town01_240_02E8 | Panic sounds like annoyance | What's going on!?[n]This is no time for a victory party!!
+- [ ] town01_240_0382 | Escape urgency softened | A-Anyway, we'd better get out of here and take to the skyyy, too!!
+- [ ] town01_244_0664 | Awkward repeated dismissal | J-Just shut up...[n]I'm busy. Sorry, but go home.
+- [ ] town01_255_00DA | Wordy announcer buildup | And who takes the crown as the finest pilot in all Floatia!? Which Cannonballer will it be...!?
+- [ ] sky0_113_0464 | Third choice sounds awkward | 'When we looked for Kanro.'[n]'Hmmm...?'[n]'I remember. Dunno him.'
+- [ ] sky0_152_0052 | Repeated phrase sounds unnatural | Everybody's going nuts over the race! All I hear is "the race, the race!" What's so fun about it, anyway?
+- [ ] sky0_167_013C | "Phew" suggests relief during the search | Sigh... Is it that late already?
+- [ ] sky0_167_0234 | Worry about Kanro sounds clinical | I'm still worried about Kanro, but... we'll have to stop looking for now.
+- [ ] sky0_172_0230 | Gou's taunt could be sharper | Hah! Think they're even gonna make it to the start on time? Ah hah hah hah!!
+- [ ] sky0_174_0054 | Stiff comeback weakens the retort | Oh, and who jumped out in front of WHO!?
+- [ ] sky0_176_01C0 | Gliding away understates the mysterious disappearance | But the way it just faded into view,[n]then faded away again... It was like a ghost...
+- [ ] sky0_180_00C6 | Awkward phrasing distracts from his reassurance | Everyone seems to have the wrong idea[n]about us pandas.
+- [ ] sky0_183_01DC | Stilted opening for a friendly pep talk | Everybody's gotta start somewhere.[n]When I first started flying,[n]I was absolutely terrible, let me tell you!
+- [ ] sky0_187_00B0 | Unreadable laugh blunts her smug delight | Hee hee hee...[n]And we're going to be IN that Cannonball, so let's face it, we're the stars!!
+- [ ] town02_116_01E2 | Awkward urgency | Now hurry after that child!!
+- [ ] town02_120_110E | Repetition blunts her outburst | How! Many! Times! [speed:02]Do I have to tell you it's MINE!?
+- [ ] town02_125_09FC | Loses the verbal echo of Ceylon's confession | Even I can face her father and ask him properly when it's for someone I care about.
+- [ ] town02_125_0A80 | Restore Ceylon's repeated wording | Because I care about you, Karen, just as much as your father does...
+- [ ] town02_131_02BA | Road farewell feels misplaced at the Dock | Thank you, mister! Have a safe trip!
+- [ ] town02_132_07EE | Habitual "eh" weakens the mournful ending | Even now, that thief ship must be floating all alone in the sky, waiting for a master who'll never come home...
+- [ ] town15_115_00C6 | Raoul echoes Gou's signature scolding | Oi! Less chatter, more work, m'boy!
+- [ ] town15_115_027E | Makes the inherited trait more explicit than the Japanese | ...Heh heh heh, is that so? Like parents, like kids, eh? Runs in the blood, I reckon.
+- [ ] town15_123_0310 | Kanro's "wet me wide" distracts from her plea | Big Bwother![speed:04] Can I go up in your sky-cwaft, pwease?
+- [ ] town15_128_0214 | Interrupted farewell loses its completed counterpart's wording | Here you go. Hope to see you...
+- [ ] town15_142_0136 | Awkward double negative weakens Amur's mounting worry | Something must be wrong... It isn't like her to stay out this late...
+- [ ] town15_151_0560 | Awkward registration phrasing | Well, for starters, don't go oversleepin' and missin' the entry deadline!
+- [ ] town15_174_01BC | Unnatural "late for the entry" | What now? If you dawdle, we'll miss the entry deadline!
+- [ ] town15_174_03E0 | Unnatural "late for the entry" | What do we do, {hero}? We're gonna miss the entry deadline. Let's just get to the dock for now!
+- [ ] town15_196_0510 | Maternal slip could land more clearly | H-hey, no way! Cut it out, Mom... I mean, Director![speed:05] [speed:02]Honestly!
+- [ ] town15_197_0388 | Same maternal slip in alternate branch | H-hey, no way! Cut it out, Mom... I mean, Director![speed:06] [speed:02]Honestly!
+- [ ] town15_221_0212 | Sui's sleepy suggestion sounds stiff | Let's turn in early so we're ready for tomorrow... Mumble, mumble...
+- [ ] town15_241_0044 | Awkward timing phrase | You two need money for the race too, right, {hero}? Why not go ask tomorrow?
+- [ ] town15_241_03AC | Same awkward timing phrase | Then why not go tomorrow? Today's my last day, see.
+- [ ] town15_246_000A | Stretched spelling changes Edge's pronunciation | Eeeedge!! Eeeedge!!
+- [ ] town03_103_001E | Stiff wording dulls her excitement | Wow, everybody looks so tough! [voice:5][wait][voice:0]Just a little longer and we're off!!
+- [ ] town03_123_002E | Unnatural opening for the Shady Man | Sure takin' your sweet time, ain't ya? ...Don't tell me you're in cahoots with Dorozov's bunch, cheatin' again?
+- [ ] town03_123_00A6 | Same awkward opening in friendly branch | Sure takin' your sweet time, ain't ya? ...Don't tell me you're droppin' out already? Hang in there, I'm rootin' for ya!
+- [ ] town03_127_1014 | Repeated “first” sounds mechanical | Yes, let's! First stop, [color:1]South Island[color:7]...
+- [ ] town03_136_019A | Adds an unsupported all-time record | You're on the youngest team! [name:A][name:B]... [name:A][name:B]...
+- [ ] town03_168_0CA6 | Spell shout sounds like a sneeze | Just leave it to me. [voice:2][wait][voice:0]Rompa-rumpa... hi-YAH!
+- [ ] town03_169_07F0 | Missing punch on the appetite gag | Good grief, what an appetite!
+- [ ] town03_170_0F0E | Uncertainty sounds like an obligation | She still lives on that lonely isle in the High Sky... at least, I think she does. Someday I may need to go back there and take {hero} with me.
+- [ ] town03_173_00A6 | Awkward phrasing blunts Dorozov's welcome | Well, are you enjoying yourselves? Quite a bash, isn't it...?
+- [ ] town03_194_00B0 | Rush seems to start during sleep | Once we wake up, I bet it'll be a mad rush right up to the start.
+- [ ] town03_198_04F2 | Gratitude becomes a pleasantry | Thanks as always, booooss!!
+- [ ] town03_198_0A18 | Unwarranted praise softens her impatience | Hey! Then you go look over THERE!!
+- [ ] town03_199_04E6 | Awkward repetition of "now" | Aah... [speed:15] [speed:01]What do I do now... [wait]We've gone and made Santami-san mad...
+- [ ] town03_199_0836 | Stiff phrasing dulls his sudden inspiration | You're taking Santami's place as our model!
+- [ ] sky1_146_02F6 | Mother’s guilt becomes certainty Sen cannot forgive | She knows what she did was unforgivable, but she wants you to know how sorry she is...
+- [ ] sky1_146_03C8 | Shiki sounds unusually folksy | Yeah, yeah! That's real convenient for her, huh!!
+- [ ] sky1_170_06A8 | Tangled phrasing weakens the mother's dilemma | She'd lost her home and everything she owned. Better for someone to take her little girl in than for them both to end up on the street...
+- [ ] sky1_170_06F2 | Unnatural expression breaks the woman's gentle voice | That's how she saw it, I suppose. She's the sort who worries herself sick over things...
+- [ ] sky1_172_03F6 | Awkward cutoff in Alfred's outburst | What are you doin...[speed:20] [screen:0] Ah! [speed:01]I do beg your pardon.
+- [ ] sky1_195_011A | Fei's punchline quotes different wording | Oh, give me a break... Jeez! WE got it, understand?
+- [ ] sky1_204_01A0 | Resigned self-pep talk sounds incidental | It's all for that [color:5]sky fish[color:7]...
+- [ ] sky1_205_069C | Old-Timer's repeated phrasing sounds stilted | Still, doing the obvious as a matter of course... Well, that can be mighty hard.
+- [ ] sky1_206_0284 | Loses the company-man joke | That's the trouble with bein' a company man, ain't it?
+- [ ] sky1_209_039E | Alfred sounds unusually stiff | And the top five racers on this leg [speed:01]have already checked in, folks!
+- [ ] town05_103_05AE | Sounds like check-out has closed | Huh? You lot are STILL here?[n]You could've checked out ages ago!
+- [ ] town05_108_002E | Awkward repeated first | Ah, well done, my friends![n]Your very first check-in![n]Congratulations!!
+- [ ] town05_114_0210 | Jennifer's urgency feels muted | What's wrong?[n]Do you two really have time to sit around here taking it easy?
+- [ ] town05_115_06CE | Overly formal for {girl} | Hey![n]Somebody just went flying past us, didn't they!?
+- [ ] town05_116_0218 | Stiff wording in heartfelt letter | I sure didn't come here to cozy up to Panther. I just wanted to see what I could do. It didn't have to be Haiso.
+- [ ] town05_116_1306 | Same letter wording | I sure didn't come here to cozy up to Panther.[n]I just wanted to see what I could do. It didn't have to be Haiso.
+- [ ] town05_118_1690 | Sounds like quitting for the evening | I ain't been feelin' so good lately, neither.[n]Maybe it's about time I hung up my hoe for good...
+- [ ] town05_139_01B4 | Missed opportunity sounds like a current offer | Ahhh... If only I'd gotten one look at them, even in a photo... I'd have paid good money for one. I'd even trade a [color:5]sky fish[color:7] for one.
+- [ ] town05_142_062C | "My precious" makes the near-confession sound comic | Hang in there, {hero}! [voice:4][wait][voice:0]What did you do that for!? How dare you hurt him! He's so important to me...
+- [ ] town05_144_0FA2 | Wild Boy's confession turns stiff | ...Besides, I've got no right to face her now[speed:20]. [speed:02]I turned my back on this place once.
+- [ ] town05_151_04AE | Awkward break in Boltz's boast | If I can't even beat the likes of you...
+- [ ] town05_163_0B3E | Panic sounds more like a sigh | Wh-wh-what do we do...?
+- [ ] town05_166_18A0 | Stiff wording for the rude checker | And once that time rolls around, get back here and check out, got it?
+- [ ] town05_170_036A | "Oh well" sounds dismissive after admitting fault | Well, we'd better get these photos delivered.
+- [ ] town05_170_03FA | Same dismissive tone in alternate branch | Well, we'd better go take pictures of that wrecked thief craft.
+- [ ] town05_171_014E | Jennifer sounds unusually formal | What are you talking about? I'm fine! These two came to rescue me, you know. Now thank them properly!
+- [ ] town05_171_02EC | Wild Boy repeats his unfinished promise | Thanks. I owe you one. Someday, I swear I'll...
+- [ ] town05_171_038E | Awkward farewell after the reunion | Well, we'll leave you two alone to catch up. Take all the time you want!
+- [ ] town05_174_04FE | Extra dialect distracts from Apode's signature | We're in 1st place, of course, doh!! Gushishishi!
+- [ ] town05_179_01DA | Awkward delivery instructions | So I'd like you to make one more delivery. Get my teacher's next batch of negatives there in time for tomorrow's evening edition.
+- [ ] town05_179_0510 | Awkward delivery instructions | So I'd like you to make one more delivery. Get my teacher's next batch of negatives there in time for tomorrow's morning edition.
+- [ ] town05_199_0BA0 | Unclear check-out timing | Also, once it's time to start, please come back here and check out.
+- [ ] town05_199_18BC | Unclear check-out timing | And once it's time to start, get back here and check out, got it?
+- [ ] sky2_149_01B4 | Gen's "Blimey" sounds forced here | Right you are. Give 'er full throttle, lads!!
+- [ ] sky2_155_015E | Awkward transition from her rebellious past | And you lot? You're everything we fought against.
+- [ ] sky2_164_0100 | Alfred's broadcast phrasing is stiff | From my vantage point here on the [color:2]northwest side of [color:1]South Island[color:7],
+- [ ] sky2_166_000A | A whole loaf weakens the exhaustion gag | Hff, puff... Th-There... hahh... I've finally burned off... phew... one little hikara wheat roll.
+- [ ] sky2_172_019C | Jennifer sounds clinical about her village's suffering | Now we're all struggling to get by. Even the land's starting to crumble away... What on earth is happening?
+- [ ] sky2_191_014A | Ceylon sounds unusually long-winded | It'll be fine... Just don't let what everybody else is doing get to you, okay?
+- [ ] sky2_192_02F0 | "Friends" softens the accusation of complicity | I don't know what's going on, but everybody thinks we're in cahoots with the Panther Company!
+- [ ] sky2_196_00FE | Redundancy slows the anniversary joke | Then... the first night we spent together?
+- [ ] sky2_216_0326 | Outraged squeal reads as fear | Grrr, what's WITH her!? She's the one dumping garbage! Who does she think she is!!
+- [ ] sky2_224_02C6 | Slightly stiff for {girl} | ...Oh, fiiine. What do you say, {hero}?
+- [ ] sky2_225_010A | Blurs who took the photograph | Don't worry, I took it for you.
+- [ ] sky2_227_00DA | Awkward bazaar introduction | This whole area's one big bazaar right now. Ya name it, we got it!
+- [ ] sky2_227_0602 | Sounds relieved instead of worried | Sigh... Now we're in a bind. What should we do, {hero}?
+- [ ] town06_109_0848 | Awkward phrasing weakens Quasar's accusation | You even used your position as race organizers to get them into the race...
+- [ ] town06_112_100C | Unnatural cutoff in the butler's confession | I searched everywhere in a panic, but there was no sign of the young masters...
+- [ ] town06_112_104E | Overly formal dismissal jars with self-reproach | They fired me after that, and now I'm nothing but a drunken old codger, see... Hic.
+- [ ] town06_115_059A | Repetitive wording sounds mechanical | The info shop changes its stock all the time, so it pays to peek in often.
+- [ ] town06_125_00F6 | “Hers” weakens the food misunderstanding | Myanchori's the best! One cute little wiggle and I just can't look away!
+- [ ] town06_129_0628 | “Nearest and dearest” obscures the show-tent insider clue | I haven't flown it in decades. Only someone really close to us here at the tent would even know about it.
+- [ ] town06_130_04C4 | Loses the Oil Seller's affection for the Manager | I bet he's having the time of his life tonight.
+- [ ] town06_156_0E94 | Ambiguous comparison with Shiki | We're not as good at digging up info as Shiki-chan. We haven't found out very buch.
+- [ ] town06_159_02EA | Impersonal delivery of mother's message | Come ON, it's true! She asked me to pass it on to her daughter...
+- [ ] town06_162_01E4 | Understates the old man's exhaustion | I'm glad he's trying so hard now, but... he looked even more worn out than before, and so sad.
+- [ ] town06_170_0478 | Checker’s taunt sounds stilted | Believe every scrap of [color:4]info[color:7] you hear and make one wrong move, and you're in big trouble. Like they say, "Beware of [color:4]info[color:7]."
+- [ ] town06_170_0918 | Redundant hearsay weakens the reveal | The Lovects are one of the "Trinity" that has supported Floatia from the shadows since ancient times... Or so I have heard.
+- [ ] town06_179_07B8 | Uncertain fifth-place cheer loses its question | Yippee, yippeee!? We did it, {hero}!!
+- [ ] sky3_152_07B2 | Angry shriek sounds frightened | Grrrr!! He always has to have the last word!! Is my temper really that bad?
+- [ ] sky3_161_0728 | Obvious second insult spoils the delayed reaction | Such a generous waistline, such lovely posture. Simply splendid, la.
+- [ ] sky3_169_0790 | Alfred's self-reproach sounds unfinished | Aah, how could I fall for that!? Listen, you two... This is hush money...
+- [ ] sky3_193_0158 | Awkward shift from Trula to the area | But lately this area's started sinking... Beats me what's going on.
+- [ ] sky3_196_00F0 | Revival sounds like resurrection despite Trula sleeping | [color:2]Trula[color:7]'s awake! It's the change in temperature from the area sinking so fast!
+- [ ] sky3_196_0158 | Stilted phrasing weakens the alarm | The ice melted and exposed [color:2]Trula[color:7] to the air! That's what did it!
+- [ ] sky3_196_01D2 | Match the awakening imagery | Deep down, I always hoped you would awaken.
+- [ ] sky3_201_04DA | Moves the painful revelation past the hesitation | Your mother thought you were already dead...
+- [ ] sky3_201_0514 | Restore the girl's hesitant qualification | ...At least, that's how it sounded.
+- [ ] sky3_211_005E | Loses Rompaltan's mock redesign joke | And that's quite a makeover you gave your skycraft, too!
+- [ ] sky3_217_038C | Identifies the child as a boy prematurely | The family had a little one, just three years old. Azathos took a real shine to the little tyke.
+- [ ] sky3_217_088A | Keeps the child's identity open until the reunion | Azathos swooped in for the rescue with a split second to spare! Some of the finest flying you ever saw!
+- [ ] sky3_238_02EC | Stiff phrasing for {girl} | I guess since it can't tell you what it wants, it decided to show you instead!
+- [ ] sky3_238_0530 | Awkward expression of surprise | What!? This boy's a Lovect!?
+- [ ] sky3_249_01AE | Awkward boast | I saw her land on [color:1]Ashepka[color:7] with my own two eyes!!
+- [ ] sky3_252_033E | Bossy Woman sounds too formal | Nah, they're pretty far off by now. That cry's getting fainter.
+- [ ] sky3_253_00FE | Unnatural accusation | You kids really think I'd fall for a lie like that...?
+- [ ] town07_100_063C | Awkward victory announcement | Way to go, {hero}! You're the first to check in!!
+- [ ] town07_104_04BE | Calling {pet} "it" sounds detached | Oh, {pet} just got vaccinated, so... maybe... that's why...? Ah ha ha ha haaa!! ...*sigh*
+- [ ] town07_109_00C8 | Awkward break weakens the plea | Hang in there, {pet}!!
+- [ ] town07_120_0158 | Stiff address compared with Tetsu's later dialogue | G-Gen, we'll be in real trouble if we don't hurry!
+- [ ] town07_146_01F4 | House clue reads awkwardly | Across the river were 4 big houses. Of the two on the left, the one on the right was the boy's.
+- [ ] town07_147_02A8 | Keep repeated house clue identical | Across the river were 4 big houses. Of the two on the left, the one on the right was the boy's.
+- [ ] town07_159_01F8 | Awkward phrasing blunts Lowei's admiration | I like you, pipsqueak! You got a lotta guts for a kid your age!
+- [ ] town07_167_000A | Numeral sounds unnatural in conversation | You're only the second person the boss has ever taken to like this!
+- [ ] town07_171_003A | Match Lowei's tender farewell in 020C | Now get goin'!! No clownin' around out there! [speed:05]Hang in there, kid...
+- [ ] town07_171_098E | Uncertainty sounds like an obligation | She still lives on that lonely isle in the High Sky... or so I believe. Someday I may need to go back there and take {hero} with me.
+- [ ] town07_171_0A2C | Casual aside weakens the memoir's solemnity | But until then, I shall avoid contacting her. As long as each of us has a mission we have been saddled with (I choose those words deliberately),
+- [ ] town07_192_05BA | Stretched vowel changes pronunciation | We can't do the tune-up without the whole set!
+- [ ] town07_200_016A | Awkward grabbing line needs further softening | Hey! Watch it!! Hands off!! Creep!! Weirdo!! Dummy!!
+- [ ] town07_211_02CA | Marriageable age sounds too adult for {girl} | Now, then... Where's that rude woman? I'm going to demand a fortune in compensation! Why, I haven't even gotten married yet, and...
+- [ ] town07_213_011E | Stilted phrasing weakens the father's plea | But please, all of you... If there's one thing I want you to remember, it's how deeply a parent loves their child...
+- [ ] town07_230_005E | Ceylon sounds unusually brash | Mmm, come on, what can we do? He says it's the wrong one.
+- [ ] town07_262_00B0 | Gen sounds too measured during the chase | Quick, let's split up, mates!!
+- [ ] sky4_160_0E96 | Alfred's whiny protest loses the accusation of blackmail | Grrr! Taking advantage of my one little weakness...
+- [ ] sky4_163_054E | "Foot soldiers" loses Raines's contempt for Panther's pilots | ...Hmph. I need no help against Panther's riffraff. Very well, but see that you do not slow me down.
+- [ ] sky4_172_07FC | "Just plain mean" softens the terrifying reputation behind the next exchange | Once she gets mad, she's cold as ice and doesn't show a lick of mercy.
+- [ ] sky4_174_0526 | Literal sleep idiom weakens Raines's dismissal of surrender | You must be dreaming. Now, have at you!
+- [ ] sky4_179_0348 | Redundant chase wording | We've gotta hurry and catch them somehow...
+- [ ] sky4_198_0262 | Awkward phrasing for Cantar | Do play fair for once, darlings!!
+- [ ] sky4_201_0378 | Fei's lisp makes "thtrange" hard to read | I looked away for a thecond. I hit thomething weird! Agagaga...
+- [ ] sky4_202_0286 | Boltz's one-sided rivalry less apparent | Hey, Boltz? I don't think Quasar's quite as eager to fight you as...
+- [ ] sky4_208_0076 | Awkward description of back pain | Would there be a hospital hereabouts, eh? My back's been acting up something awful.
+- [ ] town10_111_0BB4 | Unnatural description of threatening horns | ...Wh-What is this? Why are you all lowering your horns at me...? E-Eeeek, somebody help meee!!
+- [ ] town10_111_0F86 | Match Cantar's earlier frustrated cry | Aaargh! I'm r..ht he..., d..r..ng...
+- [ ] town10_112_0126 | Cartoonish sob undercuts genuine grief | Uuugh... *sob*...
+- [ ] town10_115_009C | Foreman's complaint sounds awkward | At this rate, we'll never get any work done. The rubble freighters just aren't showing up.
+- [ ] town10_122_0308 | Malbert sounds unusually stiff | See you in [color:1]Welcand[color:7], then, my friends. Assuming you don't get disqualified!
+- [ ] town10_162_02B8 | Awkward phrasing in the treasure hunter's boast | The dazzling gleam of golden light! Ahh, my mouth waters just thinking about it. Every last treasure that sleeps in Floatia shall be mine!!
+- [ ] town10_175_0130 | Garbled moo pun weakens Muchas's triumph | Now the rule of the Spartan nobles is secure. We have nothing mooore to fear! Gwah hah hah!
+- [ ] town10_187_0070 | Unidiomatic newspaper description | The Yapunya Crusaders, a self-proclaimed band of heroes, have formed to drive the Tiger Mafia out of Yapunya and rebuild the town from scratch.
+- [ ] town10_194_0670 | Unclear switch back to the hauler's friend | So[speed:15]... [speed:01]go ahead and set it up, pal!
+- [ ] town10_201_019C | Stilted pursuit command | {hero}! [voice:3][wait][voice:0]We're going, too! [voice:3][wait][voice:0]Take us up!!
+- [ ] town10_202_03EE | Sounds like a joint marriage proposal | I got two marriage proposals at once, and so...
+- [ ] town10_202_0526 | Loses the setup for her next defense | Oh, wait! I know it sounds silly, but hear me out...
+- [ ] town10_203_00A4 | Formal phrasing weakens her urgency | Come on, {hero}! [speed:01]We've gotta get her to the hospital [speed:01]right now!!
+- [ ] sky5_129_020C | Awkward proverb and stray comma | You said it, {hero}. [speed:01]Sometimes you win by running away!
+- [ ] sky5_161_0374 | Sounds dismissive of the birth | Oh, hey, that story you were telling us! You never finished it...
+- [ ] sky5_174_02E0 | Awkward comparison with one softie | Awful things...? Look, we're just not as softhearted as you are, Muhada.
+- [ ] sky5_174_040E | Apology sounds like a demand for agreement | I didn't mean it that way, honest... Muhada?
+- [ ] sky5_174_0B8A | Stretched grief risks sounding sarcastic | Did you hear about Cantar-san...? Ohhh, it's just heartbreaking...
+- [ ] sky5_175_0190 | Disgust comes before she learns he followed them | Wait, how'd you know about that?
+- [ ] sky5_176_0242 | Lisp obscures the face joke | Why are you mad? Your face lookth like a [color:5]sky fish[color:7]!!
+- [ ] sky5_187_066A | Awkward phrasing weakens Bakarazzi's mock outrage | ...Still, my, how dreadful. Race or no race, you two seem bent on turning the masses against you.
+- [ ] sky5_194_03E0 | Reply contradicts the preceding question | Yeah. I was just a little kid.
+- [ ] sky5_235_00C2 | Awkward interruption | Ah!! [voice:3][wait][voice:0]We have to check out!
+- [ ] sky5_236_0390 | Awkward tag weakens the joke | Sorry, {pet}. You're right! The THREE of us are gonna win!
+- [ ] sky5_240_06E6 | Makes the sacrifice explicit too soon | He fought to keep his lord alive, never knowing the man was doomed.
+- [ ] sky5_240_0A62 | Stilted memoir weakens the coming outburst | Still, to think that wretch Muchas had planned it all so carefully... For a pack of greedy curs, they have done rather well, perhaps...
+- [ ] sky5_244_0538 | Apode loses his verbal tic | Ah, it's {hero} and the others, doh!
+- [ ] sky5_247_00B4 | Command punctuated as a question | Identify yourselves! Are you with Panther?
+- [ ] sky5_253_0108 | Stiff phrasing blunts her frustration | Aaargh, I'm so MAD!! He still got away!
+- [ ] sky5_253_01EC | Same stiffness in the subdued branch | Jeez... He got away after all.
+- [ ] town08_115_0A74 | Assam's repeated phrase loses its echo | Do you know how worried I was!? If I lost you, too...
+- [ ] town08_120_0520 | Awkward trailing phrase in {girl}'s voice | Oh, great. There he goes already...
+- [ ] town08_121_0A62 | Stiff wording weakens Assam's anger | Don't tell me you've forgotten how much we've already sacrificed for that magic!
+- [ ] town08_132_02EC | Spell sounds like hesitation | Uhhhmmm...
+- [ ] town08_133_084C | Stiff phrasing in Azathos's farewell | The warmth of a family, something I never quite had enough of... And how wonderful, how vast this great sky is...
+- [ ] town08_138_00A8 | Slightly formal for {girl} | Only magic could've made something this wonderful happen.
+- [ ] town08_149_016A | Wordy punchline blunts the joke | Apparently, they're just camera flashes from photographers chasing a scoop.
+- [ ] town09_107_033A | Stilted phrasing weakens the father hint | Truly, what a noisy girl. Always spoiling for a fight. Just like your father!
+- [ ] town09_107_0540 | Comic-sounding cry undercuts the shock | Gah! It cannot be!
+- [ ] town09_107_0840 | Awkward correction before the ship reveal | No. I shall give it back.
+- [ ] town04_120_0350 | Stray speaker label and inconsistent Guuya cry | [color:6]Gyaugu! Goh-goh![color:7] Bagigi, kuwaaa!!
+- [ ] town04_120_0B2A | Stray speaker label interrupts the exchange | Sure looks that way.
+- [ ] town04_120_0C12 | Stray speaker label breaks the girl's retort | [color:6]Geez, don't you trust anybody?![color:7] Look, we...
+- [ ] town11_103_0970 | Comic squeal weakens her distress | Aaaagh!! {hero}, I can't take it anymore!!
+- [ ] town13_110_0170 | Raines sounds unusually slangy | Heh heh heh... [voice:0]Bold words are easy on the ground!
+- [ ] town13_119_000A | Stiff phrasing for {girl} | Well then... Let's take them up on their offer and spend the night here.
+- [ ] town13_119_0E0C | Awkward false start weakens Leila's slip | Mama... [speed:01]Oh! [speed:02]I mean, Raines... She never tells me anything about the past.
+- [ ] town13_120_00D6 | Same stiff phrasing in alternate branch | How about we take them up on their offer and stay here tonight? ...Okay?
+- [ ] town13_122_02E4 | Suggests ignoring Leila while she spoke | No, actually... {hero} didn't... He didn't hear her out.
+- [ ] town13_122_12DC | Colloquial wording weakens Raines's solemn warning | The McIntyres have perverted their mission... But you two may be able to set it right.
+- [ ] town13_124_0F1C | Sharpen Gen's taxi gag | Cor, that's brilliant![n][color:1]Roppand[color:7], guv, and step on it!
+- [ ] town13_129_05EA | Stiff backpedaling after insulting Raines | Oh, no...[n]I-I didn't mean any of that stuff I just yelled! I mean, um...
+- [ ] town14_113_0384 | The slip almost sounds like a name | It's Gou! He's on a rampage! He turned up at Amur's orphanage yesterday, and Mom... I mean, the Director let him stay the night, but...
+- [ ] town14_119_04A4 | Awkward wording dulls her admiration | You seem so much more grown-up lately, {hero}. [voice:2][wait]...Well, see you!!
+- [ ] town14_127_0652 | Unnatural cutoff in Amur's distress | Gou!! How can you say such a thing...?
+- [ ] town14_136_000A | "What a pickle" undercuts her fear | Oh, what'll we do, dearie? What'll we do? Ahh, I don't want to die yet. This bit that's left won't fall too, will it...?
+- [ ] town14_142_0064 | Stiff idiom weakens Dripolly's reassurance | Well, you see, you both said things in the heat of the moment... didn't you?
+- [ ] town14_157_0D60 | Forced "man" after Raoul's name | Haah, haah, it's there, it's there!! Just like you said, Raoul! Something unbelievable turned uuup!!
+- [ ] town14_158_0052 | Edge's radio line sounds awkward | Aw, so you're heading off again, huh? You bet we'll be following all your adventures on the radio, {hero}!
+- [ ] town14_168_010C | Unintentionally dismissive of the other racers | Whoa, everybody's here! But where's Dorozov and his bunch? They're the ones we're all waiting for...
+- [ ] town14_170_06AA | Repeated "to" blunts the accusation | And you'll stoop to any dirty trick to get it!
+- [ ] town14_180_051E | Implies several dangerous gates | And the Lovects, with that special gift for flyin' in their blood, must've been given the most dangerous job of all, openin' Kadath Gate.
+- [ ] town14_181_02AE | Awkward phrasing weakens the teasing | To raise a kid who's as much trouble as {hero}, of all people! Ahahaha!
+- [ ] town14_186_13F2 | Sounds like physically abducting customers | They were on a roll. They used every dirty trick there was to muscle in on everyone else's customers, and they grew in no time at all.
+- [ ] sky6_160_009C | Awkward cutoff weakens the accusation | So that was your plan all along! That story about delivering it to somebody was a lie! You just wanted us to sneak that bomb onto the military base...
+- [ ] sky6_161_04C8 | Clumsy phrasing dulls Gou's bravado | Well, soon as the race is over, I'm dumpin' him off somewhere.
+- [ ] sky6_199_006C | Dorozov's anguished second cry trails off | My... My [color:1]Haiso Hills[color:7]! My [color:1]Haiso Hills[color:7]!!
+- [ ] sky6_204_02CE | Awkward command weakens comic frustration | Whaaat!! Think harder! Where'd you leave it!?
+- [ ] town12_117_0472 | Awkward timing setup | Sorry! Misha didn't mean any harm. I just had to get the timing right.
+- [ ] town12_127_009E | Unnatural phrasing for Quasar | So we put on a little act and play to his ego. Only thing is, we have to lure Boltz back here first...
+- [ ] town12_130_0276 | Sleepy trailing-off lands mid-sentence | Znnnork, znnnork... Just what I'd expect from Paroparo-sa... Mumble, mumble...
+- [ ] town12_130_0398 | Odd idiom obscures self-deprecating joke | Hey, what are you tryin' to pull? Too bad for you, I'm too thickheaded for cheap tricks like that to work on me!
+- [ ] town12_134_117E | Clinical wording in Gou's farewell | Tell 'er she may not be my real ma, but the love she gave me was real!!
+- [ ] town12_138_0034 | Awkward newspaper headline | ***** Today's Front Page ***** <Annasend's Miraculous Rise>
+- [ ] museum_129_0010 | Paroparo's earlier compliment loses its echo | Father... I'm so sorry I did this to your taxi... [n]But [color:6]Paroparo[color:7]-san says, "Looks even sharper this way, pal!"...
+- [ ] museum_145_0010 | Propeller sounds like it's doing the hugging | Men are all about [color:4]power[color:7], darling! Where's a man with the strength of this mighty propeller to sweep me into his arms?...
+- [ ] museum_245_0010 | Raines's ancestral pride sounds too casual | What do you think of this ship, passed down through generations?[n]One night, he and I were alone aboard her... Our first and last...
+- [ ] C462800_0CE4 | Sounds like he physically dropped the boys | A man seeks two lost boys. They fell from a craft when he wasn't watching. No bodies were found. The brothers, Juu and Sui, would now be about 13 if alive.
+- [ ] C462800_198C | Weakens the recurring heartbeat motif | By fools' folly fell Mother Sasra. Reborn beyond time... the end of the beginning, the beginning of the end... The heartbeat that swells every ten years is stilled, the duty done.
+- [ ] C462800_1C5C | Father's failure loses its punchline | Machumachu spouts corny lines without a blush. Turns out he got them all from his father, a romance novelist who couldn't sell a book.
+- [ ] C462800_3A98 | Loses the explicit REALA wordplay | Roppand's Leela Castle stands lordless. The once-great Leela nobles fell to a vile trick by their vassals, the Spartan nobles. Leela, written "REALA," means "of truth."
+- [ ] C462800_3B4C | Drops the continent comparison and hardens a rumor | The ghost ship Nyatep carries the dead from beyond the light. Thousands of km long, it could pass for a continent. One man claims he saw his late wife aboard. Others call it an illusion...
+- [ ] C462800_4EFC | Repeats the misleading accident wording | Ten years ago, the children fell when he wasn't watching. So began that butler's years of torment. And to think those children were none other than Juu and Sui!
+- [ ] E09BB2C_01A4 | Japanese also contradicts Scrap 3's unknown authorship | Memoir Scrap 3. The author's identity is unknown.
+- [ ] E09FBC8_0100 | Inconsistent Starsian demonym | Starsian Soldier
+- [ ] E0979FC_0012 | Drops the default craft's Jr designation | Tapler Jr
+- [ ] E0B2324_0138 | Loses the hometown reference | Welcand
+- [ ] E09B424_05E8 | Formal warning breaks the chatty save voice | Don't pull out the MEMORY CARD[n]while I'm saving!
+- [ ] E09B424_06C0 | Same shift into formal system language | Don't swap the MEMORY CARD[n]while I'm saving!
+- [ ] E09B424_08DC | Same shift into formal system language | Don't pull out the MEMORY CARD[n]while I'm formatting!
+- [ ] town00_138_0A60 | Missing punctuation at apology break | Oh, {hero}. I'm sorry about the Cannonball.
+- [ ] town00_172_0044 | Homophone joke loses the flying image | Huh!? No, I didn't say a KNIGHT was flying!
+- [ ] town00_177_0072 | Asks for winner before requesting second place | Say, {hero}. Give me a tip for tomorrow's race.
+- [ ] town00_189_00A2 | Adjacent speed codes erase hesitant pause | Here[speed:05]... [speed:01]A present.[speed:05] [speed:01]It's just an [color:3]alarm clock[color:7], but I think you'll find it really useful.
+- [ ] town00_211_037E | Adjacent speed codes erase suppressed laugh beat | ...Pfft,[speed:05] [speed:01]ahahahaha!
+- [ ] town00_229_0070 | Column title loses its quotation marks | "The One I Can't Forget" is my first love, whom I met one night exactly 2 years ago.
+- [ ] town00_229_00D6 | Awkward phrasing obscures the writer's excitement | I'd just gotten my passport, and in the skycraft my father had bought me, I finally set off on the night flight I'd always dreamed of.
+- [ ] town00_229_04D2 | Editor's punchline could be sharper | ...So writes a 21-year-old office worker from Lafran. Well, that was just an excuse to brag about her boyfriend. See you next time!
+- [ ] town00_233_0142 | Stiff phrasing weakens the tribute to Azathos | To this day, I have never seen a pilot who could surpass him. Such strength of heart, and such kindness... He was a true ace pilot.
+- [ ] town00_245_0174 | Same tribute should match across scenes | To this day, I have never seen a pilot who could surpass him. Such strength of heart, and such kindness... He was a true ace pilot.
+- [ ] town00_257_05A0 | Sounds parental during a vulnerable confession | Sorry if that bugs you. But I really do believe in you, {hero}.
+- [ ] sky3_152_030C | Insult weakens Cantar's comeback about being ladylike | Grr... Hmph, fine! Be that way! Some lady YOU are!!
+- [ ] sky3_152_07B2 | Frightened squeal instead of angry shriek | Aaargh!! He always has to have the last word!! Is my personality really that bad?
+- [ ] sky3_161_0728 | Obvious insult spoils the delayed double take | Such a generous waistline, such lovely posture. Simply splendid, la.
+- [ ] sky3_166_0112 | Juu loses his Scots voice | Waaah!! It's {hero} an' the rest o' them!!
+- [ ] sky3_213_00DE | A startled twitch becomes a spoken squeak | Twitch!
+- [ ] sky3_217_038C | Identifies the child as a boy earlier than the Japanese | They had a little one, just three years old, and Azathos took a real shine to the child.
+- [ ] sky3_217_07AC | Awkward phrasing dulls the sudden danger | For a moment, they thought they'd made it. Then the impact rocked the skycraft and flung the child right out!
+- [ ] sky3_236_008C | Loses the contrast with Domit's deception | Then... where's the real old man, lad?
+- [ ] sky3_243_03C4 | “Goner” suggests the fish has died | So much for getting that [color:5]sky fish[color:7], huh?
+- [ ] town07_211_02CA | Marriageable age sounds odd at thirteen | Now, then... Where's that rude woman? I'm going to demand a fortune in compensation! Why, I haven't even gotten married yet, and...
+- [ ] town07_230_005E | Ceylon sounds more like Paroparo | Mmm... What can we do? He says it's the wrong kind.
+- [ ] town07_230_02E0 | Unnatural protest from Karen | No, wait a minute... Stop tugging on my clothes!
+- [ ] town07_246_056A | Masa's escape sounds too effortless | We've managed to stay one step ahead of 'em so far. But this is a checkpoint, so we're stuuuck here!
+- [ ] town07_248_0312 | Taipo sounds too familiar with his superior | Uh-oh... Shorry, shir.
+- [ ] town07_259_03B8 | Loses the flustered repetition | WHAT!? How!? What's... What's something like that doing HERE!?
+- [ ] town07_262_00B0 | Wordy for a frantic escape | Quick, mates! We'd best split up!!
+- [ ] sky6_160_04C6 | The girl's personal grief gets lost in the unfinished sentence | ...I might've just lost one of my best friends...[n]No... Even Boltz, deep down...
+- [ ] sky6_161_04C8 | Gou's parting jab sounds awkward | Well, soon as the race is over, I'm dumpin' him off somewhere.
+- [ ] sky6_199_006C | Dorozov's anguished second cry trails off too quietly | My... My [color:1]Haiso Hills[color:7]! [color:1]Haiso Hills[color:7]!!
+- [ ] sky6_199_0814 | "Those males" sounds clinical at the turning point | I must set those male sky fish free...
+- [ ] museum_113_0010 | Dorozov sounds like a cheerleader | The prototype's ready! I hooked it up to the props on both wings and the tail. Now THAT'S fast!![n]That's my Panther Company for you!
+- [ ] museum_129_0010 | Paroparo's earlier "sharp" compliment loses its echo | Father... I'm so sorry I did this to your taxi...[n]But [color:6]Paroparo[color:7]-san keeps saying, "Looks even sharper this way, pal!"...
+- [ ] museum_243_0010 | Hayate's vivid memory of Father becomes generic | Father, I still see you walking ahead of me. Mother, I loved your rice balls. Brother, sister, I leave the rest to you. I want nothing until we win...
+- [ ] museum_245_0010 | Raines's ancestral ship deserves more formality | What do you think of this ship,[n]passed down through generations of my family? One night, he and I were alone aboard her... Our first and last...
+- [ ] sky3_152_03C2 | Awkward question tag | Goodness me, what hysterics. She runs you ragged, doesn't she, darling?
+- [ ] sky3_152_07B2 | Weakened temper callback | Eeeek!! He always has to have the last word!! Is my temper really that bad?
+- [ ] sky3_161_0728 | Obvious insult spoils delayed reaction | Such a generous waistline, such lovely posture. Simply splendid, la.
+- [ ] sky3_168_0376 | Stilted job inquiry | Haaah... Have you got any [color:4]info[color:7] on job openings?

@@ -7776,7 +7776,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]が浮空機を貸して[n]くれたのはいいけど、お父さんなんていないじゃんかぁ、バカァ！！[voice:3]",
-   "en": "It was good o' ye to lend us yer skycraft, {hero}, but there's nobody here to meet us, ye dafty!!",
+   "en": "It was good o' ye to lend us yer skycraft, {hero}, but Granddad's nowhere to be seen, ye dafty!!",
    "status": "done"
   },
   {
@@ -14274,7 +14274,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]さすが、おじさんだわ[n]カッコイイ！！[voice:2]",
-   "en": "That's your dad, all right! He's so cool!!",
+   "en": "That's just like him! He's so cool!!",
    "status": "done"
   },
   {
@@ -15543,7 +15543,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "しかし、あれだなァ[n]あんなクズだって、[n]捨てるカミありゃ、拾うカミあり[n]って言葉もあるしさ。",
-   "en": "But hey, you know what they say. One man's trash is another man's treasure, and even trash like that gets picked up by somebody.",
+   "en": "But hey, even trash like that gets picked up. Guess somebody up there really does care, huh?",
    "status": "done"
   },
   {
@@ -15552,7 +15552,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "いずれどっかへ落着くんだろうな[n]もっとも、カミはカミでも[n]神様じゃなくって[n]お上の方だけどな。",
-   "en": "They'll all land somewhere, I guess. Only, it's not some kind soul who picks 'em up. It's the higher-ups.",
+   "en": "It'll all wind up somewhere, I guess. And by \"up there,\" I don't mean heaven. I mean the top brass.",
    "status": "done"
   },
   {

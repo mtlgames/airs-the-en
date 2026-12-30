@@ -1,4 +1,4 @@
-"""English subtitles in the movies: gfx/movies.tsv replaces the Japanese text burned into the black bar (docs/re/movies.md).
+"""English subtitles in the movies: tbl/movies.tsv replaces the Japanese text burned into the black bar (docs/re/movies.md).
 
     python -X utf8 tools/movies.py OUT.bin       write the changed movie sectors into a copy of the original disc
     python -X utf8 tools/movies.py --strs DIR    the changed movies as raw 2352-byte .str files, for ffmpeg (-f psxstr)
@@ -20,7 +20,7 @@ import pixelfont
 from check_rom import ROOT
 
 ROM = ROOT / "rom" / "Airs, The (Japan).bin"
-TABLE = ROOT / "gfx" / "movies.tsv"
+TABLE = ROOT / "tbl" / "movies.tsv"
 # movie: (sectors, first sector of every copy). ALLMOV.STR (sector 23) is s1 s3 s4 s6_1 s6_2 s6_2 end to end.
 MOVIES = {"s1": (20403, (136789, 23)), "s3": (4684, (157192, 20426)), "s4": (4368, (161876, 25110)),
           "s6_1": (30474, (166244, 29478, 278673)),  # 278673 is S777.STR

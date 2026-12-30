@@ -26,10 +26,13 @@ silence and music come back, while a spoken control clip is recognised).
 - The picture fills rows 36-176 or so; subtitle lines stand at rows 187 and 202. Blasts bleed down to row 182.
 
 ## How the English goes in
-`gfx/movies.tsv` has one row per piece of text: movie, first frame, first full-brightness frame, last full frame, last frame
+`tbl/movies.tsv` has one row per piece of text: movie, first frame, first full-brightness frame, last full frame, last frame
 (counted from 0, measured on the original's fades), line 1 or 2, x (`c` centred, `+` after the row above, `fit` the shrinking
 scream), Japanese, English. `tools/movies.py` re-encodes only the macroblocks that hold text; the picture keeps its exact
 bits. Where a frame has no spare room (some of `LOOP`), the finest detail of its busiest blocks is dropped.
 
 `python -X utf8 tools/movies.py --strs work/fmv/en` writes the movies for viewing with ffmpeg (`-f psxstr`).
+**Verified** in PCSX-Redux: the opening (idle at the title) and the prologue (New Game) play in sync without artefacts. The
+other four are only checked through ffmpeg; phase 8 must watch them.
+
 **Phase 7:** `build.py` must call `movies.install(OUT)` after `disc.repack`.
