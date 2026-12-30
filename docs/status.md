@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool (not started; phase 1 finished 2026-12-30). Last build: an unpatched copy of the dump.
+- **Phase:** 3. Identity build (not started; phase 2 finished 2026-12-30). Last build: an unpatched copy of the dump.
 - **Done:**
   - Phase 0: template filled in, dump pinned in `rom.sha1`, pre-commit hook + guard hook wired, PCSX-Redux QA fork +
     SCPH-5500 BIOS + mkpsxiso, armips, xdelta3 fetched into `tools/`, selfcheck & boot smoke pass.
@@ -22,16 +22,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
       duplicate copy counts (16× town race/clock, 7× sky HUD, 14 town banners, 6 world-map slides, title, museum/option
       key-config overlay, global UI, status/garage), plus live emulator checks of Title, Load, and Option screens.
     - Flagged `0x800DF218..0x800DF800` as live BSS (never write there) and listed free-space candidates for `watch.lua`.
-- **Next:** phase 2 (Debug tool).
-  - Build `tools/debug/warp.lua` and `tools/debug/scenes.tsv` using the discovered warp hooks: resident EXE debug/warp
-    scripts `res[99]` (`ショートカット`, town warp menu) and `res[2]` (`エンフラいろいろチェック`), script loader
-    `0x8001BBC4(id)`, CD group loader `0x8003388C(group)`, and state vars `0x800DF390` (scene mode), `0x800DF588` (town
-    ID), `0x800DF500` (dialogue ptr).
-  - Build the string viewer (show any dialogue script / LE-SJIS / 1-byte string in the game's own box), save editor
-    for `BISLPS-0191600000000` (verify checksum/format), and run `watch.lua` on free-space candidates in `docs/re/memory.md`.
-  - Pass `scene_states.py regen tools/debug/scenes.tsv ...` from cold boot and `--sav-cases`.
+  - Phase 2: debug tool, save editor, string viewer, and `watch.lua` free-space verification:
+    - Built `tools/debug/warp.lua` + `tools/debug/scenes.tsv` (43 cold-boot scenes covering title, load, option,
+      key config, museum, name entry, all 6 main menu views, buy/sell/tune shops, alarm clock, race ranking, save
+      screen, bounty info, dialogue choice, race results, world map, all 16 towns, sky zones, battle, and ending
+      credits; zero `--debugger` needed; opt-in `GOD`/`NOENC`/`FAST` cheats).
+    - Built `tools/debug/save.py` + `tools/debug/save_layout.md` (`tests/test_save.py`) for PS1 `.mcd` saves
+      (`BISLPS-019160000000A..O`, u32 LE byte-sum checksum at `+0xB60`) and generated verified fixtures in
+      `work/saves/` (`base.mcd`, `edited_town7.mcd`, `stress_max.mcd`).
+    - Passed full cold-boot `scene_states.py regen` with `--sav-cases`: **46/46 ok** (43 scenes -> `work/states/`,
+      3 save cases, 0 `SAME PICTURE` warnings, proof shots visually verified).
+    - Built `tools/debug/strview.lua` + `tools/debug/strview.py` (`tests/test_strview.py`) to render any dialogue
+      script or LE-SJIS table string in the game's own box and emit `TEXT <hex_id>` for `textcover.py` (verified
+      live: 7/7 strings shown, 0 failing).
+    - Verified free-space candidates via `watch.lua` + static xref scan (`docs/re/memory.md`):
+      `0x800A3588..0x800A3758` (464 B) and `0x800BB054..0x800BB8C4` (2,160 B) = **2,624 B verified FREE**;
+      `0x800C65D8..0x800C69FC`, `0x800C701D..0x800C8088`, and `0x80110000..0x80157FFF` (`malloc3` heap) = **NOT FREE**.
+- **Next:** phase 3 (Identity build).
+  - Build in-place PS1 Mode 2 Form 1 image unpack/repack (`CDIMG.BIN` + `SLPS_019.16`) with exact EDC/ECC recomputation
+    (bypassing `dumpsxiso` 2.30 which segfaults on this disc; see `docs/re/disc.md`).
+  - Wire `tools/build.py` to produce a byte-identical rebuild of `rom/Airs, The (Japan).bin` (SHA-1 matching `rom.sha1`)
+    and add the identity test to `tools/check.py`.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (scripted input works); Redump hash comparison; FMV audio
-  tracks (`ALLMOV.STR`, `S1..S6_2`) for spoken Japanese (check in Phase 2/6); free-space candidates in `docs/re/memory.md`
-  (verify with `watch.lua` in Phase 2).
+  tracks (`ALLMOV.STR`, `S1..S6_2`) for spoken Japanese (check in Phase 6).
 - **Waiting on the user:** nothing.

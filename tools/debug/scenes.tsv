@@ -1,0 +1,59 @@
+# The Airs (PS1, SLPS-01916) Debug Warp Scene List
+# Format: scene<TAB>addr=val[<TAB>frames]  (all addresses/values hex; verified by scene_states.py regen)
+# Covers: Title, Load, Option, Key Config (G8), Museum (G9), Name Entry, Main Menu + all submenus (Items/Descs,
+# News+Open Article, Calendar, Status/God Skills, Tapler Total Spec), Shops (Buy/Sell/Tune), Alarm Clock (G6),
+# Cannonball Ranking (G5), In-Game Save, Bounty Info, Dialogue+Choices, Race Results, World Map (G25),
+# all 16 Towns (14 unique Town Banner sheets G10..G23 + Welcand mid/late), Sky Flight (G7), Battle, and Ending/Credits.
+
+# Front-end & Boot menus
+title	800EB62E=00	2050
+title_load	800EB62E=40	2500
+option	800E207A=01	2250
+option_keyconfig	800EB62E=07	2250
+museum	800DF390=80	2350
+name_entry	800ECD30=D4	4500
+
+# Main Menu & all submenus (populated inventory, all news + open article, Calendar, Status/God Skills, Total Spec)
+menu_root	800DF46C=FF	2550
+menu_items	800EC140=01	2750
+menu_news	800EC140=02	2850
+menu_calendar	800EC140=03	2750
+menu_status	800EC140=04	2750
+menu_spec	800EC144=03	2950
+
+# Town Facilities, Shops, Minigames, Special Screens
+shop_buy	800DF480=80	2800
+shop_sell	800E00DF=FF	2800
+shop_tune	800E00DF=80	2800
+alarm_clock	800DF480=80	2600
+race_ranking	800DF4B4=02	2800
+save_screen	800E00C0=0F	2850
+bounty_info	800DF502=17	2550
+dialogue_choice	800E25AF=40	2600
+race_results	800DF502=17	2700
+world_map	800DF502=17	2850
+
+# Towns (all 14 unique town banner sheets G10..G23 + Welcand mid/late)
+town_00	800E00C1=FF	2600
+town_01	800E00C1=FF	2750
+town_02	800E00C1=FF	2750
+town_03	800E00C1=FF	2750
+town_04	800E00C1=FF	2750
+town_05	800E00C1=FF	2750
+town_06	800E00C1=FF	2750
+town_07	800E00C1=FF	2750
+town_08	800E00C1=FF	2750
+town_09	800E00C1=FF	2750
+town_10	800E00C1=FF	2750
+town_11	800E00C1=FF	2750
+town_12	800E00C1=FF	2750
+town_13	800E00C1=FF	2750
+town_14	800E00C1=FF	2750
+town_15	800E00C1=FF	2750
+
+# Sky Flight, Battle, and Ending/Credits
+sky_0	800DF390=FF	3400
+sky_2	800DF390=FF	3400
+sky_6	800DF390=FF	3400
+battle_normal	800DF398=02	3450
+ending_credits	800DF3A4=FF	2850
