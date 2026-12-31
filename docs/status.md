@@ -94,18 +94,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `--no-movies`), upgraded `tools/check.py` to run `batches.py lint`, and added `tests/test_insert.py` (`romdiff.py
       --writes` on both `SLPS_019.16` and `CDIMG.BIN`, hook branch-target safety, repointed LZSS/preset decompression, and
       zero leftover Japanese across all 2,532 scripts).
-    - Full production build `build/airs_en.bin` SHA-1 `0348d1c3be2b9438d98bee7ffc97a124a5256da1` (2026-12-31, 118,151 movie
-      sectors); cold-boot `--smoke` passes in both dynarec and `--debugger` interpreter; 12+ cold-boot scenes visually
-      verified in PCSX-Redux (`menu_items`, `menu_status`, `menu_spec`, `menu_news`, `shop_buy`, `shop_tune`, `talk_list`,
-      `race_ranking`, `race_results`, `battle_normal`, `dialogue_choice`, `save_screen`, `name_entry`, `option_keyconfig`,
-      `museum`, `town_00`); full Phase 7 check command exits 0 (`11/11` test suites + `batches.py lint` 0 problems +
-      `29/29` textures + `64/64` story verdicts & 0 unticked polish items).
+    - Full production build `build/airs_en.bin` SHA-1 `771a919067d3ce71ebd3c864109aaef5188b4add` (2026-12-31, 118,151 movie
+      sectors, 528 narrow strips); cold-boot `--smoke` passes; Phase 7 review findings fixed and verified cold-boot in
+      PCSX-Redux:
+      - `tools/fit.py` reserves worst-case runtime widths (`[cmd:15]` = 12 cols, `[cmd:08]` = 20 cols) with `tests/test_fit.py`
+        coverage; `script/res.json` `res_001` fixed and verified live (`bounty_info`).
+      - Hardcoded EXE sprite-record labels patched in `tools/insert.py` and surveyed in `docs/re/graphics.md`: main menu
+        `バイブレーション` -> `Vibration` (`0x9E4A8`, verified live on `menu_root`), calendar left-panel header `WのM` ->
+        `W mo.` (`0x9A8F8`/`0x9A8FC`/`0x9AA98`, verified live on `menu_calendar`), occupied save-slot `の月` -> `mo.`
+        (`0x13604`/`0x13614`, verified live on `title_load` with `work/saves/base.mcd`), and race-results checkpoint names
+        (`0x99F38..0x9A15F` -> `South Island`, `Biara`, `Yapunya`, `Roppand`, `Welcand`).
+      - Reviewer change recorded as `D13` in `docs/decisions.md` (marking `D8` replaced); `C462800_3B4C` (`script/news.json`)
+        fixed to preserve rumor framing; chapter `62_25_system_text_and_menus_1` re-reviewed with `claude:claude-sonnet-5-6`
+        (`ok`, 0 Critical/Important) and verdict recorded.
+      - Added `test_untouched_original_streams_unchanged_with_preset` and `test_sprite_record_patches` to `tests/test_insert.py`.
+      - Full Phase 7 check command exits 0 (`11/11` test suites + `batches.py lint` 0 problems + `29/29` textures + `64/64`
+        story verdicts & 0 unticked polish items).
 - **Next:** phase 8 (QA in the emulator).
   - Regenerate cold-boot savestates and capture the full visual QA contact sheets across all 43 scenes + save cases +
     text coverage sweep (`strview.py` / `textcover.py`) on `build/airs_en.cue`.
   - Run visual-qa review across all contact sheets (`qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`) and playtest
     checks including `S3`/`S4`/`S6_1`/`S6_2` movies, battle HUD/labels (`OFFICIAL REPAIR DONE!!`, 32×32 battle status
-    words), race results screen, and memory-card save/load roundtrip.
+    words), race results screen, memory-card save/load roundtrip, and 16-slot VRAM strip cache across towns/sky/battle/world map.
+  - Extract and translate newly discovered `0x9B6B0` calendar event descriptions (41 × 84 B, 22 populated rows of 1-byte
+    bitmap font, documented in `docs/re/text.md`).
 - **Open bugs:** none.
 - **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
   manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, the

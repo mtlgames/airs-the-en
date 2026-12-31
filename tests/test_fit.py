@@ -71,6 +71,88 @@ class TestFit(unittest.TestCase):
         with self.assertRaises(fit.Overflow):
             lay("『いいよ』[n]『いやだ』", "'This option is far too long.'[n]'No.'", "choice")
 
+    def test_value_commands_reserve_width(self):
+        """cmd:15 (6 digits = 12 cols) and cmd:08 (20-char title = 20 cols) never cause mid-word splits."""
+        by_id = {
+            "a": {"id": "a", "box": "dialogue", "jp": "どれどれ、賞金情報は"},
+            "b": {"id": "b", "box": "dialogue", "jp": "つだね。"},
+        }
+        # 28 cols + cmd:15 (12 cols) -> must emit [n] before "in all." so 1-digit runtime values don't split it
+        toks = fit.script(
+            ["a", "[cmd:15][reset][reset][reset][reset][reset][reset]", "b"],
+            by_id,
+            lambda e: "Let me see now. Bounty info:" if e["id"] == "a" else " in all.",
+            {},
+        )
+        after_cmd = toks[toks.index("[cmd:15]") + 7:]
+        self.assertIn("[n]", after_cmd[:after_cmd.index("in")] if "in" in after_cmd else after_cmd)
+
+        # cmd:08 (20 cols) at col 0 + text without leading [n]: row 0 leaves at most 10 cols (<= 30 total)
+        by_id2 = {"c": {"id": "c", "box": "dialogue", "jp": "ですか。"}}
+        toks2 = fit.script(
+            ["[cmd:08]" + "[reset]" * 10, "c"],
+            by_id2,
+            lambda _: ", is it? Fine work indeed!",
+            {},
+        )
+        after_08 = toks2[toks2.index("[cmd:08]") + 11:]
+        first_break = after_08.index("[n]")
+        row0_cols = sum(len(t) for t in after_08[:first_break] if not t.startswith("["))
+        self.assertLessEqual(20 + row0_cols, 30)
+
+    def test_res_001_bounty_info_layout(self):
+        """Shipped res_001 lays out cleanly for both shortest and longest runtime cmd:15 and cmd:08 values."""
+        names = form.speakers()
+        doc = next(d for p, d in corpus.load(names) if p.stem == "res")
+        by_id = {e["id"]: e | {"jp": e["_src"]["jp"]} for e in doc["entries"]}
+        sc1 = next(s for s in doc["scripts"] if s["number"] == 1)
+        toks = fit.script(sc1["layout"], by_id, corpus.english, names)
+
+        # Words allowed to appear on any simulated line (exact source words + runtime placeholders)
+        allowed = {"99" * 1, "99" * 6, "TT" * 1, "TT" * 10, "NNNNNNNNNNNN-san!"}
+        for e in by_id.values():
+            if e["id"].startswith("res_001_"):
+                plain = form.TOKEN.sub("", corpus.english(e).replace("[n]", " "))
+                allowed.update(plain.split())
+                allowed.update(w.replace("{hero}", "NNNNNNNNNNNN") for w in plain.split())
+
+        # Simulate the 16-cell (32-col) box on every branch for min & max runtime widths
+        for cmd15_cells in (1, 6):
+            for cmd08_cells in (1, 10):
+                pages = [[""]]
+                for tok in toks:
+                    if tok in ("[page]", "[cmd:05]") or tok.startswith("[label:"):
+                        pages.append([""])
+                    elif tok == "[n]":
+                        pages[-1].append("")
+                    elif tok == "[cmd:15]":
+                        for _ in range(cmd15_cells):
+                            if len(pages[-1][-1]) == 32:
+                                pages[-1].append("")
+                            pages[-1][-1] += "99"
+                    elif tok == "[cmd:08]":
+                        for _ in range(cmd08_cells):
+                            if len(pages[-1][-1]) == 32:
+                                pages[-1].append("")
+                            pages[-1][-1] += "TT"
+                    elif tok.startswith("[name:"):
+                        if len(pages[-1][-1]) == 32:
+                            pages[-1].append("")
+                        pages[-1][-1] += "NN"
+                    elif not tok.startswith("["):
+                        for ch in tok:
+                            if len(pages[-1][-1]) == 32:
+                                pages[-1].append("")
+                            pages[-1][-1] += ch
+                for page in pages:
+                    self.assertLessEqual(len(page), 4, f"too many rows: {page}")
+                    for line in page:
+                        self.assertLessEqual(len(line), 32, f"row overflow: {line!r}")
+                        for word in line.split():
+                            self.assertIn(word, allowed, f"split word {word!r} in line {line!r}")
+                    if len(page) == 4:
+                        self.assertLessEqual(len(page[3].rstrip()), 30, f"hits page arrow: {page[3]!r}")
+
     def test_untranslated_and_translated_corpus_agree(self):
         """Every shipped line lays out, and copies of a line share its English."""
         docs = [doc for _, doc in corpus.load() if doc["encoding"] == "dialogue"]

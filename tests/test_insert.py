@@ -162,6 +162,130 @@ class TestInsert(unittest.TestCase):
                         self.fail(f"{path.stem} script {sc['number']} at +{i:#x} has leftover JP word {w:#06x}")
         self.assertEqual(checked_scripts, 2532)
 
+    def test_sprite_record_patches(self):
+        """Main menu Vibration, calendar W mo., save-slot mo. and race checkpoints have no leftover kana."""
+        exe = self.built[disc.EXE]
+        for off, text, _, expected_sids, tag in insert.STRIP_SPRITE_TABLES:
+            recs = [struct.unpack_from("<3H", exe, off + 6 * i) for i in range(len(expected_sids))]
+            self.assertIn(recs[0][1] & 0xFF, (0xF9, 0xFA, 0xB6), f"{tag} missing strip marker")
+            self.assertNotIn(recs[1][1] & 0xFF, (0x00, 0xFF), f"{tag} invalid strip id_lo")
+            for r in recs[2:]:
+                self.assertEqual(r[1], 0xF000, f"{tag} leftover glyph {r[1]:#x}")
+        # Calendar header: W + sid 217 (mo.) + cleared 'の'
+        self.assertEqual(struct.unpack_from("<2H", exe, 0x9A8F8), (0xF000, 0x1028))
+        self.assertEqual(struct.unpack_from("<2H", exe, 0x9A8FC), (0x00D9, 0x1C28))
+        self.assertEqual(struct.unpack_from("<2H", exe, 0x9AA98), (0xF000, 0x142A))
+        # Save-slot date: narrow strip "mo." in 0x80022E04 / 0x80022E14
+        w0 = struct.unpack_from("<I", exe, 0x13604)[0]
+        w1 = struct.unpack_from("<I", exe, 0x13614)[0]
+        self.assertEqual(w0 >> 8, 0x3402F0)
+        self.assertEqual(w1 >> 8, 0x3402F0)
+        self.assertIn(w0 & 0xFF, (0xF9, 0xFA, 0xB6))
+
+    def test_untouched_original_streams_unchanged_with_preset(self):
+        """Every untouched original LZSS stream decodes identically with the 1,744 B ring preset."""
+        orig_exe, orig_cd = self.orig[disc.EXE], self.orig[disc.CDIMG]
+        built_cd = self.built[disc.CDIMG]
+        preset_start = 4096 - insert.DICT_SIZE  # 2352
+
+        def stream_safe(data, offset, max_out=262144):
+            pos, n = offset, len(data)
+            mask, cur, written = 0x80, 0, 0
+            while True:
+                if mask == 0x80:
+                    if pos >= n:
+                        return None
+                    cur = data[pos]
+                    pos += 1
+                flag = cur & mask
+                mask >>= 1
+                if not mask:
+                    mask = 0x80
+                if flag:
+                    for _ in range(8):
+                        if mask == 0x80:
+                            if pos >= n:
+                                return None
+                            cur = data[pos]
+                            pos += 1
+                        mask >>= 1
+                        if not mask:
+                            mask = 0x80
+                    written += 1
+                else:
+                    ref, v1 = 0, 0x800
+                    while v1:
+                        if mask == 0x80:
+                            if pos >= n:
+                                return None
+                            cur = data[pos]
+                            pos += 1
+                        if cur & mask:
+                            ref |= v1
+                        mask >>= 1
+                        if not mask:
+                            mask = 0x80
+                        v1 >>= 1
+                    if ref == 0:
+                        return True
+                    length, v1 = 0, 0x10
+                    while v1:
+                        if mask == 0x80:
+                            if pos >= n:
+                                return None
+                            cur = data[pos]
+                            pos += 1
+                        if cur & mask:
+                            length |= v1
+                        mask >>= 1
+                        if not mask:
+                            mask = 0x80
+                        v1 >>= 1
+                    length += 3
+                    if written < 4095:
+                        for i in range(length):
+                            idx = (ref + i) & 0xFFF
+                            if idx >= preset_start and written < idx:
+                                return False
+                            written += 1
+                    else:
+                        written += length
+                if written > max_out:
+                    return None
+
+        checked = 0
+        # 1. Untouched EXE 0x9B6B0
+        self.assertTrue(stream_safe(orig_exe, 0x9B6B0), "EXE 0x9B6B0 reads preset region")
+        checked += 1
+
+        # 2. All untouched op0 VRAM pages, op2 streams, and entry[97]+0 screens in CDIMG
+        for index in range(1, 108):
+            words = struct.unpack_from("<16I", orig_exe, 0xA676C + 64 * index)
+            if not words[0] or words[0] == 0xFFFFFFFF:
+                continue
+            start = ((words[0] & 0xFFFFF) - disc.CDIMG.lba) * disc.DATA
+            end = start + (words[0] >> 20) * disc.DATA
+            if start < 0 or end > len(orig_cd) or end <= start:
+                continue
+            for cmd in words[2::2]:
+                if cmd in (0, 0xFFFFFFFF):
+                    continue
+                op = cmd >> 28
+                off = start + ((cmd >> 16) & 0xFFF) * disc.DATA
+                if op in (0, 2) and off < end and built_cd[off : off + 32] == orig_cd[off : off + 32]:
+                    res = stream_safe(orig_cd, off)
+                    self.assertTrue(res, f"CDIMG entry[{index}] op{op} at {off:#x} reads preset region")
+                    checked += 1
+
+        s97 = ((struct.unpack_from("<I", orig_exe, 0xA676C + 64 * 97)[0] & 0xFFFFF) - disc.CDIMG.lba) * disc.DATA
+        for o in struct.unpack_from("<7I", orig_cd, s97):
+            off = s97 + 0x80 + o
+            if built_cd[off : off + 32] == orig_cd[off : off + 32]:
+                self.assertTrue(stream_safe(orig_cd, off), f"entry[97] sub at {off:#x} reads preset region")
+                checked += 1
+
+        self.assertGreaterEqual(checked, 80)
+
 
 if __name__ == "__main__":
     unittest.main()

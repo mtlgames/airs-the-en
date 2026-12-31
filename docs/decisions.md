@@ -15,8 +15,9 @@ D1-D8 come from the owner's standing answers in the harness prompt, not from a q
 | D5 | 2026-12-30 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); the Japanese logo stays only if it has no official English version |
 | D6 | 2026-12-30 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint |
 | D7 | 2026-12-30 | Existing saves or savestates | user supplies, none | None: build the debug tool |
-| D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
+| D8 | 2026-12-30 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py`; replaced by D13 |
 | D10 | 2026-12-30 | Remarks on the 13-year-olds' bodies, groping gags | literal, tone down | Toned down so the joke still works (agent's default, the owner wasn't asked); listed in `glossary.md` Rulings |
 | D11 | 2026-12-30 | Japanese text inside the movies | redraw in place, caption in the black bar, leave | Burned-in subtitles replaced in place; the opening's title cards and flashing words stay as art and get English captions in the black bar (agent's default, the owner wasn't asked): `docs/re/movies.md`. The logo's `エアーズ`: see D12 |
 | D12 | 2026-12-31 | Two leftovers against D5 in the movies: one flashing word in the opening (frames 722-734); `エアーズ` in the moving logo | leave both, owner supplies a reading, redraw the logo | No exception left, D5 holds: the word was read (繁殖, "Breeding") and has its caption; `エアーズ` is painted out of the moving logo as on the title screen |
 | D9 | 2026-12-30 | Publishing | agent publishes, owner publishes | The run ends at a built, verified release zip: no `gh release create`, no change to the repo's visibility |
+| D13 | 2026-12-31 | Review agent (phase 7 onward) | keep D8 (codex), use harness setting (`claude:claude-sonnet-5-6`) | `claude:claude-sonnet-5-6`, through the skill's `review_agent.py` — set by the harness prompt, which explicitly overrides `docs/decisions.md` D8 (replaces D8) |

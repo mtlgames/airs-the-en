@@ -60,6 +60,32 @@ WIDENED_SPRITES = (
           (0x0017, (52 << 8) | 16, (192 << 8) | 184, 0x7F4B)),
 )
 
+# 6-byte (flags, 0xF0xx sid, (x<<8)|y) EXE sprite-record strings replaced with narrow strips:
+# (file_offset, text, x_delta_for_left_align, expected_8_sids, tag)
+STRIP_SPRITE_TABLES = (
+    # Main menu "バイブレーション" above R1 R2 / ON OFF (0x800ADCA8, flags=0x0490 left-aligned -> x+2 compensates -4px)
+    (0x9E4A8, "Vibration", 2, (0xF08D, 0xF060, 0xF093, 0xF0A9, 0xF053, 0xF074, 0xF0A4, 0xF0AD), "table:menu_vibration"),
+    # Race results checkpoint town names (0x800A9738..0x800A995F, flags=0x0044 centered)
+    (0x99F38, "South Island", 0, (0xF072, 0xF062, 0xF076, 0xF05E, 0xF060, 0xF0A6, 0xF0AD, 0xF086), "table:race_cp1"),
+    (0x99FB6, "Biara", 0, (0xF090, 0xF05E, 0xF0A6, 0xF000, 0xF000, 0xF000, 0xF000, 0xF000), "table:race_cp2"),
+    (0x9A034, "Yapunya", 0, (0xF0A1, 0xF094, 0xF0AD, 0xF0A1, 0xF000, 0xF000, 0xF000, 0xF000), "table:race_cp3"),
+    (0x9A0B2, "Roppand", 0, (0xF0AA, 0xF080, 0xF08E, 0xF0AD, 0xF086, 0xF000, 0xF000, 0xF000), "table:race_cp4"),
+    (0x9A130, "Welcand", 0, (0xF062, 0xF064, 0xF0A8, 0xF068, 0xF0AD, 0xF086, 0xF000, 0xF000), "table:race_cp5"),
+)
+
+# Calendar left-panel header (0x800AA0F8/0x800AA0FC/0x800AA298): replace WのM with W mo. (sid 217 = 0x00D9)
+CALENDAR_HEADER_PATCHES = (
+    (0x9A8F8, (0xF000, 0x0F28), (0xF000, 0x1028), "layout:calendar_month"),
+    (0x9A8FC, (0xF0FB, 0x1828), (0x00D9, 0x1C28), "layout:calendar_mo"),
+    (0x9AA98, (0x801E, 0x142A), (0xF000, 0x142A), "layout:calendar_clear_no"),
+)
+
+# Occupied save-slot date (0x80022E04/0x80022E14): ori $v0, $zero, 0xF02E ('の') / 0xF0FB ('月') -> narrow strip "mo."
+SAVE_SLOT_DATE_SITES = (
+    (0x13604, 0x3402F02E, "code:save_date_no"),
+    (0x13614, 0x3402F0FB, "code:save_date_mo"),
+)
+
 # Exact byte spans modified by engine_exe.asm (for write verification)
 ENGINE_EXE_SPANS = (
     (0x15A64 - 0xF800, 8, "hook:boot_unpack"),
@@ -421,6 +447,35 @@ def install(files: dict, write_logs: bool = True) -> dict:
             assert raw[d_off : d_off + d_len] == log.orig[doc["file"]][off + d_off : off + d_off + d_len]
         log.put(doc["file"], by_name[doc["file"]], off, bytes(raw), f"table:{path.stem}")
         bitmap_counts[path.stem] = written
+
+    # 4b. Patch EXE 6-byte sprite-record strings (main menu Vibration + race results checkpoints) via narrow strips
+    for off, text, dx, expected_sids, tag in STRIP_SPRITE_TABLES:
+        recs = [struct.unpack_from("<3H", exe, off + 6 * i) for i in range(len(expected_sids))]
+        if tuple(r[1] for r in recs) != expected_sids:
+            raise ValueError(f"{tag}: unexpected original sprite IDs at {off:#x}")
+        marker, id_lo = strip_table.intern(text)
+        new_recs = bytearray()
+        for i, (fl, _, xy) in enumerate(recs):
+            if i == 0:
+                x, y = (xy >> 8) + dx, xy & 0xFF
+                new_recs.extend(struct.pack("<3H", fl, 0xF000 | marker, (x << 8) | y))
+            elif i == 1:
+                new_recs.extend(struct.pack("<3H", fl, 0xF000 | id_lo, xy))
+            else:
+                new_recs.extend(struct.pack("<3H", fl, 0xF000, xy))
+        log.put(disc.EXE.name, exe, off, bytes(new_recs), tag)
+
+    # 4c. Patch calendar header (WのM -> W mo., matching bottom panel) and occupied save-slot date (WのM -> W mo.)
+    for off, old_pair, new_pair, tag in CALENDAR_HEADER_PATCHES:
+        if bytes(exe[off : off + 4]) != struct.pack("<2H", *old_pair):
+            raise ValueError(f"{tag}: unexpected original calendar layout at {off:#x}")
+        log.put(disc.EXE.name, exe, off, struct.pack("<2H", *new_pair), tag)
+
+    mo_tok = strip_table.intern("mo.")
+    for (off, expected_word, tag), byte_val in zip(SAVE_SLOT_DATE_SITES, mo_tok):
+        if struct.unpack_from("<I", exe, off)[0] != expected_word:
+            raise ValueError(f"{tag}: unexpected original instruction at {off:#x}")
+        log.put(disc.EXE.name, exe, off, struct.pack("<I", 0x3402F000 | byte_val), tag)
 
     # 5. Install all 27 other redrawn textures into CDIMG (garage installed in step 3; status DP-packed below)
     before_cd_gfx = bytes(cd)

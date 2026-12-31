@@ -147,6 +147,8 @@ and every `ori rX, $zero, 0xF000` instruction in `SLPS_019.16`.
 | `0x800C33E0..0x800C36E0` (`0x0B3BE0..0x0B3EE0`) | 48 × 16 B | Battle skills. Six data bytes then up to 10 glyphs, stopping at FF (`0x8007FC2C`). 42 populated fields. Translate separately from menu skills. |
 | `0x800C36EC..0x800C37F0` (`0x0B3EEC..0x0B3FF0`) | 26 × 10 B | Two header bytes then eight attack-name cells starting at `0x800C36EE`. The preceding 12 bytes after the skills are indices. |
 | `0x800DEF90..0x800DEF94` (`0x0CF790..0x0CF794`) | 4 B | リタイア, copied at `0x80031DAC`. |
+| `0x800AAEB0` (`0x09B6B0`, LZSS 1,148 B -> 3,444 B) | 41 × 84 B (22 populated) | **Calendar event descriptions** (rows 0..4, 24..40; decompressed to `0x80160000` at `0x800224A4`, drawn at `0x80023AEC` as 3 × 28-char bitmap font, byte 0 = `'0'..'4'` icon type). Discovered during Phase 7 review fix; queued for Phase 8 extraction/translation. |
+| `0x800ADCA8` (`0x09E4A8`, 8×6 B) & `0x800A9738..0x800A995F` (`0x099F38`, 5×8×6 B) | 6-byte sprite records | Main menu `バイブレーション` (`Vibration`) and race-results checkpoint town names (`South Island`, `Biara`, `Yapunya`, `Roppand`, `Welcand`), patched via narrow strips in `tools/insert.py`. |
 
 The battle result text has two position bytes per record. Three 8-byte records at `0x800C3360` hold
 reward labels. Three 10-byte records at `0x800C3398` form one inventory-full message (アイテ / ム).

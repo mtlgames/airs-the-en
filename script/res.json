@@ -1094,7 +1094,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "どれどれ、賞金情報は[color:3][speed:01]",
-   "en": "Let me see now. Bounty info:",
+   "en": "Let me see now.[n]Bounties: ",
    "status": "done"
   },
   {
@@ -1112,7 +1112,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:7][speed:02]ですか。[n]これはすごい、[n]いい仕事をしましたね。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
-   "en": ", is it? My, this is really something. Fine work! I'll send the [color:4]info[color:7] on to the client.",
+   "en": "[n]Oh, this one? My, this is really something! Fine work. I'll send the [color:4]info[color:7] to the client.",
    "status": "done"
   },
   {
@@ -1121,7 +1121,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:7][speed:02]ですか。[n]さすが[name:0][name:1][name:2][name:3][name:4][name:5]さん。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
-   "en": ", is it? Just what I'd expect from [name:0][name:1][name:2][name:3][name:4][name:5]-san. I'll send the [color:4]info[color:7] on to the client.",
+   "en": "[n]Oh, this one? Impressive as ever, [name:0][name:1][name:2][name:3][name:4][name:5]-san! I'll send the [color:4]info[color:7] to the client.",
    "status": "done"
   },
   {
@@ -1130,7 +1130,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:7][speed:02]ですか。[n][color:4]情報[color:7]は依頼主に送っておきますよ",
-   "en": ", is it? I'll send the [color:4]info[color:7] on to the client.",
+   "en": "[n]Oh, this one? I'll send the [color:4]info[color:7] on to the client.",
    "status": "done"
   },
   {

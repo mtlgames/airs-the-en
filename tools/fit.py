@@ -42,6 +42,7 @@ class Writer:
         self.half = None    # (character, colour) waiting for its neighbour
         self.held = []      # codes that arrived in the middle of a cell
         self.skip = False   # a space already drawn as padding
+        self.variable = False  # current row holds a runtime-printed value (cmd:15, cmd:08)
         self.talk = ""
 
     def _emit(self, text, colour):
@@ -105,11 +106,18 @@ class Writer:
     def newline(self):
         self.flush()
         self.skip = False
-        if self.col < COLS:
+        if self.col < COLS or self.variable:
             self.out.append("[n]")
             self.colour = form.PLAIN
         self.row += 1
         self.col = 0
+        self.variable = False
+
+    def reserve(self, width):
+        """Reserve up to `width` columns for a runtime-printed value (cmd:15 number, cmd:08 info title)."""
+        self.flush()
+        self.col = min(self.col + width, COLS)
+        self.variable = True
 
     def page(self, idle):
         talk = self.talk
@@ -126,6 +134,7 @@ class Writer:
         self.row = self.col = 0
         self.colour = form.PLAIN
         self.skip = False
+        self.variable = False
 
     @property
     def used(self):
@@ -175,7 +184,7 @@ def bare(word):
     return all(kind == "indent" for kind, *_ in word)
 
 
-def rows(text, col, row, last=ROWS - 1):
+def rows(text, col, row, last=ROWS - 1, variable=False):
     """Greedy rows for one page from (col, row): ([[word..]..], words used)."""
     lines, line = [], []
     named = False
@@ -184,7 +193,7 @@ def rows(text, col, row, last=ROWS - 1):
     for n, word in enumerate(text):
         if word is None:
             lines.append(line)
-            line, col, row, named, glued = [], 0, row + 1, False, True
+            line, col, row, named, glued, variable = [], 0, row + 1, False, True, False
             at = n + 1
             if row > last:
                 return lines, at
@@ -192,10 +201,10 @@ def rows(text, col, row, last=ROWS - 1):
         has_name = any(kind in ("name", "cell") for kind, *_ in word)
         start = col if glued else col + 1
         end = advance(word, start)
-        limit = COLS - ARROW if row == last or named or has_name else COLS
+        limit = COLS - ARROW if row == last or named or has_name or variable else COLS
         if end > limit and (line or col):
             lines.append(line)
-            line, col, row, named = [], 0, row + 1, False
+            line, col, row, named, variable = [], 0, row + 1, False, False
             if row > last:
                 return lines, at
             start = 0
@@ -311,12 +320,17 @@ def entry(writer, row, english, names, paged=True, followed=False):
     text = words(english, p.colour)
     idle = next((t for t in reversed(form.TOKEN.findall(p.tail)) if t.startswith("[voice:")), "")
     while text:
-        lines, end = rows(text, writer.used, writer.row)
+        lines, end = rows(text, writer.used, writer.row, variable=writer.variable)
+        if end == 0:
+            if not paged:
+                raise Overflow("more than four rows")
+            writer.page(idle)
+            continue
         if end < len(text):
             if not paged:
                 raise Overflow("more than four rows")
             end = cut(text, end)
-            lines = rows(text[:end], writer.used, writer.row)[0]
+            lines = rows(text[:end], writer.used, writer.row, variable=writer.variable)[0]
         while lines and not lines[-1]:
             lines.pop()
         draw(writer, lines)
@@ -331,6 +345,11 @@ def entry(writer, row, english, names, paged=True, followed=False):
 
 # page and the commands that call 800168D4 clear the box. After an end or a jump the next text starts in a new one.
 ENDS = re.compile(r"\[(?:page|end|cmd:(?:05|26|28|90)|chain:[^\]]*|label:[^\]]*)\]")
+
+# Commands that write runtime values into the script's [reset] buffer: worst-case column width.
+# cmd:15 (0x8001C150 -> 0x8001CAA8): up to 6 fullwidth digits (12 cols).
+# cmd:08 (0x8001BF84): 20-byte news_titles entry (10 paired cells = 20 cols).
+VALUE_COLS = {"[cmd:15]": 12, "[cmd:08]": 20}
 
 
 def script(layout, by_id, english, names):
@@ -355,6 +374,8 @@ def script(layout, by_id, english, names):
                 writer.out.append(item)
                 if item.startswith("[color:"):
                     writer.colour = int(item[7])
+                if item in VALUE_COLS:
+                    writer.reserve(VALUE_COLS[item])
                 if ENDS.fullmatch(item):
                     writer.clear()
     return writer.out

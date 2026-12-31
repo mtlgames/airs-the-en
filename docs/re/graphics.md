@@ -83,6 +83,19 @@ Remaining abbreviations (`F.Under`, `R/L/U`, `d/h/m`, `mo.`, `W/E/A/L`, `S/G/Sh`
 adjacent brackets, icons, or numeric columns on screen. Boxes without a captured rectangle (race labels, the 32x32 battle
 words, `OFFICIAL REPAIR DONE!!`) must be checked in the emulator in Phase 8.
 
+## 3b. EXE Sprite-Record UI Labels (Phase 7 additions, per D5)
+
+Not tile sheets, so `tools/gfx.py` does not draw them; they are hardcoded sprite-record arrays or instructions in
+`SLPS_019.16` patched directly by `tools/insert.py`:
+
+| # | Screen / Role | Source (EXE file / RAM) | Original Japanese | Replacement | Method |
+|---|---|---|---|---|---|
+| S1 | Name Entry button legend | `0x0B24A8` (`0x800C1CA8`), 37 × 6 B `0x80xx` | `○けってい ×もどる △もとに...` | `○SELECT ×DELETE △DEFAULT □RANDOM START:OK` | Native `0x8000` 8×8 font |
+| S2 | Main menu (`menu_root`) vibration label | `0x09E4A8` (`0x800ADCA8`), 8 × 6 B `0xF0xx` (`flags=0x0490`) | `バイブレーション` | `Vibration` | Narrow strip (`x=0x0A` left-aligned with `R1`/`ON`) |
+| S3 | Calendar left-panel header (`menu_calendar`) | `0x09A8F8`/`0x09A8FC`/`0x09AA98` (`0x800AA0F8`/`FC`/`0x800AA298`) | `水 の 月` (`0x801E` + `0xF0FB`) | `W mo.` | Reuses `sid 217` (`0x00D9` `mo.`) from `status.png`, clears `0x801E` |
+| S4 | Occupied save-slot date (`save_screen`/`title_load`) | `0x013604`/`0x013614` (`0x80022E04`/`0x80022E14`) | `の月` (`0xF02E`/`0xF0FB`) | `mo.` | Narrow strip `"mo."` in the two consecutive sprite slots |
+| S5 | Race results checkpoint names | `0x099F38..0x09A15F` (`0x800A9738..0x800A995F`), 5 × 8 × 6 B `0xF0xx` | `サウスアイランド`, `ビアラ`, `ヤプンヤ`, `ロッパンド`, `ウエルカンド` | `South Island`, `Biara`, `Yapunya`, `Roppand`, `Welcand` | Narrow strips |
+
 ## 4. Confirmed English / No-Text Graphics & FMVs
 
 - **`entry[97]` `sub[1..4]`**: Aquariu Arts, Nexece, Pack-In-Soft / Victor logos, and the **OPTION** screen background

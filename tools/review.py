@@ -1,4 +1,4 @@
-"""Independent translation reviews by the review agent of docs/decisions.md (D8), several at a time.
+"""Independent translation reviews by the review agent of docs/decisions.md (D13), several at a time.
 
     python -X utf8 tools/review.py batch b017 b018 ..      one review per group of up to 3 batches -> work/review/<first>.md
     python -X utf8 tools/review.py story CHAPTER.txt ..    one story review per chapter file -> work/qa/story/reports/

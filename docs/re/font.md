@@ -161,3 +161,9 @@ To eliminate abbreviations in fixed 4..10-byte bitmap-font tables (`item_names`,
 - **Name Entry 8×8 legend (`0x800C1CA8`, file `0x0B24A8`, 37 × 6-byte `(0x80xx sid, x<<4, y<<4)` records):**
   - Replaced in place with English (`○SELECT`, `×DELETE`, `△DEFAULT`, `□RANDOM`, `START:OK`) using the existing `0x8000`
     8×8 font (`A..Z = 0x7C..0x95`, `:` = `0x7A`, buttons `0xA4..0xA7`).
+- **Additional EXE sprite-record labels (`tools/insert.py`):**
+  - Main menu `バイブレーション` (`0x09E4A8`), occupied save-slot `の月` (`0x013604`/`0x013614`), and race-results
+    checkpoint names (`0x099F38..0x09A15F`) use the same narrow-strip `[marker, id_lo]` pool; calendar left-panel header
+    (`0x09A8F8`/`0x09A8FC`/`0x09AA98`) reuses `sid 217` (`0x00D9`, `mo.`) from `status.png` and clears `0x801E` (`の`).
+  - Phase 8 verification note: verify the 16 VRAM strip slots remain uncorrupted across transitions between towns, sky,
+    battle, and world map (or clear `CACHE_SLOTS` on screen loads if any screen overwrites them).
