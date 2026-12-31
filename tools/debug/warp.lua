@@ -85,6 +85,7 @@ local SCENES = {
   shop_tune        = { kind = "town_action", town = 1, action = 11, rich = true, enter_shop = true },
   alarm_clock      = { kind = "town_action", town = 0, action = 7 },
   race_ranking     = { kind = "town_action", town = 1, action = 8, rich = true },
+  race_table       = { kind = "town_action", town = 1, action = 8, rich = true, race_table = true },
   save_screen      = { kind = "town_action", town = 0, action = 12 },
   bounty_info      = { kind = "town_action", town = 0, action = 2, rich = true },
   dialogue_choice  = { kind = "town_action", town = 0, action = 99 },
@@ -93,6 +94,16 @@ local SCENES = {
   dock             = { kind = "town_action", town = 1, rich = true },
   race_results     = { kind = "town_action", town = 5, action = 131, fast = true },
   world_map        = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4 },
+  world_map_g24    = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4, map_slide = 47 },
+  world_map_g25    = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4, map_slide = 48 },
+  world_map_g26    = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4, map_slide = 49 },
+  world_map_g27    = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4, map_slide = 50 },
+  world_map_g28    = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4, map_slide = 51 },
+  world_map_g29    = { kind = "town_action", town = 5, action = 104, fast = true, press_after = 4, map_slide = 52 },
+  movie_s3         = { kind = "play_movie", screen_cmd = 8 },
+  movie_s4         = { kind = "play_movie", screen_cmd = 9 },
+  movie_s6_1       = { kind = "town_action", town = 9, action = 111, flags = { 699 }, fast = true, press_after = 1 },
+  movie_s6_2       = { kind = "town_action", town = 9, action = 111, flags = { 699 }, fast = true, press_after = 1, skip_s6_1 = true },
 
   -- Sky Flight (all 7 sky areas) + Battle + Ending/Credits
   sky_0            = { kind = "sky", sky = 0 },
@@ -232,8 +243,8 @@ L.on_frame(function(n)
     elseif spec.kind == "town_map" then
       start_town_warp(spec.town, false, nil)
       step = 1
-    elseif spec.kind == "town_action" then
-      start_town_warp(spec.town, spec.rich, spec.flags)
+    elseif spec.kind == "town_action" or spec.kind == "map_slide" or spec.kind == "play_movie" then
+      start_town_warp(spec.town or 0, spec.rich, spec.flags)
       step = 1
     elseif spec.kind == "main_menu" then
       start_town_warp(0, true, nil)
@@ -270,12 +281,62 @@ L.on_frame(function(n)
         L.press("-", 30)
         step = 99
       end
+    elseif spec.kind == "map_slide" then
+      poke(0x800E25AC, 0)
+      if step == 1 and not skip_arrival_dlg(true) and dock_ready() and L.route_done() then
+        -- Inject [cmd:99][portrait:10XX] (0x8162 8258 8258 814F 8250 824F d1 d2) + space + [page] + [end]
+        -- via the real dialogue interpreter (0x8001B150 -> 0x80033FD8(slide))
+        local pnum = 1010 + spec.slide -- 47..52 -> 1057..1062
+        local d1 = math.floor((pnum % 100) / 10)
+        local d2 = pnum % 10
+        local buf = 0x80171800
+        local ops = {
+          0x81, 0x62, 0x82, 0x58, 0x82, 0x58, -- ｜９９
+          0x81, 0x4F, 0x82, 0x50, 0x82, 0x4F, 0x82, 0x4F + d1, 0x82, 0x4F + d2, -- ＾１０XX
+          0x81, 0x62, 0x82, 0x53, 0x82, 0x4F, -- ｜４０ (switch to 2D BG layer)
+          0x81, 0x62, 0x82, 0x53, 0x82, 0x50, -- ｜４１ (fade in 2D BG)
+          0x81, 0x40, 0x81, 0x97, 0x83, 0xC3, -- space, ＠, ε
+        }
+        w16 = poke16
+        poke16(0x80170C02, 2)
+        L.press("circle", 6); L.press("-", 10)
+        step = 2; t0 = n
+        spec._ops = ops
+      elseif step == 2 and peek32(0x800DF500) ~= 0 then
+        local buf = 0x80171800
+        for i = 1, #spec._ops do poke(buf + i - 1, spec._ops[i]) end
+        poke32(0x800DF500, buf)
+        step = 99
+      end
+    elseif spec.kind == "play_movie" then
+      poke(0x800E25AC, 0)
+      if step == 1 and not skip_arrival_dlg(true) and dock_ready() and L.route_done() then
+        -- Inject ￠N (0x81 0x91 0x82 (0x4F+N)) + ε to invoke 0x80016C1C -> 0x80034AA0(movie)
+        spec._ops = { 0x81, 0x91, 0x82, 0x4F + spec.screen_cmd, 0x83, 0xC3 }
+        poke16(0x80170C02, 2)
+        L.press("circle", 6); L.press("-", 10)
+        step = 2
+      elseif step == 2 and peek32(0x800DF500) ~= 0 then
+        local buf = 0x80171800
+        for i = 1, #spec._ops do poke(buf + i - 1, spec._ops[i]) end
+        poke32(0x800DF500, buf)
+        step = 99
+      end
     elseif spec.kind == "town_action" then
       if spec.fast then poke(0x800E25AC, 0) end
       if step == 1 then
         if not skip_arrival_dlg() and dock_ready() and L.route_done() then
           if not spec.action then step = 99; return end
           if SCENE=="tune_parts" then poke16(0x800DF590,1) end
+          if spec.race_table then
+            poke32(0x800DF568, 0x10000) -- > 0xFEFF triggers 0x80021A54 Cannonball Race Results!
+            poke16(0x800DF62C, 4)       -- all 5 checkpoints completed
+            -- Populate realistic split times (frames/ticks) and ranks in 0x800E3CE8.. so table renders full rows
+            for cp = 0, 4 do
+              poke32(0x800E3CE8 + cp * 8, 1200 + cp * 900)
+              poke16(0x800E3CEC + cp * 8, cp + 1)
+            end
+          end
           poke16(0x80170C02, spec.action)
           L.press("circle", 6)
           L.press("-", 20)
@@ -283,6 +344,23 @@ L.on_frame(function(n)
           t0 = n
         end
       elseif step == 2 then
+        if spec.map_slide and peek32(0x800DF500) ~= 0 and not spec._patched_map then
+          -- Patch ＾１０５８ inside town05:104 at 0x80171800 to ＾１０XX (1010 + map_slide)
+          local pnum = 1010 + spec.map_slide
+          local d1 = math.floor((pnum % 100) / 10)
+          local d2 = pnum % 10
+          for off = 0, 64, 2 do
+            local a = 0x80171800 + off
+            if peek(a) == 0x81 and peek(a + 1) == 0x4F and peek(a + 2) == 0x82 and peek(a + 3) == 0x50
+               and peek(a + 4) == 0x82 and peek(a + 5) == 0x4F and peek(a + 6) == 0x82 and peek(a + 7) == 0x54
+               and peek(a + 8) == 0x82 and peek(a + 9) == 0x57 then
+              poke(a + 7, 0x4F + d1)
+              poke(a + 9, 0x4F + d2)
+              spec._patched_map = true
+              break
+            end
+          end
+        end
         if spec.enter_shop then
           if peek32(0x800DF480) == 0x80 and peek32(0x800DF518) == 0 and n >= t0 + 45 and L.route_done() then
             L.press("circle", 6) -- enter first category (Front Parts) in Buy/Sell/Tune
@@ -295,9 +373,18 @@ L.on_frame(function(n)
             L.press("-", 15)
             cooldown = 22
             spec.press_after = spec.press_after - 1
-            if spec.press_after == 0 then step = 99 end
+            if spec.press_after == 0 then
+              if spec.skip_s6_1 then step = 3; t0 = n else step = 99 end
+            end
           end
         else
+          step = 99
+        end
+      elseif step == 3 and spec.skip_s6_1 then
+        -- Wait until S6_1 movie starts (0x800DF3A4 == 0xFF and 0x800E2078 == 3), then press Start to advance to S6_2
+        if peek(0x800DF3A4) == 0xFF and peek16(0x800E2078) == 3 and n >= t0 + 180 and L.route_done() then
+          L.press("start", 8)
+          L.press("-", 30)
           step = 99
         end
       end

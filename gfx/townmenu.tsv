@@ -9,11 +9,11 @@ x	y	w	h	jp	en	style
 184	0	24	16	戻る	Back	size=normal
 0	16	24	16	新聞	News	size=normal
 64	16	32	16	チューン	Tune	size=normal
-112	16	32	16	パーツ	Parts	size=normal
+112	16	32	16	パーツ	Parts	size=normal ink=15
 144	16	32	16	スロット	Slots	size=normal
 176	16	24	16	交換	Trade	size=normal
 200	16	24	16	景品	Prize	size=normal
-224	16	30	16	セーブ	Save	size=normal
+224	16	30	16	セーブ	Save	size=normal ink=15
 0	32	32	16	土屋	Earth[n]Shop	size=small lead=8 tail
 32	32	48	16	からだ屋	Body Shop	size=normal
 80	32	36	16	暗黒屋	Dark[n]Shop	size=small lead=8 tail

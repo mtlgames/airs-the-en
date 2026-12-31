@@ -133,8 +133,8 @@ class StripTable:
         en = corpus.english(entry)
         ff = box in FF_BOXES
 
-        # Native 1-byte boxes (plus the 1-byte ':' separator in rewards)
-        if box not in STRIP_BOXES or max_len < 2:
+        # Native 1-byte boxes (plus the 1-byte ':' separator in rewards, and exact-fit LEVEL / UP !! in level_up)
+        if box not in STRIP_BOXES or max_len < 2 or (box == "level_up" and len(en) <= max_len):
             return encode_plain(en, max_len, ff_term=ff)
 
         # Keyboard tabs preserve their hardware arrow sprites at byte 0 (←) and byte 9 (0xF8).
@@ -147,11 +147,14 @@ class StripTable:
             return (b"\xB9" + tok).ljust(max_len, b"\x00")
 
         if box == "tabs_right":
-            inner = en.removesuffix("[F8]")
-            if pixelfont.width(inner) > (max_len - 1) * 8:
-                raise ValueError(f"tabs_right too wide ({pixelfont.width(inner)}px): {en!r}")
+            inner = en.removesuffix("[F8]").strip()
+            w = pixelfont.width(inner)
+            if w > (max_len - 1) * 8:
+                raise ValueError(f"tabs_right too wide ({w}px): {en!r}")
             tok = self.intern(inner)
-            return tok.ljust(max_len - 1, b"\x00") + b"\xF8"
+            # Right-align the narrow strip immediately before the blinking 0xF8 arrow at byte max_len - 1
+            pad = max(0, (max_len - 1) - (w + 7) // 8)
+            return (b"\x00" * pad + tok).ljust(max_len - 1, b"\x00") + b"\xF8"
 
         # Check pixel width against box limit (narrow.CELLS or max_len * 8)
         lim = narrow.limit(box) if box in narrow.CELLS else max_len * 8

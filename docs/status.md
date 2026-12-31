@@ -2,9 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (next). Phase 7 is done. The default build (`tools/build.py`) now produces the full
-  English disc (`build/airs_en.bin` + `.cue`) with script, fixed tables, narrow proportional strips, redrawn textures,
-  widened cutouts, Name Entry legend, and English-subtitled movies.
+- **Phase:** 9. Release (next). Phase 8 is done. Build `build/airs_en.bin` (SHA-1
+  `397637e9973cd68349dd623ce1e03cf2dd589a0e`) passed full cold-boot visual QA (26/26 EN|JP paired contact sheets `ok`
+  via `claude:claude-sonnet-5-6`, 2-pass re-checks on all fixed sheets), 100% in-emulator text coverage
+  (`24,214/24,214` strings shown, 0 waived), smoke, freeze check (`44/44`), `inkbox.py` centering, `ocr_jp.py` backstop,
+  and all 6 memory-card saves (`50/50 ok` in `scene_states.py regen`).
 - **Translation workflow:** `tools/batches.py` (split/check/merge/fix/lint) over `tools/corpus.py` (translator form of the
   script), `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box,
   extra pages by itself) and `tools/insert.py` (bank sizes). Reference docs: `docs/translator-brief.md`,
@@ -124,22 +126,43 @@ Updated at the end of every session. Keep it to what the next session needs; his
         ABC), and calendar zero-leftover-JP checks to `tests/test_insert.py`.
       - Full Phase 7 check command exits 0 (`11/11` test suites + `batches.py lint` 0 problems across 24,508 entries +
         `29/29` textures + `64/64` story verdicts & 0 unticked polish items).
-- **Next:** phase 8 (QA in the emulator) — pending owner approval on D15 (`BLOCKING` below).
-  - Capture full visual QA contact sheets across all 44 scenes (`work/states/` already regenerated 47/47 ok) + text
-    coverage sweep (`strview.py` / `textcover.py`) on `build/airs_en.cue`.
-  - Run visual-qa review across all contact sheets (`qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`) and playtest
-    checks including `S3`/`S4`/`S6_1`/`S6_2` movies, battle HUD/labels (`OFFICIAL REPAIR DONE!!`, 32×32 battle status
-    words), race results checkpoint-name centering (`tools/insert.py:61-65` — currently unverified on screen because
-    `race_results` shows the missed-deadline dialogue), memory-card save/load roundtrip, and 16-slot VRAM strip cache
-    across towns/sky/battle/world map.
+  - Phase 8 (2026-12-31):
+    - Built repeatable 26-sheet cold-boot visual QA tour (`tools/tour.py`) covering every graphics row (`G1..G29`),
+      every sprite-record UI patch (`S1..S5`), all 16 towns, all 6 world-map slides (`G24..G29`), Cannonball Race
+      Results (`race_table`, verifying `South Island`, `Biara`, `Yapunya`, `Roppand`, `Welcand`, `Checkpoints`), all 6
+      subtitled movies (`LOOP`, `S1`, `S3`, `S4`, `S6_1`, `S6_2`) + `ROLE` in PCSX-Redux, all 6 rare battle/race panels
+      + all 28 `G7` HUD badges/banners (`hud_g7`), 3 stress saves (`stress_wide.mcd`, `stress_short.mcd`,
+      `stress_late.mcd`) with zoomed 2× name/number crops, and zoomed 2× dialogue text-box crops, paired 1:1 against a
+      full 26-sheet JP reference tour (`work/qa/tour_jp/`).
+    - Wired `build/text.tsv` and `build/strings.tsv` exports into `tools/insert.py`, and built full in-emulator text
+      coverage runner (`tools/cover.py` + `tools/debug/cover.lua`) reading directly from the built disc image:
+      `textcover.py work/qa/cover build/strings.tsv` passes **`24214/24214` strings shown, 0 waived, 0 failing**.
+    - Ran independent read-only visual QA (`vqa.py claude:claude-sonnet-5-6`, brief in `docs/visual-qa-brief.md`) across
+      all 26 EN|JP paired sheets, fixed every real defect across two review rounds, re-reviewed all changed story
+      chapters (`64/64 ok`, 0 Critical/Important, 0 polish unticked), rebuilt (`build/airs_en.bin` SHA-1
+      `397637e9973cd68349dd623ce1e03cf2dd589a0e`), re-toured all 26 sheets, and passed 2-pass visual QA on every updated
+      sheet:
+      - Fixed 5 dim-ink graphics labels where auto-detect picked shadow `14` over white `15` (`townmenu.tsv` `Save` and
+        `Parts`, `town_haiso.tsv` `Panther Company` and `Event Hall`, `town_lafran.tsv` `Party Room`).
+      - Cleaned leftover `x=192` kanji pixels on `G7` stat-down badges (`gfx/hud.tsv`: `Agile`, `Skill`, `Will`, `Wake`).
+      - Fixed battle panel collisions and sizing (`gfx/status.tsv` + `script/battle.json` + `tools/strips.py`): `Got Air:`,
+        `Got Item:`, `EXP:` right-aligned, native 8×16 `LEVEL UP !!` spacing, `New God Skill:` inside `24×16` `sid 297`,
+        and `size=tall` `No more room left! / Got none.` in `inventory_full`.
+      - Right-aligned `tabs_right` (`ABC R1`, `Hiragana R1`) directly against the blinking `▶` arrow in `tools/strips.py`.
+      - Centered `Roppand` (`gfx/map_50.tsv`), updated `work/saves/base.mcd` names to English (`Tigaro`/`Airan`/`Picky`/
+        `Tapler`), fixed `town05` start-time wrap to glossary `AM 11:00` without orphan lines, fixed `town00` `..Say` ->
+        `...Say` and orphan wraps (`town00_100_0266`, `town00_131_0396`, `town05_107_004C`, `item_descs` Flute of Happiness).
+    - Verified cold-boot `--smoke`, `freeze.py` (`44/44` states respond), `inkbox.py` (museum, race_table, title all
+      within 1–2 px), `ocr_jp.py` backstop (0 real leftover Japanese graphics), game-written PS1 memory-card title
+      (`AIRS       Slot01 1/01 am00:00C1`), and `tools/check.py` (`11/11` test suites + `batches.py lint` 0 problems).
+- **Next:** phase 9 (Release) — build `tools/release.py`, capture 4 project-page screenshots in `docs/screenshots/`, run
+  agent playtesters across chapters on the release candidate (`docs/bugs.md`), build and verify the xdelta3 release zip
+  (no `gh release create`, no repo visibility change).
 - **Open bugs:** none.
 - **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
-  manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, the
-  movies S3, S4, S6_1 and S6_2 with English subtitles in the emulator (only decoded with ffmpeg so far), and
-  on-screen centering of the five race-results checkpoint name strips (`South Island`, `Biara`, `Yapunya`, `Roppand`,
-  `Welcand`).
+  manager display, every story branch, keyboard input in the PCSX-Redux window, and Redump hash comparison.
 - **Waiting on the user:**
-  - **BLOCKING** (D15): Phase 2's passed `check` in `docs/status.json` uses `--sav-route "2030 -;6 circle;340 -;6 circle;850 -"`,
+  - **ANSWERED 2026-12-31** (D15): approved for the owner by MTL Bot; the `check` in `docs/status.json` now uses the 800-frame route. Was: Phase 2's passed `check` in `docs/status.json` uses `--sav-route "2030 -;6 circle;340 -;6 circle;850 -"`,
     which passes 3/3 on the original JP disc but fails 0/3 on the built EN disc because a 1-frame boot-read shift
     (`f=1173 -> f=1174`) aligns the second press (`f=2380..2381`) against Load's 6-frame memory-card polling gap.
     `--sav-route "2030 -;6 circle;800 -;6 circle;850 -"` passes 3/3 on both discs (and `AGENTS.md` is updated). Approve

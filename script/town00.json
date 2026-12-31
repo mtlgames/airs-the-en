@@ -4787,7 +4787,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:3][voice:0][color:6]ドリポリー先生[n]何、寝ぼけているの？[n]お昼寝するには、まだ早いですよ！[voice:3]",
-   "en": "Still half asleep, are we? It's a bit early in the day for a nap!",
+   "en": "Still half asleep, are we? It's way too early for a nap!",
    "status": "done"
   },
   {
@@ -7874,7 +7874,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]おう、[name:A][name:B][name:C][name:D][name:E][name:F]、聞いたぞ。[n]キャノンボールに出るんだってな？[voice:5]",
-   "en": "Well now, {hero}, I heard the news. You're flyin' in the Cannonball, eh?",
+   "en": "Well now, {hero}, I heard the news. Flyin' in the Cannonball, eh?",
    "status": "done"
   },
   {
@@ -8180,7 +8180,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]おう[name:A][name:B][name:C][name:D][name:E][name:F]、話聞いたぞ！[n]キャノンボールに出るんだってな？[voice:5]",
-   "en": "Well now, {hero}, I heard the news! You're flyin' in the Cannonball, eh?",
+   "en": "Well now, {hero}, I heard the news! Flyin' in the Cannonball, eh?",
    "status": "done"
   },
   {
@@ -8423,7 +8423,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]おう、学校はおわったのか？[n]・・そうそう、明日の朝、ちょっと来てくれないか？[voice:5]",
-   "en": "Well now, school's out, eh? ..Say, that reminds me. Could you drop by tomorrow mornin'?",
+   "en": "Well now, school's out, eh? ...Say, that reminds me. Could you drop by tomorrow mornin'?",
    "status": "done"
   },
   {
@@ -8594,7 +8594,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0]キャノンボールに出るんだってな？[voice:5]",
-   "en": "You're flyin' in the Cannonball, eh?",
+   "en": "Flyin' in the Cannonball, eh?",
    "status": "done"
   },
   {

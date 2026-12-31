@@ -576,7 +576,7 @@
    "box": "rewards",
    "max": 3,
    "jp": "エア：",
-   "en": "Air:",
+   "en": "  Air:",
    "status": "done"
   },
   {
@@ -594,7 +594,7 @@
    "box": "rewards",
    "max": 5,
    "jp": "アイテム：",
-   "en": "Item:",
+   "en": "  Item:",
    "status": "done"
   },
   {
@@ -621,7 +621,7 @@
    "box": "inventory_full",
    "max": 6,
    "jp": "をあきらめた",
-   "en": " lost.",
+   "en": " none.",
    "status": "done"
   },
   {
@@ -657,7 +657,7 @@
    "box": "level_up",
    "max": 7,
    "jp": "ゴッドスキル：",
-   "en": "God Skill:",
+   "en": " God Skill:",
    "status": "done"
   },
   {

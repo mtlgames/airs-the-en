@@ -6104,7 +6104,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][speed:03]スタートタイムは、[color:3]水の月１５日[color:7]の[speed:03][color:3]ＡＭ１１：００以降[color:7]だぞ。[voice:5]",
-   "en": "You can start [speed:03][color:3]anytime from AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
+   "en": "You can start [speed:03][color:3]from AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
    "status": "done"
   },
   {
@@ -6239,7 +6239,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0][speed:03]スタートタイムは[color:3]水の月１５日[color:7]の、[speed:03][color:3]ＡＭ１１：００以降[color:7]だぞ。[voice:5]",
-   "en": "You can start [speed:03][color:3]anytime from AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
+   "en": "You can start [speed:03][color:3]from AM 11:00[color:7] on the [color:3]15th of Water Month[color:7].",
    "status": "done"
   },
   {
@@ -6509,7 +6509,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]でも、ドロゾフ様の指示があるまで[color:1]ハイソヒルズ[color:7]にも帰れやしない。[n]ふぁ～ぁ、たいくつだな・・・[voice:5]",
-   "en": "But I can't even go home to [color:1]Haiso Hills[color:7] until Dorozov-sama gives the word. *Yaaawn*, I'm so bored...",
+   "en": "Can't even go home to [color:1]Haiso Hills[color:7] until Dorozov-sama says so. *Yaaawn*, I'm so bored...",
    "status": "done"
   },
   {

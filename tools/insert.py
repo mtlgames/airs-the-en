@@ -158,6 +158,25 @@ class WriteLog:
             (folder / f"writes_{tag}.txt").write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8", newline="\n")
 
 
+def export_text_and_strings(docs, folder: Path = BUILD) -> None:
+    """Write build/text.tsv (id, group, jp, en) and build/strings.tsv (id, hex_id) for qa_gate.py & textcover.py."""
+    folder.mkdir(exist_ok=True)
+    text_lines = ["id\tgroup\tjp\ten\n"]
+    str_lines = ["# id\thex_id\n"]
+    idx = 0
+    for _, doc in docs:
+        for e in doc["entries"]:
+            if not corpus.translatable(e):
+                continue
+            idx += 1
+            jp = e["jp"].replace("\t", " ").replace("\n", "\\n")
+            en = corpus.english(e).replace("\t", " ").replace("\n", "\\n")
+            text_lines.append(f"{e['id']}\t{e['box']}\t{jp}\t{en}\n")
+            str_lines.append(f"{e['id']}\t{idx:08X}\n")
+    (folder / "text.tsv").write_text("".join(text_lines), encoding="utf-8", newline="\n")
+    (folder / "strings.tsv").write_text("".join(str_lines), encoding="utf-8", newline="\n")
+
+
 def mips_lui_addiu_a0(addr: int) -> bytes:
     lo = addr & 0xFFFF
     hi = (addr >> 16) + (1 if lo >= 0x8000 else 0)
@@ -557,6 +576,7 @@ def install(files: dict, write_logs: bool = True) -> dict:
 
     if write_logs:
         log.save(BUILD)
+        export_text_and_strings(docs, BUILD)
 
     return {
         "dialogue": dialogue_summary,

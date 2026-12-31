@@ -31,16 +31,20 @@ x	y	w	h	jp	en	style
 193	81	30	14	冷凍	Frozen	size=normal ink=1 bg=14 align=c
 193	97	30	14	凍傷	Frost	size=normal ink=1 bg=14 align=c
 193	113	19	14	俊敏	Agile	size=normal ink=1 bg=3 align=c
+192	113	1	14	(border)	-	from=192,161
 193	112	19	1	(kanji tips)	-	from=193,160
 212	112	12	16	(arrow)	-	from=212,160
 193	129	19	14	熟練	Skill	size=normal ink=1 bg=3 align=c
+192	129	1	14	(border)	-	from=192,161
 193	128	19	1	(kanji tips)	-	from=193,160
 212	128	12	16	(arrow)	-	from=212,160
 193	145	19	14	精神	Will	size=normal ink=1 bg=3 align=c
+192	145	1	14	(border)	-	from=192,161
 193	144	19	1	(kanji tips)	-	from=193,160
 212	144	12	16	(arrow)	-	from=212,160
 193	161	19	14	運	Luck	size=normal ink=1 bg=3 align=c
 193	177	19	14	覚醒	Wake	size=normal ink=1 bg=3 align=c track=0
+192	177	1	14	(border)	-	from=192,161
 193	176	19	1	(kanji tips)	-	from=193,160
 212	176	12	16	(arrow)	-	from=212,160
 384	64	32	16	危低	Danger	size=normal ink=15 shadow=5 bg=0 align=c
