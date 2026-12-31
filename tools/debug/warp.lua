@@ -74,7 +74,8 @@ local SCENES = {
   menu_root        = { kind = "main_menu", tab = nil },
   menu_items       = { kind = "main_menu", tab = 0 },
   menu_news        = { kind = "main_menu", tab = 1, open_entry = 1 },
-  menu_calendar    = { kind = "main_menu", tab = 2 },
+  menu_calendar       = { kind = "main_menu", tab = 2 },
+  menu_calendar_event = { kind = "main_menu", tab = 2, cal_event = true },
   menu_status      = { kind = "main_menu", tab = 3, sub_presses = 0 },
   menu_spec        = { kind = "main_menu", tab = 3, sub_presses = 3 },
 
@@ -303,6 +304,11 @@ L.on_frame(function(n)
     elseif spec.kind == "main_menu" then
       if step == 1 and not skip_arrival_dlg() and dock_ready() and L.route_done() then
         set_flag(0x144, true) -- unlock Calendar tab in Main Menu
+        if spec.cal_event then
+          set_flag(4, true)
+          poke(0x800DF411, 1) -- Earth Month (index 1)
+          poke(0x800DF592, 2) -- Day 2 -> calendar day index 31 (event 4)
+        end
         L.press("triangle", 6)
         L.press("-", 30)
         step = 2
@@ -321,7 +327,13 @@ L.on_frame(function(n)
           t0 = n
         end
       elseif step == 3 and peek16(0x800EC140) == (spec.tab + 1) and peek32(0x800DF518) == 0 and L.route_done() then
-        if spec.open_entry and spec.open_entry > 0 then
+        if spec.cal_event then
+          poke(0x800E00C0, 30) -- move to day 30, then Right -> day 31 (E mo. 2, event 4)
+          L.press("right", 6)
+          L.press("-", 25)
+          spec.cal_event = nil
+          step = 99
+        elseif spec.open_entry and spec.open_entry > 0 then
           L.press("circle", 6)
           L.press("-", 25)
           spec.open_entry = spec.open_entry - 1

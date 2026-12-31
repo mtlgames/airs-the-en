@@ -103,3 +103,6 @@ x	y	w	h	jp	en	style
 216	128	39	16	Hardness	Hardness	bg=0 ink=15 shadow=14 align=c
 480	16	24	16	Luck	Luck	bg=0 ink=15 shadow=14 align=c
 208	160	28	16	Count	Count	bg=0 ink=15 shadow=14 align=c
+224	144	8	16	,	,	size=tall align=c bg=0 ink=15 shadow=14
+232	144	8	16	'	'	size=tall align=c bg=0 ink=15 shadow=14
+240	144	8	16	"	"	size=tall align=c bg=0 ink=15 shadow=14

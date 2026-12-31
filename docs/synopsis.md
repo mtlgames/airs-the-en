@@ -121,4 +121,4 @@ scripts: town12.json
 scripts: museum.json
 
 ## 25 System text and menus
-scripts: res.json news.json menu.json item_descs.json battle.json categories.json characters.json defaults.json models.json npc.json random_names.json retire.json save_msgs.json save_slots.json teams.json title_load.json town_descs.json keyboard.json
+scripts: res.json news.json menu.json item_descs.json battle.json calendar_events.json categories.json characters.json defaults.json models.json npc.json random_names.json retire.json save_msgs.json save_slots.json teams.json title_load.json town_descs.json keyboard.json

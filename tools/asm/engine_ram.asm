@@ -32,6 +32,9 @@ NUM_SLOTS   equ 16
 .org 0x801D1038
     j cache_clear
     nop
+.org 0x801D1040
+    j cal_char_hook
+    nop
 
 ; ---------------------------------------------------------------------------
 ; cache_clear(): reset skip_slot=-1, shift_flag=0, next_slot=0, all 16 entries=0xFFFF
@@ -550,6 +553,23 @@ moveimage_teams2:
     lui   $v1, 0x0842
     j     0x80031910
     nop
+
+; ---------------------------------------------------------------------------
+; cal_char_hook: called from 0x80023BB0 (calendar event text loop).
+; Maps 0x01->0xF133 (','), 0x02->0xF134 ("'"), 0x03->0xF135 ('"'), else $a3 + $v0.
+; Preserves $v1, $a0..$a3, $s1! Only $t0, $t1 are scratch.
+; ---------------------------------------------------------------------------
+cal_char_hook:
+    addiu $t0, $v0, -1
+    sltiu $t1, $t0, 3
+    beqz  $t1, @@cal_norm
+    nop
+    ori   $v0, $zero, 0xF133
+    jr    $ra
+    addu  $v0, $v0, $t0
+@@cal_norm:
+    jr    $ra
+    addu  $v0, $v0, $a3
 
 .align 4
 slot_tbl:

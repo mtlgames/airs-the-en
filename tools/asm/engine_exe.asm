@@ -7,10 +7,10 @@
 .open "build/engine.exe", 0x8000F800
 
 DICT1_LEN   equ 352
-DICT2_ADDR  equ 0x800AD378
-DICT2_LEN   equ 1392
-RING_START1 equ (4096 - DICT1_LEN - DICT2_LEN)  ; 2352 = 0x0930
-RING_START2 equ (4096 - DICT2_LEN)              ; 2704 = 0x0A90
+DICT2_ADDR  equ 0x800AD438
+DICT2_LEN   equ 1200
+RING_START1 equ (4096 - DICT1_LEN - DICT2_LEN)  ; 2544 = 0x09F0
+RING_START2 equ (4096 - DICT2_LEN)              ; 2896 = 0x0B50
 RAM_ENGINE  equ 0x801D1000
 
 ; 1) LZSS decompressor init hook (0x80015E40..0x80015E47)
@@ -57,6 +57,11 @@ RAM_ENGINE  equ 0x801D1000
     jal   (RAM_ENGINE + 0x30)
     addiu $a3, $zero, 0x1E0
 
+; 7) Calendar event description punctuation hook (0x80023BB0..0x80023BB7)
+.org 0x80023BB0
+    jal   (RAM_ENGINE + 0x40)
+    addiu $a0, $a0, 1
+
 ; Verified free EXE cave 1: 0x800A3588..0x800A3757 (464 B)
 .org 0x800A3588
 .area 464
@@ -64,22 +69,22 @@ lzss_init:
     la    $t0, dict_part1
     addiu $t1, $sp, RING_START1
     addiu $t2, $sp, RING_START2
-@@copy1:
+    addiu $v0, $sp, 4096
+@@copy:
     lw    $t3, 0($t0)
-    addiu $t0, $t0, 4
+    lw    $t4, 4($t0)
+    lw    $t5, 8($t0)
+    lw    $t6, 12($t0)
     sw    $t3, 0($t1)
-    addiu $t1, $t1, 4
-    bne   $t1, $t2, @@copy1
-    nop
+    sw    $t4, 4($t1)
+    sw    $t5, 8($t1)
+    addiu $t0, $t0, 16
+    addiu $t1, $t1, 16
+    bne   $t1, $t2, @@copy
+    sw    $t6, -4($t1)
     la    $t0, DICT2_ADDR
-    addiu $t2, $sp, 4096
-@@copy2:
-    lw    $t3, 0($t0)
-    addiu $t0, $t0, 4
-    sw    $t3, 0($t1)
-    addiu $t1, $t1, 4
-    bne   $t1, $t2, @@copy2
-    nop
+    bne   $t2, $v0, @@copy
+    move  $t2, $v0
     addiu $t4, $zero, 1
     j     0x80015E48
     addiu $t6, $zero, 2

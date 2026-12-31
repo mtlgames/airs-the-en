@@ -62,7 +62,7 @@ PADS = set()
 LISTS = {"choice"}
 NAME_BOXES = {"random_names", "defaults"}  # copied into the six-letter name slots, so they can't follow the glossary
 ROWS = {"item_descs": (14, 5), "title_load": (36, 2), "save_msgs": (36, 3), "news_articles": (36, 5),
-        "news_titles": (20, 1), "town_descs": (32, 1), "save_slots": (24, 1)}  # columns, rows (docs/boxes.tsv)
+        "news_titles": (20, 1), "town_descs": (32, 1), "save_slots": (24, 1), "calendar_events": (26, 3)}  # columns, rows (docs/boxes.tsv)
 
 
 def docs():

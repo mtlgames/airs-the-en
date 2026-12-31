@@ -1,6 +1,6 @@
 {
   "_rules": "Machine-readable progress; docs/status.md keeps the prose. When you start a phase, set its check to the exact command for this repo that exits 0 only when the phase's done-when (SKILL.md) holds; null only for a phase with no command (recon). Set passes to true only after running the check and seeing it exit 0. Never set passes back to false, edit a passed phase's check, or remove a phase. blocking: a decision only the owner can make, else empty. Harnesses read this file and re-run the checks.",
-  "blocking": "",
+  "blocking": "Approve updating Phase 2's passed check in docs/status.json from --sav-route \"2030 -;6 circle;340 -;6 circle;850 -\" to --sav-route \"2030 -;6 circle;800 -;6 circle;850 -\" (verified 3/3 on both original JP and built EN discs; the 340-frame press misses Load's 6-frame memory-card polling window on EN after a 1-frame boot shift f=1173->1174; AGENTS.md is already updated, status.json left untouched per _rules).",
   "phases": [
     {
       "phase": 0,

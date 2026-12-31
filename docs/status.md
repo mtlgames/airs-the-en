@@ -78,10 +78,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Resolved and ticked all 347 items in `docs/polish.md`, re-reviewed every changed chapter with `claude:claude-sonnet-5-6`
       (`tools/review.py`), applied the 6 remaining Critical/Important findings, and verified `qa_gate.py check` exits 0
       (64/64 story sheets ok, 0 polish lines unticked).
-    - Built optimal DP LZSS compressor + 1,744 B split ring-buffer preset dictionary (`tools/lzss.py`, `tools/asm/engine_exe.asm`:
-      352 B in Cave 1 `0x800A3588` + 1,392 B at `0x800AD378..0x800AD8E7` freed by repacking EXE `0x9B424..0x9E0E8` with 3
-      `lui/addiu $a0` pointer updates), fitting all 25 dialogue banks and `news` (16,195/16,384 B) in place with zero
-      container relocation.
+    - Built optimal DP LZSS compressor + 1,552 B split ring-buffer preset dictionary (`tools/lzss.py`, `tools/asm/engine_exe.asm`:
+      352 B in Cave 1 `0x800A3588` + 1,200 B at `0x800AD438..0x800AD8E7` freed by repacking EXE `0x9B424..0x9E0E8` with 3
+      `lui/addiu $a0` pointer updates), fitting all 25 dialogue banks, `calendar_events`, and `news` (16,201/16,384 B) in
+      place with zero container relocation.
     - Built the narrow proportional bitmap-text strip engine (`tools/strips.py`, `tools/asm/engine_ram.asm`): encodes all
       521 unique strings across 15 bitmap tables as 2-byte `[marker, id_lo]` tokens (`0xF9, 0xFA, 0xB6`), unpacked at boot
       from `CDIMG entry[1]+0x20E00` (`0x80198E00`) into verified-free RAM `0x801D1000..0x801D36FF` + 16-slot VRAM cache at
@@ -94,34 +94,57 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `--no-movies`), upgraded `tools/check.py` to run `batches.py lint`, and added `tests/test_insert.py` (`romdiff.py
       --writes` on both `SLPS_019.16` and `CDIMG.BIN`, hook branch-target safety, repointed LZSS/preset decompression, and
       zero leftover Japanese across all 2,532 scripts).
-    - Full production build `build/airs_en.bin` SHA-1 `771a919067d3ce71ebd3c864109aaef5188b4add` (2026-12-31, 118,151 movie
-      sectors, 528 narrow strips); cold-boot `--smoke` passes; Phase 7 review findings fixed and verified cold-boot in
-      PCSX-Redux:
+    - Full production build `build/airs_en.bin` SHA-1 `1aa3078102f8dca2cfa0de38dd4905d4d1a9f9d9` (2026-12-31, 118,151 movie
+      sectors, 528 narrow strips); cold-boot `--smoke` passes; Phase 7 review round 1 & round 2 findings fixed and verified
+      cold-boot in PCSX-Redux:
       - `tools/fit.py` reserves worst-case runtime widths (`[cmd:15]` = 12 cols, `[cmd:08]` = 20 cols) with `tests/test_fit.py`
         coverage; `script/res.json` `res_001` fixed and verified live (`bounty_info`).
+      - Extracted, translated, reviewed (`claude:claude-sonnet-5-6`, `63_25_system_text_and_menus_2` `ok`, 0 Critical/Important),
+        and repacked all 22 populated `0x9B6B0` calendar event descriptions (`script/calendar_events.json`, 41 × 84 B,
+        `26×3` native bitmap font + `cal_char_hook` at `0x80023BB0` mapping `, ' "` to `status.png` `0xF133..0xF135`); added
+        zero-leftover-JP check in `tests/test_insert.py` and cold-boot scene `menu_calendar_event` (verified live in
+        `work/states/menu_calendar_event.png`).
       - Hardcoded EXE sprite-record labels patched in `tools/insert.py` and surveyed in `docs/re/graphics.md`: main menu
         `バイブレーション` -> `Vibration` (`0x9E4A8`, verified live on `menu_root`), calendar left-panel header `WのM` ->
-        `W mo.` (`0x9A8F8`/`0x9A8FC`/`0x9AA98`, verified live on `menu_calendar`), occupied save-slot `の月` -> `mo.`
-        (`0x13604`/`0x13614`, verified live on `title_load` with `work/saves/base.mcd`), and race-results checkpoint names
-        (`0x99F38..0x9A15F` -> `South Island`, `Biara`, `Yapunya`, `Roppand`, `Welcand`).
+        `W mo.` (`0x9A8F8`/`0x9A8FC`/`0x9AA98`, verified live on `menu_calendar` and `menu_calendar_event`), occupied save-slot
+        `の月` -> `" mo."` (`0x13604`/`0x13614`, verified live on `title_load` with `work/saves/base.mcd`: `W mo.`), and
+        race-results checkpoint names (`0x99F38..0x9A15F` -> `South Island`, `Biara`, `Yapunya`, `Roppand`, `Welcand`).
+      - Name Entry defaults to the ABC tab (`0x34668`/`0x34718`, D14, verified live on `name_entry`), keeping L1 access to
+        Hiragana and Katakana.
       - Reviewer change recorded as `D13` in `docs/decisions.md` (marking `D8` replaced); `C462800_3B4C` (`script/news.json`)
-        fixed to preserve rumor framing; chapter `62_25_system_text_and_menus_1` re-reviewed with `claude:claude-sonnet-5-6`
-        (`ok`, 0 Critical/Important) and verdict recorded.
-      - Added `test_untouched_original_streams_unchanged_with_preset` and `test_sprite_record_patches` to `tests/test_insert.py`.
-      - Full Phase 7 check command exits 0 (`11/11` test suites + `batches.py lint` 0 problems + `29/29` textures + `64/64`
-        story verdicts & 0 unticked polish items).
-- **Next:** phase 8 (QA in the emulator).
-  - Regenerate cold-boot savestates and capture the full visual QA contact sheets across all 43 scenes + save cases +
-    text coverage sweep (`strview.py` / `textcover.py`) on `build/airs_en.cue`.
+        tightened to `"One man says his late wife was aboard, others that it's a mirage..."`; chapters
+        `62_25_system_text_and_menus_1` and `63_25_system_text_and_menus_2` re-reviewed with `claude:claude-sonnet-5-6`
+        (`ok`, 0 Critical/Important) and verdicts recorded.
+      - Diagnosed Phase 2 `--sav-route "2030 -;6 circle;340 -;6 circle;850 -"` save-case failure on EN: a 1-frame boot-read
+        shift (`f=1173->1174`) flips 30fps tick parity against Load's 6-frame memory-card polling window at `f=2380..2381`.
+        Updated `AGENTS.md` to `--sav-route "2030 -;6 circle;800 -;6 circle;850 -"`, verified **47/47 ok** (44 scenes + 3/3
+        saves on EN, and 3/3 saves on original JP disc); flagged `docs/status.json` Phase 2 `check` update as `BLOCKING`
+        (D15) per `status.json`'s `_rules`.
+      - Added `test_untouched_original_streams_unchanged_with_preset`, `test_sprite_record_patches` (including Name Entry
+        ABC), and calendar zero-leftover-JP checks to `tests/test_insert.py`.
+      - Full Phase 7 check command exits 0 (`11/11` test suites + `batches.py lint` 0 problems across 24,508 entries +
+        `29/29` textures + `64/64` story verdicts & 0 unticked polish items).
+- **Next:** phase 8 (QA in the emulator) — pending owner approval on D15 (`BLOCKING` below).
+  - Capture full visual QA contact sheets across all 44 scenes (`work/states/` already regenerated 47/47 ok) + text
+    coverage sweep (`strview.py` / `textcover.py`) on `build/airs_en.cue`.
   - Run visual-qa review across all contact sheets (`qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`) and playtest
     checks including `S3`/`S4`/`S6_1`/`S6_2` movies, battle HUD/labels (`OFFICIAL REPAIR DONE!!`, 32×32 battle status
-    words), race results screen, memory-card save/load roundtrip, and 16-slot VRAM strip cache across towns/sky/battle/world map.
-  - Extract and translate newly discovered `0x9B6B0` calendar event descriptions (41 × 84 B, 22 populated rows of 1-byte
-    bitmap font, documented in `docs/re/text.md`).
+    words), race results checkpoint-name centering (`tools/insert.py:61-65` — currently unverified on screen because
+    `race_results` shows the missed-deadline dialogue), memory-card save/load roundtrip, and 16-slot VRAM strip cache
+    across towns/sky/battle/world map.
 - **Open bugs:** none.
 - **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
   manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, the
-  movies S3, S4, S6_1 and S6_2 with English subtitles in the emulator (only decoded with ffmpeg so far).
-- **Waiting on the user** (not blocking, defaults in use):
-  - D11: the opening movie's Japanese title art stays, with English captions under it. Redraw the art instead?
-  - D10: remarks on the 13-year-olds' bodies and the groping gags are toned down. Keep it so?
+  movies S3, S4, S6_1 and S6_2 with English subtitles in the emulator (only decoded with ffmpeg so far), and
+  on-screen centering of the five race-results checkpoint name strips (`South Island`, `Biara`, `Yapunya`, `Roppand`,
+  `Welcand`).
+- **Waiting on the user:**
+  - **BLOCKING** (D15): Phase 2's passed `check` in `docs/status.json` uses `--sav-route "2030 -;6 circle;340 -;6 circle;850 -"`,
+    which passes 3/3 on the original JP disc but fails 0/3 on the built EN disc because a 1-frame boot-read shift
+    (`f=1173 -> f=1174`) aligns the second press (`f=2380..2381`) against Load's 6-frame memory-card polling gap.
+    `--sav-route "2030 -;6 circle;800 -;6 circle;850 -"` passes 3/3 on both discs (and `AGENTS.md` is updated). Approve
+    editing Phase 2's `check` in `docs/status.json` to that route?
+  - Non-blocking (defaults in use):
+    - D11: the opening movie's Japanese title art stays, with English captions under it. Redraw the art instead?
+    - D10: remarks on the 13-year-olds' bodies and the groping gags are toned down. Keep it so?
+    - D14: Name Entry now opens on the ABC tab (L1 still switches to Hiragana/Katakana). Keep it so?

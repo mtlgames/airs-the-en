@@ -100,6 +100,8 @@ def fixed_blocks(exe, cd):
     ]:
         raw, size = lzss.decompress(exe if source == EXE else cd, pos)
         yield name, Block(source, pos, raw, size), "le", rows
+    cal_raw, cal_size = lzss.decompress(exe, 0x9B6B0)
+    yield "calendar_events", Block(EXE, 0x9B6B0, cal_raw, cal_size), "bitmap", [("calendar_events", 41, 84, 2)]
     yield direct("menu", 0x967D4, 0x97304, [
         ("item_names", 232, 10), ("exit", 1, 10), (None, 1, 2),
         ("tune", 3, 10), (None, 1, 2), ("menu_skills", 50, 10),
@@ -281,7 +283,7 @@ def extract(files, root, lang="en", check=False, force=False):
         # The two remaining spaces must stay blank.
         npc["entries"][pos//8]["status"] = "data"
     for key, value in dict(scripts=2532, bytes=2278672, glyphs=570789, ops=243836,
-                           fixed_bytes=55684).items():
+                           fixed_bytes=59128).items():
         require(counts[key] == value, f"{key}: {counts[key]} != {value}")
 
     targets = {root / "tbl" / f"{name}.tbl": "\n".join(data) + "\n" for name, data in lines.items()}

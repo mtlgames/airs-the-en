@@ -147,7 +147,7 @@ and every `ori rX, $zero, 0xF000` instruction in `SLPS_019.16`.
 | `0x800C33E0..0x800C36E0` (`0x0B3BE0..0x0B3EE0`) | 48 × 16 B | Battle skills. Six data bytes then up to 10 glyphs, stopping at FF (`0x8007FC2C`). 42 populated fields. Translate separately from menu skills. |
 | `0x800C36EC..0x800C37F0` (`0x0B3EEC..0x0B3FF0`) | 26 × 10 B | Two header bytes then eight attack-name cells starting at `0x800C36EE`. The preceding 12 bytes after the skills are indices. |
 | `0x800DEF90..0x800DEF94` (`0x0CF790..0x0CF794`) | 4 B | リタイア, copied at `0x80031DAC`. |
-| `0x800AAEB0` (`0x09B6B0`, LZSS 1,148 B -> 3,444 B) | 41 × 84 B (22 populated) | **Calendar event descriptions** (rows 0..4, 24..40; decompressed to `0x80160000` at `0x800224A4`, drawn at `0x80023AEC` as 3 × 28-char bitmap font, byte 0 = `'0'..'4'` icon type). Discovered during Phase 7 review fix; queued for Phase 8 extraction/translation. |
+| `0x800AAEB0` (`0x09B6B0`, LZSS 1,148 B -> 3,444 B) | 41 × 84 B (22 populated) | **Calendar event descriptions** (rows 0..4, 24..40; decompressed to `0x80160000` at `0x800224A4`, drawn at `0x80023AEC` as 3 × 28-char bitmap font, byte 0 = `'0'..'4'` icon type). Extracted to `script/calendar_events.json`, translated, reviewed, and repacked in `tools/insert.py` with `cal_char_hook` (`0x80023BB0` -> `, ' "` at `status.png` `0xF133..0xF135`). |
 | `0x800ADCA8` (`0x09E4A8`, 8×6 B) & `0x800A9738..0x800A995F` (`0x099F38`, 5×8×6 B) | 6-byte sprite records | Main menu `バイブレーション` (`Vibration`) and race-results checkpoint town names (`South Island`, `Biara`, `Yapunya`, `Roppand`, `Welcand`), patched via narrow strips in `tools/insert.py`. |
 
 The battle result text has two position bytes per record. Three 8-byte records at `0x800C3360` hold
@@ -161,7 +161,7 @@ Run `python -X utf8 tools/extract.py --check` for just the corpus or `python -X 
 for the full suite. The default dump refuses existing files. Only use `--force` to intentionally
 discard all translations. `--lang` selects the translation field (default `en`).
 
-- `script/*.json` contains 25 dialogue banks and 18 fixed blocks. All offsets and sizes are bytes.
+- `script/*.json` contains 25 dialogue banks and 19 fixed blocks. All offsets and sizes are bytes.
   The file-level or script-level offset points into the named disc file. `packed` is the original
   stream size, `size` the uncompressed length, `ptr` the file offset of the pointer.
 - Each dialogue `layout` interleaves control runs and entry IDs. Runs start with `[` or a fullwidth
@@ -189,7 +189,7 @@ discard all translations. `--lang` selects the translation field (default `en`).
 - `tbl/jp.tbl` contains the SJIS words in use including the game's 8187 heart. `tbl/bitmap.tbl`
   derives from the 248-word EXE glyph table. The second space code B7 and out-of-table sprites
   use byte escapes. The check regenerates both maps, compares source fields and re-encodes every
-  original text span. Of 55,684 fixed bytes, 55,028 are decoded and 656 explicitly retained as data.
+  original text span. Of 59,128 fixed bytes, 58,390 are decoded and 738 explicitly retained as data.
 - An unmasked search for name bytes, SJIS kana and sprite runs across the EXE, CDIMG and decompressed
   resources found the additional tables above. `python -X utf8 tools/bitmap_scan.py 0x9FBC8 0x9FEF0`
   inspects an EXE range. Without arguments it lists possible missed kana runs in the EXE data area.

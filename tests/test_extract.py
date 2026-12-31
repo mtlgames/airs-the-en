@@ -26,7 +26,7 @@ class TestExtract(unittest.TestCase):
         check_rom.check()
         counts = extract.extract(disc.unpack(extract.ROM), ROOT, check=True)
         self.assertEqual(counts, dict(scripts=2532, bytes=2278672, glyphs=570789, ops=243836,
-                                      fixed_bytes=55684, dialogue=23090, bitmap=869, le=601, be=1))
+                                      fixed_bytes=59128, dialogue=23090, bitmap=910, le=601, be=1))
 
     def test_mixed_records(self):
         def load(name):

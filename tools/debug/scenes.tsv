@@ -18,6 +18,7 @@ menu_root	800DF46C=FF	2550
 menu_items	800EC140=01	2750
 menu_news	800EC140=02	2850
 menu_calendar	800EC140=03	2750
+menu_calendar_event	800EC140=03	2750
 menu_status	800EC140=04	2750
 menu_spec	800EC144=03	2950
 

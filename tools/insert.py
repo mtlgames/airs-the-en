@@ -31,10 +31,10 @@ BUILD = ROOT / "build"
 #   352 B in EXE cave 1 (embedded via engine_exe.asm -> ring[2352..2703])
 #  1392 B at 0x800AD378..0x800AD8E7 (end of repacked EXE LZSS block -> ring[2704..4095])
 DICT1_SIZE = 352
-DICT2_SIZE = 1392
-DICT_SIZE = DICT1_SIZE + DICT2_SIZE  # 1744 B
-DICT_RAM = 0x800AD378
-DICT_OFF = DICT_RAM - 0x8000F800     # 0x9DB78 in SLPS_019.16
+DICT2_SIZE = 1200
+DICT_SIZE = DICT1_SIZE + DICT2_SIZE  # 1552 B
+DICT_RAM = 0x800AD438
+DICT_OFF = DICT_RAM - 0x8000F800     # 0x9DC38 in SLPS_019.16
 PACKED_BLOCK_START = 0x9B424         # save_msgs + 0x9B6B0 + item_descs + garage + DICT2
 PACKED_BLOCK_END = 0x9E0E8           # 11,460 B total (DICT2 sits at 0x9DB78..0x9E0E7)
 TIGHT_WEIGHTS = {"town05": 6, "town06": 5, "town07": 2, "town00": 2, "town15": 2, "sky2": 2, "sky5": 2}
@@ -80,10 +80,17 @@ CALENDAR_HEADER_PATCHES = (
     (0x9AA98, (0x801E, 0x142A), (0xF000, 0x142A), "layout:calendar_clear_no"),
 )
 
-# Occupied save-slot date (0x80022E04/0x80022E14): ori $v0, $zero, 0xF02E ('の') / 0xF0FB ('月') -> narrow strip "mo."
+# Occupied save-slot date (0x80022E04/0x80022E14): ori $v0, $zero, 0xF02E ('の') / 0xF0FB ('月') -> narrow strip " mo."
 SAVE_SLOT_DATE_SITES = (
     (0x13604, 0x3402F02E, "code:save_date_no"),
     (0x13614, 0x3402F0FB, "code:save_date_mo"),
+)
+
+# Name Entry starts on the ABC tab (page 2) instead of Hiragana (page 1):
+# 0x80043E68: lbu $v1, 0x19B4($at) -> 0x1A2C($at); 0x80043F18: addiu $v0, $zero, 1 -> 2
+NAME_ENTRY_ABC_PATCHES = (
+    (0x34668, 0x902319B4, 0x90231A2C, "code:name_entry_abc_grid"),
+    (0x34718, 0x24020001, 0x24020002, "code:name_entry_abc_tab"),
 )
 
 # Exact byte spans modified by engine_exe.asm (for write verification)
@@ -92,6 +99,7 @@ ENGINE_EXE_SPANS = (
     (0x15E40 - 0xF800, 8, "hook:lzss_init"),
     (0x183E4 - 0xF800, 8, "hook:sprite_f000"),
     (0x18584 - 0xF800, 16, "hook:sprite_shift"),
+    (0x23BB0 - 0xF800, 8, "hook:cal_char"),
     (0x30F3C - 0xF800, 8, "hook:moveimage_npc"),
     (0x31054 - 0xF800, 8, "hook:moveimage_cat"),
     (0x31760 - 0xF800, 8, "hook:moveimage_teams1"),
@@ -107,6 +115,7 @@ EXPECTED_HOOKS = {
     0x15E40 - 0xF800: bytes.fromhex("00f0bd2701000c24"),
     0x183E4 - 0xF800: bytes.fromhex("85106334ff0f4432"),
     0x18584 - 0xF800: bytes.fromhex("00048230020040100002823021a8a702"),
+    0x23BB0 - 0xF800: bytes.fromhex("0100842421104700"),
     0x30F3C - 0xF800: bytes.fromhex("0000249285106334"),
     0x31054 - 0xF800: bytes.fromhex("0000249285106334"),
     0x31760 - 0xF800: bytes.fromhex("2110a20310004490"),
@@ -365,15 +374,25 @@ def install(files: dict, write_logs: bool = True) -> dict:
         raise ValueError(f"news needs {len(news_packed)} B, room {news_room} B")
     log.put(disc.CDIMG.name, cd, news_off, news_packed.ljust(news_room, b"\x00"), "table:news")
 
-    # Contiguous EXE LZSS block 0x9B424..0x9E0E8: save_msgs + untouched 0x9B6B0 + item_descs + garage + DICT
-    save_doc, item_doc = by_stem["save_msgs"], by_stem["item_descs"]
+    # Contiguous EXE LZSS block 0x9B424..0x9E0E8: save_msgs + calendar_events + item_descs + garage + DICT
+    save_doc, cal_doc, item_doc = by_stem["save_msgs"], by_stem["calendar_events"], by_stem["item_descs"]
     orig_save_raw, _ = lzss.decompress(log.orig[disc.EXE.name], save_doc["offset"])
     new_save_raw, save_w = encode_le_block(save_doc, orig_save_raw, codec)
     assert save_w == sum(1 for e in save_doc["entries"] if e["status"] != "data")
     save_packed = _pack_with_preset((new_save_raw, preset))
 
-    orig_9b6b0_raw, orig_9b6b0_len = lzss.decompress(log.orig[disc.EXE.name], 0x9B6B0)
-    orig_9b6b0_bytes = log.orig[disc.EXE.name][0x9B6B0 : 0x9B6B0 + orig_9b6b0_len]
+    orig_cal_raw, _ = lzss.decompress(log.orig[disc.EXE.name], cal_doc["offset"])
+    new_cal_raw = bytearray(orig_cal_raw)
+    cal_w = 0
+    for e in cal_doc["entries"]:
+        if e["status"] == "data":
+            continue
+        new_cal_raw[e["offset"] : e["offset"] + e["max"]] = strips.encode_calendar(e)
+        cal_w += 1
+    assert cal_w == sum(1 for e in cal_doc["entries"] if e["status"] != "data")
+    for d_off, d_len in cal_doc["data"]:
+        assert new_cal_raw[d_off : d_off + d_len] == orig_cal_raw[d_off : d_off + d_len]
+    cal_packed = _pack_with_preset((bytes(new_cal_raw), preset))
 
     orig_item_raw, _ = lzss.decompress(log.orig[disc.EXE.name], item_doc["offset"])
     new_item_raw, item_w = encode_le_block(item_doc, orig_item_raw, codec)
@@ -393,8 +412,8 @@ def install(files: dict, write_logs: bool = True) -> dict:
     cur = align4(cur + len(save_packed))
 
     off_9b6b0 = PACKED_BLOCK_START + cur
-    block[cur : cur + len(orig_9b6b0_bytes)] = orig_9b6b0_bytes
-    cur = align4(cur + len(orig_9b6b0_bytes))
+    block[cur : cur + len(cal_packed)] = cal_packed
+    cur = align4(cur + len(cal_packed))
 
     off_item = PACKED_BLOCK_START + cur
     block[cur : cur + len(item_packed)] = item_packed
@@ -423,11 +442,11 @@ def install(files: dict, write_logs: bool = True) -> dict:
             raise ValueError(f"{tag}: unexpected original lui/addiu at {ptr_off:#x}")
         log.put(disc.EXE.name, exe, ptr_off, mips_lui_addiu_a0(new_off + 0x8000F800), tag)
 
-    # 4. Install all bitmap fixed tables via StripTable (excluding defaults, handled by names.install)
+    # 4. Install all bitmap fixed tables via StripTable (excluding defaults and compressed calendar_events)
     strip_table = strips.StripTable()
     bitmap_counts = {}
     for path, doc in docs:
-        if doc["encoding"] != "bitmap" or path.stem == "defaults":
+        if doc["encoding"] != "bitmap" or path.stem in ("defaults", "calendar_events"):
             continue
         off, size = doc["offset"], doc["size"]
         raw = bytearray(log.orig[doc["file"]][off : off + size])
@@ -471,11 +490,17 @@ def install(files: dict, write_logs: bool = True) -> dict:
             raise ValueError(f"{tag}: unexpected original calendar layout at {off:#x}")
         log.put(disc.EXE.name, exe, off, struct.pack("<2H", *new_pair), tag)
 
-    mo_tok = strip_table.intern("mo.")
+    mo_tok = strip_table.intern(" mo.")
     for (off, expected_word, tag), byte_val in zip(SAVE_SLOT_DATE_SITES, mo_tok):
         if struct.unpack_from("<I", exe, off)[0] != expected_word:
             raise ValueError(f"{tag}: unexpected original instruction at {off:#x}")
         log.put(disc.EXE.name, exe, off, struct.pack("<I", 0x3402F000 | byte_val), tag)
+
+    # 4d. Default Name Entry to the ABC tab (page 2) instead of Hiragana (page 1)
+    for off, expected_word, new_word, tag in NAME_ENTRY_ABC_PATCHES:
+        if struct.unpack_from("<I", exe, off)[0] != expected_word:
+            raise ValueError(f"{tag}: unexpected original instruction at {off:#x}")
+        log.put(disc.EXE.name, exe, off, struct.pack("<I", new_word), tag)
 
     # 5. Install all 27 other redrawn textures into CDIMG (garage installed in step 3; status DP-packed below)
     before_cd_gfx = bytes(cd)
@@ -537,6 +562,7 @@ def install(files: dict, write_logs: bool = True) -> dict:
         "dialogue": dialogue_summary,
         "news": (len(news_packed), news_room),
         "save_msgs": len(save_packed),
+        "calendar_events": len(cal_packed),
         "item_descs": len(item_packed),
         "garage": len(garage_packed),
         "dict_spare": DICT_OFF - (PACKED_BLOCK_START + cur),
@@ -552,7 +578,7 @@ def report() -> int:
     for name, (sz, room) in sorted(info["dialogue"].items()):
         print(f"  {name:8} {sz:7} / {room:7} ({sz * 100 // room:3}%)")
     print(f"  news     {info['news'][0]:7} / {info['news'][1]:7} ({info['news'][0] * 100 // info['news'][1]:3}%)")
-    print(f"  EXE packed: save={info['save_msgs']} item={info['item_descs']} garage={info['garage']} "
+    print(f"  EXE packed: save={info['save_msgs']} cal={info['calendar_events']} item={info['item_descs']} garage={info['garage']} "
           f"dict={DICT_SIZE} spare={info['dict_spare']} B")
     n_str, raw_ram, pack_ram = info["strips"]
     print(f"  strips: {n_str} unique strings, engine_ram={raw_ram}/9984 B raw, {pack_ram}/6656 B packed")

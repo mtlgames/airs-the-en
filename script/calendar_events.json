@@ -1,0 +1,544 @@
+{
+ "file": "SLPS_019.16",
+ "encoding": "bitmap",
+ "offset": 636592,
+ "size": 3444,
+ "packed": 1148,
+ "data": [
+  [
+   0,
+   2
+  ],
+  [
+   84,
+   2
+  ],
+  [
+   168,
+   2
+  ],
+  [
+   252,
+   2
+  ],
+  [
+   336,
+   2
+  ],
+  [
+   420,
+   2
+  ],
+  [
+   504,
+   2
+  ],
+  [
+   588,
+   2
+  ],
+  [
+   672,
+   2
+  ],
+  [
+   756,
+   2
+  ],
+  [
+   840,
+   2
+  ],
+  [
+   924,
+   2
+  ],
+  [
+   1008,
+   2
+  ],
+  [
+   1092,
+   2
+  ],
+  [
+   1176,
+   2
+  ],
+  [
+   1260,
+   2
+  ],
+  [
+   1344,
+   2
+  ],
+  [
+   1428,
+   2
+  ],
+  [
+   1512,
+   2
+  ],
+  [
+   1596,
+   2
+  ],
+  [
+   1680,
+   2
+  ],
+  [
+   1764,
+   2
+  ],
+  [
+   1848,
+   2
+  ],
+  [
+   1932,
+   2
+  ],
+  [
+   2016,
+   2
+  ],
+  [
+   2100,
+   2
+  ],
+  [
+   2184,
+   2
+  ],
+  [
+   2268,
+   2
+  ],
+  [
+   2352,
+   2
+  ],
+  [
+   2436,
+   2
+  ],
+  [
+   2520,
+   2
+  ],
+  [
+   2604,
+   2
+  ],
+  [
+   2688,
+   2
+  ],
+  [
+   2772,
+   2
+  ],
+  [
+   2856,
+   2
+  ],
+  [
+   2940,
+   2
+  ],
+  [
+   3024,
+   2
+  ],
+  [
+   3108,
+   2
+  ],
+  [
+   3192,
+   2
+  ],
+  [
+   3276,
+   2
+  ],
+  [
+   3360,
+   2
+  ]
+ ],
+ "entries": [
+  {
+   "id": "E09B6B0_0002",
+   "offset": 2,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "りゅうせいは                      ＰＭ９：００ごろからあけがたにかけて、         なんとうのそらでみることができるんだって      ",
+   "en": "They say shooting stars[n]appear in the southeast[n]sky from PM 9:00 to dawn!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0056",
+   "offset": 86,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "つちやぜんてん かんしゃセール             ＡＭ９：００～ＰＭ５：００               チューンりょうきんが、なんと２わりびき！      ",
+   "en": "All Earth Shops Thanks[n]Sale! AM 9:00 ~ PM 5:00[n]20 percent off tune-ups!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_00AA",
+   "offset": 170,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "からだやぜんてん おきゃくさまかんしゃセール      ＡＭ９：００～ＰＭ５：００               ぜんぴん２わりびき！                ",
+   "en": "All Body Shops Thanks Sale[n]AM 9:00 ~ PM 5:00[n]20 percent off everything!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_00FE",
+   "offset": 254,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "あんこくや ぜんてん あんこくきねんセール       ＡＭ９：００～ＰＭ５：００               ぜんぴん２わりびき！                ",
+   "en": "All Dark Shops Dark Day[n]Sale! AM 9:00 ~ PM 5:00[n]20 percent off everything!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0152",
+   "offset": 338,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ジャンクやさんのバザーかいさい             ＡＭ７：００～ＰＭ３：００ ラフランのきんくう     ７つどうぐの のこりは、きっとそこにあるハズよ！  ",
+   "en": "Junk bazaar near Lafran,[n]AM 7:00 ~ PM 3:00! Rest of[n]the Seven Tools are there!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_01A6",
+   "offset": 422,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_01FA",
+   "offset": 506,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_024E",
+   "offset": 590,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_02A2",
+   "offset": 674,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_02F6",
+   "offset": 758,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_034A",
+   "offset": 842,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_039E",
+   "offset": 926,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_03F2",
+   "offset": 1010,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_0446",
+   "offset": 1094,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_049A",
+   "offset": 1178,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_04EE",
+   "offset": 1262,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_0542",
+   "offset": 1346,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_0596",
+   "offset": 1430,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_05EA",
+   "offset": 1514,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_063E",
+   "offset": 1598,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_0692",
+   "offset": 1682,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_06E6",
+   "offset": 1766,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_073A",
+   "offset": 1850,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_078E",
+   "offset": 1934,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "                                                                                  ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "E09B6B0_07E2",
+   "offset": 2018,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "はじめてのふくうりょこう！               とても、たのしい１にちだったわ             これで、ふたりのゆめに、またいっぽちかづいたのね！ ",
+   "en": "Our very first sky trip![n]Such a fun day. One step[n]closer to our dream now!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0836",
+   "offset": 2102,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "てんくうキャノンボールにしゅつじょうするには      ＰＭ８：００までにエントリーをすませていなければ    いけないわ                     ",
+   "en": "To enter the Sky[n]Cannonball, we have to[n]sign up by PM 8:00!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_088A",
+   "offset": 2186,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ＰＭ８：００からぜんやさいがはじまります        たのしめて、いろいろなじょうほうがてにはいるんだから  「いっせきにちょう」だよね             ",
+   "en": "The Eve Party starts at[n]PM 8:00. Fun plus info--[n]two birds with one stone!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_08DE",
+   "offset": 2270,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "レースはＡＭ９：００からはじまります          なにごともはじめがかんじん               でおくれないようにしようね             ",
+   "en": "The race starts AM 9:00.[n]A good start is key, so[n]let's not fall behind!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0932",
+   "offset": 2354,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "チェックポイントのサウスアイランドには         ＰＭ２：００までにとうちゃくしなければなりません    じかんをすぎるとしっかくになってしまうわ      ",
+   "en": "Reach the South Island[n]checkpoint by PM 2:00,[n]or we're disqualified!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0986",
+   "offset": 2438,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ＡＭ１１：００からチェックアウトできます        おくれるとタイムロスになっちゃうから          きをつけようね                   ",
+   "en": "We can check out starting[n]AM 11:00. Being late will[n]cost us time, so watch it!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_09DA",
+   "offset": 2522,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ビアラのチェックインタイムリミットは          ＡＭ８：００です                    ぜったいにおくれないように             ",
+   "en": "Biara's check-in deadline[n]is AM 8:00.[n]We can't be late for this!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0A2E",
+   "offset": 2606,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ビアラのチェックアウトはＰＭ２：００だよ        おくれるとタイムロスするのでちゅうい！                                   ",
+   "en": "Check-out at Biara is[n]PM 2:00! Careful--being[n]late will cost us time!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0A82",
+   "offset": 2690,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ヤプンヤへのチェックインタイムリミットは        ＰＭ２：００なんだけど・・・              でも、ふくうきがぬすまれた・・・どうしよう     ",
+   "en": "Yapunya check-in is due[n]PM 2:00... Someone stole[n]our craft! What do we do?",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0AD6",
+   "offset": 2774,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "カレンのみのしろきんうけわたしは            ＡＭ３：００に、ばしょはヤプンヤがあるそうから     １かいそうさがって、きたに４０００Ｋｍいったところ ",
+   "en": "Karen's ransom drop is at[n]AM 3:00: 1 layer below[n]Yapunya, 4,000 km north.",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0B2A",
+   "offset": 2858,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ヤプンヤのチェックアウトはＰＭ６：００だよ       きをつけないと、またロスタイムだわ                                     ",
+   "en": "Check-out at Yapunya is[n]PM 6:00! Watch the clock,[n]or we'll lose time again.",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0B7E",
+   "offset": 2942,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ロッパンドのチェックインタイムリミットは        ＰＭ７：００だよ                    よりみちしすぎるとチェックインにおくれちゃう    ",
+   "en": "Roppand's check-in limit[n]is PM 7:00. Too many side[n]trips and we'll be late!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0BD2",
+   "offset": 3026,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "Ｂｅｆ１はＡＭ８：００にはじまるよ           カンタールのほんとうのすがたがみられる         とうぎゅうのたいかいだわ              ",
+   "en": "Bef-1 starts at AM 8:00![n]A bullfighting match where[n]we'll see the real Cantar!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0C26",
+   "offset": 3110,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ロッパンドはＡＭ８：００に               チェックアウトできるよ                 もうすこしだ、がんばろう！             ",
+   "en": "We can check out of[n]Roppand at AM 8:00.[n]Almost there--let's go!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0C7A",
+   "offset": 3194,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "やっとウェルカンドにもどれる・・・           ここにはＡＭ１０：００までに              チェックインしよう                 ",
+   "en": "Back to Welcand at last...[n]Let's make sure we check[n]in here by AM 10:00!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0CCE",
+   "offset": 3278,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ゴールへむけてのチェックアウトは            ＡＭ９：００にきまりました               もちろん、ゆうしょうするのは、わたしたちよ！！   ",
+   "en": "Final leg check-out is[n]AM 9:00! Of course WE'RE[n]gonna win it all!!",
+   "status": "done"
+  },
+  {
+   "id": "E09B6B0_0D22",
+   "offset": 3362,
+   "box": "calendar_events",
+   "max": 82,
+   "jp": "ＡＭ１０：００までにゴールインしなければ        いままでのくろうがみずのあわだわ！           きをひきしめてゴールをめざしましょう！       ",
+   "en": "Finish by AM 10:00, or all[n]our work's for nothing![n]Stay sharp for the finish!",
+   "status": "done"
+  }
+ ]
+}

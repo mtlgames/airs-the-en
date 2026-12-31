@@ -54,6 +54,9 @@ GLYPH_MARKS = {
     "(": 0xB3, ")": 0xB4, "←": 0xB9,
 }
 
+# Extra punctuation mapped by cal_char_hook (0x80023BB0 -> status.png 0xF133..0xF135)
+CAL_MARKS = {",": 0x01, "'": 0x02, '"': 0x03}
+
 # Boxes rendered with narrow proportional strips
 STRIP_BOXES = {
     "item_names", "tune", "menu_skills", "battle_skills", "attacks",
@@ -64,11 +67,13 @@ STRIP_BOXES = {
 FF_BOXES = {"rewards", "inventory_full", "level_up", "battle_skills"}
 
 
-def encode_plain(text: str, max_len: int, ff_term: bool = False) -> bytes:
+def encode_plain(text: str, max_len: int, ff_term: bool = False, extra: dict[str, int] | None = None) -> bytes:
     """Encode ASCII into the game's native 1-byte bitmap glyph indices (0x00..0xF7)."""
     out = bytearray()
     for c in text:
-        if c in GLYPH_MARKS:
+        if extra and c in extra:
+            out.append(extra[c])
+        elif c in GLYPH_MARKS:
             out.append(GLYPH_MARKS[c])
         elif "A" <= c <= "Z":
             out.append(0xBA + ord(c) - 65)
@@ -83,6 +88,22 @@ def encode_plain(text: str, max_len: int, ff_term: bool = False) -> bytes:
     if ff_term and len(out) < max_len:
         out.append(0xFF)
     return bytes(out).ljust(max_len, b"\x00")
+
+
+def encode_calendar(entry: dict) -> bytes:
+    """Encode a calendar_events entry (26x3 native bitmap lines + 2-space indents) into 82 bytes."""
+    import batches
+    en = corpus.english(entry)
+    lines = batches.wrapped(entry, en)
+    if len(lines) > 3 or any(len(line) > 26 for line in lines):
+        raise ValueError(f"{entry['id']} overflows 26x3: {lines}")
+    while len(lines) < 3:
+        lines.append("")
+    rows = [encode_plain(line, 26, extra=CAL_MARKS) for line in lines]
+    out = rows[0] + b"\x00\x00" + rows[1] + b"\x00\x00" + rows[2]
+    if len(out) != 82:
+        raise ValueError(f"{entry['id']}: encoded calendar row is {len(out)} B, expected 82")
+    return out
 
 
 class StripTable:

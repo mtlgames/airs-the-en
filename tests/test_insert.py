@@ -115,7 +115,19 @@ class TestInsert(unittest.TestCase):
         off_9b6b0 = decode_lui_addiu(insert.PTR_9B6B0[0])
         raw_9b6b0, _ = lzss.decompress(exe, off_9b6b0, preset=preset)
         orig_9b6b0, _ = lzss.decompress(self.orig[disc.EXE], 0x9B6B0)
-        self.assertEqual(raw_9b6b0, orig_9b6b0)
+        self.assertEqual(len(raw_9b6b0), 3444)
+        for row_i in range(41):
+            new_row = raw_9b6b0[row_i * 84 : (row_i + 1) * 84]
+            old_row = orig_9b6b0[row_i * 84 : (row_i + 1) * 84]
+            # Icon byte and leading space preserved; empty rows stay all zero
+            self.assertEqual(new_row[:2], old_row[:2], f"calendar row {row_i} prefix changed")
+            if not any(old_row):
+                self.assertEqual(new_row, old_row, f"empty calendar row {row_i} modified")
+            else:
+                # Zero leftover Japanese bitmap glyphs (0x04..0x50 hiragana, 0x5D..0xAD katakana)
+                for j, b in enumerate(new_row[2:], 2):
+                    if (0x04 <= b <= 0x50) or (0x5D <= b <= 0xAD):
+                        self.fail(f"calendar row {row_i} +{j} has leftover JP glyph {b:#04x}")
 
         off_item = decode_lui_addiu(insert.PTR_ITEM_DESCS[0])
         raw_item, _ = lzss.decompress(exe, off_item, preset=preset)
@@ -175,12 +187,15 @@ class TestInsert(unittest.TestCase):
         self.assertEqual(struct.unpack_from("<2H", exe, 0x9A8F8), (0xF000, 0x1028))
         self.assertEqual(struct.unpack_from("<2H", exe, 0x9A8FC), (0x00D9, 0x1C28))
         self.assertEqual(struct.unpack_from("<2H", exe, 0x9AA98), (0xF000, 0x142A))
-        # Save-slot date: narrow strip "mo." in 0x80022E04 / 0x80022E14
+        # Save-slot date: narrow strip " mo." in 0x80022E04 / 0x80022E14
         w0 = struct.unpack_from("<I", exe, 0x13604)[0]
         w1 = struct.unpack_from("<I", exe, 0x13614)[0]
         self.assertEqual(w0 >> 8, 0x3402F0)
         self.assertEqual(w1 >> 8, 0x3402F0)
         self.assertIn(w0 & 0xFF, (0xF9, 0xFA, 0xB6))
+        # Name Entry defaults to ABC tab (page 2)
+        self.assertEqual(struct.unpack_from("<I", exe, 0x34668)[0], 0x90231A2C)
+        self.assertEqual(struct.unpack_from("<I", exe, 0x34718)[0], 0x24020002)
 
     def test_untouched_original_streams_unchanged_with_preset(self):
         """Every untouched original LZSS stream decodes identically with the 1,744 B ring preset."""
@@ -254,11 +269,7 @@ class TestInsert(unittest.TestCase):
                     return None
 
         checked = 0
-        # 1. Untouched EXE 0x9B6B0
-        self.assertTrue(stream_safe(orig_exe, 0x9B6B0), "EXE 0x9B6B0 reads preset region")
-        checked += 1
-
-        # 2. All untouched op0 VRAM pages, op2 streams, and entry[97]+0 screens in CDIMG
+        # All untouched op0 VRAM pages, op2 streams, and entry[97]+0 screens in CDIMG
         for index in range(1, 108):
             words = struct.unpack_from("<16I", orig_exe, 0xA676C + 64 * index)
             if not words[0] or words[0] == 0xFFFFFFFF:
