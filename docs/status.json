@@ -1,5 +1,6 @@
 {
   "_rules": "Machine-readable progress; docs/status.md keeps the prose. When you start a phase, set its check to the exact command for this repo that exits 0 only when the phase's done-when (SKILL.md) holds; null only for a phase with no command (recon). Set passes to true only after running the check and seeing it exit 0. Never set passes back to false, edit a passed phase's check, or remove a phase. blocking: a decision only the owner can make, else empty. Harnesses read this file and re-run the checks.",
+  "blocking": "Approve raising MAX_CARRY_MB from 16 to 96 in tools/release.py (D16): patchaudit.py on TheAirs_EN_v1.0.xdelta reports 0.0 MB verbatim original data and 85.5 MB (89,649,297 B) carried (patch file 65.1 MB) solely from tools/movies.py replacing burned-in Japanese subtitles and cleaning the moving logo (D11/D12) in 6 STR movies across 118,151 sectors including built-in disc copies ALLMOV.STR (39.8 MB) and S777.STR (9.5 MB) — 31.5 MB is Mode 2 Form 1 EDC/ECC parity alone plus ~52 MB re-encoded English subtitle/logo macroblocks; CDIMG.BIN is 2.2 MB. Every other release.py gate passes on build d48110a7.",
   "phases": [
     {
       "phase": 0,
@@ -58,7 +59,7 @@
     {
       "phase": 9,
       "name": "Release",
-      "check": "python -X utf8 tools/release.py --version <X.Y>",
+      "check": "python -X utf8 tools/release.py --version 1.0 --force",
       "passes": false
     }
   ]

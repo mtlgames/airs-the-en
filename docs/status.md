@@ -2,11 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (next). Phase 8 is done. Build `build/airs_en.bin` (SHA-1
-  `397637e9973cd68349dd623ce1e03cf2dd589a0e`) passed full cold-boot visual QA (26/26 EN|JP paired contact sheets `ok`
-  via `claude:claude-sonnet-5-6`, 2-pass re-checks on all fixed sheets), 100% in-emulator text coverage
-  (`24,214/24,214` strings shown, 0 waived), smoke, freeze check (`44/44`), `inkbox.py` centering, `ocr_jp.py` backstop,
-  and all 6 memory-card saves (`50/50 ok` in `scene_states.py regen`).
+- **Phase:** 9. Release (blocked on D16: owner ruling on `MAX_CARRY_MB` for `patchaudit.py`). Final release candidate
+  `build/airs_en.bin` (SHA-1 `d48110a70a5c5996c394d9fe43728944a481e15a`) passed every `tools/release.py --version 1.0`
+  gate through `patch` and `re-apply` (11/11 tests, `batches.py lint` 0 problems across 24,508 entries, `smoke`,
+  `jp_check.py`, 64/64 story chapters `ok`, 26/26 visual QA sheets `ok` with `0 scenes to re-tour`, 4 committed project-page
+  screenshots in `docs/screenshots/`, `textcover.py` `24,214/24,214`, `boxes.py` 0 problems on both EN and marker,
+  `docs/polish.md` & `docs/bugs.md` 100% ticked, `README.md` & `docs/release/README.md`, `debug_off.py`, and byte-exact
+  xdelta3 re-apply), stopping only at `patchaudit.py` (`85.5 MB` carried > default `16 MB`, `0.0 MB` verbatim).
 - **Translation workflow:** `tools/batches.py` (split/check/merge/fix/lint) over `tools/corpus.py` (translator form of the
   script), `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box,
   extra pages by itself) and `tools/insert.py` (bank sizes). Reference docs: `docs/translator-brief.md`,
@@ -155,13 +157,52 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Verified cold-boot `--smoke`, `freeze.py` (`44/44` states respond), `inkbox.py` (museum, race_table, title all
       within 1–2 px), `ocr_jp.py` backstop (0 real leftover Japanese graphics), game-written PS1 memory-card title
       (`AIRS       Slot01 1/01 am00:00C1`), and `tools/check.py` (`11/11` test suites + `batches.py lint` 0 problems).
-- **Next:** phase 9 (Release) — build `tools/release.py`, capture 4 project-page screenshots in `docs/screenshots/`, run
-  agent playtesters across chapters on the release candidate (`docs/bugs.md`), build and verify the xdelta3 release zip
-  (no `gh release create`, no repo visibility change).
+  - Phase 9 (in progress, 2026-12-31):
+    - Ran 7 independent agent playtester sessions (`docs/playtester-brief.md`, `work/playtest/pt_01_intro`..`pt_07_shops_town`)
+      covering Title/Option/Key Config, `S1.STR` prologue, Name Entry (ABC default, L1/R1 tab switching, Random/Default,
+      live dialogue name tokens), Welcand, Haiso Hills (Dock, Town Map, Shopping Mall, Casino, Park, Panther Company),
+      Load/Save (writing & reloading Slot 2), Main Menu (`Items`, `Info`, `Calendar`, `Status`/`Tapler Spec`, `Vibration`),
+      `Mod` remodeling, 3D Sky Flight (`Low`/`Mid`/`High`), NPC sky encounters, continent landing prompt, South Island,
+      Starsia, and Museum (`75 craft` 3D viewer).
+    - Filed all 10 playtest items in `docs/bugs.md` and fixed every real bug on final build `d48110a70a5c5996c394d9fe43728944a481e15a`
+      (every item ticked in `docs/bugs.md`):
+      - Fixed Sky Flight continent landing prompt (`Laする` / `Laしない` -> crisp `Land` / `Don't land`): redrew `status.tsv`
+        `(408,64,24x16)` and `(320,0,48x16)`, cleared the 5 hardcoded `(u,v)` Japanese suffix tiles at `0x80012E98`, and
+        hooked `0x8005331C -> land_opt2` in `tools/asm/engine_exe.asm` (swept all `0x7F4B` sites in `SLPS_019.16`, confirmed
+        unique; verified live cold-boot in `work/qa/p9_probe/verify_land2/f003620.png`).
+      - Fixed Haiso Hills Shopping Mall menu & swept all 14 `town_*.tsv` textures: left-aligned all 25 indoor menu sprites
+        that were left-aligned in the original textures (`Earth Shop`, `Fortune-Teller`, `Race Center`, `Music Shop`,
+        `VIP Room`, `Hidden Room`, `My Room`), and widened `Dark Shop` (`sid 168`) to 1-line `44×16` at `townmenu` `(160,32)`,
+        eliminating stacked `Dark\nShop` and the `Board` `B` bleed (verified live in `work/qa/p9_probe/verify_mall3/f003340.png`).
+      - Fixed 22 dialogue lines in `script/sky0.json` and `script/town01.json` (tightened Raoul/Airan's flight memo &
+        Damit's dock intro to eliminate mid-sentence page breaks, fixed `..Ohh` -> `...Ohh` and all 15 other two-dot
+        ellipses in `sky0`/`town01`, changed `stocktaking` -> `inventory`); re-reviewed all 4 changed story chapters via
+        `claude:claude-sonnet-5-6` (`64/64 ok`, 0 Critical/Important).
+    - Re-ran the full 26-sheet cold-boot QA tour (`tools/tour.py --jobs 4`) on `d48110a7`, ran 2-pass visual QA
+      (`vqa.py claude:claude-sonnet-5-6 --passes 2`) on the 1 changed sheet (`07_save_and_bounty`: `ok`, 0 issues), and
+      verified `qa_gate.py check` passes on both `work/qa/manifest.tsv` (26/26) and `work/qa/story/manifest.tsv` (64/64)
+      with `0 scenes to re-tour`.
+    - Updated `docs/boxes.tsv` + `export_text_and_strings` in `tools/insert.py` (`boxes.py` 0 problems on both `build/text.tsv`
+      and `work/qa/marker/text.tsv`), added `docs/jp_kept.txt`, `tools/jp_check.py`, `tools/debug_off.py`, `tools/release.py`,
+      `docs/release/README.md`, updated `README.md` with full base ROM hashes, and committed 4 inspected project-page
+      screenshots (`docs/screenshots/01-title.png`..`04-menu.png`).
+    - Ran full `python -X utf8 tools/release.py --version 1.0 --force`: every gate through `patch` and `re-apply` passed
+      green, stopping only at `audit` (`patchaudit.py`: `0.0 MB` original data verbatim, `85.5 MB` carried > `16 MB` default).
+- **Next:** once `D16` (`MAX_CARRY_MB` in `tools/release.py`) is decided, apply the ruling, run `python -X utf8 tools/release.py --version 1.0 --force` to produce `release/TheAirs_EN_v1.0.zip`, flip Phase 9 `passes` to `true` in `docs/status.json`, and commit/push (never run `gh release create` or change repo visibility).
 - **Open bugs:** none.
 - **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
   manager display, every story branch, keyboard input in the PCSX-Redux window, and Redump hash comparison.
 - **Waiting on the user:**
+  - **BLOCKING** (D16): `tools/release.py --version 1.0` passed every gate through `patch` and `re-apply` on final build
+    `d48110a70a5c5996c394d9fe43728944a481e15a` and stopped only at `patchaudit.py`: `TheAirs_EN_v1.0.xdelta` (65.1 MB)
+    carries **0.0 MB** original data verbatim and **85.5 MB** (`89,649,297 B`) of its own (`39.8 MB /ALLMOV.STR`,
+    `10.1 MB /S6_2.STR`, `9.5 MB /S777.STR`, `9.5 MB /S6_1.STR`, `7.6 MB /S1.STR`, `4.3 MB /LOOP.STR`, `2.2 MB /CDIMG.BIN`,
+    `1.5 MB /S3.STR`, `~1.0 MB /S4.STR`), over the default `MAX_CARRY_MB = 16`. This comes solely from `tools/movies.py`
+    replacing burned-in Japanese subtitles and cleaning the moving logo (D11/D12) across 118,151 sectors of 6 STR movies
+    including the disc's built-in duplicate copies `ALLMOV.STR` and `S777.STR` (`31.5 MB` is Mode 2 Form 1 EDC/ECC parity
+    alone + `~52 MB` re-encoded English subtitle/logo macroblocks; untouched video macroblocks keep their exact bits).
+    Approve raising `MAX_CARRY_MB` from `16` to `96` in `tools/release.py` (or prefer dropping burned-in movie subtitles /
+    switching to runtime subtitles)?
   - **ANSWERED 2026-12-31** (D15): approved for the owner by MTL Bot; the `check` in `docs/status.json` now uses the 800-frame route. Was: Phase 2's passed `check` in `docs/status.json` uses `--sav-route "2030 -;6 circle;340 -;6 circle;850 -"`,
     which passes 3/3 on the original JP disc but fails 0/3 on the built EN disc because a 1-frame boot-read shift
     (`f=1173 -> f=1174`) aligns the second press (`f=2380..2381`) against Load's 6-frame memory-card polling gap.
