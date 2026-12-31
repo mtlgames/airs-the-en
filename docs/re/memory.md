@@ -29,7 +29,8 @@
 | `0x80171800..0x80173FFF` | 10 KB | **Active decompressed dialogue script buffer** (max original script: 9,250 B; limit 10,240 B before `0x80174000`!) |
 | `0x80174000..0x80177FFF` | 16 KB | CD load queue (copied from `0x800B5F6C` by `0x8003388C`) |
 | `0x80178000..0x801CBFFF` | ~336 KB | CD staging buffer (loaded town/sky/entry97 chunks; e.g. sky scripts at `0x801A0800`, entry97 scripts at `0x8019B000`) |
-| `0x801CD000..0x801D37FF` | 26 KB | Resident compressed News/Info Broker text (`entry[1]+83`, 15,170 B compressed, copied at boot by `0x80015A74`) |
+| `0x801CD000..0x801D0FFF` | 16 KB | Resident compressed News/Info Broker text (`entry[1]+83`, 16 KB copied at boot by `0x80015A64`) |
+| `0x801D1000..0x801D37FF` | 10 KB | **Phase 7 narrow-strip engine (`engine_ram.bin` `0x801D1000..0x801D36FF` + 16-slot VRAM cache `0x801D3700..0x801D37FF`)**, verified zero across 8 live states and 0 static xrefs; unpacked at boot from `entry[1]+0x20E00` (`0x80198E00`) |
 | `0x801D3800..0x801EFFFF` | 114 KB | Resident boot data (`entry[1] +0..+56`, loaded at boot via `op1`) |
 | `0x801F0000..0x801FFFF0` | 64 KB | Stack top (`0x801FFFF0`) |
 

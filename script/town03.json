@@ -3239,7 +3239,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]わー、みんな凄そう！[n][voice:5][wait][voice:0]あと少しで、[n]いよいよ、スタートだわッ！！[voice:2]",
-   "en": "Wow, everybody looks so tough! [voice:5][wait][voice:0]Just a little longer, and it's finally the start!!",
+   "en": "Wow, everybody looks so tough! [voice:5][wait][voice:0]Just a little longer and we're off!!",
    "status": "done"
   },
   {
@@ -4958,7 +4958,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]よこしまな男[n]ずいぶんと余裕だな。[n]・・・まさか、ドロゾフたちと[n]つるんで、またイカサマか？",
-   "en": "Ain't you the relaxed ones. ...Don't tell me you're in cahoots with Dorozov's bunch, cheatin' again?",
+   "en": "Sure takin' your sweet time, ain't ya? ...Don't tell me you're in cahoots with Dorozov's bunch, cheatin' again?",
    "status": "done"
   },
   {
@@ -4967,7 +4967,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]よこしまな男[n]ずいぶんと余裕だな。[n]・・・まさか、もうリタイヤか？[n]頑張ってくれよ、応援してるぜ！",
-   "en": "Ain't you the relaxed ones. ...Don't tell me you're droppin' out already? Hang in there, I'm rootin' for ya!",
+   "en": "Sure takin' your sweet time, ain't ya? ...Don't tell me you're droppin' out already? Hang in there, I'm rootin' for ya!",
    "status": "done"
   },
   {
@@ -5678,7 +5678,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]そうですね。[n]まずは、第１チェックポイント、[n][color:1]サウスアイランド[color:7]に向けて・・・[voice:5]",
-   "en": "Yes, let's. First, it's off to the first checkpoint, [color:1]South Island[color:7]...",
+   "en": "Yes, let's! Off to the first checkpoint,[n][color:1]South Island[color:7]...",
    "status": "done"
   },
   {
@@ -6092,7 +6092,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "あなたたち、あの最年少チームの[n][name:A][name:B]・・[name:A][name:B]・・",
-   "en": "You're that team, the youngest one ever! [name:A][name:B]... [name:A][name:B]...",
+   "en": "You're on the youngest team! [name:A][name:B]... [name:A][name:B]...",
    "status": "done"
   },
   {
@@ -7964,7 +7964,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[voice:0]オイラにまかせなさい。[n][voice:2][wait][voice:0]ロンパルンパ・・アチョッ！[voice:5][sound:0033]",
-   "en": "Just leave it to me. [voice:2][wait][voice:0]Rompa-rumpa... atchooo!",
+   "en": "Just leave it to me. [voice:2][wait][voice:0]Rompa-rumpa... hi-YAH!",
    "status": "done"
   },
   {
@@ -8171,7 +8171,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]まったく、ものすごい食欲ね[voice:5]",
-   "en": "Good grief, what an appetite",
+   "en": "Good grief, what an appetite!",
    "status": "done"
   },
   {
@@ -8504,7 +8504,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]高空層に存在する、あの孤島に今で[color:3]も彼女は生活している・・はずだ。[color:3]いずれ、[name:A][name:B][name:C][name:D][name:E][name:F]を連れて、[n][color:3]再び訪れる必要があるかもしれぬ",
-   "en": "She still lives on that lonely isle in the High Sky... or she should. Someday I may need to go back there, and take {hero} with me.",
+   "en": "She still lives on that lonely isle in the High Sky... at least, I think she does. Someday I may need to go back there and take {hero} with me.",
    "status": "done"
   },
   {
@@ -8720,7 +8720,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]楽しんでもらえてるかな？[n]この、お祭り騒ぎを・・・[voice:2]",
-   "en": "Are you enjoying yourselves? With all this whoopin' it up...",
+   "en": "Well, are you enjoying yourselves? Quite a bash, isn't it...?",
    "status": "done"
   },
   {
@@ -9836,7 +9836,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]これで寝ちゃえば、スタートまではきっとバタバタするだろうから。[voice:5]",
-   "en": "Once we go to sleep, I bet it'll be a mad rush right up to the start.",
+   "en": "Once we wake up, I bet it'll be a mad rush right up to the start.",
    "status": "done"
   },
   {
@@ -10916,7 +10916,7 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "[color:6]パンサーの下請け業者Ａ[n]いつもありがとうございやす～！！",
-   "en": "Always a pleasure, bosssss!!",
+   "en": "Thanks as always, booooss!!",
    "status": "done"
   },
   {
@@ -11060,7 +11060,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ピッキー！[n]それじゃ、あっちを探して！！[voice:3]",
-   "en": "Good! Okay, now you go look over there!!",
+   "en": "Hey! Then you go look over THERE!!",
    "status": "done"
   },
   {
@@ -11321,7 +11321,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "ああ・・・[speed:15]　[speed:01]どうしよう・・・[n][wait]サンタミさんを怒らせちゃった。",
-   "en": "Aah... [speed:15] [speed:01]What do I do now... [wait]Now Santami-san's mad...",
+   "en": "Aah... [speed:15] [speed:01]What do I do now... [wait]We've gone and made Santami-san mad...",
    "status": "done"
   },
   {
@@ -11429,7 +11429,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:6]新聞社の男[n]きみがサンタミの代りに、モデルになるんだよ！",
-   "en": "You're going to be the model, in place of Santami!",
+   "en": "You're taking Santami's place as our model!",
    "status": "done"
   },
   {

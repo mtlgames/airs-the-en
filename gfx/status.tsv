@@ -28,8 +28,8 @@ x	y	w	h	jp	en	style
 208	200	48	8	エクイップ	EQUIP	align=c
 256	0	32	16	情報	Info	align=c
 288	0	32	16	重量	Weight	align=c
-320	0	31	16	硬度	Hard	align=c
-352	0	16	16	運	Luk	align=c
+320	0	31	16	硬度	-	align=c
+352	0	16	16	運	-	align=c
 368	0	48	16	抵抗属性	Resistance	align=c
 416	0	24	16	以上	Over	align=c
 440	0	40	16	俊敏度	Agility	align=c
@@ -100,3 +100,6 @@ x	y	w	h	jp	en	style
 152	80	8	16	」	gª	size=tall bg=0 ink=15 shadow=14
 208	80	8	16	＋	ro	size=tall bg=0 ink=15 shadow=14
 72	128	8	16	次	>>	size=normal align=c bg=0 ink=15 shadow=14
+216	128	39	16	Hardness	Hardness	bg=0 ink=15 shadow=14 align=c
+480	16	24	16	Luck	Luck	bg=0 ink=15 shadow=14 align=c
+208	160	28	16	Count	Count	bg=0 ink=15 shadow=14 align=c

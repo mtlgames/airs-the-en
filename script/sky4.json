@@ -5737,7 +5737,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[color:6]アルフレッド[n][voice:0]キィ～、[n]弱みに付け込んで・・・[voice:3]",
-   "en": "Grrr! You know exactly where to twist the knife...",
+   "en": "Grrr! Taking advantage of my one little weakness...",
    "status": "done"
   },
   {
@@ -6052,7 +6052,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]・・・フッ、[n]パンサーのザコ相手に要らぬ加勢、まあ、足手まといになるなよ。[voice:5]",
-   "en": "...Hmph. I need no help against Panther's foot soldiers. Very well, but see that you do not slow me down.",
+   "en": "...Hmph. I need no help against Panther's riffraff. Very well, but see that you do not slow me down.",
    "status": "done"
   },
   {
@@ -6817,7 +6817,7 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[color:6]マサ[n][voice:0]いったん怒ると、[n]氷のように冷たく、[n]極悪非道になっちゃう。[voice:4]",
-   "en": "Once she gets mad, she's cold as ice and just plain mean.",
+   "en": "Once she gets mad, she's cold as ice and doesn't show a lick of mercy.",
    "status": "done"
   },
   {
@@ -7384,7 +7384,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[color:6]ライネス[n][voice:0]なに寝言を言ってる？[n]いざ、勝負ッ！[voice:3]",
-   "en": "Are you talking in your sleep? Now, have at you!",
+   "en": "You must be dreaming. Now, have at you!",
    "status": "done"
   },
   {
@@ -7816,7 +7816,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]はやく、追いかけて[n]なんとかつかまえないと・・・[voice:3][speed:45]　[speed:01]",
-   "en": "We've got to hurry up and chase them down, and catch them somehow...",
+   "en": "We've gotta hurry and catch them somehow...",
    "status": "done"
   },
   {
@@ -9571,7 +9571,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]全然、逆よ！[n]あの連中が、おとなしく上陸させてくれるのかしら・・・[voice:3]",
-   "en": "Quite the opposite, darling! I do wonder if that lot will let us land in peace...",
+   "en": "Quite the opposite![n]I wonder if that bunch will even let us land in peace...",
    "status": "done"
   },
   {
@@ -9598,7 +9598,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[voice:0]もっと、フェアにいくダワサ！！[voice:3]",
-   "en": "Do try to play a bit more fair!!",
+   "en": "Do play fair for once, darlings!!",
    "status": "done"
   },
   {
@@ -9913,7 +9913,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n][voice:0]よそ見して浮空してたら[n]変な物にぶつかったでちゅ！[n]アガガガ・・・[voice:5]",
-   "en": "I looked away. I wath flying. I hit a thtrange thing! Agagaga...",
+   "en": "I looked away for a thecond. I hit thomething weird! Agagaga...",
    "status": "done"
   },
   {
@@ -9985,7 +9985,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねぇ、ボルツ？[n]あなたが思うほど、[n]クェーサーは・・・[voice:5]",
-   "en": "Hey, Boltz? I know you think you two are destined to fight, but Quasar...",
+   "en": "Hey, Boltz? I don't think Quasar's quite as eager to fight you as...",
    "status": "done"
   },
   {
@@ -10381,7 +10381,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]老後をむかえた老人[n]この辺に病院はないかの？[n]腰痛がひどくなってきおった。",
-   "en": "Would there be a hospital hereabouts, eh? This back of mine's gotten something awful.",
+   "en": "Would there be a hospital hereabouts, eh? My back's been acting up something awful.",
    "status": "done"
   },
   {

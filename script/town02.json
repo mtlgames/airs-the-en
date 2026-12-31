@@ -1833,7 +1833,7 @@
    "box": "dialogue",
    "speaker": "0050",
    "jp": "さあ、今すぐ、あの子を！！",
-   "en": "Now go, after that child!!",
+   "en": "Now hurry after that child!!",
    "status": "done"
   },
   {
@@ -2598,7 +2598,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][speed:05]だ・か・ら！[n][speed:02]さっきから、私の物だって言ってるでしょッ！[voice:3]",
-   "en": "I! Keep! Telling! You! [speed:02]I've been saying it this whole time, it's MINE!",
+   "en": "How! Many! Times! [speed:02]Do I have to tell you it's MINE!?",
    "status": "done"
   },
   {
@@ -3246,7 +3246,7 @@
    "box": "dialogue",
    "speaker": "0015",
    "jp": "[voice:0]僕だって、大切な女性の為だったらキチンとお父さんに挨拶ぐらいする[voice:3]",
-   "en": "Even I can go and talk to her father properly when it's for the woman I love.",
+   "en": "Even I can face her father and ask him properly when it's for someone I care about.",
    "status": "done"
   },
   {
@@ -3264,7 +3264,7 @@
    "box": "dialogue",
    "speaker": "0015",
    "jp": "[speed:03][voice:0]カレンの事を大切に想う気持ちは、お父さんと同じなんだから・・・[voice:2]",
-   "en": "Because I treasure you, Karen, just as much as your father does...",
+   "en": "Because I care about you, Karen, just as much as your father does...",
    "status": "done"
   },
   {
@@ -4011,7 +4011,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ありがとう、おじさん[n]道中、気をつけてね！[voice:5]",
-   "en": "Thank you, mister! Take care on the road!",
+   "en": "Thank you, mister! Have a safe trip!",
    "status": "done"
   },
   {
@@ -4236,7 +4236,7 @@
    "box": "dialogue",
    "speaker": "0084",
    "jp": "今でも、その盗賊船は[n]帰らぬ主人を待ちながら、[n]さみしく空に浮かんだままじゃろう",
-   "en": "Even now, that thief ship must be floating all alone in the sky, waiting for a master who'll never come home, eh...",
+   "en": "Even now, that thief ship must be floating all alone in the sky, waiting for a master who'll never come home...",
    "status": "done"
   },
   {

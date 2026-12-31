@@ -4503,7 +4503,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ねえ、[name:A][name:B][name:C][name:D][name:E][name:F][n]まずは、浮空機をなんとかしないとダメだと思うの。[voice:5]",
-   "en": "Listen, {hero}. I think the first thing we've gotta do is something about a skycraft.",
+   "en": "Listen, {hero}. First things first, we've gotta get ourselves a skycraft.",
    "status": "done"
   },
   {
@@ -4917,7 +4917,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:3][voice:0]んもうッ、[name:A][name:B][name:C][name:D][name:E][name:F]・・・[voice:3][sound:1034]",
-   "en": "Oh, for... {hero}...",
+   "en": "Oh, come ON, {hero}...",
    "status": "done"
   },
   {
@@ -5547,7 +5547,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[color:3]あいつは、絶対大物のパイロットに[color:3]なるぞ！　ハハハ・・・我ながら、[color:3]親バカだなと最近よく思う。[n][color:3]甘やかしてばかりじゃダメになる",
-   "en": "That boy's going to be a real big-shot pilot someday! Ha ha ha... Lately I often think what a doting father I am. But he'll come to nothing if all I do is spoil him.",
+   "en": "That boy's going to be a real big-shot pilot someday! Ha ha ha... Lately I've been catching myself bragging about him all the time. But he'll come to nothing if all I do is spoil him.",
    "status": "done"
   },
   {
@@ -5925,7 +5925,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[color:6]ラウル[n]コラッ！　しゃべってないで、[n]しっかり手を動かせ！[voice:3]",
-   "en": "Oi! Quit yer yappin' and keep those hands movin'!",
+   "en": "Oi! Less chatter, more work, m'boy!",
    "status": "done"
   },
   {
@@ -5979,7 +5979,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:6]ラウル[n]・・・フフフ、そうか。[n]やっぱり親子、おまえたちにも[n]同じ血が流れてんだなァ",
-   "en": "...Heh heh heh, is that so? Like parents, like kids, eh? You two sure take after yer folks. It's in the blood.",
+   "en": "...Heh heh heh, is that so? Like parents, like kids, eh? Runs in the blood, I reckon.",
    "status": "done"
   },
   {
@@ -6204,7 +6204,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0]よかった、よかった。[n]これで、また浮空機の整備に集中できる！[voice:2]",
-   "en": "Man, what a relief. Now I can get back to concentrating on tuning up your skycraft!",
+   "en": "Man, what a relief! Now I can get back to tuning up your skycraft!",
    "status": "done"
   },
   {
@@ -6726,7 +6726,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "また、ずいぶんと荒っぽい[n]乗り方したもんだなァ？",
-   "en": "You sure gave her one heck of a rough ride again, huh?",
+   "en": "You sure gave her one heck of a rough ride, huh?",
    "status": "done"
   },
   {
@@ -6825,7 +6825,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0]よ～し、あの浮空機だよな。[n]まあ、このエッジにまかせてよ！[n]アッというまに[speed:05]・・[speed:02]アッ？[voice:5]",
-   "en": "Okay, so it's that skycraft there, right? Just leave it to good old Edge! I'll have it done before you can say[speed:05]..[speed:02] Say, hold on.",
+   "en": "Okay, so it's that skycraft there, right? Just leave it to good old Edge! I'll have it done in one sec[speed:05]..[speed:02] Wait a sec!",
    "status": "done"
   },
   {
@@ -6897,7 +6897,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[color:6]カンロ[n][voice:0]ねぇ、お兄ちゃま！[n][speed:04]あたちを、ふくーきに、のせて、[n]くだしゃい！[voice:5]",
-   "en": "Big Bwother![speed:04] Pwease wet me wide in your sky-cwaft!",
+   "en": "Big Bwother![speed:04] Can I go up in your sky-cwaft, pwease?",
    "status": "done"
   },
   {
@@ -7158,7 +7158,7 @@
    "box": "dialogue",
    "speaker": "0042",
    "jp": "[color:6]土屋のおやじ[n][voice:0]はい、じゃあ今後も・・・[voice:2]",
-   "en": "Here you go. And from now on...",
+   "en": "Here you go. Hope to see you...",
    "status": "done"
   },
   {
@@ -7734,7 +7734,7 @@
    "box": "dialogue",
    "speaker": "0062",
    "jp": "[voice:0]お姉さん、ちょっとガッカリだな。[voice:5]",
-   "en": "Your big sis here is a teeny bit disappointed.",
+   "en": "I've gotta say, I'm a little disappointed in you two.",
    "status": "done"
   },
   {
@@ -8130,7 +8130,7 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "[color:6]アムル園長[n][voice:0]やっぱり、おかしいわ・・・[n]あの子が、こんなに遅くまで帰ってこないなんて・・・[voice:4]",
-   "en": "Something must be wrong... It isn't like that child not to come home until so late...",
+   "en": "Something must be wrong... It isn't like her to stay out this late...",
    "status": "done"
   },
   {
@@ -8229,7 +8229,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あ、いっけなーい！[voice:5]",
-   "en": "Oh, whoopsie!",
+   "en": "Oh, I almost forgooot!",
    "status": "done"
   },
   {
@@ -9084,7 +9084,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0][color:6]ゴウ[n]まあ、とりあえずは[n]エントリーに間に合うように、[n]寝坊だけは、しないことだな！[voice:2]",
-   "en": "Well, for starters, just don't go oversleepin', so ya make it in time for the entry!",
+   "en": "Well, for starters, don't go oversleepin' and missin' the entry deadline!",
    "status": "done"
   },
   {
@@ -10011,7 +10011,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なによ、モタモタしてると[n]エントリーに遅れちゃうわよ。[voice:5]",
-   "en": "What now? If you dawdle, we'll be late for the entry.",
+   "en": "What now? If you dawdle, we'll miss the entry deadline!",
    "status": "done"
   },
   {
@@ -10074,7 +10074,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[n]エントリーに遅れちゃうわよ。[n]ひとまずドックに行きましょう！[voice:5]",
-   "en": "What do we do, {hero}? We'll be late for the entry. Let's just get to the dock for now!",
+   "en": "What do we do, {hero}? We're gonna miss the entry deadline. Let's just get to the dock for now!",
    "status": "done"
   },
   {
@@ -11991,7 +11991,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ち、ちょっと、ヤダ！[n]やめてよ、お母さ・・じゃなかった園長先生！[speed:05]　[speed:02]もう！[voice:5]",
-   "en": "H-hey, no way! Cut it out, Mo.. I mean, Director![speed:05] [speed:02]Honestly!",
+   "en": "H-hey, no way! Cut it out, Mom... I mean, Director![speed:05] [speed:02]Honestly!",
    "status": "done"
   },
   {
@@ -12234,7 +12234,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ち、ちょっと、ヤダ！[n]やめてよ、お母さ・・じゃなかった園長先生！[speed:06]　[speed:02]もう！[voice:5]",
-   "en": "H-hey, no way! Cut it out, Mo.. I mean, Director![speed:06] [speed:02]Honestly!",
+   "en": "H-hey, no way! Cut it out, Mom... I mean, Director![speed:06] [speed:02]Honestly!",
    "status": "done"
   },
   {
@@ -12963,7 +12963,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]今日は、早めに休んで[n]明日に備えよう・・・ムニャムニャ[voice:2]",
-   "en": "Let's get some rest early today and be ready for tomorrow... Mumble, mumble...",
+   "en": "Let's turn in early so we're ready for tomorrow... Mumble, mumble...",
    "status": "done"
   },
   {
@@ -15312,7 +15312,7 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "[color:6]同級生の男の子[n][name:A][name:B][name:C][name:D][name:E][name:F]たちも[n]レースの資金が必要なんだろ？[n]明日にでも、行ってみたら？",
-   "en": "You two need money for the race too, right, {hero}? Why not go and ask tomorrow or so?",
+   "en": "You two need money for the race too, right, {hero}? Why not go ask tomorrow?",
    "status": "done"
   },
   {
@@ -15402,7 +15402,7 @@
    "box": "dialogue",
    "speaker": "0080",
    "jp": "[color:6]同級生の男の子[n]じゃあ、明日にでもいってみたら？ぼく、今日で終わりだから。",
-   "en": "Then why not go tomorrow or so? Today's my last day, see.",
+   "en": "Then why not go tomorrow? Today's my last day, see.",
    "status": "done"
   },
   {
@@ -16239,7 +16239,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]エッジ～！！　エッジ～！！[voice:5]",
-   "en": "Edgeee!! Edgeee!!",
+   "en": "Eeeedge!! Eeeedge!!",
    "status": "done"
   },
   {

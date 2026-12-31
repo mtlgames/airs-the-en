@@ -4156,7 +4156,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]最初から、そのつもりだったのね。誰かに渡してくれだなんて[n]ウソついて、[n]要は、あの爆弾が軍の内部に・・[voice:3]",
-   "en": "So that was your plan all along. \"Give this to somebody for me,\" you said, but that was a lie. You just wanted to get that bomb inside the army's...",
+   "en": "So that was your plan all along! That story about delivering it to somebody was a lie! You just wanted us to sneak that bomb onto the military base...",
    "status": "done"
   },
   {
@@ -4273,7 +4273,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]・・・あたしは、大切な友達を[n]いや、あのボルツだって本当は・・[voice:4]",
-   "en": "...One of my closest friends is...[n]No... Even Boltz, deep down...",
+   "en": "...I might've just lost one of my best friends...[n]No... Even Boltz, deep down...",
    "status": "done"
   },
   {
@@ -4435,7 +4435,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]ま、レースが終わったら[n]とっとと、どこかに[n]降ろしちまうけどな。[voice:5]",
-   "en": "Well, once the race is over, I'm gonna dump him off somewhere quick, though.",
+   "en": "Well, soon as the race is over, I'm dumpin' him off somewhere.",
    "status": "done"
   },
   {
@@ -6316,7 +6316,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[color:6]ドロゾフ[n][voice:0]私の、私の[color:1]ハイソヒルズ[color:7]がッ！[n][color:1]ハイソヒルズ[color:7]があーッ！！[voice:3][speed:35]　[speed:01]",
-   "en": "My... My [color:1]Haiso Hills[color:7]! [color:1]Haiso Hills[color:7] is...!!",
+   "en": "My... My [color:1]Haiso Hills[color:7]! My [color:1]Haiso Hills[color:7]!!",
    "status": "done"
   },
   {
@@ -6541,7 +6541,7 @@
    "box": "dialogue",
    "speaker": "0023",
    "jp": "[voice:0]あの、オスたちを開放せねば・・・[voice:5]",
-   "en": "I must set those males free...",
+   "en": "I must set those male sky fish free...",
    "status": "done"
   },
   {
@@ -7045,7 +7045,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]えぇー！！　どこに忘れたか[n]思い出しなさいよッ！！[voice:5]",
-   "en": "Whaaat!! Then REMEMBER where you left it!!",
+   "en": "Whaaat!! Think harder! Where'd you leave it!?",
    "status": "done"
   },
   {

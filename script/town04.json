@@ -1235,7 +1235,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]それより、[name:A][name:B][name:C][name:D][name:E][name:F]！[n]こんな所に来て、どうするの？[n][voice:3]",
-   "en": "More importantly, {hero}, what are we going to do in a place like this?",
+   "en": "Anyway, {hero}! What are we even doing out here?",
    "status": "done"
   },
   {
@@ -2999,7 +2999,7 @@
    "box": "dialogue",
    "speaker": "0025",
    "jp": "[color:1]スターシア[color:7]よりクェーサー選手が[n][color:5]エンジェルサスラ[color:7]を持って、[n]ゴールへ向かった模様です！！",
-   "en": "it appears that Quasar has left [color:1]Starsia[color:7] with [color:5]Angel Sasra[color:7], and is headed for the finish line!!",
+   "en": "it appears that Quasar has left [color:1]Starsia[color:7] with [color:5]Angel Sasra[color:7] and is headed for the finish line!!",
    "status": "done"
   },
   {
@@ -3107,7 +3107,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]ねぇ、[name:A][name:B][name:C][name:D][name:E][name:F]！！[voice:2]",
-   "en": "Right, {hero}!!",
+   "en": "Pleeease, {hero}!!",
    "status": "done"
   },
   {
@@ -4844,7 +4844,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L]んもう、疑り深いなぁ！[n]あのね、わた・・・[voice:5][sound:0010]",
-   "en": "Geez, don't you trust anybody? Look, we...",
+   "en": "Geez, don't you trust anybody?! Look, we...",
    "status": "done"
   },
   {

@@ -3997,7 +3997,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]おっと待ちな、お前たち[n]ここは、大人の娯楽施設なんだ。[voice:5]",
-   "en": "Whoa, hold it right there, you lot. This is an entertainment facility for grown-ups.",
+   "en": "Whoa, hold it right there, you lot. This place is for grown-ups only.",
    "status": "done"
   },
   {
@@ -4987,7 +4987,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]何なんだろ、この感じ・・・[voice:5]",
-   "en": "What IS this feeling, I wonder...",
+   "en": "What IS this feeling...?",
    "status": "done"
   },
   {
@@ -5086,7 +5086,7 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "[color:6][name:A][name:B][name:C]リーノ[n]えっ、何ですか？[n]あー！　もしかして出場の手続き？[speed:01]ハイハイ、行きますよ、喜んで！",
-   "en": "Huh, what is it? Ohhh! Is it the paperwork for the race? [speed:01]Sure, sure, I'm coming, gladly!",
+   "en": "Huh, what is it? Ohhh! Is it the paperwork for the race? [speed:01]Sure, sure! Lead the way!",
    "status": "done"
   },
   {
@@ -5140,7 +5140,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]ダメだ、[name:A][name:B][name:C][name:D][name:E][name:F][n]悲しいけど、これが現実なのね・・日頃の行いが悪かったのかしら。[voice:4]",
-   "en": "It's no use, {hero}. I hate to admit it, but we didn't make it.. Maybe we haven't been good enough lately.",
+   "en": "It's no use, {hero}. Sad but true, we didn't make it.. Maybe we should've behaved ourselves better.",
    "status": "done"
   },
   {
@@ -6049,7 +6049,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "ゴール直前で１位を飛んでいた[n]アザトスの事故死とかね・・・[n]いまだに原因は分かってないみたいだし・・・",
-   "en": "Like how Azathos died in an accident, flying in 1st place, right before the goal... Seems they still don't know the cause, either...",
+   "en": "Like that accident that killed Azathos. He was in the lead, just short of the finish line... Seems they still don't know what caused it, either...",
    "status": "done"
   },
   {
@@ -6265,7 +6265,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]マスター[n]子供のくせに[n]こんなに遅くまで遊んでるなんて[n]まったくお前って奴は・・・",
-   "en": "A kid like you, out playing around this late at night. Honestly, you're just...",
+   "en": "A kid like you, out playing around this late at night. Honestly, you're...",
    "status": "done"
   },
   {
@@ -7750,7 +7750,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "[color:6]グチる男[n]その名の通り、重力に反発する鉄さこの浮遊大陸群になくてはならない大切な限りある資源さ。",
-   "en": "It's an iron that pushes back against gravity. These floating continents can't do without it, and there's only so much of it to go around.",
+   "en": "Like the name says, it's a kind of iron that repels gravity. These floating continents can't do without it, and there's only so much to go around.",
    "status": "done"
   },
   {
@@ -8767,7 +8767,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと何なのよ、この記事！！[n]これって、ひょっとして私たちの事じゃないの！？[voice:3]",
-   "en": "Hey, what IS this article!! Wait, is this maybe talking about US!?",
+   "en": "Hey, what's with this article!! Are they talking about US!?",
    "status": "done"
   },
   {
@@ -8875,7 +8875,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[sound:0003][color:3]ユウショウ、オメデトウ[n][wait][color:3]トコロデ、オマエタチ、[wait]ナニカ[n][color:3]ダイジナシゴトヲ、ワスレテナイカ[wait][color:3]　　　　　　　　　ライネス",
-   "en": "CONGRATULATIONS ON VICTORY STOP [wait]INCIDENTALLY HAVE YOU [wait]NOT FORGOTTEN SOMETHING IMPORTANT YOU MUST DO STOP [wait]RAINES",
+   "en": "CONGRATULATIONS ON YOUR VICTORY STOP [wait]BY THE WAY HAVE YOU [wait]FORGOTTEN AN IMPORTANT TASK STOP [wait]RAINES",
    "status": "done"
   },
   {
@@ -9262,7 +9262,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]ゴール地点のハイソヒルズでの優勝パーティーや各地への優勝浮空パレードなど、盛大なセレモニーが予定されており、まだ当分はゆっくり",
-   "en": "Grand ceremonies are planned, including a victory party at the finish in Haiso Hills and victory flypasts all over the world. It seems it will be a while yet",
+   "en": "Grand ceremonies are planned, including a victory party at the finish in Haiso Hills and victory flyovers around the world. It'll be a while yet",
    "status": "done"
   },
   {
@@ -10828,7 +10828,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]オーナー[n]たくましくなった[name:A][name:B][name:C][name:D][name:E][name:F]の[n]顔が見れて、ホッとしたよ。[n]",
-   "en": "It's a relief to see how strong and sturdy you look now, {hero}.",
+   "en": "Seeing how much you've grown, {hero}... What a relief.",
    "status": "done"
   },
   {
@@ -11269,7 +11269,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]どういうこと！[n]優勝パーティーどころの騒ぎじゃ[n]ないわよ、ホントに！！[voice:3]",
-   "en": "What's happening! So much for the victory party! I mean, seriously!!",
+   "en": "What's going on!?[n]This is no time for a victory party!!",
    "status": "done"
   },
   {
@@ -11278,7 +11278,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n][voice:0]とにかく、私たちも空へ[n]逃げ出しましょう！！[voice:4]",
-   "en": "A-Anyway, we'd better take to the skyyy, too!!",
+   "en": "A-Anyway, we'd better get out of here and take to the skyyy, too!!",
    "status": "done"
   },
   {
@@ -11800,7 +11800,7 @@
    "box": "dialogue",
    "speaker": "0078",
    "jp": "[color:6]清掃のお兄さん[n]う、うるさい・・・[n]忙しいんだ、悪いけど帰ってくれ。",
-   "en": "O-Oh, leave me alone... I'm busy. Sorry, but please leave.",
+   "en": "J-Just shut up...[n]I'm busy. Sorry, but go home.",
    "status": "done"
   },
   {
@@ -13915,7 +13915,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[voice:0]そして、フローティアで最も優れたエースパイロットとして頂点にたつキャノンボーラーは！！[voice:5]",
-   "en": "And now, the Cannonballer who stands at the very top as the finest ace pilot in all Floatia is...!!",
+   "en": "And who takes the crown as the finest pilot in all Floatia!? Which Cannonballer will it be...!?",
    "status": "done"
   },
   {

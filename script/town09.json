@@ -1618,7 +1618,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[color:6]ザジ[n][voice:0]まったく、本当に騒々しい娘だな。何にでもくってかかる所なんか、[n]父親にそっくりだ！[voice:5]",
-   "en": "Truly, what a noisy girl. Snapping at each and every thing. In that, you are just like your father!",
+   "en": "Truly, what a noisy girl. Always spoiling for a fight. Just like your father!",
    "status": "done"
   },
   {
@@ -1681,7 +1681,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]むおおッ！　バカなッ！[voice:3][speed:30]　[speed:01]",
-   "en": "Mwoooh! It cannot be!",
+   "en": "Gah! It cannot be!",
    "status": "done"
   },
   {
@@ -1771,7 +1771,7 @@
    "box": "dialogue",
    "speaker": "0049",
    "jp": "[voice:0][color:6]ザジ[n]というよりは、返そう。[voice:5]",
-   "en": "No. I give it back.",
+   "en": "No. I shall give it back.",
    "status": "done"
   },
   {

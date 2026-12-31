@@ -37,6 +37,22 @@ There is only **one** compression algorithm in the entire game (`0x80015E40(src=
   opcode-0 VRAM pages (`tests/slow_compression.py`). This checks content. Edited streams still need a size
   check against their allocation before insertion.
 
+### Phase 7 optimal DP compressor & 1,744-byte split preset dictionary (`tools/lzss.py`, `tools/asm/engine_exe.asm`)
+
+Because English dialogue banks (`town05`, `town06`, etc.) expanded past their fixed `CDIMG.BIN` container allocations
+under greedy LZSS alone, Phase 7 adds:
+- **Optimal DP LZSS parser (`lzss.compress_dp`):** exact shortest-path bit-cost DP over 9-bit literals and 18-bit
+  back-references (`count = 3..34`).
+- **1,744-byte backwards-compatible ring-buffer preset (`0x80015E40` hook -> `lzss_init` in Cave 1):**
+  - Pre-loads `ring[2352..4095]` before the main LZSS loop (`352 B` embedded at `dict_part1` in Cave 1 `0x800A3588..0x800A3757`,
+    plus `1,392 B` at `0x800AD378..0x800AD8E7` freed by repacking the contiguous EXE LZSS block `0x9B424..0x9E0E8`
+    containing `save_msgs`, untouched `0x9B6B0`, `item_descs`, and redrawn `garage` with 3 `lui/addiu $a0` pointer updates
+    at `0x8002249C`, `0x80023E34`, `0x80022100`).
+  - 100% backwards-compatible with every untouched original stream (original streams never reference `ring[rpos..4095]`
+    before `rpos` reaches those indices).
+  - Fits all 25 dialogue banks, `news` (16,195/16,384 B), `save_msgs`, `item_descs`, `garage`, and `engine_ram.bin`
+    in place with zero container relocation.
+
 ## Sub-block container headers (`CDIMG.BIN`)
 
 Compressed sub-blocks inside `CDIMG.BIN` chunks use two fixed-header offset-table formats (**verified** by exact

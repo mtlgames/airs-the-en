@@ -38,6 +38,25 @@ class TestLzss(unittest.TestCase):
         self.assertEqual(dec, data)
         self.assertEqual(used, len(comp))
 
+    def test_dp_and_preset_roundtrip(self):
+        preset = b"The Airs Tapler skycraft Cannonball Welcand Haiso Hills " * 20
+        preset = preset[:1024]
+        for data in (
+            b"",
+            b"The Airs Tapler skycraft Cannonball!",
+            b"A" * 400 + b"Welcand Haiso Hills" * 30,
+            bytes((i * 41) & 0xFF for i in range(5000)) + b"The Airs Tapler" * 20,
+        ):
+            comp = lzss.compress_dp(data, preset=preset)
+            dec, used = lzss.decompress(comp, preset=preset)
+            self.assertEqual(dec, data)
+            self.assertEqual(used, len(comp))
+            # Original streams without preset still decompress identically with preset loaded!
+            comp_orig = lzss.compress(data)
+            dec_orig, used_orig = lzss.decompress(comp_orig, preset=preset)
+            self.assertEqual(dec_orig, data)
+            self.assertEqual(used_orig, len(comp_orig))
+
     def test_exe_block_if_present(self):
         exe = ROOT / "work" / "disc" / "tree" / "SLPS_019.16"
         if not exe.is_file():

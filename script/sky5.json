@@ -5268,7 +5268,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]そうよね、[name:A][name:B][name:C][name:D][name:E][name:F][n][speed:01]逃げるが勝ちってことよね。[voice:2][speed:30]　[speed:01]",
-   "en": "You said it, {hero}. [speed:01]He who runs away, wins!",
+   "en": "You said it, {hero}. [speed:01]Sometimes you win by running away!",
    "status": "done"
   },
   {
@@ -6816,7 +6816,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ああ、それより、さっきの話。[n]途中だったでしょ・・・[voice:5]",
-   "en": "Oh, more importantly, about that story. You were only halfway through it...",
+   "en": "Oh, hey, that story you were telling us! You never finished it...",
    "status": "done"
   },
   {
@@ -8256,7 +8256,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ひどい行い・・・？[n]あのね、私たちはムハーダみたいにお人好しじゃないだけよ。[voice:5]",
-   "en": "Awful things...? Look, we're just not a pair of softies like you, Muhada.",
+   "en": "Awful things...? Look, we're just not as softhearted as you are, Muhada.",
    "status": "done"
   },
   {
@@ -8292,7 +8292,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]別に、そんなつもりで言ったんじゃないのよ・・・ねぇ、ムハーダ？[voice:5]",
-   "en": "I didn't mean it that way, honest... Right, Muhada?",
+   "en": "I didn't mean it that way, honest... Muhada?",
    "status": "done"
   },
   {
@@ -8472,7 +8472,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[color:6]ムハーダ[n][voice:0]聞きましたか、カンタールさんの事・・・悲しすぎますぅ。[voice:4]",
-   "en": "Did you hear about Cantar-san...? Ohhh, it's just too saaad.",
+   "en": "Did you hear about Cantar-san...? Ohhh, it's just heartbreaking...",
    "status": "done"
   },
   {
@@ -8697,7 +8697,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やだ、なんで知ってるのよ？[voice:5]",
-   "en": "Ew, how do you know about that?",
+   "en": "Wait, how'd you know about that?",
    "status": "done"
   },
   {
@@ -8994,7 +8994,7 @@
    "box": "dialogue",
    "speaker": "0022",
    "jp": "[color:6]フェイ[n]なにを、怒ってるんでちゅ？[n]お顔が[color:5]天空魚[color:7]みたいでちゅ！！[voice:2]",
-   "en": "Why are you mad? Your fayth lookth like a [color:5]sky fish[color:7]!!",
+   "en": "Why are you mad? Your face lookth like a [color:5]sky fish[color:7]!!",
    "status": "done"
   },
   {
@@ -10254,7 +10254,7 @@
    "box": "dialogue",
    "speaker": "0033",
    "jp": "[voice:0]・・マァ、それにしてもヒドイね。いくらレースのためとはいえ、[n]これまでの数々の行動は、[n]まさに大衆を敵に回す様な物だ。[voice:5]",
-   "en": "...Still, my, how dreadful. Race or no race, everything you've done so far is just asking to make the masses your enemy.",
+   "en": "...Still, my, how dreadful. Race or no race, you two seem bent on turning the masses against you.",
    "status": "done"
   },
   {
@@ -11406,7 +11406,7 @@
    "box": "dialogue",
    "speaker": "0107",
    "jp": "[color:6]チャナ[n]私が、小さい頃にね。[n]",
-   "en": "Not since I was little.",
+   "en": "Yeah. I was just a little kid.",
    "status": "done"
   },
   {
@@ -17175,7 +17175,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あっ！！[n][voice:3][wait][voice:0]チェックアウト！[voice:3]",
-   "en": "Ah!! [voice:3][wait][voice:0]The checkout!",
+   "en": "Ah!! [voice:3][wait][voice:0]We have to check out!",
    "status": "done"
   },
   {
@@ -17301,7 +17301,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:M][name:N][name:O][name:P][name:Q][name:R]、ごめんなさい。[n]３人で優勝よね！[voice:2]",
-   "en": "Sorry, {pet}. The THREE of us are going to win, right!",
+   "en": "Sorry, {pet}. You're right! The THREE of us are gonna win!",
    "status": "done"
   },
   {
@@ -17877,7 +17877,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]死にゆく生命とはしらずに。[n]主の生を守っていたのだぞ。[voice:3]",
-   "en": "He never knew he was keeping his lord alive for the sacrifice.",
+   "en": "He fought to keep his lord alive, never knowing the man was doomed.",
    "status": "done"
   },
   {
@@ -17994,7 +17994,7 @@
    "box": "choice",
    "speaker": "0005",
    "jp": "[color:3]それにしてもムーチャスめ、ここまで周到に事を運んでいるとは・・・意地汚い奴等にしては上出来なのかもしれんな・・・",
-   "en": "Still, that wretch Muchas, to have arranged things so thoroughly... For such greedy curs, it is perhaps rather well done...",
+   "en": "Still, to think that wretch Muchas had planned it all so carefully... For a pack of greedy curs, they have done rather well, perhaps...",
    "status": "done"
   },
   {
@@ -18696,7 +18696,7 @@
    "box": "dialogue",
    "speaker": "0025",
    "jp": "[color:6]アポード[n][voice:0]あっ、[name:A][name:B][name:C][name:D][name:E][name:F]たちだ！[voice:5]",
-   "en": "Ah, it's {hero} and them!",
+   "en": "Ah, it's {hero} and the others, doh!",
    "status": "done"
   },
   {
@@ -19002,7 +19002,7 @@
    "box": "dialogue",
    "speaker": "0063",
    "jp": "お前たちは、何者だ！？[n]パンサーの仲間か？",
-   "en": "Identify yourselves!? Are you with Panther?",
+   "en": "Identify yourselves! Are you with Panther?",
    "status": "done"
   },
   {
@@ -19722,7 +19722,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あ～ん、くやしい！！[n]結局、逃げられちゃったわ！[voice:4]",
-   "en": "Aaargh, I'm so MAD!! He got away from us in the end!",
+   "en": "Aaargh, I'm so MAD!! He still got away!",
    "status": "done"
   },
   {
@@ -19740,7 +19740,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んもう・・・[n]結局、逃げられちゃった。[voice:4]",
-   "en": "Jeez... He got away from us in the end.",
+   "en": "Jeez... He got away after all.",
    "status": "done"
   },
   {

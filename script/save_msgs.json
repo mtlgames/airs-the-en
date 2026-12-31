@@ -138,7 +138,7 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ中にカード抜いちゃだめだよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "Do not remove the MEMORY CARD[n]while saving!",
+   "en": "Don't pull out the MEMORY CARD[n]while I'm saving!",
    "status": "done"
   },
   {
@@ -156,7 +156,7 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "セーブ中にカードを交換しちゃダメ！　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "Do not swap the MEMORY CARD[n]while saving!",
+   "en": "Don't swap the MEMORY CARD[n]while I'm saving!",
    "status": "done"
   },
   {
@@ -201,7 +201,7 @@
    "box": "save_msgs",
    "max": 108,
    "jp": "初期化中にカード抜いちゃダメよ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
-   "en": "Do not remove the MEMORY CARD[n]while formatting!",
+   "en": "Don't pull out the MEMORY CARD[n]while I'm formatting!",
    "status": "done"
   }
  ]

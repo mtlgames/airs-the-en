@@ -73,9 +73,15 @@ Dark Shop.
 The status sheet also holds the menu font. Six marks the English never uses are redrawn as letter pairs for the default
 names (`tools/names.py`, `font.md`).
 
-Abbreviated because the game's cut-out rectangle is too narrow; per D4 phase 7 looks at widening these first: status sheet
-Hard, Luk, F.Under, `R L U`, `d h m`, `mo.`, the month cells W E A L, tiles S G Sh; garage Qty; race No., CPs. Boxes without a
-captured rectangle (race labels, the 32x32 battle words, `OFFICIAL REPAIR DONE!!`) must be checked in the emulator.
+Abbreviated because the game's cut-out rectangle is too narrow; per D4 phase 7 widened four descriptors in `0x800A3758`
+(file `0x093F58`, stride 8):
+- Sprite `244` (`0x0F4`): `Hard` -> **`Hardness`** (`status` `216,128 39×16`, `tp=0x0D`; `216+39=255` avoids 8-bit `u` wrap).
+- Sprite `252` (`0x0FC`): `Luk` -> **`Luck`** (`status` `480,16 24×16`, `tp=0x0E u=224,v=16`).
+- Sprite `360` (`0x168`): `Qty` -> **`Count`** (`status` `208,160 28×16`, `tp=0x0D`; old `garage` `200,96 16×16` cleared).
+- Sprite `625` (`0x271`): `CPs` -> **`Checkpoints`** (`race` `192,184 52×14`, `tp=0x17 w=52`).
+Remaining abbreviations (`F.Under`, `R/L/U`, `d/h/m`, `mo.`, `W/E/A/L`, `S/G/Sh`, `No.`) are genuinely constrained by
+adjacent brackets, icons, or numeric columns on screen. Boxes without a captured rectangle (race labels, the 32x32 battle
+words, `OFFICIAL REPAIR DONE!!`) must be checked in the emulator in Phase 8.
 
 ## 4. Confirmed English / No-Text Graphics & FMVs
 

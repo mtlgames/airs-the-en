@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (next). Phase 6 is done. The current disc is still a diagnostic marker build.
+- **Phase:** 8. QA in the emulator (next). Phase 7 is done. The default build (`tools/build.py`) now produces the full
+  English disc (`build/airs_en.bin` + `.cue`) with script, fixed tables, narrow proportional strips, redrawn textures,
+  widened cutouts, Name Entry legend, and English-subtitled movies.
 - **Translation workflow:** `tools/batches.py` (split/check/merge/fix/lint) over `tools/corpus.py` (translator form of the
   script), `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box,
   extra pages by itself) and `tools/insert.py` (bank sizes). Reference docs: `docs/translator-brief.md`,
@@ -72,20 +74,38 @@ Updated at the end of every session. Keep it to what the next session needs; his
     After the second one (2026-12-31): the last flashing word of the opening is captioned ("Breeding"), the small `エアーズ` is
     painted out of the moving logo (`gfx/movies/`), town signs follow the glossary (`tools/gfx.py render` and `tests/test_gfx.py`
     check it) and carry full names, four missed reviewer notes are in `docs/polish.md`.
-- **Next:** phase 7.
-  - Call the patches of `tools/names.py` from `tools/build.py` (`tools/gfx.py` draws its letter pairs on the status sheet).
-  - Build the 566-byte LZSS dictionary preset first: English is 5-11% over the banks without it, and the preset took the pilot
-    from 1.10x to 0.93x of the original size (tested, not built). Each script has 10,240 bytes and each bank a hard limit.
-  - Put script, tables, textures (`tools/gfx.py`) and movies (`movies.install(OUT)` after `disc.repack`, about 50 s) into
-    `tools/build.py`.
-  - Use `docs/boxes.tsv`, `docs/re/font.md` and `docs/re/text.md`. Account for the 16-cell automatic
-    wrap, explicit breaks, page arrow, odd runs, runtime names, fixed-row padding, battle graphics
-    and variable-length FF fields. Keep the original source operands in JSON. Apply the two
-    out-of-range name fixes on insertion. Preserve the card writer's dynamic fields and tab arrows.
-  - Widen the cut-out rectangles behind the abbreviations in `docs/re/graphics.md` where possible (D4). Check the short shop
-    category backing strip with the real text.
-  - `docs/polish.md` holds the reviewers' deferred Minors. Do that pass before phase 8's first sheet review: each change
-    takes its chapter's verdict away.
+  - Phase 7 (2026-12-31):
+    - Resolved and ticked all 347 items in `docs/polish.md`, re-reviewed every changed chapter with `claude:claude-sonnet-5-6`
+      (`tools/review.py`), applied the 6 remaining Critical/Important findings, and verified `qa_gate.py check` exits 0
+      (64/64 story sheets ok, 0 polish lines unticked).
+    - Built optimal DP LZSS compressor + 1,744 B split ring-buffer preset dictionary (`tools/lzss.py`, `tools/asm/engine_exe.asm`:
+      352 B in Cave 1 `0x800A3588` + 1,392 B at `0x800AD378..0x800AD8E7` freed by repacking EXE `0x9B424..0x9E0E8` with 3
+      `lui/addiu $a0` pointer updates), fitting all 25 dialogue banks and `news` (16,195/16,384 B) in place with zero
+      container relocation.
+    - Built the narrow proportional bitmap-text strip engine (`tools/strips.py`, `tools/asm/engine_ram.asm`): encodes all
+      521 unique strings across 15 bitmap tables as 2-byte `[marker, id_lo]` tokens (`0xF9, 0xFA, 0xB6`), unpacked at boot
+      from `CDIMG entry[1]+0x20E00` (`0x80198E00`) into verified-free RAM `0x801D1000..0x801D36FF` + 16-slot VRAM cache at
+      `0x801D3700`, with 16 verified-free `80×15` VRAM slots (`tpage 0x07/0x09/0x0A/0x1F`), sprite left-align shift hook,
+      4 `MoveImage`-bypass hooks (`npc`, `categories`, `teams1`, `teams2`), and FMV cache reset.
+    - Widened 4 graphics cutouts in `0x800A3758` per D4 (`Hardness` sprite 244, `Luck` 252, `Count` 360, `Checkpoints` 625)
+      and translated the 37-record 8×8 Name Entry button legend at `0x800C1CA8` (`○SELECT`, `×DELETE`, `△DEFAULT`,
+      `□RANDOM`, `START:OK`).
+    - Rewrote `tools/insert.py` + `tools/build.py` (full English default build + `movies.install`, `--marker`, `--orig`,
+      `--no-movies`), upgraded `tools/check.py` to run `batches.py lint`, and added `tests/test_insert.py` (`romdiff.py
+      --writes` on both `SLPS_019.16` and `CDIMG.BIN`, hook branch-target safety, repointed LZSS/preset decompression, and
+      zero leftover Japanese across all 2,532 scripts).
+    - Full production build `build/airs_en.bin` SHA-1 `0348d1c3be2b9438d98bee7ffc97a124a5256da1` (2026-12-31, 118,151 movie
+      sectors); cold-boot `--smoke` passes in both dynarec and `--debugger` interpreter; 12+ cold-boot scenes visually
+      verified in PCSX-Redux (`menu_items`, `menu_status`, `menu_spec`, `menu_news`, `shop_buy`, `shop_tune`, `talk_list`,
+      `race_ranking`, `race_results`, `battle_normal`, `dialogue_choice`, `save_screen`, `name_entry`, `option_keyconfig`,
+      `museum`, `town_00`); full Phase 7 check command exits 0 (`11/11` test suites + `batches.py lint` 0 problems +
+      `29/29` textures + `64/64` story verdicts & 0 unticked polish items).
+- **Next:** phase 8 (QA in the emulator).
+  - Regenerate cold-boot savestates and capture the full visual QA contact sheets across all 43 scenes + save cases +
+    text coverage sweep (`strview.py` / `textcover.py`) on `build/airs_en.cue`.
+  - Run visual-qa review across all contact sheets (`qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`) and playtest
+    checks including `S3`/`S4`/`S6_1`/`S6_2` movies, battle HUD/labels (`OFFICIAL REPAIR DONE!!`, 32×32 battle status
+    words), race results screen, and memory-card save/load roundtrip.
 - **Open bugs:** none.
 - **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
   manager display, every story branch, keyboard input in the PCSX-Redux window, Redump hash comparison, the

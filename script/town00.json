@@ -5084,7 +5084,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]じゃあ、[name:A][name:B][name:C][name:D][name:E][name:F]、お願いね。[voice:2]",
-   "en": "Okay, {hero}, if you would.",
+   "en": "Okay, {hero}, you're up!",
    "status": "done"
   },
   {
@@ -5228,7 +5228,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0][color:6]ゴウ[n]よう、寝ぼすけ[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:5]",
-   "en": "Yo, sleepyhead {hero}!",
+   "en": "Yo, Sleepyhead {hero}!",
    "status": "done"
   },
   {
@@ -5768,7 +5768,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]寝ぼすけ[name:A][name:B][name:C][name:D][name:E][name:F]なんて、[n]誰にも言わせないんだからッ！[voice:3]",
-   "en": "I won't let anybody call you sleepyhead {hero} anymore!",
+   "en": "I won't let anybody call you Sleepyhead {hero} anymore!",
    "status": "done"
   },
   {
@@ -6695,7 +6695,7 @@
    "box": "choice",
    "speaker": "0036",
    "jp": "[color:3]強く、たくましく成長していく[n][color:3]お前の姿を、信じている。[n][n][color:3]　　　　　　　　アザトスより",
-   "en": "I believe in you, and in the strong, sturdy man you are growing up to be. From Azathos",
+   "en": "I know you'll grow up strong and brave.[n][n]From Azathos",
    "status": "done"
   },
   {
@@ -7109,7 +7109,7 @@
    "box": "dialogue",
    "speaker": "0036",
    "jp": "[voice:0]１３才の誕生日がきたら、あなたに渡すようにと・・・[n]お父さんから預かっていたの。[voice:5]",
-   "en": "Give it to you when your 13th birthday comes... That's what he asked when he left it in my care.",
+   "en": "He asked me to give it to you on your 13th birthday... That's why he left it with me.",
    "status": "done"
   },
   {
@@ -8576,7 +8576,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0][color:3]ＰＭ０：００[color:7]すぎに、広場に行けば役所の男が、交付してくれるぞ。[voice:5]",
-   "en": "Go to the plaza after [color:3]PM 0:00[color:7], and the man from the town hall'll issue you one.",
+   "en": "Head to the plaza after [color:3]PM 0:00[color:7], and the fellow from town hall will give ya one.",
    "status": "done"
   },
   {
@@ -9827,7 +9827,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あ、[name:A][name:B][name:C][name:D][name:E][name:F][n]ごめんね、キャノンボールの事[n][voice:5]",
-   "en": "Oh, {hero}. I'm sorry about the Cannonball",
+   "en": "Oh, {hero}. I'm sorry about the Cannonball.",
    "status": "done"
   },
   {
@@ -10988,7 +10988,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:0][color:6]カンロ[n][speed:05]「ていくうそう」[n][speed:02]・・・ってなんでしゅか？[voice:2]",
-   "en": "\"Low Sky\"... [speed:02]What's that?",
+   "en": "\"Woh Sky\"... [speed:02]What's that?",
    "status": "done"
   },
   {
@@ -11087,7 +11087,7 @@
    "box": "dialogue",
    "speaker": "0038",
    "jp": "[voice:0][color:6]カンロ[n][speed:05]「はいそひるず」[n][speed:02]・・・ってどこでしゅか？[voice:2]",
-   "en": "\"Haiso Hills\"... [speed:02]Whewe's that?",
+   "en": "\"Haiso Hiwws\"... [speed:02]Whewe's that?",
    "status": "done"
   },
   {
@@ -11636,7 +11636,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]フン、うわさをすればナントやら。よう寝ぼすけ[name:A][name:B][name:C][name:D][name:E][name:F]！[voice:5]",
-   "en": "Hmph, speak o' the devil and whatever. Oi, sleepyhead {hero}!",
+   "en": "Hmph, speak o' the devil and whatever. Oi, Sleepyhead {hero}!",
    "status": "done"
   },
   {
@@ -12338,7 +12338,7 @@
    "box": "dialogue",
    "speaker": "0079",
    "jp": "えっ！？[n]ヤカンが飛ぶんじゃないわよ！[n]",
-   "en": "Huh!? No, not a KNIGHT flight!",
+   "en": "Huh!? No, I didn't say a KNIGHT was flying!",
    "status": "done"
   },
   {
@@ -12455,7 +12455,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "なあ、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]明日のレースの予想をしてくれ。",
-   "en": "Say, {hero}. Pick me a winner for tomorrow's race.",
+   "en": "Say, {hero}. Give me a tip for tomorrow's race.",
    "status": "done"
   },
   {
@@ -12752,7 +12752,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]これ[speed:05]・・・[speed:01]プレゼント。[speed:05]　[n][speed:01][color:3]目覚し時計[color:7]なんだけど、きっと役に立つと思うわ。[voice:5]",
-   "en": "Here[speed:05]... [speed:01]A present. [speed:05][speed:01]It's just an [color:3]alarm clock[color:7], but I think you'll find it really useful.",
+   "en": "Here[speed:05]... [speed:01]A present.[speed:05] [speed:01]It's just an [color:3]alarm clock[color:7], but I think you'll find it really useful.",
    "status": "done"
   },
   {
@@ -13535,7 +13535,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]のんきなオジさん[n][speed:01]・・・プッ、[speed:05]　[speed:01]あははははッ！[sound:0023]",
-   "en": "...Pfft, [speed:05][speed:01]ahahahaha!",
+   "en": "...Pfft,[speed:05] [speed:01]ahahahaha!",
    "status": "done"
   },
   {
@@ -13805,7 +13805,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]タプラーも、ラウルたちがやってくれるの？[voice:2]",
-   "en": "Huh, really? That's amazing! Raoul and Edge are going to do the Tapler for us, too?",
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to tune up the Tapler for us, too?",
    "status": "done"
   },
   {
@@ -14561,7 +14561,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊＊天空日誌＊＊＊＊＊＊[color:3]　　＜プロペラが取り持つ恋＞",
-   "en": "****** Sky Journal ****** <Love on a Propeller>",
+   "en": "****** Sky Journal ****** <The Propeller That Played Cupid>",
    "status": "done"
   },
   {
@@ -14570,7 +14570,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]私の「忘れられないあの人」は[n][color:3]ちょうど、今から２年前の夜に[n][color:3]出会った、初恋の相手です。",
-   "en": "The one I can't forget is my first love, whom I met one night exactly 2 years ago.",
+   "en": "\"The One I Can't Forget\" is my first love, whom I met one night exactly 2 years ago.",
    "status": "done"
   },
   {
@@ -14579,7 +14579,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]当時、パスポートを取りたての私は[color:3]父に買ってもらった浮空機で、[n][color:3]前々から憧れていたナイトフライト[color:3]に出たのでした。",
-   "en": "I had only just gotten my passport, and I set out in the skycraft my father had bought me on the night flight I had always dreamed of.",
+   "en": "I'd just gotten my passport, and in the skycraft my father had bought me, I finally set off on the night flight I'd always dreamed of.",
    "status": "done"
   },
   {
@@ -14651,7 +14651,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]・・・とのお便りを頂きました[n][color:3]ラフラン在住・２１才ＯＬの方。[n][color:3]単にノロケられてしまっただけの[n][color:3]内容でした。　次回もお楽しみに",
-   "en": "...So writes a 21-year-old office worker living in Lafran. In short, all she did was gush to us about her sweetheart. Look forward to our next installment.",
+   "en": "...So writes a 21-year-old office worker from Lafran. Well, that was just an excuse to brag about her boyfriend. See you next time!",
    "status": "done"
   },
   {
@@ -14777,7 +14777,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]彼を超えるパイロットは、いまだに見たことがありません。[n]内面的にも強く、そして心優しい、真のエースパイロットだったわ。[voice:5]",
-   "en": "To this day, I have never seen a pilot who could surpass him. Strong within as well, and kindhearted... He was a true ace pilot.",
+   "en": "To this day, I have never seen a pilot who could surpass him. Such strength of heart, and such kindness... He was a true ace pilot.",
    "status": "done"
   },
   {
@@ -15821,7 +15821,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]彼を超えるパイロットを、未だに見たことがありません。[n]内面的にも強く、そして心優しい、真のエースパイロットだったわ。[voice:5]",
-   "en": "To this day, I have never seen a pilot who could surpass him. Strong within as well, and kindhearted... He was a true ace pilot.",
+   "en": "To this day, I have never seen a pilot who could surpass him. Such strength of heart, and such kindness... He was a true ace pilot.",
    "status": "done"
   },
   {
@@ -16280,7 +16280,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]・・・浮空機もないのに・・・[n]ムニャムニャ・・・[voice:5]",
-   "en": "...But we haven't even got a skycraft... Mumble, mumble...",
+   "en": "...Without even a skycraft... Mumble, mumble...",
    "status": "done"
   },
   {
@@ -16910,7 +16910,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]え、本当？　スゴイじゃない！[n]タプラーも、ラウルたちがやってくれるの？[voice:2]",
-   "en": "Huh, really? That's amazing! Raoul and Edge are going to do the Tapler for us, too?",
+   "en": "Huh, really? That's amazing! Raoul and Edge are going to tune up the Tapler for us, too?",
    "status": "done"
   },
   {
@@ -17819,7 +17819,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]気にさわったらごめんね。[n]でも[name:A][name:B][name:C][name:D][name:E][name:F]には、[n]私なりに期待してるのよ。[voice:2]",
-   "en": "Sorry if that bugs you. But I do expect great things from you, {hero}, in my own way.",
+   "en": "Sorry if that bugs you. It's just... I've got high hopes for you, {hero}.",
    "status": "done"
   },
   {

@@ -3865,7 +3865,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]オフィシャル[n][voice:0]やれやれ、これですべての[n]チェック業務は終了だ。[voice:5]",
-   "en": "Phew. That's the last of the check-in work done.",
+   "en": "Phew. That's the last of the paperwork done.",
    "status": "done"
   },
   {
@@ -4315,7 +4315,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]一刻も早く、[n]みんなの無事を確認したいの。[n]一緒に来てくれるわよね？[voice:5]",
-   "en": "I want to make sure they're all safe, as soon as I possibly can. You'll come with me, won't you?",
+   "en": "I've gotta make sure everyone's safe, right now. You'll come with me, won't you?",
    "status": "done"
   },
   {
@@ -4450,7 +4450,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:1][speed:01]ゴウがね、ゴウが大暴れなの！[n]昨日、とりあえず、アムル孤児院にやってきて、母さ・・じゃなかった園長先生が泊まらせたんだけど[voice:5]",
-   "en": "It's Gou! He's on a rampage! He turned up at Amur's orphanage yesterday, and Mo... I mean, the Director let him stay the night, but...",
+   "en": "It's Gou! He's on a rampage! He turned up at Amur's orphanage yesterday, and Mom... I mean, the Director let him stay the night, but...",
    "status": "done"
   },
   {
@@ -4855,7 +4855,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]最近の[name:A][name:B][name:C][name:D][name:E][name:F]、[n]なんかすごく大人っぽくなったわ。[voice:2][wait]・・・じゃあね！！",
-   "en": "You've gotten really grown-up lately, {hero}. [voice:2][wait]...Well, see you!!",
+   "en": "You seem so much more grown-up lately, {hero}. [voice:2][wait]...Well, see you!!",
    "status": "done"
   },
   {
@@ -5962,7 +5962,7 @@
    "box": "dialogue",
    "speaker": "0056",
    "jp": "[voice:0][color:6]アムル園長[n]ゴウ！！[n]どうしてそんなこと・・・[voice:4]",
-   "en": "Gou!! Why would you say such a...",
+   "en": "Gou!! How can you say such a thing...?",
    "status": "done"
   },
   {
@@ -6088,7 +6088,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]でも、きっと立ち直りますよ。[n]ゴウは、たくましいですから。[voice:2]",
-   "en": "But I am sure he will get back on his feet. Gou is a sturdy boy, after all.",
+   "en": "But I am sure he will get back on his feet. Gou is a resilient boy, after all.",
    "status": "done"
   },
   {
@@ -6286,7 +6286,7 @@
    "box": "dialogue",
    "speaker": "0077",
    "jp": "[color:6]明るいバアさん[n]どうしましょうね、困ったわね[n]ああ、まだ死にたくないわ。[n]残ったここは落ちないかしら・・",
-   "en": "Oh, what shall we do, dearie, what a pickle. Ahh, I don't want to die yet. This bit that's left won't fall too, will it...?",
+   "en": "Oh, what'll we do, dearie? What'll we do? Ahh, I don't want to die yet. This bit that's left won't fall too, will it...?",
    "status": "done"
   },
   {
@@ -6367,7 +6367,7 @@
    "box": "dialogue",
    "speaker": "0037",
    "jp": "[voice:0]あの、ホラ、売り言葉に買い言葉[n]みたいなものだから・・・ね？[voice:2]",
-   "en": "You see, um, it was only one harsh word answering another... All right?",
+   "en": "Well, you see, you both said things in the heat of the moment... didn't you?",
    "status": "done"
   },
   {
@@ -6781,7 +6781,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]起きて、[name:A][name:B][name:C][name:D][name:E][name:F]。[n]いよいよ出発の朝よ！[n]さあ、はりきって行ってみよう！[voice:2]",
-   "en": "Wake up, {hero}. It's finally the morning of the start! Come on, let's give it everything we've got!",
+   "en": "Wake up, {hero}. Today's the big day! Come on, let's give it everything we've got!",
    "status": "done"
   },
   {
@@ -7114,7 +7114,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0]この世界を取り巻く浮遊バランスとその仕組みに関しての話なんじゃ[voice:5]",
-   "en": "It's about the floatin' balance that holds this world together, and how it all works.",
+   "en": "It's about the delicate balance that keeps our world afloat, and how it all works.",
    "status": "done"
   },
   {
@@ -7393,7 +7393,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[voice:0][color:6]エッジ[n]ハァ、ハァ、出た、出た！！[n]ラウルの言うとおり、[n]とんでもないものが出た～！！[n][voice:5]",
-   "en": "Haah, haah, it's there, it's there!! Just like you said, Raoul, man! Something unbelievable turned uuup!!",
+   "en": "Haah, haah, it's there, it's there!! Just like you said, Raoul! Something unbelievable turned uuup!!",
    "status": "done"
   },
   {
@@ -7537,7 +7537,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0]おおやけになれば、[n]個人的な物として扱う事は[n]出来なくなってしまうだろう[n]選択は今しかないぞ。[voice:5]",
-   "en": "Once it gets out, ya won't be able to keep it as your own personal property. It's now or never, m'boy.",
+   "en": "Once word gets out, they won't be ours to give away. It's now or never, m'boy.",
    "status": "done"
   },
   {
@@ -7690,7 +7690,7 @@
    "box": "dialogue",
    "speaker": "0040",
    "jp": "[color:6]エッジ[n][voice:0]あー、また行っちゃうんだな[n][name:A][name:B][name:C][name:D][name:E][name:F]たちの活躍ぶりは[n]ラヂヲで、しっかり聞いてるからな[voice:5]",
-   "en": "Aw, so you're heading off again, huh? We listen to all the great stuff you guys do on the radio, {hero}, you bet we do.",
+   "en": "Aw, so you're heading off again, huh? You bet we'll be following all your adventures on the radio, {hero}!",
    "status": "done"
   },
   {
@@ -8068,7 +8068,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]うわっ、みんな集まってる[n]でも肝心のドロゾフたちが[n]いないわね・・・[voice:5]",
-   "en": "Whoa, everybody's here! But Dorozov and his bunch, the ones who actually matter, are nowhere in sight...",
+   "en": "Whoa, everybody's here! But where's Dorozov and his bunch? They're the ones we're all waiting for...",
    "status": "done"
   },
   {
@@ -8257,7 +8257,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[voice:0]そして、その手段には[n]どんな悪行もいとわないことも！[n][voice:5]",
-   "en": "And there's no dirty trick you won't stoop to to get it!",
+   "en": "And you'll stoop to any dirty trick to get it!",
    "status": "done"
   },
   {
@@ -9652,7 +9652,7 @@
    "box": "dialogue",
    "speaker": "0039",
    "jp": "[voice:0]特に浮空能力に優れた血を受け継ぐラヴクト家のものたちが、[n]一番危険とされるカダスゲートを[n]開く役割を任されたのであろう。[voice:5]",
-   "en": "And the Lovects, with that special gift for flyin' in their blood, must've been handed the job of openin' Kadath Gate, the most dangerous one of all.",
+   "en": "And the Lovects, with that special gift for flyin' in their blood, must've been given the most dangerous job of all, openin' Kadath Gate.",
    "status": "done"
   },
   {
@@ -9967,7 +9967,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]特に[name:A][name:B][name:C][name:D][name:E][name:F]みたいな、[n]こんなに手のかかる子供を[n]育て上げて！　キャハハハ！[voice:2]",
-   "en": "To raise a kid as much trouble as {hero}, of all people! Ahahaha!",
+   "en": "To raise a kid who's as much trouble as {hero}, of all people! Ahahaha!",
    "status": "done"
   },
   {
@@ -10858,7 +10858,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:0]勢いのあった彼らは、[n]あらゆる汚い手段を使い[n]無理矢理にも顧客獲得を行い[n]見る間に急成長を遂げました。[voice:5]",
-   "en": "They were on a roll. They used every dirty trick there was to grab customers by force, and they grew in no time at all.",
+   "en": "They were on a roll. They used every dirty trick there was to muscle in on everyone else's customers, and they grew in no time at all.",
    "status": "done"
   },
   {

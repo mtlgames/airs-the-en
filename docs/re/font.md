@@ -126,4 +126,38 @@ each 16×16 4bpp tile into `0x1F800300`, we have an ideal, low-risk hook point:
   `0x800BB700`) makes that the hero's whole name + `Jr`: `Tigaro Jr`, `Gran Jr`, and `MaxinJr` for a six-letter hero.
 - **Verified** in PCSX-Redux on `build/airs_names.cue` with `tools/debug/shipname.lua`: default, 4-letter and 6-letter hero, and
   the name in dialogue. With all six slots full the cursor hides the sixth on the entry screen; the original does the same.
-- **Phase 7:** `build.py` must call `tools/names.py`'s patch too.
+- **Phase 7:** `build.py` calls `names.install` as part of `tools/insert.py`.
+
+### Narrow proportional bitmap-text strip engine (Phase 7, `tools/strips.py`, `tools/asm/engine_ram.asm`)
+
+To eliminate abbreviations in fixed 4..10-byte bitmap-font tables (`item_names`, `tune`, `menu_skills`, `battle_skills`,
+`attacks`, `categories`, `npc`, `characters`, `teams`, `models`, `retire`, `tabs_left`, `tabs_right`, `rewards`,
+`level_up`), Phase 7 replaces those strings with 2-byte `[marker, id_lo]` tokens (`markers = 0xF9, 0xFA, 0xB6`;
+`id_lo` in `1..254`, never `0x00` or `0xFF`, capacity `762` unique strings; currently `521` used):
+
+- **Resident RAM payload (`build/engine_ram.bin`, ~9.5 KB raw / ~6.3 KB LZSS-packed):**
+  - Stored LZSS-compressed in `CDIMG.BIN` `entry[1]+0x20E00..+0x22800` (6,656 B slot after DP-compressed `status`
+    texture at `entry[1]+57`, loaded to `0x80198E00` at boot).
+  - Unpacked at boot by `boot_unpack` (`0x800BB800`, hooked at `0x80015A64`) into verified-free RAM
+    `0x801D1000..0x801D36FF` followed by `FlushCache` (`0x8009B2A8`) and `cache_clear()`.
+  - `0x801D3700..0x801D37FF` holds the 16-slot VRAM cache state (`skip_slot`, `shift_flag`, `next_slot`, 16 entries).
+- **16 permanently free `80×15` 4bpp VRAM strip slots** (verified zero across all 8 live VRAM dumps and zero overlapping
+  descriptors in `0x800A3758`):
+  - `tpage 0x07` `y=240` (`u=0, 80, 160`, `vx=448, 468, 488`)
+  - `tpage 0x09` `y=240` (`u=0, 80, 160`, `vx=576, 596, 616`)
+  - `tpage 0x0A` `y=240` (`u=0, 80, 160`, `vx=640, 660, 680`)
+  - `tpage 0x1F` `u=128` (`v=0, 16, 32, 48, 208, 224, 240`, `vx=992`)
+  - `POLY_FT4` height is set to `15` (`v=240 + 15 = 255`) so `v1` never wraps 8-bit `uint8` on `y=240` slots (row 15 is
+    always blank; `render_strip` draws rows `3..14` using `pixelfont.py` `normal` metrics, ink=15, shadow=14).
+- **EXE hooks (`tools/asm/engine_exe.asm`):**
+  - `0x800183E4` (`sprite_f000_hook`): intercepts `0xF000+marker` sprites, looks up/rasterizes into the 16-slot VRAM
+    ring cache via `LoadImage` + `DrawSync(0)`, skips the paired `id_lo` slot, and sets `shift_flag = 1`.
+  - `0x80018584` (`sprite_shift_hook`, preserves `$t0`/`$t1`!): shifts `s5` by `half_w - (xscale >> 2)` so variable-width
+    strips stay left-aligned at `x - 4`.
+  - `0x80030F3C` (`npc`), `0x80031054` (`categories`), `0x80031760` (`teams1` -> VRAM `0x300,0`), `0x80031908`
+    (`teams2` -> VRAM `0x1C0,0x80`): direct `MoveImage`-bypass hooks rasterizing 64×16 strips directly to the target
+    VRAM cell while leaving slot 0 (companion/hero runtime names) on the native glyph path.
+  - `0x80034B2C` (`fmv_cache_reset`): invalidates the 16-slot cache when FMVs clear VRAM.
+- **Name Entry 8×8 legend (`0x800C1CA8`, file `0x0B24A8`, 37 × 6-byte `(0x80xx sid, x<<4, y<<4)` records):**
+  - Replaced in place with English (`○SELECT`, `×DELETE`, `△DEFAULT`, `□RANDOM`, `START:OK`) using the existing `0x8000`
+    8×8 font (`A..Z = 0x7C..0x95`, `:` = `0x7A`, buttons `0xA4..0xA7`).

@@ -4642,7 +4642,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "[color:6]チェッカー[n]やったな、[name:A][name:B][name:C][name:D][name:E][name:F][n]トップでチェックインだぞ！！",
-   "en": "Way to go, {hero}! You've checked in at the very top!!",
+   "en": "Way to go, {hero}! You're the first to check in!!",
    "status": "done"
   },
   {
@@ -5614,7 +5614,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あ、さっき予防注射打ったから[n]・・・か・・・なぁ？[n]あははははは～！！・・・はぁ[n][voice:5]",
-   "en": "Oh, we just had it vaccinated, so... maybe... that's why...? Ah ha ha ha haaa!! ...*sigh*",
+   "en": "Oh, we just got him vaccinated, so... maybe... that's why...? Ah ha ha ha haaa!! ...*sigh*",
    "status": "done"
   },
   {
@@ -6217,7 +6217,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]待っててね！[n][name:M][name:N][name:O][name:P][name:Q][name:R]！！[n][voice:5]",
-   "en": "Hang in there! {pet}!!",
+   "en": "Hang in there, {pet}!!",
    "status": "done"
   },
   {
@@ -6604,7 +6604,7 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[voice:0][color:6]テツ[n]に、兄ちゃん、[n]ぐずぐずしてると、ヤバイよ！[voice:5]",
-   "en": "B-Brother, we'll be in real trouble if we dawdle!",
+   "en": "G-Gen, we'll be in real trouble if we don't hurry!",
    "status": "done"
   },
   {
@@ -7963,7 +7963,7 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "川の向こうには、大きな家が[n]４軒あり、左側の右の家が[n]少年の家でした",
-   "en": "Across the river were 4 big houses. Of the ones on the left side, the right one was the boy's house.",
+   "en": "Across the river were 4 big houses. Of the two on the left, the one on the right was the boy's.",
    "status": "done"
   },
   {
@@ -8044,7 +8044,7 @@
    "box": "dialogue",
    "speaker": "0072",
    "jp": "川の向こうには、大きな家が、[n]４軒あり、左側の右の家が、[n]少年の家でした。[n]",
-   "en": "Across the river were 4 big houses. Of the ones on the left side, the right one was the boy's house.",
+   "en": "Across the river were 4 big houses. Of the two on the left, the one on the right was the boy's.",
    "status": "done"
   },
   {
@@ -8449,7 +8449,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:0][color:6]ローウェイ[n]チビ助、気に入ったぜ！[n]その若さで、ええ度胸しとる！[voice:2]",
-   "en": "I like you, pipsqueak! That young, and you got guts!",
+   "en": "I like you, pipsqueak! You got a lotta guts for a kid your age!",
    "status": "done"
   },
   {
@@ -8746,7 +8746,7 @@
    "box": "dialogue",
    "speaker": "0071",
    "jp": "[color:6]子分４[n]ボスが、こんなに惚れ込んだのは[n]おまえで、２人目だ！",
-   "en": "You're only the 2nd person the boss has ever taken to like this!",
+   "en": "You're only the second person the boss has ever taken to like this!",
    "status": "done"
   },
   {
@@ -8809,7 +8809,7 @@
    "box": "dialogue",
    "speaker": "0048",
    "jp": "[voice:0]さあ、行かんかい！！[n]いちびっとったらアカンで！[n][speed:05]しっかりな・・・[voice:2]",
-   "en": "Now get goin'!! No clownin' around out there! [speed:05]Do it right, kid...",
+   "en": "Now get goin'!! No clownin' around out there! [speed:05]Hang in there, kid...",
    "status": "done"
   },
   {
@@ -9070,7 +9070,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3]高空層に存在する、あの孤島に今で[color:3]も彼女は生活している・・はずだ。[color:3]いずれ、[name:A][name:B][name:C][name:D][name:E][name:F]を連れて、[n][color:3]再び訪れる必要があるかもしれぬ",
-   "en": "She still lives on that lonely isle in the High Sky... or she should. Someday I may need to go back there, and take {hero} with me.",
+   "en": "She still lives on that lonely isle in the High Sky... or so I believe. Someday I may need to go back there and take {hero} with me.",
    "status": "done"
   },
   {
@@ -9079,7 +9079,7 @@
    "box": "choice",
    "speaker": "0048",
    "jp": "[color:3]だが、それまでは、あえて接触する[color:3]事は避けておこう。　お互いに、[n][color:3]背負わされた（あえてこう記そう）[color:3]使命というものがある以上",
-   "en": "But until then, I'll make a point of not contacting her. As long as each of us has a mission we've been saddled with (I'll go ahead and put it that way),",
+   "en": "But until then, I shall avoid contacting her. As long as each of us has a mission we have been saddled with (I choose those words deliberately),",
    "status": "done"
   },
   {
@@ -10222,7 +10222,7 @@
    "box": "dialogue",
    "speaker": "0017",
    "jp": "[color:6]テツ[n][voice:0]全部そろわないと、[n]改造ができないよ～[voice:4]",
-   "en": "We can't do the tune-up without the whole seeet!",
+   "en": "We can't do the tune-up without the whole set!",
    "status": "done"
   },
   {
@@ -10672,7 +10672,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ちょっと！　どこさわってんのよ！スケベ！！　変態！！　ばか！！[voice:3]",
-   "en": "Hey! Where do you think you're grabbing!? Hands off!! Creep!! Weirdo!! Dummy!!",
+   "en": "Hey! Watch it!! Hands off!! Creep!! Weirdo!! Dummy!!",
    "status": "done"
   },
   {
@@ -11581,7 +11581,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]さてと・・・あの失礼な女は[n]どこかしら？[n]高額な慰謝料を請求してやるわ！[n]なんたって、嫁入り前の・・・[voice:5]",
-   "en": "Now, then... Where's that rude woman? I'm going to demand a fortune in compensation! Why, I'm a young lady of marriageable age and...",
+   "en": "Now, then... Where's that rude woman? I'm going to demand a fortune in compensation! Why, I haven't even gotten married yet, and...",
    "status": "done"
   },
   {
@@ -12355,7 +12355,7 @@
    "box": "dialogue",
    "speaker": "0044",
    "jp": "[voice:0]でもね、皆さん・・・[n]これだけは忘れないで欲しい。[n]子供を思う親の気持ちが、[n]どれほど大きなものか・・・[voice:5]",
-   "en": "But let me tell you this, all of you... It is the one thing I ask you not to forget. How very deep a parent's love for a child runs...",
+   "en": "But please, all of you... If there's one thing I want you to remember, it's how deeply a parent loves their child...",
    "status": "done"
   },
   {
@@ -13858,7 +13858,7 @@
    "box": "dialogue",
    "speaker": "0015",
    "jp": "[color:6]セイロン[n][voice:0]んもう、しょうがないだろ？[n]違うっていうんだから。[voice:5]",
-   "en": "Mmm, come on, whaddaya want him to do? The man says it's the wrong one.",
+   "en": "Mmm... What can we do? He says it's the wrong kind.",
    "status": "done"
   },
   {
@@ -13921,7 +13921,7 @@
    "box": "dialogue",
    "speaker": "0014",
    "jp": "[color:6]カレン[n][voice:0]いや、ちょっと・・・[n]スソを引っ張らないで！[voice:3]",
-   "en": "No, wait a minute... Let go of my hem!",
+   "en": "No, wait a minute... Stop tugging on my clothes!",
    "status": "done"
   },
   {
@@ -14929,7 +14929,7 @@
    "box": "dialogue",
    "speaker": "0018",
    "jp": "[voice:0][color:6]マサ[n]どうにか逃げ回ったんだけど[n]ここが、チェックポイントなもんで身動きがとれないんだよう。[voice:4]",
-   "en": "We've been runnin' away okay so far. But this is a checkpoint, so we're stuuuck here!",
+   "en": "We've managed to stay one step ahead of 'em so far. But this is a checkpoint, so we're stuuuck here!",
    "status": "done"
   },
   {
@@ -15406,7 +15406,7 @@
    "box": "dialogue",
    "speaker": "0069",
    "jp": "[color:6]子分５[n]あちゃあ・・・すんまじぇん。",
-   "en": "Uh-oh... Shorry, bro.",
+   "en": "Uh-oh... Shorry, shir.",
    "status": "done"
   },
   {
@@ -16666,7 +16666,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ええっ！？　どうして？[n]何で、何でそんな物がここに！？[voice:5]",
-   "en": "WHAT!? How? Why would you have something like that HERE!?",
+   "en": "WHAT!? How!? What's... What's something like that doing HERE!?",
    "status": "done"
   },
   {
@@ -16882,7 +16882,7 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]とにかく、ここはひとまず[n]散らばろう！！[voice:3]",
-   "en": "Anyway, for now we'd best scatter, mate!!",
+   "en": "Quick, mates! We'd best split up!!",
    "status": "done"
   },
   {

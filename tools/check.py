@@ -22,7 +22,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     files = sorted((ROOT / "tests").glob("*.py" if args.compression else "test*.py"))
     parts = [(f.name, ["-m", "unittest", "discover", "-s", "tests", "-p", f.name]) for f in files]
-    parts.append(("batches.py check", ["tools/batches.py", "check"]))
+    parts.append(("batches.py lint", ["tools/batches.py", "lint"]))
     failed = 0
     with ThreadPoolExecutor(min(len(parts), max(2, (os.cpu_count() or 2) // 2))) as pool:
         for name, code, output in pool.map(run, parts):

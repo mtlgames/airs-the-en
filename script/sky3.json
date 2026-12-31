@@ -6021,7 +6021,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ムッ・・・ふん、なにさ、なにさ！この、オトコオンナ！！[voice:3]",
-   "en": "Grr... Hmph, fine! Be that way! You big drama queen!!",
+   "en": "Grr... Hmph, fine! Be that way! Some lady YOU are!!",
    "status": "done"
   },
   {
@@ -6039,7 +6039,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[voice:0]いや～ねぇ、女のヒスって[n]坊やも、苦労が絶えないでしょう？[voice:4]",
-   "en": "Goodness me, what hysterics. She must run you ragged, boy, doesn't she?",
+   "en": "Goodness me, what hysterics. She runs you ragged, doesn't she, darling?",
    "status": "done"
   },
   {
@@ -6147,7 +6147,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]キーッ！！[n]なんて口のへらない奴！！[n]そんなに、私の性格悪い？[voice:4]",
-   "en": "Eeeek!! He always has to have the last word!! Is my personality really that bad?",
+   "en": "Grrrr!! He always has to have the last word!! Is my temper really that bad?",
    "status": "done"
   },
   {
@@ -7758,7 +7758,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]うわはっ！！[n][name:A][name:B][name:C][name:D][name:E][name:F]たちだぅあ！！[voice:5]",
-   "en": "Waaah!! It's {hero} an' them!!",
+   "en": "Waaah!! It's {hero} an' the rest o' them!!",
    "status": "done"
   },
   {
@@ -8235,7 +8235,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "[color:6]無職の男[n]ハァ・・何か仕事の[color:4]情報[color:7]を知らないかい？",
-   "en": "Haaah... Do you know any [color:4]info[color:7] about jobs?",
+   "en": "Haaah... Have you got any [color:4]info[color:7] on job openings?",
    "status": "done"
   },
   {
@@ -8541,7 +8541,7 @@
    "box": "dialogue",
    "speaker": "0029",
    "jp": "[color:6]アルフレッド[n][voice:0]ああ、私としたことがっ！[n]あのね、君たち・・[n]これは口止め料です・・[voice:5]",
-   "en": "Aah, how could I, of all people!? Listen, you two... This is hush money...",
+   "en": "Aah, how could I fall for that!? Listen, you two... This is hush money...",
    "status": "done"
   },
   {
@@ -9882,7 +9882,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "しかし、どうしちまったんだか、[n]最近このエリアが下降しはじめて[n]いるんだ・・・",
-   "en": "But I don't know what's come over it, lately this area's started sinking...",
+   "en": "But lately this area's started sinking... Beats me what's going on.",
    "status": "done"
   },
   {
@@ -10665,7 +10665,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "[color:6]ボートピープル女[n][color:2]トゥルーラ[color:7]が復活したわ！[n]エリアの急激な下降による、気温の変化が原因よ。",
-   "en": "[color:2]Trula[color:7] has come back to life! It's the change in temperature, from the area sinking so fast!",
+   "en": "[color:2]Trula[color:7]'s awake! It's the change in temperature from the area sinking so fast!",
    "status": "done"
   },
   {
@@ -10674,7 +10674,7 @@
    "box": "dialogue",
    "speaker": "0093",
    "jp": "氷が溶けて、[color:2]トゥルーラ[color:7]が[n]大気に触れたせいだわっ！",
-   "en": "The ice melted, and [color:2]Trula[color:7] was touched by the open air! That's what did it!",
+   "en": "The ice melted and exposed [color:2]Trula[color:7] to the air! That's what did it!",
    "status": "done"
   },
   {
@@ -10692,7 +10692,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "私は、心のどこかで[n]あなたが復活されることを[n]願っておりました。",
-   "en": "Somewhere in my heart, I always hoped that you would come back to life.",
+   "en": "Deep down, I always hoped you would awaken.",
    "status": "done"
   },
   {
@@ -11295,7 +11295,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]お母さんは、あなたがもう死んでしまってると・・・[voice:5]",
-   "en": "It seems your mother thought...",
+   "en": "Your mother thought you were already dead...",
    "status": "done"
   },
   {
@@ -11304,7 +11304,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]思ってたみたいなのよ・・・[voice:5]",
-   "en": "...that you were already dead.",
+   "en": "...At least, that's how it sounded.",
    "status": "done"
   },
   {
@@ -13635,7 +13635,7 @@
    "box": "dialogue",
    "speaker": "0012",
    "jp": "[color:6]ロンパルタン[n]それに、浮空機も、[n]ずいぶんとモデルチェンジしたな。[voice:5]",
-   "en": "And your skycraft sure looks different, too.",
+   "en": "And that's quite a makeover you gave your skycraft, too!",
    "status": "done"
   },
   {
@@ -13878,7 +13878,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[color:6][name:M][name:N][name:O][name:P][name:Q][name:R][n][voice:0]ピクンッ。[voice:4]",
-   "en": "Pik!",
+   "en": "Twitch!",
    "status": "done"
   },
   {
@@ -14175,7 +14175,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]古株[n]その家族には、３才になる子どもがいて、アザトスは、その子をとてもかわいがっていた。",
-   "en": "The family had a boy, three years old, and Azathos took a real shine to the little fella.",
+   "en": "They had a little one, just three years old, and Azathos took a real shine to the child.",
    "status": "done"
   },
   {
@@ -14301,7 +14301,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "なんとか逃げ出せたかと[n]思ったのもつかの間、[n]衝撃をくらった浮空機からは[n]子どもが放り出されてしまった",
-   "en": "They thought they'd got away, but not for long. The skycraft took the shock, and the child was thrown right out of it.",
+   "en": "For a moment, they thought they'd made it. Then the impact rocked the skycraft and flung the child right out!",
    "status": "done"
   },
   {
@@ -14328,7 +14328,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "間一髪、アザトスの見事な[n]飛行技術で助け出したんじゃ！",
-   "en": "Azathos swooped in and saved him by a hair, with some of the finest flying you ever saw!",
+   "en": "Azathos swooped in for the rescue with a split second to spare! Some of the finest flying you ever saw!",
    "status": "done"
   },
   {
@@ -16227,7 +16227,7 @@
    "box": "dialogue",
    "speaker": "0008",
    "jp": "[color:6]ジュウ[n][voice:0]じゃあ・・・[n]本当のおじいさんはどこに？[voice:5]",
-   "en": "Then... where's the old man we're lookin' for, lad?",
+   "en": "Then... where's the real old man, lad?",
    "status": "done"
   },
   {
@@ -16425,7 +16425,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]きっと、言葉にならない分、[n]行動に出てしまったのね。[voice:5]",
-   "en": "It can't put it into words, so I guess it put it into action.",
+   "en": "I guess since it can't tell you what it wants, it decided to show you instead!",
    "status": "done"
   },
   {
@@ -16488,7 +16488,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:6]あるじ[n]なにっ！！　坊やがっ！？",
-   "en": "What!? This kid is!?",
+   "en": "What!? This boy's a Lovect!?",
    "status": "done"
   },
   {
@@ -17109,7 +17109,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]それより、[color:5]天空魚[color:7]もダメになっちゃったわね。[voice:4]",
-   "en": "Never mind that. Our [color:5]sky fish[color:7] is a goner too, isn't it?",
+   "en": "So much for getting that [color:5]sky fish[color:7], huh?",
    "status": "done"
   },
   {
@@ -18135,7 +18135,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:1]アシェップカ[color:7]に着陸したのを[n]私は見逃さなかったんだから！！",
-   "en": "She landed on [color:1]Ashepka[color:7], and it did NOT get past me!!",
+   "en": "I saw her land on [color:1]Ashepka[color:7] with my own two eyes!!",
    "status": "done"
   },
   {
@@ -18387,7 +18387,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:6]しきる女[n]いや、だいぶ遠くへ行ったようだ。声が、さっきよりも小さい。",
-   "en": "No, they seem to have gone quite a way off. The cry's fainter than before.",
+   "en": "Nah, they're pretty far off by now. That cry's getting fainter.",
    "status": "done"
   },
   {
@@ -18477,7 +18477,7 @@
    "box": "dialogue",
    "speaker": "0068",
    "jp": "[color:6]しきる女[n]お前たち、そんなすぐバレるようなウソをついても・・・",
-   "en": "You kids, telling a lie anyone could see through...",
+   "en": "You kids really think I'd fall for a lie like that...?",
    "status": "done"
   },
   {

@@ -2266,7 +2266,7 @@
    "box": "choice",
    "speaker": "0001",
    "jp": "[n]　『ほら、カンロ探してるとき』[n]　『う～ん？・・・・・』[n]　『覚えているけど、知らない』",
-   "en": "'When we looked for Kanro.'[n]'Hmmm...?'[n]'I remember, but dunno him.'",
+   "en": "'When we looked for Kanro.'[n]'Hmmm...?'[n]'I remember. Dunno him.'",
    "status": "done"
   },
   {
@@ -2914,7 +2914,7 @@
    "box": "dialogue",
    "speaker": "0087",
    "jp": "[color:6]男[n]手にとって、君にプレゼントしたいくらいさ。",
-   "en": "I wish I could pluck it down and give it to you.",
+   "en": "I wish I could scoop up the whole sky and give it to you.",
    "status": "done"
   },
   {
@@ -3562,7 +3562,7 @@
    "box": "dialogue",
    "speaker": "0083",
    "jp": "みんな、レース、レースって浮かれてるけど、あんなモノのどこが楽しいのさ？",
-   "en": "Everybody's going gaga over the race, the race, but what's supposed to be so fun about it?",
+   "en": "Everybody's going nuts over the race! All I hear is \"the race, the race!\" What's so fun about it, anyway?",
    "status": "done"
   },
   {
@@ -4417,7 +4417,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ふうっ・・・[n]もう、こんな時間だわ。[voice:5]",
-   "en": "Phew... Look what time it is already.",
+   "en": "Sigh... Is it that late already?",
    "status": "done"
   },
   {
@@ -4444,7 +4444,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]カンロのことは気になるけれど、[n]今の段階では、これ以上時間を、[n]かけられないわ。[voice:4]",
-   "en": "I'm worried about Kanro, but the way things stand, we can't spend any more time on this.",
+   "en": "I'm still worried about Kanro, but... we'll have to stop looking for now.",
    "status": "done"
   },
   {
@@ -4723,7 +4723,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[color:6]ゴウ[n][voice:0]いやー、スタートにさえ、ちゃんと間に合うかどうかって感じだろ？[n]アハハハハッ！！[voice:2]",
-   "en": "Nah, it's more like, can they even make it to the start on time? Ah hah hah hah!!",
+   "en": "Hah! Think they're even gonna make it to the start on time? Ah hah hah hah!!",
    "status": "done"
   },
   {
@@ -5344,7 +5344,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]いきなりなのは、どっちよ！[voice:3]",
-   "en": "Look who's jumping out all of a sudden!",
+   "en": "Oh, and who jumped out in front of WHO!?",
    "status": "done"
   },
   {
@@ -5461,7 +5461,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "だけど、スゥーっと現れて、[n]またスゥーっと消えていくなんて、まるで幽霊みたいだ・・・",
-   "en": "But the way it glided into view and then just glided away again, it was like a ghost...",
+   "en": "But the way it just faded into view,[n]then faded away again... It was like a ghost...",
    "status": "done"
   },
   {
@@ -5668,7 +5668,7 @@
    "box": "dialogue",
    "speaker": "0092",
    "jp": "[color:6]シャンチェンの男[n]私たち、パンダ族のことを、[n]みなさん、なにか勘違いしている。",
-   "en": "Everyone seems to have the wrong idea about us of the Panda Clan.",
+   "en": "Everyone seems to have the wrong idea[n]about the Panda Clan.",
    "status": "done"
   },
   {
@@ -5992,7 +5992,7 @@
    "box": "dialogue",
    "speaker": "0032",
    "jp": "誰にでも、最初というものは、[n]必ずあるんですから。[n]私も、最初のころは、それはそれはヘタクソな操縦でしたよ！",
-   "en": "Everybody has to have a first time. When I was starting out, my flying was just awful, let me tell you!",
+   "en": "Everybody's gotta start somewhere.[n]When I first started flying,[n]I was absolutely terrible, let me tell you!",
    "status": "done"
   },
   {
@@ -6208,7 +6208,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]んふふふふふ・・・[n]そのキャノンボールに出るんだからはっきりいって、主役よね！！[voice:2]",
-   "en": "Mmhmhmhmhm... And we're going to be IN that Cannonball, so let's face it, we're the stars!!",
+   "en": "Hee hee hee...[n]And we're going to be IN that Cannonball, so let's face it, we're the stars!!",
    "status": "done"
   },
   {

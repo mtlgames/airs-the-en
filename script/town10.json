@@ -4119,7 +4119,7 @@
    "box": "dialogue",
    "speaker": "0057",
    "jp": "[voice:0]それまでは、皆のもの、[n]しっかりと働くのだっ！！[voice:5]",
-   "en": "Until then, one and all, you shall work, and work hard!!",
+   "en": "Until tomorrow, one and all, you shall work, and work hard!!",
    "status": "done"
   },
   {
@@ -4704,7 +4704,7 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "ウワサでは、その昔、[n]リーラ貴族に最後まで仕えていた[n]使用人らしいわよ・・・",
-   "en": "Rumor has it she's a servant who served the Leela nobles to the very end, long ago...",
+   "en": "Rumor has it she was one of the last servants to stay with the Leela nobles, all those years ago...",
    "status": "done"
   },
   {
@@ -5172,7 +5172,7 @@
    "box": "dialogue",
    "speaker": "0057",
    "jp": "[voice:0]・・・な、なんだ、みんなして[n]そんな、角を剥き出しにして・・・ひ、ひえ～、助けてくれえ！！[voice:5]",
-   "en": "...Wh-What is this? Why are you all baring your horns like that...? E-Eeeek, somebody help meee!!",
+   "en": "...Wh-What is this? Why are you all lowering your horns at me...? E-Eeeek, somebody help meee!!",
    "status": "done"
   },
   {
@@ -5262,7 +5262,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[voice:0][color:6]カンタール[n]キィー！　あ・しはここに・・[n]い・・ザ・・ス・・[voice:4]",
-   "en": "Eeeek! I'm r..ht he..., d..r..ng...",
+   "en": "Aaargh! I'm r..ht he..., d..r..ng...",
    "status": "done"
   },
   {
@@ -5406,7 +5406,7 @@
    "box": "dialogue",
    "speaker": "0075",
    "jp": "ウぅぅ・・・",
-   "en": "Ugh... *sob*...",
+   "en": "Uuugh... *sob*...",
    "status": "done"
   },
   {
@@ -5523,7 +5523,7 @@
    "box": "dialogue",
    "speaker": "0085",
    "jp": "いいえ、きっと何か打つべき手が、あったハズよ！[n]でなければ、ここまで悲惨な[n]ことには・・・",
-   "en": "No, there must have been something we could've done! Otherwise it would never have gotten this tragic...",
+   "en": "No, there must've been something we could've done! It didn't have to end like this...",
    "status": "done"
   },
   {
@@ -5550,7 +5550,7 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "廃材の輸送機がこうもこないと、[n]工事が一向にすすまん。",
-   "en": "If the rubble freighters keep not showing up like this, we'll never get any work done.",
+   "en": "At this rate, we'll never get any work done. The rubble freighters just aren't showing up.",
    "status": "done"
   },
   {
@@ -6675,7 +6675,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n][voice:0]あ、あんたたち・・・[voice:3]",
-   "en": "Y-You two...",
+   "en": "Y-You...",
    "status": "done"
   },
   {
@@ -7197,7 +7197,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:6]マルベール[n]じゃあね、[n]失格しなければ、[n]また[color:1]ウエルカンド[color:7]で会おう。",
-   "en": "Well then, provided you're not disqualified, let us meet again in [color:1]Welcand[color:7].",
+   "en": "See you in [color:1]Welcand[color:7], then, my friends. Assuming you don't get disqualified!",
    "status": "done"
   },
   {
@@ -7656,7 +7656,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[color:6]カンタール[n][voice:0]最高の舞台だったわさ。[n]これで、少しはムーチャスたちも[n]おとなしくなるでしょう・・・[voice:5]",
-   "en": "It was the most divine stage ever, darlings. That ought to quiet Muchas and his lot down a bit...",
+   "en": "What a divine performance, darlings! That ought to quiet Muchas and his lot down a bit...",
    "status": "done"
   },
   {
@@ -7719,7 +7719,7 @@
    "box": "dialogue",
    "speaker": "0021",
    "jp": "[voice:0]仲間たちの為にも、[n]やっぱり残りたいし。[n]ここで、リタイアするだわさ。[voice:5]",
-   "en": "I do want to stay, for the sake of my people, too. Yours truly is retiring from the race here, darlings.",
+   "en": "I want to stay here with my people, after all. Yours truly is bowing out of the race, darlings.",
    "status": "done"
   },
   {
@@ -8250,7 +8250,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]しゃあない、[n]４０００にまけたる。[n]こんな善人・・・イヤ、[n]善オウムおらんで。[voice:5]",
-   "en": "Aw, fine, I'll knock it down to 4000. Ya won't find another man this good... no, a PARROT this good, I'm tellin' ya!",
+   "en": "Aw, fine, I'll knock it down to 4,000. Ya won't find another man this good... no, a PARROT this good, I'm tellin' ya!",
    "status": "done"
   },
   {
@@ -8322,7 +8322,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]しゃあない、[n]３０００にまけたる。[n]ほんま貧乏やな～。[n]もっときばって働きや！[voice:5]",
-   "en": "Aw, fine, I'll knock it down to 3000. Boy, are you two ever broke! Get out there and hustle, pal!",
+   "en": "Aw, fine, I'll knock it down to 3,000. Boy, are you two ever broke! Get out there and hustle, pal!",
    "status": "done"
   },
   {
@@ -8394,7 +8394,7 @@
    "box": "dialogue",
    "speaker": "0019",
    "jp": "[voice:0]・・・２０００にまけたる。[n]ほんまこれ以上はまからんで。[n]かなり、勉強させて[n]もろうてんやさかい。[voice:5]",
-   "en": "...I'll knock it down to 2000. And that's as low as I go, I'm tellin' ya! I'm already cuttin' my own throat here, pal.",
+   "en": "...I'll knock it down to 2,000. And that's as low as I go, I'm tellin' ya! I'm already cuttin' my own throat here, pal.",
    "status": "done"
   },
   {
@@ -11661,7 +11661,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:3]くらむような輝きを放つ黄金の光[n][color:3]ああ、想像しただけでヨダレがでる[color:3]フローティアに眠るすべての秘宝は[color:3]全て我が手中に収めるのだ！！",
-   "en": "The dazzling gleam of golden light! Ahh, I drool just to imagine it. Every last treasure that sleeps in Floatia shall be mine!!",
+   "en": "The dazzling gleam of golden light! Ahh, my mouth waters just thinking about it. Every last treasure that sleeps in Floatia shall be mine!!",
    "status": "done"
   },
   {
@@ -13245,7 +13245,7 @@
    "box": "dialogue",
    "speaker": "0057",
    "jp": "[voice:0]これで、[n]スパルタン貴族の体制も安泰。[n]モウ、何も恐れるものはないのだ！グッハッハッハ！[voice:5]",
-   "en": "Now the rule of the Spartan nobles is secure. Nothing will ever cow us a-moo-re! Gwah hah hah!",
+   "en": "Now the rule of the Spartan nobles is secure. We have nothing mooore to fear! Gwah hah hah!",
    "status": "done"
   },
   {
@@ -15144,7 +15144,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]ヤプンヤからタイガーマフィアを追放して街を一から立て直そうとしている自称正義の集団ヤプンヤクルセイダーが発足した。",
-   "en": "The Yapunya Crusaders, a self-styled band of justice, have been formed to drive the Tiger Mafia out of Yapunya and rebuild the town from scratch.",
+   "en": "The Yapunya Crusaders, a self-proclaimed band of heroes, have formed to drive the Tiger Mafia out of Yapunya and rebuild the town from scratch.",
    "status": "done"
   },
   {
@@ -16197,7 +16197,7 @@
    "box": "dialogue",
    "speaker": "0064",
    "jp": "だから[speed:15]・・・[speed:01][n]あんたよろしく頼むよ！",
-   "en": "So[speed:15]... [speed:01]I'm counting on you, pal!",
+   "en": "So[speed:15]... [speed:01]go ahead and set it up, pal!",
    "status": "done"
   },
   {
@@ -16665,7 +16665,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][name:A][name:B][name:C][name:D][name:E][name:F]！[n][voice:3][wait][voice:0]私たちも！[n][voice:3][wait][voice:0]空へ！！[voice:3]",
-   "en": "{hero}! [voice:3][wait][voice:0]Us, too! [voice:3][wait][voice:0]Into the sky!!",
+   "en": "{hero}! [voice:3][wait][voice:0]We're going, too! [voice:3][wait][voice:0]Take us up!!",
    "status": "done"
   },
   {
@@ -16782,7 +16782,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]迷っている女[n]同時に、２人の相手から[n]結婚を申し込まれて、それで・・・",
-   "en": "Two people have asked me to marry them at the same time, and so...",
+   "en": "I got two marriage proposals at once, and so...",
    "status": "done"
   },
   {
@@ -16818,7 +16818,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "[color:6]迷っている女[n]やだ、待ってよ！[n]あきれないで聞いてよ・・・",
-   "en": "Oh no, wait! Don't give up on me, just listen...",
+   "en": "Oh, wait! I know it sounds silly, but hear me out...",
    "status": "done"
   },
   {
@@ -17061,7 +17061,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]さあ、[name:A][name:B][name:C][name:D][name:E][name:F]！[n][speed:01]一刻も早く病院に[n][speed:01]連れて行かないと！！[n]",
-   "en": "Come on, {hero}! [speed:01]We've got to get her to the hospital, [speed:01]and there's not a moment to lose!!",
+   "en": "Come on, {hero}! [speed:01]We've gotta get her to the hospital [speed:01]right now!!",
    "status": "done"
   },
   {

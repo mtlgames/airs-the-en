@@ -6319,7 +6319,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]主催者の立場を利用し、[n]レースに参加までさせて・・・[voice:5]",
-   "en": "You even used your place as organizers to put them in the race...",
+   "en": "You even used your position as race organizers to get them into the race...",
    "status": "done"
   },
   {
@@ -7327,7 +7327,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[speed:01]慌てて探しまわったが、どこにも[n]坊っちゃまたちの姿は・・・",
-   "en": "I searched everywhere, frantic, but the young masters were nowhere to be...",
+   "en": "I searched everywhere in a panic, but there was no sign of the young masters...",
    "status": "done"
   },
   {
@@ -7336,7 +7336,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[speed:02]その後、お屋敷をクビになって、[n]今では、ただの飲んだくれジジイになっちまったって訳さ・・・ヒック",
-   "en": "After that, the house dismissed me, and now I'm nothing but a drunken old codger, see... Hic.",
+   "en": "They fired me after that, and now I'm nothing but a drunken old codger, see... Hic.",
    "status": "done"
   },
   {
@@ -7642,7 +7642,7 @@
    "box": "dialogue",
    "speaker": "0083",
    "jp": "[color:6]風邪ひき男[n]情報屋さんの情報は、いろいろとラインナップが変わるから[n]まめに、のぞいてみるといいよ。",
-   "en": "The info shop's lineup of info changes all the time, so it pays to peek in often.",
+   "en": "The info shop changes its stock all the time, so it pays to peek in often.",
    "status": "done"
   },
   {
@@ -9082,7 +9082,7 @@
    "box": "dialogue",
    "speaker": "0096",
    "jp": "[color:6]マニアな男[n]ミャンチョリはいいよな[n]あのキュートなヒップに[n]もうクギづけだよ。",
-   "en": "Myanchori's the best! That cute little wiggle of hers... I just can't look away!",
+   "en": "Myanchori's the best! One cute little wiggle and I just can't look away!",
    "status": "done"
   },
   {
@@ -10279,7 +10279,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "奴なんか、金に目がくらんで[n]パンサーカンパニーの所に[n]転がり込んだらしいじゃん。",
-   "en": "I hear the lure of all that money sent him running straight to the Panther Company.",
+   "en": "I hear he took one look at all that money and went running straight to the Panther Company.",
    "status": "done"
   },
   {
@@ -10837,7 +10837,7 @@
    "box": "dialogue",
    "speaker": "0097",
    "jp": "もう何十年と乗っていないし、[n]よっぽどの身内でもない限り[n]そのことは、知らないハズなんだが[voice:5]",
-   "en": "I haven't flown it in decades. Nobody but my nearest and dearest should even know about it.",
+   "en": "I haven't flown it in decades. Only someone really close to us here at the tent would even know about it.",
    "status": "done"
   },
   {
@@ -11269,7 +11269,7 @@
    "box": "dialogue",
    "speaker": "0082",
    "jp": "きっと最高の夜なんだろうよ。",
-   "en": "Tonight'll be the best night ever, you can bet on it.",
+   "en": "I bet he's having the time of his life tonight.",
    "status": "done"
   },
   {
@@ -14527,7 +14527,7 @@
    "box": "dialogue",
    "speaker": "0009",
    "jp": "[color:6]スイ[n][voice:0]シキちゃんとちがって[n]僕たち情報収集がヘタだから。あんまり、よくわからないだび。[voice:5]",
-   "en": "We're no good at digging up info like Shiki-chan. We haven't found out very buch.",
+   "en": "We're not as good at digging up info as Shiki-chan. We haven't found out very buch.",
    "status": "done"
   },
   {
@@ -14626,7 +14626,7 @@
    "box": "dialogue",
    "speaker": "0027",
    "jp": "[voice:0]ちょうど、この島の上空一帯に[n]世界中の[color:4]情報[color:7]が売買されてる、[n][color:4]情報マーケット[color:7]が存在しててネ、[n]大賑わいらしい。[voice:5]",
-   "en": "And in the skies right above this isle there is an [color:4]Info Market[color:7], where [color:4]info[color:7] from all over the world is bought and sold. They say it is bustling.",
+   "en": "And right above this island, people buy and sell [color:4]info[color:7] from all over the world at the [color:4]Info Market[color:7]. I hear it's quite a bustling place, mon amour.",
    "status": "done"
   },
   {
@@ -15382,7 +15382,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]やーね、ほんとよォ[n]娘さんに伝えてあげてほしいって[n]頼まれてきたんだから・・・[voice:5]",
-   "en": "Don't be silly, it's true! I was asked to pass it on to her daughter...",
+   "en": "Come ON, it's true! She asked me to pass it on to her daughter...",
    "status": "done"
   },
   {
@@ -16642,7 +16642,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]ずいぶんと、積極的になったのは[n]いいけれど・・・前よりヤツれてなんだか、悲しそうだったわ。",
-   "en": "It's nice that he's so much more active now, but... he looked thinner than before, and kind of sad.",
+   "en": "I'm glad he's trying so hard now, but... he looked even more worn out than before, and so sad.",
    "status": "done"
   },
   {
@@ -17047,7 +17047,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]あれぇ・・・おじいさん[n]今日はいないのかしら。[voice:5]",
-   "en": "Huh...? I wonder if the old man isn't here today.",
+   "en": "Huh...? Maybe the old man's not here today.",
    "status": "done"
   },
   {
@@ -17209,7 +17209,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]やっぱり、捜しにいきましょう。[n]そのかわり、あなたたちは、ここで待っててよ！！[voice:5]",
-   "en": "Let's go look for him after all. And in return, you two wait here!!",
+   "en": "Let's go look for him after all. But you two have to wait right here!!",
    "status": "done"
   },
   {
@@ -18253,7 +18253,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]じいや[n]いやいや、もう２度とそんな・・・",
-   "en": "No, no, never again shall I...",
+   "en": "No, no, I'd never let that happen again...",
    "status": "done"
   },
   {
@@ -18451,7 +18451,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]安易に[color:4]情報[color:7]をうのみにして、[n]その判断をあやまれば、大きなトラブルを招くことだってあるのさ。[n]「[color:4]情報[color:7]には注意しろ」ってな。[voice:2]",
-   "en": "Swallow any old [color:4]info[color:7] whole and judge it wrong, and you can land in big trouble. Like they say, \"Beware of [color:4]info[color:7].\"",
+   "en": "Believe every scrap of [color:4]info[color:7] you hear and make one wrong move, and you're in big trouble. Like they say, \"Beware of [color:4]info[color:7].\"",
    "status": "done"
   },
   {
@@ -18568,7 +18568,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "ラヴクト家といえば、遠い昔から[n]このフローティアを陰で支えてきた「トリニティー」のひとつ・・・[n]と、聞いています。",
-   "en": "The Lovect family is said to be one of the \"Trinity\" that has supported Floatia from the shadows since times long past... Or so I have heard.",
+   "en": "The Lovects are one of the \"Trinity\" that has supported Floatia from the shadows since ancient times... Or so I have heard.",
    "status": "done"
   },
   {
@@ -19252,7 +19252,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]わーい、わーい！？[n]やったね、[name:A][name:B][name:C][name:D][name:E][name:F]！！[voice:2]",
-   "en": "Yippee, yippeee!! We did it, {hero}!!",
+   "en": "Yippee, yippeee!? We did it, {hero}!!",
    "status": "done"
   },
   {

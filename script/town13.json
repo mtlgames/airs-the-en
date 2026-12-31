@@ -2005,7 +2005,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:2][color:6]ライネス[n]フフフ・・[n][voice:0]地上でなら何とでも言える！[voice:5]",
-   "en": "Heh heh heh... [voice:0]Anyone can talk big on the ground!",
+   "en": "Heh heh heh... [voice:0]Bold words are easy on the ground!",
    "status": "done"
   },
   {
@@ -2779,7 +2779,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]さて・・・[n]今夜は好意に甘えて、ここで休ませてもらいましょう。[voice:5]",
-   "en": "Well then... Let's take them up on their kindness and spend the night here.",
+   "en": "Well then... Let's take them up on their offer and spend the night here.",
    "status": "done"
   },
   {
@@ -3175,7 +3175,7 @@
    "box": "dialogue",
    "speaker": "0055",
    "jp": "[voice:0]ママは・・・[speed:01]あっ！？[n][speed:02]ライネスは・・・[n]昔の話を何も話してくれません。[voice:5]",
-   "en": "Mama is... [speed:01]Oh!? [speed:02]I mean, Raines... She never tells me anything about the past.",
+   "en": "Mama... [speed:01]Oh! [speed:02]I mean, Raines... She never tells me anything about the past.",
    "status": "done"
   },
   {
@@ -3301,7 +3301,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]とりあえず、今夜は好意に甘えて、一晩休んで行きましょう？[n]・・・ねっ？[voice:2]",
-   "en": "For now, let's take them up on their kindness and rest here for the night. ...Okay?",
+   "en": "How about we take them up on their offer and stay here tonight? ...Okay?",
    "status": "done"
   },
   {
@@ -3625,7 +3625,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]いえ、それが・・・[n][name:A][name:B][name:C][name:D][name:E][name:F]は何も・・・[n]何も聞かなかったんです。[voice:5]",
-   "en": "No, actually... {hero} didn't... He didn't listen to anything she said.",
+   "en": "No, actually... {hero} didn't... He didn't hear her out.",
    "status": "done"
   },
   {
@@ -4093,7 +4093,7 @@
    "box": "dialogue",
    "speaker": "0035",
    "jp": "[voice:0]マッキンタイアは、使命をねじ曲げてしまっているが・・・[n]お前達なら、それを修正することも可能だろう。[voice:5]",
-   "en": "The McIntyres have twisted their mission out of shape... But you two may be able to set it right.",
+   "en": "The McIntyres have perverted their mission... But you two may be able to set it right.",
    "status": "done"
   },
   {
@@ -5533,7 +5533,7 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[voice:0][color:6]ゲン[n]そいつぁ、すげーや！[n]じゃあ、[color:1]ロッパンド[color:7]までひとっ走り頼むわ！[voice:2]",
-   "en": "Cor, that's brilliant! Give us a quick run over to [color:1]Roppand[color:7], then!",
+   "en": "Cor, that's brilliant![n][color:1]Roppand[color:7], guv, and step on it!",
    "status": "done"
   },
   {
@@ -6253,7 +6253,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]や、やだ・・・[n]いや、さっき叫んでたのはウソで、だから、その・・・[voice:4]",
-   "en": "Oh, no... I mean, all that stuff I was yelling just now was a lie, so, um, you see...",
+   "en": "Oh, no...[n]I-I didn't mean any of that stuff I just yelled! I mean, um...",
    "status": "done"
   },
   {

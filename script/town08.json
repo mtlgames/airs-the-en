@@ -2526,7 +2526,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[voice:0][color:6]アッサム[n]どれだけ、心配したか！[n]おまえまでもが・・・[voice:3]",
-   "en": "Do you know how worried I was!? If even you...",
+   "en": "Do you know how worried I was!? If I lost you, too...",
    "status": "done"
   },
   {
@@ -2949,7 +2949,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]あらやだ、もう飛び出して[n]行っちゃったわよ、あの人・・・",
-   "en": "Oh, great. He's already run off, that guy...",
+   "en": "Oh, great. There he goes already...",
    "status": "done"
   },
   {
@@ -3255,7 +3255,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[voice:0]今まで、そのために、[n]どれだけの犠牲が払われているか、忘れているわけでは、あるまい！[voice:5]",
-   "en": "Surely nobody's forgotten how many sacrifices have been made for it up to now!",
+   "en": "Don't tell me you've forgotten how much we've already sacrificed for that magic!",
    "status": "done"
   },
   {
@@ -4416,7 +4416,7 @@
    "box": "dialogue",
    "speaker": "0066",
    "jp": "[color:6]魔法学校長[n][speed:10]Ｕｈｍ・・・",
-   "en": "Uhm...",
+   "en": "Uhhhmmm...",
    "status": "done"
   },
   {
@@ -5046,7 +5046,7 @@
    "box": "dialogue",
    "speaker": "0059",
    "jp": "[color:3]私が満足に味わう事のできなかった[color:3]家族の温もりを・・・[n][color:3]そして、この大空がどんなに素晴ら[color:3]しくて雄大かということを・・・",
-   "en": "The warmth of a family, which I never got to know as well as I wished... And how wonderful, how vast this great sky is...",
+   "en": "The warmth of a family, something I never quite had enough of... And how wonderful, how vast this great sky is...",
    "status": "done"
   },
   {
@@ -5352,7 +5352,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:6][name:G][name:H][name:I][name:J][name:K][name:L][n]こんなステキなこと[n]魔法でもなかったら[n]成し遂げられなかったわ。[voice:5]",
-   "en": "Something this wonderful could never have happened without magic.",
+   "en": "Only magic could've made something this wonderful happen.",
    "status": "done"
   },
   {
@@ -5820,7 +5820,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[color:3]どうやら真相はスクープカメラマンたちのフラッシュらしい。",
-   "en": "Turns out they're just photographers chasing a scoop, snapping away with their flashes on.",
+   "en": "Apparently, they're just camera flashes from photographers chasing a scoop.",
    "status": "done"
   },
   {

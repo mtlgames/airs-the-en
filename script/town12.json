@@ -1952,7 +1952,7 @@
    "box": "dialogue",
    "speaker": "0053",
    "jp": "[voice:0][color:6]カゲプミーシャ[n]ごめんなさい、[n]別に悪気は無かったんだけど、[n]タイミングを見計らってたので。[voice:5]",
-   "en": "I'm sorry. Misha didn't mean any harm. I was only waiting for the right timing.",
+   "en": "Sorry! Misha didn't mean any harm. I just had to get the timing right.",
    "status": "done"
   },
   {
@@ -3374,7 +3374,7 @@
    "box": "dialogue",
    "speaker": "0005",
    "jp": "[voice:0]しかし、ここはひとつ芝居を打って奴の自尊心をあおり立てるのさ。[n]ただ、もう一度ボルツをここまで[n]おびき出さない事には・・・[voice:5]",
-   "en": "So we put on a little act and prod his pride. Only thing is, we have to lure Boltz back here first...",
+   "en": "So we put on a little act and play to his ego. Only thing is, we have to lure Boltz back here first...",
    "status": "done"
   },
   {
@@ -3662,7 +3662,7 @@
    "box": "dialogue",
    "speaker": "0020",
    "jp": "[voice:5][color:6]ムハーダ[n]グォ～～グォ～～[n]・・・さすがパロパロさ・・[n]むにゃむにゃ・・・",
-   "en": "Znnnork, znnnork... That's Paroparo-sa... for you... Mumble, mumble...",
+   "en": "Znnnork, znnnork... Just what I'd expect from Paroparo-sa... Mumble, mumble...",
    "status": "done"
   },
   {
@@ -3689,7 +3689,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[voice:0][color:6]ボルツ[n]おい、何の真似だ？[n]あいにく、オレは神経が鈍くて[n]そういった小細工はきかねんだ！[voice:5]",
-   "en": "Hey, what are you tryin' to pull? Too bad for you, I've got nerves like a brick wall. Cheap tricks like that don't work on me!",
+   "en": "Hey, what are you tryin' to pull? Too bad for you, I'm too thickheaded for cheap tricks like that to work on me!",
    "status": "done"
   },
   {
@@ -4607,7 +4607,7 @@
    "box": "dialogue",
    "speaker": "0006",
    "jp": "[voice:0]たとえ、本当の親でなくっても、[n]園長先生の愛情は本当だった[n]ってな！！[voice:2]",
-   "en": "Tell 'er, even if she wasn't my real parent, her love was real!!",
+   "en": "Tell 'er she may not be my real ma, but the love she gave me was real!!",
    "status": "done"
   },
   {
@@ -4679,7 +4679,7 @@
    "box": "choice",
    "speaker": "",
    "jp": "[n][color:3]＊＊＊＊＊今日の一面＊＊＊＊＊＊[color:3]＜アンナセンド大陸、奇跡の上昇＞",
-   "en": "***** Today's Front Page ***** <Annasend Continent's Miracle Rise>",
+   "en": "***** Today's Front Page ***** <Annasend's Miraculous Rise>",
    "status": "done"
   },
   {

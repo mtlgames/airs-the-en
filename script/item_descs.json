@@ -291,7 +291,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "近視を回復する効果があるリーフ。　　　　　　　　　　　　　　　　　　　",
-   "en": "Leaf that cures nearsighted eyes.",
+   "en": "Restores nearsighted vision.",
    "status": "done"
   },
   {
@@ -696,7 +696,7 @@
    "box": "item_descs",
    "max": 70,
    "jp": "その名の通り大気を切り裂く雷のような、汎用クラス３Ｆパーツ。　　　　　",
-   "en": "Class 3 all-purpose front part. Flies like lightning.",
+   "en": "Class 3 all-purpose front part. Cuts air like lightning.",
    "status": "done"
   },
   {

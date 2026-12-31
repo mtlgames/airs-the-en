@@ -27,7 +27,7 @@ x	y	w	h	jp	en	style
 96	104	16	8	まで	-	ink=15 bg=0
 112	104	24	8	にんき	Fame	ink=15 bg=0 size=small align=c
 160	96	40	16	店情報	Shop Info	ink=15 bg=0 size=normal align=c
-200	96	16	16	数	Qty	ink=15 bg=0 size=normal align=c
+200	96	16	16	数	-	ink=15 bg=0 size=normal align=c
 216	96	32	16	名前	Name	ink=15 bg=0 size=normal align=c
 160	112	32	16	その他	Other	ink=15 bg=0 size=normal align=c
 208	112	40	16	つかう	Use	ink=15 bg=0 size=normal align=c

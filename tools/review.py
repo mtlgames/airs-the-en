@@ -14,18 +14,18 @@ import sys
 from check_rom import ROOT
 from skill import SKILL
 
-AGENT = "codex"
+AGENT = "claude:claude-sonnet-5-6"
 LINE = re.compile(r"^\s*[-*]\s*`?([A-Za-z0-9]+(?:_[A-Za-z0-9]+)+)`?\s*\|(.*?)\|\s*(.+?)\s*$")
 
 
-def ask(brief, source, out):
+def ask(brief, source, out, agent=AGENT):
     """(name, problem or '')"""
     prompt = (f"{(ROOT / brief).read_text(encoding='utf-8')}\n\n## Dispatch\nRepo root: the current directory. Read "
               f"docs/style-reference.md, glossary.md and docs/synopsis.md first. The lines to review are in "
               f"{source.relative_to(ROOT).as_posix()} (UTF-8, {len(source.read_text(encoding='utf-8').splitlines())} lines). "
-              "Print it in parts of about 150 lines, with UTF-8 output, and read every part.\n")
+              "Read it in parts of about 150 lines (using offset/limit) until you reach `## END - N entries`.\n")
     out.parent.mkdir(parents=True, exist_ok=True)
-    done = subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/review_agent.py", AGENT, "--out", str(out)],
+    done = subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/review_agent.py", agent, "--out", str(out)],
                           input=prompt, text=True, encoding="utf-8", capture_output=True, cwd=ROOT)
     if done.returncode or not out.exists():
         return source.stem, f"FAILED: {(done.stderr or done.stdout)[-300:]}"
@@ -45,9 +45,9 @@ def findings(report):
     return found
 
 
-def run(jobs):
+def run(jobs, workers=4):
     bad = 0
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(workers) as pool:
         for (name, problem), (_, _, out) in zip(pool.map(lambda j: ask(*j), jobs), jobs):
             count = {k: len(v) for k, v in findings(out).items()} if out.exists() else {}
             print(name, problem or "ok", count, flush=True)

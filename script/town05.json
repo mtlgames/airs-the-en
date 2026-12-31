@@ -6005,7 +6005,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]チェッカー[n][voice:0]あれれ？　まだいたのか？[n]チェックアウトタイムは、とっくに過ぎてるぞ。[voice:5]",
-   "en": "Huh? You lot are STILL here? Check-out time was over ages ago.",
+   "en": "Huh? You lot are STILL here?[n]You could've checked out ages ago!",
    "status": "done"
   },
   {
@@ -6518,7 +6518,7 @@
    "box": "dialogue",
    "speaker": "0095",
    "jp": "[color:6]マルベール[n]いやあ、お疲れさん！[n]まずは、最初のチェックイン！[n]おめでとう！！",
-   "en": "Ah, yes, well done, my friends! First of all, your very first check-in! Congratulations!!",
+   "en": "Ah, well done, my friends![n]Your very first check-in![n]Congratulations!!",
    "status": "done"
   },
   {
@@ -7409,7 +7409,7 @@
    "box": "dialogue",
    "speaker": "0041",
    "jp": "[color:6]ジェニファー[n][voice:0]どうしたの？[n]こんなところで、のんびりしてて[n]あなたたち大丈夫なの？[voice:5]",
-   "en": "What's wrong? Are you two all right, taking it easy in a place like this?",
+   "en": "What's wrong?[n]Do you two really have time to sit around here taking it easy?",
    "status": "done"
   },
   {
@@ -7562,7 +7562,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ちょっと！[n]今、物凄い勢いで、誰か走り抜けていったわよね！？[n][voice:5]",
-   "en": "Hey! Somebody just went tearing past us at an incredible speed, right!?",
+   "en": "Hey![n]Somebody just went flying past us, didn't they!?",
    "status": "done"
   },
   {
@@ -7697,7 +7697,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]決して俺は、パンサーなんかに取り入る為に、ここに来たんじゃねェ。[color:3]自分の可能性を試せるならば、別にハイソじゃなくてもよかった。",
-   "en": "I sure didn't come here to cozy up to Panther. As long as I could test what I'm capable of, it didn't even have to be Haiso.",
+   "en": "I sure didn't come here to cozy up to Panther. I just wanted to see what I could do. It didn't have to be Haiso.",
    "status": "done"
   },
   {
@@ -8201,7 +8201,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:3]決して俺は、パンサーなんかに取り入る為に、ここに来たんじゃねェ[n][color:3]自分の可能性を試せるならば、別にハイソじゃなくてもよかった。",
-   "en": "I sure didn't come here to cozy up to Panther. As long as I could test what I'm capable of, it didn't even have to be Haiso.",
+   "en": "I sure didn't come here to cozy up to Panther.[n]I just wanted to see what I could do. It didn't have to be Haiso.",
    "status": "done"
   },
   {
@@ -9308,7 +9308,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "[color:6]ロジャー[n]最近、体の調子もよくないし。[n]ワシも、そろそろ潮どきかいのォ。",
-   "en": "I ain't been feelin' so good lately, neither. Maybe it's about time I called it a day...",
+   "en": "I ain't been feelin' so good lately, neither.[n]Maybe it's about time I hung up my hoe for good...",
    "status": "done"
   },
   {
@@ -10901,7 +10901,7 @@
    "box": "dialogue",
    "speaker": "0051",
    "jp": "[voice:0]あ～ぁ・・・写真でもいいから[n]ひとめ見てみたかったな・・・[n]買ってもいいぐらいだった。[n][color:5]天空魚[color:7]と取り替えてもいい[voice:5]",
-   "en": "Ahhh... Even a photo would do. I just want one look at them... I'd pay good money for it. I'd even trade you a [color:5]sky fish[color:7].",
+   "en": "Ahhh... If only I'd gotten one look at them, even in a photo... I'd have paid good money for one. I'd even trade a [color:5]sky fish[color:7] for one.",
    "status": "done"
   },
   {
@@ -11909,7 +11909,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]しっかりして、[name:A][name:B][name:C][name:D][name:E][name:F]！[n][voice:4][wait][voice:0]なにすんのよ！[n]よくも、私の大切な・・・[voice:3][speed:40]　[speed:01]",
-   "en": "Hang in there, {hero}! [voice:4][wait][voice:0]What did you do that for!? How dare you hurt my precious...",
+   "en": "Hang in there, {hero}! [voice:4][wait][voice:0]What did you do that for!? How dare you hurt someone so dear to...",
    "status": "done"
   },
   {
@@ -12935,7 +12935,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[voice:0]・・・それに今さら、[n]会えた義理でもないだろう[speed:20]。[n][speed:02]俺は、一度ここを捨てた男なんだ。[voice:4]",
-   "en": "...Besides, I've got no right to go seeing her now[speed:20]. [speed:02]I'm a man who turned his back on this place once.",
+   "en": "...Besides, I've got no right to face her now[speed:20]. [speed:02]I turned my back on this place once.",
    "status": "done"
   },
   {
@@ -14006,7 +14006,7 @@
    "box": "dialogue",
    "speaker": "0030",
    "jp": "[color:6]ボルツ[n][voice:0]お前らごときに負けてたら！[n][voice:5]",
-   "en": "If I go losing to the likes of you!",
+   "en": "If I can't even beat the likes of you...",
    "status": "done"
   },
   {
@@ -14816,7 +14816,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]あわ、あわ、あわ・・[voice:4]",
-   "en": "Oh, oh, ohhh...",
+   "en": "Wh-wh-what do we do...?",
    "status": "done"
   },
   {
@@ -16184,7 +16184,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]あと、時間が過ぎたら、ここで再び手続きをしていけよ。[voice:5]",
-   "en": "And once that time has passed, do the procedure here again, got it?",
+   "en": "And once that time rolls around, get back here and check out, got it?",
    "status": "done"
   },
   {
@@ -17012,7 +17012,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]しょうがない、とにかくこの写真を届けに行きましょう。[voice:2]",
-   "en": "Oh well, let's just go deliver these photos.",
+   "en": "Well, we'd better get these photos delivered.",
    "status": "done"
   },
   {
@@ -17030,7 +17030,7 @@
    "box": "dialogue",
    "speaker": "0003",
    "jp": "[voice:0]しょうがない、その大破した盗賊船の写真を撮りに行きましょう。[voice:2]",
-   "en": "Oh well, let's go take pictures of that wrecked thief craft.",
+   "en": "Well, we'd better go take pictures of that wrecked thief craft.",
    "status": "done"
   },
   {
@@ -17408,7 +17408,7 @@
    "box": "dialogue",
    "speaker": "0041",
    "jp": "[color:6]ジェニファー[n][voice:0]なに言ってるの、平気よ！[n]それより、彼らが助けにきてくれたのよ、ちゃんとお礼言って。[voice:2]",
-   "en": "What are you talking about? I'm fine! More importantly, these two came to rescue me. Now say a proper thank-you.",
+   "en": "What are you talking about? I'm fine! These two came to rescue me, you know. Now thank them properly!",
    "status": "done"
   },
   {
@@ -17435,7 +17435,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[color:6]ワイルドボウイ[n][voice:0]ライバルという立場でありながら、本当にすまなかった・・・[voice:5]",
-   "en": "You're my rivals, and still you did this. I'm truly sorry...",
+   "en": "We're rivals, and I still put you through all this. I'm truly sorry...",
    "status": "done"
   },
   {
@@ -17444,7 +17444,7 @@
    "box": "dialogue",
    "speaker": "0013",
    "jp": "[voice:0]ありがとう。[n]この借りは、いつか必ず・・・[voice:5]",
-   "en": "Thanks. Someday I'll pay you back for this, I swear I'll...",
+   "en": "Thanks. I owe you one. Someday, I swear I'll...",
    "status": "done"
   },
   {
@@ -17462,7 +17462,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]まあ、あとは、兄弟みずいらずで、ゆっくりしてください。[voice:5]",
-   "en": "Well, we'll leave you two to it. Take your time, just brother and sister.",
+   "en": "Well, we'll leave you two alone to catch up. Take all the time you want!",
    "status": "done"
   },
   {
@@ -17804,7 +17804,7 @@
    "box": "dialogue",
    "speaker": "0025",
    "jp": "[color:6]アポード[n][voice:0]うちは、とうぜん１位だド！！[n]グシッシッシ！[voice:2]",
-   "en": "We're in 1st place, natcherly, doh!! Gushishishi!",
+   "en": "We're in 1st place, of course, doh!! Gushishishi!",
    "status": "done"
   },
   {
@@ -19694,7 +19694,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "だから、次に先生からあがってくるネガを、明日の夕刊に間に合うようもう一度、配達して欲しい。",
-   "en": "So I'd like you to make one more delivery. Take the next negatives he finishes, in time for tomorrow's evening edition.",
+   "en": "So I'd like you to make one more delivery. Get my teacher's next batch of negatives there in time for tomorrow's evening edition.",
    "status": "done"
   },
   {
@@ -19766,7 +19766,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "だから、次に先生からあがってくるネガを、明日の朝刊に間に合うようもう一度、配達して欲しい。",
-   "en": "So I'd like you to make one more delivery. Take the next negatives he finishes, in time for tomorrow's morning edition.",
+   "en": "So I'd like you to make one more delivery. Get my teacher's next batch of negatives there in time for tomorrow's morning edition.",
    "status": "done"
   },
   {
@@ -23285,7 +23285,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]あと、時間が過ぎたら、ここで再び手続きをしていってください。[voice:5]",
-   "en": "Also, once the time has passed, please come back here and check out.",
+   "en": "Also, once it's time to start, please come back here and check out.",
    "status": "done"
   },
   {
@@ -23609,7 +23609,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[voice:0]あと、時間が過ぎたら、ここで再び手続きをしていけよ[voice:5]",
-   "en": "And once the time's passed, get back here and check out, got it?",
+   "en": "And once it's time to start, get back here and check out, got it?",
    "status": "done"
   },
   {

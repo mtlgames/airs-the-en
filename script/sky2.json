@@ -4945,7 +4945,7 @@
    "box": "dialogue",
    "speaker": "0016",
    "jp": "[color:6]ゲン[n][voice:0]そうだな。[n]よしッ、フルスロットルでぇい！！[voice:5]",
-   "en": "Right you are. Blimey, let's give 'er full throttle!!",
+   "en": "Right you are. Give 'er full throttle, lads!!",
    "status": "done"
   },
   {
@@ -5629,7 +5629,7 @@
    "box": "dialogue",
    "speaker": "0077",
    "jp": "それに比べて、あんたらみたいな[n]連中はアタシたちの敵だね。",
-   "en": "Next to that, folks like you are the enemy, as far as we're concerned.",
+   "en": "And you lot? You're everything we fought against.",
    "status": "done"
   },
   {
@@ -6682,7 +6682,7 @@
    "box": "dialogue",
    "speaker": "",
    "jp": "[speed:01]私の、ちょうど位置しております、この[color:1]サウスアイランド[color:2]北西側[color:7]からは[speed:45]　[speed:01]",
-   "en": "From right here at my position, the [color:2]northwest side of [color:1]South Island[color:7],",
+   "en": "From my vantage point here on the [color:2]northwest side of [color:1]South Island[color:7],",
    "status": "done"
   },
   {
@@ -6754,7 +6754,7 @@
    "box": "dialogue",
    "speaker": "0089",
    "jp": "[color:6]ヤセたい女[n]ヒッフ、ヘッフ・・こ、これで、[n]ハァ・・消費カロリーは・・フゥ、やっと・・ヒカラ麦パン１個分。",
-   "en": "Hff, puff... Th-There... hahh... I've finally burned off... phew... one loaf of hikara wheat bread.",
+   "en": "Hff, puff... Th-There... hahh... I've finally burned off... phew... one little hikara wheat roll.",
    "status": "done"
   },
   {
@@ -6934,7 +6934,7 @@
    "box": "dialogue",
    "speaker": "0102",
    "jp": "おかげで村は貧困状態。[n]土地の一部も崩れ落ちているし・・一体、どうなってるのかしら。",
-   "en": "So now the village is in poverty. Parts of the land are even crumbling away... What on earth is going on?",
+   "en": "Now we're all struggling to get by. Even the land's starting to crumble away... What on earth is happening?",
    "status": "done"
   },
   {
@@ -10039,7 +10039,7 @@
    "box": "dialogue",
    "speaker": "0015",
    "jp": "[color:6]セイロン[n][voice:0]大丈夫だって。[n]あんまり周りの状況に影響されない方がいいと思うよ。[voice:5]",
-   "en": "It'll be fine... I think you're better off not letting what's going on around you get to you so much.",
+   "en": "It'll be fine... Just don't let what everybody else is doing get to you, okay?",
    "status": "done"
   },
   {
@@ -10192,7 +10192,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]なんだか知らないけど、[n]私たちがパンサーカンパニーの仲間だと思われてんのよ！[voice:3]",
-   "en": "I don't know what's going on, but everybody thinks we're friends of the Panther Company!",
+   "en": "I don't know what's going on, but everybody thinks we're in cahoots with the Panther Company!",
    "status": "done"
   },
   {
@@ -10408,7 +10408,7 @@
    "box": "dialogue",
    "speaker": "0027",
    "jp": "[color:6]マチュマチュ[n][voice:0]じゃあ・・・[n]初めて朝まで一緒に過ごした日？[voice:5]",
-   "en": "Then... the first time we spent the whole night together, until morning?",
+   "en": "Then... the first night we spent together?",
    "status": "done"
   },
   {
@@ -12406,7 +12406,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]キーッ、何よあれ！？[n]自分がしてることをたなに上げて！いったい何様のつもりかしら！！[voice:3]",
-   "en": "Eeeek, what's WITH her!? Never mind what SHE'S doing, oh no! Just who does she think she is!!",
+   "en": "Grrr, what's WITH her!? She's the one dumping garbage! Who does she think she is!!",
    "status": "done"
   },
   {
@@ -13189,7 +13189,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]・・んもう、しょうがないわね。[n]どうする、[name:A][name:B][name:C][name:D][name:E][name:F]？[voice:5]",
-   "en": "...Oh, all right, if we must. What do you say, {hero}?",
+   "en": "...Oh, fiiine. What do you say, {hero}?",
    "status": "done"
   },
   {
@@ -13351,7 +13351,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]大丈夫、ちゃんと代りに撮影しておいたわよ。[voice:5]",
-   "en": "Don't worry, we took it for you.",
+   "en": "Don't worry, I took it for you.",
    "status": "done"
   },
   {
@@ -13513,7 +13513,7 @@
    "box": "dialogue",
    "speaker": "0091",
    "jp": "ここら一帯は、バザー開催中だ。[n]何だって揃っちゃうよ！",
-   "en": "There's a bazaar on all around here. Ya name it, we got it!",
+   "en": "This whole area's one big bazaar right now. Ya name it, we got it!",
    "status": "done"
   },
   {
@@ -13657,7 +13657,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]ふぅ・・・困ったわね。[n]どうしようか、[name:A][name:B][name:C][name:D][name:E][name:F]。[voice:4]",
-   "en": "Phew... This is a tough one. What should we do, {hero}?",
+   "en": "Sigh... Now we're in a bind. What should we do, {hero}?",
    "status": "done"
   },
   {
