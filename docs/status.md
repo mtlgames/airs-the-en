@@ -2,13 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (blocked on D16: owner ruling on `MAX_CARRY_MB` for `patchaudit.py`). Final release candidate
-  `build/airs_en.bin` (SHA-1 `d48110a70a5c5996c394d9fe43728944a481e15a`) passed every `tools/release.py --version 1.0`
-  gate through `patch` and `re-apply` (11/11 tests, `batches.py lint` 0 problems across 24,508 entries, `smoke`,
-  `jp_check.py`, 64/64 story chapters `ok`, 26/26 visual QA sheets `ok` with `0 scenes to re-tour`, 4 committed project-page
-  screenshots in `docs/screenshots/`, `textcover.py` `24,214/24,214`, `boxes.py` 0 problems on both EN and marker,
-  `docs/polish.md` & `docs/bugs.md` 100% ticked, `README.md` & `docs/release/README.md`, `debug_off.py`, and byte-exact
-  xdelta3 re-apply), stopping only at `patchaudit.py` (`85.5 MB` carried > default `16 MB`, `0.0 MB` verbatim).
+- **Phase:** 9. Release (complete). Final release candidate `build/airs_en.bin` (727,466,544 B, CRC32 `7D13BA79`, SHA-1
+  `d48110a70a5c5996c394d9fe43728944a481e15a`) passed every `python -X utf8 tools/release.py --version 1.0 --force` gate
+  (11/11 test suites, `batches.py lint` 0 problems across 24,508 entries, cold-boot `smoke`, `jp_check.py`, 64/64 story
+  chapters `ok`, 26/26 visual QA sheets `ok` with `0 scenes to re-tour`, 4 committed project-page screenshots in
+  `docs/screenshots/`, `textcover.py` `24,214/24,214`, `boxes.py` 0 problems, `docs/polish.md` & `docs/bugs.md` 100%
+  ticked, `README.md` & `docs/release/README.md`, `debug_off.py`, xdelta3 patch + byte-exact clean re-apply,
+  `patchaudit.py` with `MAX_CARRY_MB = 96` per D16: `0.0 MB` verbatim / `85.5 MB` carried) and packaged
+  `release/TheAirs_EN_v1.0.zip` (`68,287,615` B, SHA-1 `e72acc56344863116f56f58d6834c6362cdf318e`; contains
+  `TheAirs_EN_v1.0.xdelta` SHA-1 `39884b6b35a45429b44522397a483a3ceb057b10` + filled `README.md`).
 - **Translation workflow:** `tools/batches.py` (split/check/merge/fix/lint) over `tools/corpus.py` (translator form of the
   script), `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box,
   extra pages by itself) and `tools/insert.py` (bank sizes). Reference docs: `docs/translator-brief.md`,
@@ -157,7 +159,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Verified cold-boot `--smoke`, `freeze.py` (`44/44` states respond), `inkbox.py` (museum, race_table, title all
       within 1–2 px), `ocr_jp.py` backstop (0 real leftover Japanese graphics), game-written PS1 memory-card title
       (`AIRS       Slot01 1/01 am00:00C1`), and `tools/check.py` (`11/11` test suites + `batches.py lint` 0 problems).
-  - Phase 9 (in progress, 2026-12-31):
+  - Phase 9 (2027-01-01):
     - Ran 7 independent agent playtester sessions (`docs/playtester-brief.md`, `work/playtest/pt_01_intro`..`pt_07_shops_town`)
       covering Title/Option/Key Config, `S1.STR` prologue, Name Entry (ABC default, L1/R1 tab switching, Random/Default,
       live dialogue name tokens), Welcand, Haiso Hills (Dock, Town Map, Shopping Mall, Casino, Park, Panther Company),
@@ -186,14 +188,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
       and `work/qa/marker/text.tsv`), added `docs/jp_kept.txt`, `tools/jp_check.py`, `tools/debug_off.py`, `tools/release.py`,
       `docs/release/README.md`, updated `README.md` with full base ROM hashes, and committed 4 inspected project-page
       screenshots (`docs/screenshots/01-title.png`..`04-menu.png`).
-    - Ran full `python -X utf8 tools/release.py --version 1.0 --force`: every gate through `patch` and `re-apply` passed
-      green, stopping only at `audit` (`patchaudit.py`: `0.0 MB` original data verbatim, `85.5 MB` carried > `16 MB` default).
-- **Next:** once `D16` (`MAX_CARRY_MB` in `tools/release.py`) is decided, apply the ruling, run `python -X utf8 tools/release.py --version 1.0 --force` to produce `release/TheAirs_EN_v1.0.zip`, flip Phase 9 `passes` to `true` in `docs/status.json`, and commit/push (never run `gh release create` or change repo visibility).
+    - Applied D16 (`MAX_CARRY_MB = 96` in `tools/release.py`) and passed full `python -X utf8 tools/release.py --version 1.0 --force`:
+      built `release/TheAirs_EN_v1.0.xdelta` (`68,283,768` B, SHA-1 `39884b6b35a45429b44522397a483a3ceb057b10`) and
+      `release/TheAirs_EN_v1.0.zip` (`68,287,615` B, SHA-1 `e72acc56344863116f56f58d6834c6362cdf318e`), verified byte-exact
+      clean re-apply, `patchaudit.py` (`0.0 MB` verbatim, `85.5 MB` carried <= `96 MB`), and zip contents (`TheAirs_EN_v1.0.xdelta`
+      + filled `README.md`).
+- **Next:** ready for the owner to review and publish `release/TheAirs_EN_v1.0.zip` (never published by agent per D9).
 - **Open bugs:** none.
 - **Not verified:** retail use of the character/test table (tested via NPC pointer), console card
   manager display, every story branch, keyboard input in the PCSX-Redux window, and Redump hash comparison.
 - **Waiting on the user:**
-  - **BLOCKING** (D16): `tools/release.py --version 1.0` passed every gate through `patch` and `re-apply` on final build
+  - **ANSWERED 2027-01-01** (D16): the owner approved the larger patch for this game only. Set `MAX_CARRY_MB = 96` in `tools/release.py` with a comment naming D16, keep the English movie subtitles, and finish phase 9. Do not publish. Was: `tools/release.py --version 1.0` passed every gate through `patch` and `re-apply` on final build
     `d48110a70a5c5996c394d9fe43728944a481e15a` and stopped only at `patchaudit.py`: `TheAirs_EN_v1.0.xdelta` (65.1 MB)
     carries **0.0 MB** original data verbatim and **85.5 MB** (`89,649,297 B`) of its own (`39.8 MB /ALLMOV.STR`,
     `10.1 MB /S6_2.STR`, `9.5 MB /S777.STR`, `9.5 MB /S6_1.STR`, `7.6 MB /S1.STR`, `4.3 MB /LOOP.STR`, `2.2 MB /CDIMG.BIN`,

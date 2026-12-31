@@ -19,7 +19,7 @@ ORIGINAL = "rom/Airs, The (Japan).bin"
 BUILT = "build/airs_en.bin"
 ZIP_README = "docs/release/README.md"
 XDELTA = "xdelta3"
-MAX_CARRY_MB = 16
+MAX_CARRY_MB = 96  # D16: owner-approved limit for this game (burned-in STR movie subtitles + disc duplicates)
 STEPS = {
     "build": PY + ["tools/build.py"],
     "tests": PY + ["tools/check.py"],
