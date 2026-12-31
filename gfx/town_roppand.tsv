@@ -2,10 +2,10 @@ x	y	w	h	jp	en	style
 0	0	64	16	ドック	Dock	size=normal align=c bg=0
 64	0	64	16	ショッピングモール	Shopping Mall	size=normal align=c bg=0
 128	0	64	16	ミルクハウス	Milk House	size=normal align=c bg=0
-192	0	63	16	土屋	Earth Shop	size=normal align=c bg=0
-0	16	64	16	大会施設	Race Center	size=normal align=c bg=0
-64	16	64	16	占い屋	Fortune-Teller	size=normal align=c bg=0
+192	0	63	16	土屋	Earth Shop	size=normal bg=0
+0	16	64	16	大会施設	Race Center	size=normal bg=0
+64	16	64	16	占い屋	Fortune-Teller	size=normal bg=0
 128	16	64	16	スパルタン城	Spartan Castle	size=normal align=c bg=0
 192	16	63	16	闘牛場	Bullring	size=normal align=c bg=0
-0	32	64	16	隠し部屋	Hidden Room	size=normal align=c bg=0
+0	32	64	16	隠し部屋	Hidden Room	size=normal bg=0
 64	32	64	16	リーラ城	Leela Castle	size=normal align=c bg=0

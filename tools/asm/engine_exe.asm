@@ -62,6 +62,11 @@ RAM_ENGINE  equ 0x801D1000
     jal   (RAM_ENGINE + 0x40)
     addiu $a0, $a0, 1
 
+; 8) Sky continent landing prompt option 2 ("Don't land", 0x8005331C..0x80053323)
+.org 0x8005331C
+    j     land_opt2
+    nop
+
 ; Verified free EXE cave 1: 0x800A3588..0x800A3757 (464 B)
 .org 0x800A3588
 .area 464
@@ -114,5 +119,30 @@ boot_unpack:
     nop
     jr    $ra
     addiu $sp, $sp, 16
+
+land_opt2:
+    addiu $a0, $zero, 0x40      ; u0 = 64 (status.png x=320)
+    addiu $v1, $zero, 0x70      ; u1 = 112 (w=48 -> x=368)
+    sb    $a0, -0x16($s0)
+    sb    $v1, -0x0E($s0)
+    sb    $a0, -0x06($s0)
+    sb    $v1,  0x02($s0)
+    sb    $zero, -0x15($s0)     ; v0 = 0
+    sb    $zero, -0x0D($s0)     ; v1 = 0
+    addiu $v0, $zero, 0x10      ; v2 = v3 = 16
+    sb    $v0, -0x05($s0)
+    sb    $v0,  0x03($s0)
+    addiu $t2, $zero, 0x30      ; x0 = 48
+    addiu $v1, $zero, 0x60      ; x1 = 96 (48 + 48)
+    addiu $v0, $zero, 0x46      ; y0 = 70
+    sh    $t2, -0x1A($s0)
+    sh    $v0, -0x18($s0)
+    sh    $v1, -0x12($s0)
+    sh    $v0, -0x10($s0)
+    addiu $v0, $zero, 0x56      ; y2 = y3 = 86 (y3 stored at 0x800534C0)
+    sh    $t2, -0x0A($s0)
+    sh    $v0, -0x08($s0)
+    j     0x800534C0
+    sh    $v1, -0x02($s0)
 .endarea
 .close

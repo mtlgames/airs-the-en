@@ -2,9 +2,9 @@ x	y	w	h	jp	en	style
 0	0	64	16	ドック	Dock	size=normal align=c bg=0
 64	0	64	16	ショッピングモール	Shopping Mall	size=normal align=c bg=0
 128	0	64	16	ミルクハウス	Milk House	size=normal align=c bg=0
-192	0	63	16	土屋	Earth Shop	size=normal align=c bg=0
-0	16	64	16	大会施設	Race Center	size=normal align=c bg=0
-64	16	64	16	占い屋	Fortune-Teller	size=normal align=c bg=0
+192	0	63	16	土屋	Earth Shop	size=normal bg=0
+0	16	64	16	大会施設	Race Center	size=normal bg=0
+64	16	64	16	占い屋	Fortune-Teller	size=normal bg=0
 128	16	64	16	ゲンの家	Gen's House	size=normal align=c bg=0
 192	16	63	16	ローウェイの屋敷	Lowei's Manor	size=normal align=c bg=0
 0	32	64	16	ミニカジノ	Mini Casino	size=normal align=c bg=0

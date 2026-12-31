@@ -196,6 +196,9 @@ class TestInsert(unittest.TestCase):
         # Name Entry defaults to ABC tab (page 2)
         self.assertEqual(struct.unpack_from("<I", exe, 0x34668)[0], 0x90231A2C)
         self.assertEqual(struct.unpack_from("<I", exe, 0x34718)[0], 0x24020002)
+        # Sky landing prompt: cleared する/しない UV table + hooked option 2 + widened Dark Shop sid 168
+        self.assertEqual(bytes(exe[0x3698:0x36A2]), b"\x00" * 10)
+        self.assertEqual(struct.unpack_from("<4H", exe, 0x93F58 + 168 * 8), (0x000F, (44 << 8) | 16, (160 << 8) | 224, 0x7F4B))
 
     def test_untouched_original_streams_unchanged_with_preset(self):
         """Every untouched original LZSS stream decodes identically with the 1,744 B ring preset."""

@@ -1,0 +1,19 @@
+# Verified non-text / intentional Shift-JIS runs in built SLPS_019.16 (one hex file offset per run, with reason).
+# Bitmap-font-to-SJIS conversion table (RAM 0x800C17CC, file 0x0B1FCC..0x0B21BB): used when players enter
+# Hiragana/Katakana characters on the Name Entry keyboard (D14) and render them in dialogue via BIOS Krom2RawAdd.
+0x0B1FCE  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FD0  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FD2  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FD4  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FD6  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FD8  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FDA  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FDC  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B1FDE  bitmap-to-SJIS conversion table (0x800C17CC): Hiragana/Katakana map for Name Entry (D14)
+0x0B2086  bitmap-to-SJIS conversion table (0x800C17CC): Katakana map for Name Entry (D14)
+# Monotonically increasing 16-bit LE numeric lookup tables (+0x0F per entry, RAM 0x800C6AE0 & 0x800C6EB0):
+# bytes passing through 0x82/0x83 high-byte bands decode as bogus kana at odd offsets.
+0x0B72FF  numeric u16 LE lookup table (+0x0F stride) at 0x800C6AE0, false kana at odd offset
+0x0B7313  numeric u16 LE lookup table (+0x0F stride) at 0x800C6AE0, false kana at odd offset
+0x0B76CF  numeric u16 LE lookup table (+0x0F stride) at 0x800C6EB0, false kana at odd offset
+0x0B76E3  numeric u16 LE lookup table (+0x0F stride) at 0x800C6EB0, false kana at odd offset

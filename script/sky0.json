@@ -3004,7 +3004,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]・・んもう、誰なの？[n][speed:01]せっかくの楽しいフライトデートを[speed:01]ジャマすんのは！！[voice:3][speed:30]　[speed:01]",
-   "en": "..Ohh, who is it NOW? [speed:01]Who's got the nerve to butt in on [speed:01]our lovely flying date!!",
+   "en": "...Ohh, who is it NOW? [speed:01]Who's got the nerve to butt in on [speed:01]our lovely flying date!!",
    "status": "done"
   },
   {
@@ -3022,7 +3022,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0][speed:01]・・・ん？　何なのかしら？[n][speed:01]こっちに向かって・・うわっ！！[voice:3][speed:30]　[speed:01]",
-   "en": "...Hm? What is that? [speed:01]It's coming right at.. Whoa!!",
+   "en": "...Hm? What is that? [speed:01]It's coming right at... Whoa!!",
    "status": "done"
   },
   {
@@ -4165,7 +4165,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:3]浮空中、近くに大陸や浮遊物がある場合、右下のマップ上に示されている自機用ポインタが反応し点滅を始める。[voice:5]",
-   "en": "When a continent or floating object is present near the craft in flight, the pointer indicating said craft on the lower-right map shall react and commence flashing.",
+   "en": "When a continent or object nears the craft in flight, your pointer on the lower-right map shall begin to flash.",
    "status": "done"
   },
   {
@@ -4174,7 +4174,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0][color:3]また、その対象物との高度差がある場合には、上下３段階の矢印が、自動的に表示されるので、矢印が消える高さまで機体をあわせること。[voice:5]",
-   "en": "Furthermore, should there be a difference in altitude from said object, an arrow in three stages, up or down, shall be displayed automatically. Adjust the craft to the altitude at which the arrow disappears.",
+   "en": "If there is a difference in altitude from said object, a three-stage up or down arrow shall appear. Adjust altitude until the arrow vanishes.",
    "status": "done"
   },
   {
@@ -4201,7 +4201,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]で、その「何か」と浮空機に高度差がある場合、三角形のマーカーが表示されるので、そのマーカーの方向に上昇下降させればいいわけね。[voice:5]",
-   "en": "And if that \"something\" is higher or lower than our skycraft, a triangle marker shows up, so we just climb or dive the way the marker points.",
+   "en": "If it's higher or lower than our skycraft, a triangle marker shows up, so just climb or dive where it points.",
    "status": "done"
   },
   {
@@ -4228,7 +4228,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]じゃあ、とりあえず情報と一緒に[n]プールしとくから、見たくなったら【[color:6]△[color:7]ボタン】でメニューを開いて、【情報】コマンドで確認してね。[voice:2]",
-   "en": "Okay, I'll put it with the rest of our info for now, so when you want to see it, open the menu with the <[color:6]Triangle[color:7] button> and check it with the <Info> command.",
+   "en": "Okay, I'll save it with our info for now. To view it, press the <[color:6]Triangle[color:7] button> for the menu and pick <Info>.",
    "status": "done"
   },
   {
@@ -4642,7 +4642,7 @@
    "box": "dialogue",
    "speaker": "0076",
    "jp": "・・・まったく、[n]レースが始まったら始まったで、[n]観戦に来た連中がゴミを散らして[n]行くんじゃろうなァ・・",
-   "en": "...Damn it all. And once the race starts, I s'pose the crowds that come to watch will leave their litter all over the place..",
+   "en": "...Damn it all. And once the race starts, I s'pose the crowds that come to watch will leave their litter all over the place...",
    "status": "done"
   },
   {
@@ -4750,7 +4750,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:0]うわぁ・・ひどい状態ね。[n]一体、どうしちゃったのかしら？[voice:5]",
-   "en": "Whoa.. What a wreck. What in the world happened to it?",
+   "en": "Whoa... What a wreck. What in the world happened to it?",
    "status": "done"
   },
   {
@@ -4930,7 +4930,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]え～と・・・[n]１枚・・２枚、３枚・・・[n]うん、全部で６枚あるわ。[voice:5]",
-   "en": "Ummm... One.. two, three... Yep, there are six in all.",
+   "en": "Ummm... One... two, three... Yep, there are six in all.",
    "status": "done"
   },
   {
@@ -5821,7 +5821,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "それなら、[color:3]低空層[color:7]にあるんだけど、・・そうね、ちょうど[color:1]ウエルカンド[color:7]からみて、[color:2]南東[color:7]の方角に浮かんでるのがそうよ。",
-   "en": "That one's in the [color:3]Low Sky[color:7].. Let me see, looking from [color:1]Welcand[color:7], it's the one floating to the [color:2]southeast[color:7].",
+   "en": "That one's in the [color:3]Low Sky[color:7]... Let me see, looking from [color:1]Welcand[color:7], it's the one floating to the [color:2]southeast[color:7].",
    "status": "done"
   },
   {
@@ -5839,7 +5839,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "それなら、[color:3]低空層[color:7]にあるんだけど、・・そうね、ちょうど[color:1]ウエルカンド[color:7]からみて、[color:2]北[color:7]の方角に浮かんでるのがそうよ。",
-   "en": "That one's in the [color:3]Low Sky[color:7].. Let me see, looking from [color:1]Welcand[color:7], it's the one floating to the [color:2]north[color:7].",
+   "en": "That one's in the [color:3]Low Sky[color:7]... Let me see, looking from [color:1]Welcand[color:7], it's the one floating to the [color:2]north[color:7].",
    "status": "done"
   },
   {
@@ -5857,7 +5857,7 @@
    "box": "dialogue",
    "speaker": "0094",
    "jp": "それなら、[color:6]中空層[color:7]にあるんだけど、・・そうね、ちょうど[color:1]ウエルカンド[color:7]から行くとするならば・・・",
-   "en": "That one's in the [color:6]Mid Sky[color:7].. Let me see, if you were to go there from [color:1]Welcand[color:7]...",
+   "en": "That one's in the [color:6]Mid Sky[color:7]... Let me see, if you were to go there from [color:1]Welcand[color:7]...",
    "status": "done"
   },
   {
@@ -6298,7 +6298,7 @@
    "box": "dialogue",
    "speaker": "0084",
    "jp": "[color:6]生活のある男[n]ハハハ、そうだな．。[n]まっ、いちおう気をつけなさい。",
-   "en": "Ha ha ha, I'm sure you will.. Well, be careful, just in case.",
+   "en": "Ha ha ha, I'm sure you will... Well, be careful, just in case.",
    "status": "done"
   },
   {
@@ -6379,7 +6379,7 @@
    "box": "dialogue",
    "speaker": "0084",
    "jp": "えっ？　おれだけ？[n]あ、そうかい？・・じゃ、あれだ。",
-   "en": "Huh? It's just me? Oh, really..? Then how about this one?",
+   "en": "Huh? It's just me? Oh, really...? Then how about this one?",
    "status": "done"
   },
   {

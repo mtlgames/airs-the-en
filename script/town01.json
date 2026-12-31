@@ -4393,7 +4393,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]ダミット[n][voice:0]申し訳ないが、不審な点が無いか[n]お前らの浮空機を調べさせて[n]もらっている。[voice:5]",
-   "en": "Sorry, but we're having your skycraft searched, to make sure there's nothing suspicious about you lot.",
+   "en": "Sorry, we're searching your skycraft to make sure there's nothing suspicious.",
    "status": "done"
   },
   {
@@ -5041,7 +5041,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]あったわ、[name:A][name:B][name:C][speed:05]・・[speed:02]リーノ[n]あら？[voice:4][sound:1034]",
-   "en": "Here it is! [name:A][name:B][name:C][speed:05]..[speed:02]lino. Huh?",
+   "en": "Here it is! [name:A][name:B][name:C][speed:05]...[speed:02]lino. Huh?",
    "status": "done"
   },
   {
@@ -5104,7 +5104,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[voice:0]よし、もう一回、さがしてみよう[n][name:A][name:B][name:C][speed:05]・・[name:A][name:B][name:C][name:D][name:E][name:F][speed:05]・・[voice:5]",
-   "en": "Okay, let's look one more time. [name:A][name:B][name:C][speed:05]..{hero}[speed:05]..",
+   "en": "Okay, let's look one more time. [name:A][name:B][name:C][speed:05]...{hero}[speed:05]...",
    "status": "done"
   },
   {
@@ -5140,7 +5140,7 @@
    "box": "dialogue",
    "speaker": "0002",
    "jp": "[color:6][name:G][name:H][name:I][name:J][name:K][name:L][n][voice:4][voice:0]ダメだ、[name:A][name:B][name:C][name:D][name:E][name:F][n]悲しいけど、これが現実なのね・・日頃の行いが悪かったのかしら。[voice:4]",
-   "en": "It's no use, {hero}. Sad but true, we didn't make it.. Maybe we should've behaved ourselves better.",
+   "en": "It's no use, {hero}. Sad but true, we didn't make it... Maybe we should've behaved ourselves better.",
    "status": "done"
   },
   {
@@ -5779,7 +5779,7 @@
    "box": "dialogue",
    "speaker": "0088",
    "jp": "[color:6]マスター[n]ふ～む・・[n]せっかく、ヒマつぶしの相手を[n]してやろうと思ったんだが・・",
-   "en": "Hmmm.. And here I was, all set to help you kill some time..",
+   "en": "Hmmm... And here I was, all set to help you kill some time...",
    "status": "done"
   },
   {
@@ -6202,7 +6202,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]グミット[n][voice:0]あれ？　あなたたちは、たしか・・[name:A][name:B][name:C][name:D][name:E][name:F]チームでは？[n][voice:5]",
-   "en": "Oh? Would you happen to be.. {hero}'s team?",
+   "en": "Oh? Would you happen to be... {hero}'s team?",
    "status": "done"
   },
   {
@@ -6220,7 +6220,7 @@
    "box": "dialogue",
    "speaker": "0026",
    "jp": "[color:6]グミット[n][voice:0]あれ？　おまえら、たしか・・[n][name:A][name:B][name:C][name:D][name:E][name:F]チームだろ？[n][voice:5]",
-   "en": "Huh? Hey, you lot.. You're {hero}'s team, aren't you?",
+   "en": "Huh? Hey, you lot... You're {hero}'s team, aren't you?",
    "status": "done"
   },
   {
@@ -8533,7 +8533,7 @@
    "box": "dialogue",
    "speaker": "0043",
    "jp": "[color:6]暗黒屋の主人[n][voice:0]すまんが、今日は、在庫棚卸しで[n]休みなんだ。[n]明日から、営業するから来てくれ[voice:5]",
-   "en": "Sorry, but we're closed today for stocktaking. We'll be open from tomorrow, so come back then.",
+   "en": "Sorry, but we're closed today for inventory. We'll be open from tomorrow, so come back then.",
    "status": "done"
   },
   {

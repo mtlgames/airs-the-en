@@ -16,8 +16,9 @@ x	y	w	h	jp	en	style
 224	16	30	16	セーブ	Save	size=normal ink=15
 0	32	32	16	土屋	Earth[n]Shop	size=small lead=8 tail
 32	32	48	16	からだ屋	Body Shop	size=normal
-80	32	36	16	暗黒屋	Dark[n]Shop	size=small lead=8 tail
+80	32	36	16	(clear)	-	bg=0
 116	32	44	16	掲示板	Board	size=normal
+160	32	44	16	暗黒屋	Dark Shop	size=normal bg=0 ink=15 shadow=14
 0	48	56	16	レース速報	Race News	size=normal
 56	48	56	16	天空日記	Sky Diary	size=normal
 112	48	56	16	浮空戦記	Battle Log	size=normal

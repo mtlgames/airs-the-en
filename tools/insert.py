@@ -44,8 +44,11 @@ PTR_9B6B0 = (0x12C9C, 0x800AAEB0)
 PTR_ITEM_DESCS = (0x14634, 0x800AB32C)
 PTR_GARAGE = (0x12900, 0x800AC378)
 
-# 4 widened graphics sprite descriptors in 0x800A3758 (file 0x93F58), stride 8: (id, old_4H, new_4H)
+# 5 widened graphics sprite descriptors in 0x800A3758 (file 0x93F58), stride 8: (id, old_4H, new_4H)
 WIDENED_SPRITES = (
+    # 168 (0x0A8): Dark Shop (townmenu 160,32 -> tp 0x0F u=160,v=224 44x16 single-line)
+    (168, (0x000F, (40 << 8) | 16, (80 << 8) | 224, 0x7F4B),
+          (0x000F, (44 << 8) | 16, (160 << 8) | 224, 0x7F4B)),
     # 244 (0x0F4): Hardness (status 216,128 39x16, tp 0x0D; 216+39=255 avoids 8-bit u wrap)
     (244, (0x000E, (31 << 8) | 16, (64 << 8) | 0, 0x7F4B),
           (0x000D, (39 << 8) | 16, (216 << 8) | 128, 0x7F4B)),
@@ -105,6 +108,7 @@ ENGINE_EXE_SPANS = (
     (0x31760 - 0xF800, 8, "hook:moveimage_teams1"),
     (0x31908 - 0xF800, 8, "hook:moveimage_teams2"),
     (0x34B2C - 0xF800, 8, "hook:fmv_reset"),
+    (0x5331C - 0xF800, 8, "hook:land_opt2"),
     (0xA3588 - 0xF800, 464, "code:engine_exe"),
     (0xBB800 - 0xF800, 196, "code:boot_unpack"),
 )
@@ -121,6 +125,7 @@ EXPECTED_HOOKS = {
     0x31760 - 0xF800: bytes.fromhex("2110a20310004490"),
     0x31908 - 0xF800: bytes.fromhex("2110a20310004490"),
     0x34B2C - 0xF800: bytes.fromhex("c859000ce0010724"),
+    0x5331C - 0xF800: bytes.fromhex("30000a2446000224"),
 }
 
 
@@ -158,20 +163,79 @@ class WriteLog:
             (folder / f"writes_{tag}.txt").write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8", newline="\n")
 
 
-def export_text_and_strings(docs, folder: Path = BUILD) -> None:
-    """Write build/text.tsv (id, group, jp, en) and build/strings.tsv (id, hex_id) for qa_gate.py & textcover.py."""
+def _drawn_dialogue(entry: dict, en: str, speaker_names: dict) -> str:
+    """Format a dialogue/choice/museum entry into its exact as-drawn lines (\\n-joined) for boxes.py."""
+    w = fit.Writer()
+    row = entry | {"jp": entry["_src"]["jp"]} if "_src" in entry else entry
+    fit.entry(w, row, en, speaker_names, entry["box"] != "museum")
+    lines_out: list[str] = []
+    cur: list[str] = []
+    col = 0
+    for tok in w.out:
+        if tok in ("[n]", "[page]"):
+            lines_out.append("".join(cur))
+            cur, col = [], 0
+        elif tok.startswith("[name:"):
+            if col >= fit.COLS:
+                lines_out.append("".join(cur))
+                cur, col = [], 0
+            cur.append("WW")
+            col += 2
+        elif tok in fit.VALUE_COLS:
+            n = fit.VALUE_COLS[tok]
+            if col + n > fit.COLS and cur:
+                lines_out.append("".join(cur))
+                cur, col = [], 0
+            cur.append("W" * n)
+            col += n
+        elif tok.startswith("["):
+            continue
+        else:
+            # Paired ASCII (2 cells) or single fullwidth char (2 cells)
+            if col >= fit.COLS:
+                lines_out.append("".join(cur))
+                cur, col = [], 0
+            cur.append(tok)
+            col += 2
+    if cur or not lines_out:
+        lines_out.append("".join(cur))
+    return "\\n".join(lines_out).replace("\t", " ")
+
+
+def export_text_and_strings(docs, folder: Path = BUILD, speaker_names: dict | None = None) -> None:
+    """Write build/text.tsv (id, group, jp, en as drawn) and build/strings.tsv (id, hex_id) for boxes.py & textcover.py."""
     folder.mkdir(exist_ok=True)
+    if speaker_names is None:
+        speaker_names = form.speakers()
     text_lines = ["id\tgroup\tjp\ten\n"]
     str_lines = ["# id\thex_id\n"]
     idx = 0
     for _, doc in docs:
+        enc = doc["encoding"]
         for e in doc["entries"]:
             if not corpus.translatable(e):
                 continue
             idx += 1
-            jp = e["jp"].replace("\t", " ").replace("\n", "\\n")
-            en = corpus.english(e).replace("\t", " ").replace("\n", "\\n")
-            text_lines.append(f"{e['id']}\t{e['box']}\t{jp}\t{en}\n")
+            box = e["box"]
+            jp_raw = e["jp"].replace("\t", " ").replace("\n", "\\n")
+            en_raw = corpus.english(e)
+            if enc == "dialogue":
+                jp_out = jp_raw
+                en_out = _drawn_dialogue(e, en_raw, speaker_names)
+            elif box == "card_title":
+                jp_out = jp_raw
+                en_out = encode_card_title().decode("cp932")
+            elif box in batches.ROWS:
+                jp_out = ("".join(c if c.isascii() else "W" for c in e["jp"]) if enc == "bitmap" else jp_raw)
+                en_out = "\\n".join(batches.wrapped(e, en_raw)).replace("\t", " ")
+            elif enc == "bitmap":
+                jp_clean = e["jp"].removesuffix("[F8]").removeprefix("←").rstrip()
+                jp_out = "".join(c if c.isascii() else "W" for c in jp_clean)
+                en_out = en_raw.replace("\t", " ").replace("\n", "\\n")
+            else:
+                jp_out = jp_raw
+                en_out = en_raw.replace("\t", " ").replace("\n", "\\n")
+            text_lines.append(f"{e['id']}\t{box}\t{jp_out}\t{en_out}\n")
             str_lines.append(f"{e['id']}\t{idx:08X}\n")
     (folder / "text.tsv").write_text("".join(text_lines), encoding="utf-8", newline="\n")
     (folder / "strings.tsv").write_text("".join(str_lines), encoding="utf-8", newline="\n")
@@ -520,6 +584,12 @@ def install(files: dict, write_logs: bool = True) -> dict:
         if struct.unpack_from("<I", exe, off)[0] != expected_word:
             raise ValueError(f"{tag}: unexpected original instruction at {off:#x}")
         log.put(disc.EXE.name, exe, off, struct.pack("<I", new_word), tag)
+
+    # 4e. Clear the 5 hardcoded (u, v) Japanese suffix tiles ("する"/"しない") for the Sky landing prompt (0x80012E98)
+    land_uv_off = 0x3698
+    if bytes(exe[land_uv_off : land_uv_off + 10]) != bytes.fromhex("c8006820b80058101800"):
+        raise ValueError("land_prompt_clear: unexpected original UV table at 0x3698")
+    log.put(disc.EXE.name, exe, land_uv_off, b"\x00" * 10, "table:land_prompt_clear")
 
     # 5. Install all 27 other redrawn textures into CDIMG (garage installed in step 3; status DP-packed below)
     before_cd_gfx = bytes(cd)
