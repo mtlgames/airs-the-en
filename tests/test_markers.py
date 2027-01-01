@@ -28,6 +28,14 @@ class TestMarkers(unittest.TestCase):
         with self.assertRaises(ValueError):
             latin.pairs("…")
 
+    def test_letter_stems_are_one_pixel(self):
+        bold = []
+        for code, glyph in enumerate(latin.ASCII, 32):
+            rows = bytes.fromhex(glyph)
+            if chr(code).isalpha() and any(a == b == c and a & a >> 1 for a, b, c in zip(rows, rows[1:], rows[2:])):
+                bold.append(chr(code))
+        self.assertEqual(bold, [])
+
     def test_control_operands(self):
         codec = Codec({k: (ROOT / f"tbl/{k}.tbl").read_text("utf-8").splitlines()
                        for k in ("jp", "bitmap")})

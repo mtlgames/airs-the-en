@@ -2,15 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (complete). Final release candidate `build/airs_en.bin` (727,466,544 B, CRC32 `7D13BA79`, SHA-1
-  `d48110a70a5c5996c394d9fe43728944a481e15a`) passed every `python -X utf8 tools/release.py --version 1.0 --force` gate
-  (11/11 test suites, `batches.py lint` 0 problems across 24,508 entries, cold-boot `smoke`, `jp_check.py`, 64/64 story
-  chapters `ok`, 26/26 visual QA sheets `ok` with `0 scenes to re-tour`, 4 committed project-page screenshots in
-  `docs/screenshots/`, `textcover.py` `24,214/24,214`, `boxes.py` 0 problems, `docs/polish.md` & `docs/bugs.md` 100%
-  ticked, `README.md` & `docs/release/README.md`, `debug_off.py`, xdelta3 patch + byte-exact clean re-apply,
-  `patchaudit.py` with `MAX_CARRY_MB = 96` per D16: `0.0 MB` verbatim / `85.5 MB` carried) and packaged
-  `release/TheAirs_EN_v1.0.zip` (`68,287,615` B, SHA-1 `e72acc56344863116f56f58d6834c6362cdf318e`; contains
-  `TheAirs_EN_v1.0.xdelta` SHA-1 `39884b6b35a45429b44522397a483a3ceb057b10` + filled `README.md`).
+- **Phase:** 9. Release (complete). Final v1.0 build `build/airs_en.bin` (727,466,544 B, CRC32 `DF589CF6`, SHA-1
+  `622d34ace7dc9774ad6dc32919fce3588f9ba4ab`) passed `python -X utf8 tools/release.py --version 1.0 --force`. The visual tour
+  was **waived, not rerun** (D18): its 26 sheets show build `d48110a7`. Packaged as `release/TheAirs_EN_v1.0.zip`
+  (`68,287,622` B, SHA-1 `75416dad3781ac628435fdcda2b256bd1990ce80`; contains `TheAirs_EN_v1.0.xdelta` SHA-1
+  `610e5d4c707d6d887cfae8003eed846b41efbb60` + filled `README.md`).
+- **Font fix (2027-01-01), the only change since `d48110a7`:** user report: `i` and `l` looked bold in dialogue.
+  `I T Y i j l ! ' + |` in `tools/latin.py` had 2 px stems; now 1 px like the rest (`test_letter_stems_are_one_pixel`).
+  6 cold-boot scenes viewed; page screenshot 02 retaken (04 came out identical).
 - **Translation workflow:** `tools/batches.py` (split/check/merge/fix/lint) over `tools/corpus.py` (translator form of the
   script), `tools/form.py` (staging codes and speaker labels taken out), `tools/fit.py` (English into the 16-cell, 4-row box,
   extra pages by itself) and `tools/insert.py` (bank sizes). Reference docs: `docs/translator-brief.md`,
