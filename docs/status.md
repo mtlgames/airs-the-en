@@ -2,6 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
+- **Published 2027-01-01:** https://github.com/mtlgames/airs-the-en/releases/tag/v1.0 (repo now public). `build/`, emulator
+  downloads and most of `work/` were cleaned afterwards: refetch with `fetch_emu.py` (names in AGENTS.md), then rebuild.
+  Playtest memory cards and recon scripts are kept in `work/states/pre_clean/`. **Next:** player bug reports.
 - **Phase:** 9. Release (complete). Final v1.0 build `build/airs_en.bin` (727,466,544 B, CRC32 `DF589CF6`, SHA-1
   `622d34ace7dc9774ad6dc32919fce3588f9ba4ab`) passed `python -X utf8 tools/release.py --version 1.0 --force`. The visual tour
   was **waived, not rerun** (D18): its 26 sheets show build `d48110a7`. Packaged as `release/TheAirs_EN_v1.0.zip`
